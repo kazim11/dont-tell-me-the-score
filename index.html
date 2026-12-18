@@ -248,7 +248,7 @@ footer p{margin:6px 0}
  body.dock #pl .top b{font-size:28px}
  body.dock #stage{display:block;padding:0 32px}
  body.dock #box{width:100%}
- body.dock #ctrl{padding:14px 32px}
+ body.dock #keys{padding:14px 32px;justify-content:flex-start}
  body.dock #src{display:block;max-width:none;padding:8px 32px 0}
  body.dock #src[hidden]{display:none}
  body.dock #src .lab{text-align:left;margin:6px 0 10px;color:var(--gold)}
@@ -297,10 +297,11 @@ footer p{margin:6px 0}
 #nxt{margin-top:4px;min-height:42px;padding:0 20px;border-radius:99px;border:1px solid var(--gold);background:none;color:var(--gold);font:600 13px Inter,system-ui,sans-serif;letter-spacing:.04em;cursor:pointer;position:relative;z-index:5}
 #nxt:hover{background:var(--gold);color:#14100d}
 #coverMsg{font:italic 17px Newsreader,serif;color:var(--mute);max-width:min(90%,520px);overflow-wrap:anywhere}
-#ctrl{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px;padding:18px 16px calc(18px + env(safe-area-inset-bottom))}
-#ctrl button,#pl .top button{min-height:42px;min-width:56px;padding:0 16px;border-radius:99px;border:1px solid var(--line);background:none;color:var(--ink);cursor:pointer;font-size:13px;font-weight:600;letter-spacing:.04em;transition:border-color .3s,color .3s,background .3s}
-#ctrl #pp{min-width:92px;background:var(--gold);border-color:var(--gold);color:#14100d}
-#ctrl button:hover,#pl .top button:hover{border-color:var(--gold);color:var(--gold)}#ctrl #pp:hover{background:transparent;color:var(--gold)}
+#keys{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 22px;padding:14px 16px calc(14px + env(safe-area-inset-bottom));font:500 12px/1.6 Inter,system-ui,sans-serif;letter-spacing:.03em;color:var(--faint)}
+#keys kbd{font:inherit;color:var(--mute);border:1px solid var(--line);border-radius:5px;padding:1px 7px;margin-right:2px}
+@media(hover:none){#keys{display:none}}
+#pl .top button{min-height:42px;min-width:56px;padding:0 16px;border-radius:99px;border:1px solid var(--line);background:none;color:var(--ink);cursor:pointer;font-size:13px;font-weight:600;letter-spacing:.04em;transition:border-color .3s,color .3s,background .3s}
+#pl .top button:hover{border-color:var(--gold);color:var(--gold)}
 #src{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:14px 16px 0;max-width:900px;margin:0 auto}
 #src[hidden]{display:none}
 #src .lab{flex-basis:100%;text-align:center;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--faint)}
@@ -346,7 +347,7 @@ footer p{margin:6px 0}
 </div>
 <footer>
 <details><summary>How ratings work</summary><p>😴 Skip (2 to 4 out of 10), 🍿 Worth a watch (5 to 7), 🔥 Must watch (8 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
-<p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space or K plays and pauses, and J and L skip 10 seconds.</p>
+<p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
 <nav class="tabs" id="tabs" aria-label="Sections"></nav>
 
@@ -355,7 +356,7 @@ footer p{margin:6px 0}
 <div id="stage"><div id="box"><div id="yt"></div><div id="shield" aria-hidden="true"><span>shh. title hidden</span></div><div id="timec" aria-hidden="true"></div><div id="botc" aria-hidden="true"></div><div id="tailc" aria-hidden="true">Last seconds hidden, so no other games show</div><button id="snd" hidden>Tap for sound</button>
 <div id="cover"><img class="wm" id="wm" alt="" hidden><div class="pb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg></div><div id="coverMsg">Tap to play</div><button id="nxt" type="button" hidden>Try the next source</button></div></div></div>
 <div id="src" role="radiogroup" aria-label="Choose highlights" hidden></div>
-<div id="ctrl"><button data-s="-30">−30s</button><button data-s="-10">−10s</button><button id="pp">Play</button><button data-s="10">+10s</button><button data-s="30">+30s</button><button id="fs">Full screen</button></div>
+<div id="keys" aria-label="Keyboard shortcuts"><span><kbd>Space</kbd> pause</span><span><kbd>←</kbd> <kbd>→</kbd> or <kbd>J</kbd> <kbd>L</kbd> back and forward 10 seconds</span><span><kbd>F</kbd> full screen</span></div>
 <div id="pinfo"></div>
 </div>
 <div id="split" role="separator" aria-orientation="vertical" aria-label="Video width: drag, or use the left and right arrow keys. Double-click to reset" tabindex="0"></div>
@@ -503,7 +504,7 @@ function drawSrc(){const v=vidsOf(cur),el=$('src');el.hidden=v.length<2;
   return `<button role="radio" aria-checked="${e.id===curVid}" data-v="${esc(e.id)}"><b>${esc(e.src||'Highlights')}</b>${meta?`<span>${meta}</span>`:''}</button>`}).join('')}
 $('src').addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(!b||b.dataset.v===curVid)return;curVid=b.dataset.v;
  blocked=false;const e2=vidsOf(cur).find(x=>x.id===curVid);if(e2?.src){srcPref[cur.sport]=e2.src;LS('sfh-src',srcPref)}
- drawSrc();cover(true,'Tap to play');$('pp').textContent='Play';if(pReady)player.cueVideoById(curVid)});
+ drawSrc();cover(true,'Tap to play');if(pReady)player.cueVideoById(curVid)});
 const api=()=>apiReady??=new Promise(res=>{window.onYouTubeIframeAPIReady=res;const s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';document.head.appendChild(s)});
 const cover=(on,msg)=>{$('cover').classList.toggle('off',!on);$('cover').classList.remove('err');if(msg){$('coverMsg').textContent=msg;$('nxt').hidden=true}};
 let pReady=false,want=false,kick=null,muted=false,tried=false,tick=null;
@@ -535,10 +536,11 @@ $('pinfo').addEventListener('click',e=>{const p=e.target.closest('[data-play]');
 function nextSrc(){const v=vidsOf(cur),i=v.findIndex(e=>e.id===curVid);return v[i+1]?.id||null}
 let blocked=false;
 function failed(code){clearTimeout(kick);want=false;blocked=true;const n=nextSrc(),why=ERR[code]||'YouTube refused it';console.warn('YouTube error',code,curVid);
- cover(true,`This video can't be played here: ${why} (error ${code}). Choose another source below${n?', or try the next one':''}.`);
+ cover(true,`This video can't be played here: ${why} (error ${code}). ${vidsOf(cur).length>1?'Choose another source below'+(n?', or try the next one':'')+'.':''}`);
  $('cover').classList.add('err');$('nxt').hidden=!n}
-// The title is never shown: a full cover until the video plays and whenever it is paused (YouTube then shows other videos),
-// a strip over YouTube's title bar while it plays, and a cover over the last seconds (end-screen suggestions)
+// The title is never shown: a full cover until the video plays and at the end, a strip over YouTube's title bar,
+// a cover over its bottom band (chapter names, 'More videos'), and a cover over the last seconds (end-screen suggestions).
+// A pause is just a pause: the picture stays, with those same strips.
 // Frame sizing: the iframe is taller than 16:9 by two black bands, so YouTube letterboxes the picture: its title bar sits in the top band
 // and its whole control stack in the bottom band. Covers hide the title, the chapter names and the 'More videos' row; the scrub bar stays usable.
 function sizeBox(){const b=$('box');if(b)b.style.setProperty('--bw',b.clientWidth+'px')}
@@ -551,7 +553,7 @@ function watchTail(){clearInterval(tick);tick=setInterval(()=>{if(!player?.getDu
 async function openPlayer(id){cur=fx.find(f=>f.id===id);if(!cur)return;
  $('plT').textContent=cur.home+' v '+cur.away;{const sp=sports.find(x=>x.key===cur.sport);$('wm').hidden=!sp?.logo;if(sp?.logo)$('wm').src=sp.logo}
  {const v=vidsOf(cur);curVid=(v.find(e=>e.src&&e.src===srcPref[cur.sport])||v[0]).id}drawSrc();
- $('pl').classList.add('on');nowId=cur.id;dockSet();render();sizeBox();requestAnimationFrame(sizeBox);want=false;tried=false;blocked=false;$('pp').textContent='Play';$('box').classList.remove('tail');
+ $('pl').classList.add('on');nowId=cur.id;dockSet();render();sizeBox();requestAnimationFrame(sizeBox);want=false;tried=false;blocked=false;$('box').classList.remove('tail');
  if(player){if(pReady){player.cueVideoById(curVid);cover(true,'Tap to play')}return}
  cover(true,'Loading the player…');
  const ok=await Promise.race([api().then(()=>1),new Promise(r=>setTimeout(()=>r(0),8000))]);
@@ -560,25 +562,33 @@ async function openPlayer(id){cur=fx.find(f=>f.id===id);if(!cur)return;
   playerVars:{controls:1,fs:0,rel:0,iv_load_policy:3,modestbranding:1,playsinline:1,cc_load_policy:0,origin:location.origin,widget_referrer:location.href},
   events:{onReady:()=>{pReady=true;noCC();watchTail();if(want)go();else cover(true,'Tap to play')},
    onError:e=>failed(e.data),
-   onStateChange:e=>{const S=YT.PlayerState;playing=e.data===S.PLAYING;$('pp').textContent=playing?'Pause':'Play';
+   onStateChange:e=>{const S=YT.PlayerState;playing=e.data===S.PLAYING;
    if(e.data===S.PLAYING){noCC();want=false;tried=true;clearTimeout(kick);cover(false);$('snd').hidden=!muted}
-   else if(e.data===S.PAUSED&&tried)cover(true,'Paused. Tap to carry on');
    else if(e.data===S.ENDED){cover(true,'Finished');setW(cur.id,true)}}}})}
 // Some phones refuse to start sound from outside YouTube's frame: if nothing starts, begin muted and offer a sound button
 function go(){if(!pReady){want=true;cover(true,'Loading the player…');return}
  tried=true;cover(true,'Starting…');player.playVideo();clearTimeout(kick);
  kick=setTimeout(()=>{if(playing)return;muted=true;player.mute();player.playVideo();
   kick=setTimeout(()=>{if(!playing)cover(true,"It won't start. Tap to try again")},5000)},2000)}
-function toggle(){if(!player||blocked)return;if(playing)player.pauseVideo();else go()}
+function toggle(){if(!player||blocked)return;if(playing)player.pauseVideo();else if(pReady&&player.getPlayerState?.()===2)player.playVideo();else go()}
 $('cover').addEventListener('click',toggle);
-$('nxt').addEventListener('click',e=>{e.stopPropagation();const n=nextSrc();if(!n)return;blocked=false;curVid=n;drawSrc();cover(true,'Tap to play');$('pp').textContent='Play';if(pReady)player.cueVideoById(curVid)});$('pp').addEventListener('click',toggle);
+$('nxt').addEventListener('click',e=>{e.stopPropagation();const n=nextSrc();if(!n)return;blocked=false;curVid=n;drawSrc();cover(true,'Tap to play');if(pReady)player.cueVideoById(curVid)});
 $('snd').addEventListener('click',()=>{if(!player)return;player.unMute();player.setVolume(100);muted=false;$('snd').hidden=true});
-$('ctrl').addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(!b||!player?.seekTo)return;player.seekTo(Math.max(0,player.getCurrentTime()+ +b.dataset.s),true)});
-$('fs').addEventListener('click',()=>{const el=$('box');(document.fullscreenElement?document.exitFullscreen():(el.requestFullscreen||el.webkitRequestFullscreen)?.call(el))?.catch?.(()=>{})});
 function closeP(){try{player?.stopVideo()}catch(e){}$('pl').classList.remove('on');document.body.style.overflow='';document.body.classList.remove('dock');nowId=null;render();cover(true,'Tap to play')}
 $('close').addEventListener('click',closeP);
-addEventListener('keydown',e=>{if(!$('pl').classList.contains('on'))return;if(e.key==='Escape')closeP();if(e.key===' '){e.preventDefault();toggle()}
- if(e.key==='k'||e.key==='K')toggle();const j={j:-10,l:10,J:-10,L:10,ArrowLeft:-10,ArrowRight:10}[e.key];if(j&&player?.seekTo)player.seekTo(Math.max(0,player.getCurrentTime()+j),true)});
+// Keyboard: works wherever focus is in the page. Focus is pulled back out of YouTube's frame after a click on it,
+// so the same keys behave the same either way.
+const skip=d=>{if(player?.seekTo&&pReady)player.seekTo(Math.max(0,player.getCurrentTime()+d),true)};
+const fullscreen=()=>{const el=$('box');(document.fullscreenElement?document.exitFullscreen():(el.requestFullscreen||el.webkitRequestFullscreen)?.call(el))?.catch?.(()=>{})};
+addEventListener('blur',()=>setTimeout(()=>{const a=document.activeElement;if(a&&a.tagName==='IFRAME'&&$('pl').classList.contains('on')){a.blur();window.focus()}},60));
+addEventListener('keydown',e=>{if(!$('pl').classList.contains('on')||e.ctrlKey||e.metaKey||e.altKey)return;
+ const t=e.target,tag=t&&t.tagName;if(tag==='INPUT'||tag==='TEXTAREA'||tag==='SELECT'||t?.isContentEditable||t?.getAttribute?.('role')==='separator')return;
+ const k=e.key;
+ if(k==='Escape'){closeP();return}
+ if(k===' '||k==='k'||k==='K'){e.preventDefault();toggle()}
+ else if(k==='ArrowLeft'||k==='j'||k==='J'){e.preventDefault();skip(-10)}
+ else if(k==='ArrowRight'||k==='l'||k==='L'){e.preventDefault();skip(10)}
+ else if(k==='f'||k==='F'){e.preventDefault();fullscreen()}});
 }
 </script>
 </body>
