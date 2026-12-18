@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Source reader</title>
+<style>
+:root{color-scheme:dark;--bg:#14100d;--ink:#eee4d3;--mute:#a3957f;--gold:#c4a052;--line:rgba(214,190,150,.2)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;padding:24px 18px 60px;max-width:680px;margin-inline:auto}
+h1{font:500 28px/1.15 Newsreader,Georgia,serif;margin:0 0 8px}
+p{color:var(--mute);margin:0 0 16px}
+button{min-height:46px;padding:0 20px;border-radius:99px;border:1px solid var(--gold);background:var(--gold);color:#14100d;font:600 15px Inter,system-ui,sans-serif;cursor:pointer}
+button[disabled]{opacity:.45;cursor:default}
+button.ghost{background:none;color:var(--ink);border-color:var(--line)}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
+#bar{height:6px;border-radius:99px;background:var(--line);overflow:hidden;margin:6px 0 10px}
+#bar i{display:block;height:100%;width:0;background:var(--gold);transition:width .3s}
+#stat{color:var(--mute);font-size:14px;white-space:pre-line}
+#yt{position:fixed;right:0;bottom:0;width:200px;height:113px;opacity:.02;pointer-events:none}
+</style>
+</head>
+<body>
+<h1>Read the channels</h1>
+<p>Run this once in the UK, with this tab left open. It reads the latest videos from your chosen channels, matches them to the games, and checks that each one plays. It shows no titles and no results. When it says Done, tap Copy and paste the text into the chat.</p>
+<div class="row"><button id="go">Start</button><button id="copy" class="ghost" disabled>Copy</button></div>
+<div id="bar"><i id="fill"></i></div>
+<div id="stat">Ready.</div>
+<div id="yt"></div>
+<script>
+{
+const FX=[["laliga-2026-12-06-atletico-madrid",["atletico","atleti"],["betis"]],["laliga-2026-12-11-elche",["elche"],["sevilla"]],["laliga-2026-12-12-levante",["levante"],["alaves"]],["laliga-2026-12-12-malaga",["malaga"],["barcelona","barca"]],["laliga-2026-12-12-real-betis",["betis"],["racing"]],["laliga-2026-12-12-villarreal",["villarreal"],["rayo"]],["laliga-2026-12-13-atletico-madrid",["atletico","atleti"],["valencia"]],["laliga-2026-12-13-deportivo",["deportivo","coruna"],["athletic club"]],["laliga-2026-12-13-real-madrid",["real madrid"],["osasuna"]],["laliga-2026-12-13-real-sociedad",["sociedad"],["getafe"]],["laliga-2026-12-14-espanyol",["espanyol"],["celta"]],["ucl-2026-12-08-viking-fk",["viking"],["feyenoord"]],["ucl-2026-12-08-villarreal",["villarreal"],["sabah"]],["ucl-2026-12-08-aek-athens",["aek"],["galatasaray"]],["ucl-2026-12-08-as-roma",["roma"],["sporting"]],["ucl-2026-12-08-aston-villa",["aston villa","villa"],["psg","paris"]],["ucl-2026-12-08-barcelona",["barcelona","barca"],["man city","manchester city"]],["ucl-2026-12-08-bayern-munich",["bayern"],["slavia"]],["ucl-2026-12-08-manchester-united",["man utd","man united","manchester united"],["leipzig"]],["ucl-2026-12-08-napoli",["napoli"],["brugge","bruges"]],["ucl-2026-12-09-real-betis",["betis"],["como"]],["ucl-2026-12-09-slovan-bratislava",["slovan"],["shakhtar"]],["ucl-2026-12-09-arsenal",["arsenal"],["real madrid"]],["ucl-2026-12-09-borussia-dortmund",["dortmund","bvb"],["inter"]],["ucl-2026-12-09-lask-linz",["lask"],["fenerbahce"]],["ucl-2026-12-09-lens",["lens"],["bodo","glimt"]],["ucl-2026-12-09-liverpool",["liverpool"],["porto"]],["ucl-2026-12-09-psv-eindhoven",["psv"],["atletico","atleti"]],["ucl-2026-12-09-vfb-stuttgart",["stuttgart"],["lille"]],["epl-2026-12-12-fulham",["fulham"],["brentford"]],["epl-2026-12-12-ipswich-town",["ipswich"],["newcastle"]],["epl-2026-12-12-liverpool",["liverpool"],["leeds"]],["epl-2026-12-12-manchester-city",["man city","manchester city"],["chelsea"]],["epl-2026-12-13-arsenal",["arsenal"],["bournemouth"]],["epl-2026-12-13-brighton-hove-albion",["brighton"],["everton"]],["epl-2026-12-13-sunderland",["sunderland"],["forest","nottingham"]],["epl-2026-12-13-coventry-city",["coventry"],["aston villa","villa"]],["epl-2026-12-13-crystal-palace",["palace"],["man utd","man united","manchester united"]],["epl-2026-12-14-hull-city",["hull"],["tottenham","spurs"]],["epl-2026-12-01-coventry-city",["coventry"],["ipswich"]],["epl-2026-12-02-chelsea",["chelsea"],["palace"]],["epl-2026-12-02-hull-city",["hull"],["forest","nottingham"]],["epl-2026-12-02-liverpool",["liverpool"],["sunderland"]],["epl-2026-12-02-manchester-city",["man city","manchester city"],["leeds"]],["epl-2026-12-02-afc-bournemouth",["bournemouth"],["brighton"]],["epl-2026-12-02-aston-villa",["aston villa","villa"],["everton"]],["epl-2026-12-02-brentford",["brentford"],["arsenal"]],["epl-2026-12-02-newcastle-united",["newcastle"],["man utd","man united","manchester united"]],["epl-2026-12-03-tottenham-hotspur",["tottenham","spurs"],["fulham"]],["epl-2026-12-05-chelsea",["chelsea"],["liverpool"]],["epl-2026-12-05-afc-bournemouth",["bournemouth"],["hull"]],["epl-2026-12-05-aston-villa",["aston villa","villa"],["palace"]],["epl-2026-12-05-leeds-united",["leeds"],["ipswich"]],["epl-2026-12-05-manchester-united",["man utd","man united","manchester united"],["coventry"]],["epl-2026-12-05-nottingham-forest",["forest","nottingham"],["brighton"]],["epl-2026-12-05-brentford",["brentford"],["man city","manchester city"]],["epl-2026-12-06-everton",["everton"],["fulham"]],["epl-2026-12-06-newcastle-united",["newcastle"],["sunderland"]],["epl-2026-12-06-tottenham-hotspur",["tottenham","spurs"],["arsenal"]]];
+const SRC=[
+ {n:'Premier Sports',list:'UUTj2CVogkBMbPejYWPh9GmA',sp:'laliga'},
+ {n:'Sky Sports Football (LaLiga playlist)',list:'PLfBEcn1DYYHk',sp:'laliga'},
+ {n:'Sky Sports Football',list:'UUZ7wY7MRDSygp63HIEfdQZA',sp:'epl'},
+ {n:'TNT Sports Football',list:'UU4i_9WvfPRTuRWEaWyfKuFw',sp:'ucl'}];
+const BAD=/preview|classic|react|press conference|interview|tactical|analys|podcast|predict|watch along|watchalong|live stream|livestream|how to watch|best bits|memes|top 10|top ten|ranked|mic.?d/;
+const $=i=>document.getElementById(i);
+const norm=s=>s.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();
+const has=(t,ks)=>{const p=' '+t+' ';return ks.some(k=>p.includes(' '+k+' ')||(k.length>4&&p.includes(k)))};
+const BLOCKED=new Set([100,101,150]);
+let player=null,cur=null,apiP=null,plWait=null,out=[],stat={};
+const api=()=>apiP??=new Promise(res=>{window.onYouTubeIframeAPIReady=res;const s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';document.head.appendChild(s)});
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+function probe(id){return new Promise(res=>{let done=false;const fin=(v,len)=>{if(done)return;done=true;clearTimeout(t);cur=null;res({v,len})};
+ const t=setTimeout(()=>fin('unclear',0),9000);
+ cur={fin};
+ try{player.mute();player.loadVideoById(id)}catch(e){fin('error',0)}})}
+async function playlistIds(list){
+ plWait=null;
+ const p=new Promise(res=>{plWait=res});
+ player.cuePlaylist({listType:'playlist',list:list,index:0});
+ const t=Date.now();let ids=[];
+ while(Date.now()-t<15000){await sleep(600);try{ids=player.getPlaylist()||[]}catch(e){ids=[]}if(ids.length)break}
+ return ids;
+}
+async function titleOf(id){try{const r=await fetch('https://www.youtube.com/oembed?format=json&url='+encodeURIComponent('https://www.youtube.com/watch?v='+id));
+ if(r.status===401||r.status===403)return {noembed:true};if(!r.ok)return null;return {t:norm((await r.json()).title||'')}}catch(e){return null}}
+async function run(){
+ $('go').disabled=true;$('copy').disabled=true;out=[];
+ await api();
+ await new Promise(res=>{player=new YT.Player('yt',{host:'https://www.youtube-nocookie.com',height:'113',width:'200',playerVars:{controls:0,playsinline:1},
+  events:{onReady:res,
+   onError:e=>{cur&&cur.fin(BLOCKED.has(e.data)?'blocked':'error',0)},
+   onStateChange:e=>{if(cur&&e.data===1){let l=0;try{l=Math.round(player.getDuration())}catch(_){}try{player.pauseVideo()}catch(_){}cur.fin('ok',l)}}}})});
+ $('stat').textContent='Testing the check itself...';
+ const c1=await probe('AAAAAAAAAAA'),c2=await probe('dQw4w9WgXcQ');
+ if(c1.v!=='blocked'||c2.v!=='ok'){$('stat').textContent='The check could not run properly here (controls: '+c1.v+', '+c2.v+'). Try again with the tab in front and Wi-Fi on.';$('go').disabled=false;return}
+ const total=SRC.length;let si=0;
+ for(const s of SRC){
+  si++;$('stat').textContent='Source '+si+' of '+total+': reading the list...';
+  const ids=await playlistIds(s.list);
+  if(!ids.length){stat[s.n]='list not readable';continue}
+  const fxs=FX.filter(f=>f[0].startsWith(s.sp+'-'));
+  const cands=[];let k=0;
+  const q=ids.map((id,i)=>[id,i]);
+  const pool=Array.from({length:6},async()=>{while(q.length){const [id,i]=q.shift();const r=await titleOf(id);k++;
+    $('stat').textContent='Source '+si+' of '+total+': matching '+k+' of '+ids.length;
+    if(!r||r.noembed){if(r&&r.noembed)stat[s.n+' noembed']=(stat[s.n+' noembed']||0)+1;continue}
+    if(BAD.test(r.t))continue;
+    for(const f of fxs)if(has(r.t,f[1])&&has(r.t,f[2]))cands.push({f:f[0],id,r:i})}});
+  await Promise.all(pool);
+  cands.sort((a,b)=>a.r-b.r);let n=0;
+  for(const c of cands){n++;$('fill').style.width=(100*n/cands.length)+'%';
+   $('stat').textContent='Source '+si+' of '+total+': checking video '+n+' of '+cands.length;
+   const r=await probe(c.id);
+   out.push({f:c.f,id:c.id,s:s.n,r:c.r,l:r.len,st:r.v})}
+  stat[s.n]=ids.length+' read, '+cands.length+' matched';
+ }
+ try{player.stopVideo()}catch(e){}
+ window.__out=out;
+ $('stat').textContent='Done.\n'+Object.entries(stat).map(([a,b])=>a+': '+b).join('\n')+'\nPlaying: '+out.filter(o=>o.st==='ok').length+', blocked: '+out.filter(o=>o.st==='blocked').length+', did not start: '+out.filter(o=>o.st==='unclear').length;
+ $('go').disabled=false;$('copy').disabled=false;
+}
+$('go').addEventListener('click',run);
+$('copy').addEventListener('click',async()=>{const t=JSON.stringify(window.__out||[]);
+ try{await navigator.clipboard.writeText(t);$('copy').textContent='Copied'}catch(e){const ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');$('copy').textContent='Copied'}catch(_){}ta.remove()}
+ setTimeout(()=>$('copy').textContent='Copy',2000)});
+}
+</script>
+</body>
+</html>
