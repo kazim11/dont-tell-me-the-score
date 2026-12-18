@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Video check</title>
+<style>
+:root{color-scheme:dark;--bg:#14100d;--ink:#eee4d3;--mute:#a3957f;--gold:#c4a052;--line:rgba(214,190,150,.2)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;padding:24px 18px 60px;max-width:680px;margin-inline:auto}
+h1{font:500 28px/1.15 Newsreader,Georgia,serif;margin:0 0 8px}
+p{color:var(--mute);margin:0 0 16px}
+button{min-height:46px;padding:0 20px;border-radius:99px;border:1px solid var(--gold);background:var(--gold);color:#14100d;font:600 15px Inter,system-ui,sans-serif;cursor:pointer}
+button[disabled]{opacity:.45;cursor:default}
+button.ghost{background:none;color:var(--ink);border-color:var(--line)}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
+#bar{height:6px;border-radius:99px;background:var(--line);overflow:hidden;margin:6px 0 10px}
+#bar i{display:block;height:100%;width:0;background:var(--gold);transition:width .3s}
+#stat{color:var(--mute);font-size:14px}
+ul{list-style:none;margin:18px 0 0;padding:0}
+li{padding:9px 0;border-top:1px solid var(--line);font-size:14px;display:flex;justify-content:space-between;gap:12px}
+li span:last-child{color:var(--mute);white-space:nowrap}
+#yt{position:fixed;left:-9999px;top:0;width:200px;height:113px}
+</style>
+</head>
+<body>
+<h1>Check which videos play here</h1>
+<p>Run this once on the device and in the country where you watch. It tries every highlight video quietly, with no picture and no sound, and lists the ones that will not play. It shows no titles and no results.</p>
+<div class="row"><button id="go">Start check</button><button id="copy" class="ghost" disabled>Copy blocked list</button></div>
+<div id="bar"><i id="fill"></i></div>
+<div id="stat">Ready.</div>
+<ul id="out"></ul>
+<div id="yt"></div>
+<script>
+{
+const $=i=>document.getElementById(i);
+const BLOCKED=new Set([100,101,150]);
+let player=null,ready=null,cur=null;
+const api=()=>ready??=new Promise(res=>{window.onYouTubeIframeAPIReady=res;const s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';document.head.appendChild(s)});
+function probe(id){return new Promise(res=>{let done=false;const fin=v=>{if(done)return;done=true;clearTimeout(t);cur=null;res(v)};
+ const t=setTimeout(()=>fin('ok'),5000);
+ cur={fin};
+ try{player.mute();player.loadVideoById(id)}catch(e){fin('error')}})}
+async function start(){
+ $('go').disabled=true;$('copy').disabled=true;$('out').innerHTML='';$('stat').textContent='Loading videos...';
+ const data=await (await fetch('data.json',{cache:'no-store'})).json();
+ const items=[];const names={};
+ for(const f of data.fixtures)for(const e of (f.vids&&f.vids.length?f.vids:(f.vid?[{id:f.vid,src:''}]:[])))items.push({fx:f,e});
+ const uniq=[...new Map(items.map(x=>[x.e.id,x])).values()];
+ await api();
+ await new Promise(res=>{player=new YT.Player('yt',{host:'https://www.youtube-nocookie.com',height:'113',width:'200',playerVars:{controls:0,playsinline:1,rel:0},
+  events:{onReady:res,
+   onError:e=>{cur&&cur.fin(BLOCKED.has(e.data)?'blocked':'error')},
+   onStateChange:e=>{if(cur&&(e.data===1||e.data===3))cur.fin('ok')}}})});
+ const bad=[];let n=0;
+ for(const x of uniq){
+  const r=await probe(x.e.id);n++;
+  if(r!=='ok'){bad.push({id:x.e.id,game:x.fx.id,src:x.e.src||''});
+   const li=document.createElement('li');li.innerHTML='<span></span><span></span>';
+   li.children[0].textContent=x.fx.home+' v '+x.fx.away;li.children[1].textContent=(x.e.src||'Video')+(r==='error'?' (error)':'');$('out').appendChild(li)}
+  $('fill').style.width=(100*n/uniq.length)+'%';
+  $('stat').textContent='Checked '+n+' of '+uniq.length+'. Blocked so far: '+bad.length;
+ }
+ try{player.stopVideo()}catch(e){}
+ try{localStorage.setItem('sfh-bad',JSON.stringify(bad.map(b=>b.id)))}catch(e){}
+ $('stat').textContent='Done. Checked '+uniq.length+', blocked '+bad.length+'.';
+ window.__bad=bad;$('go').disabled=false;$('copy').disabled=false;
+}
+$('go').addEventListener('click',start);
+$('copy').addEventListener('click',async()=>{const t=JSON.stringify((window.__bad||[]).map(b=>b.id));
+ try{await navigator.clipboard.writeText(t);$('copy').textContent='Copied'}catch(e){const ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');$('copy').textContent='Copied'}catch(_){}ta.remove()}
+ setTimeout(()=>$('copy').textContent='Copy blocked list',2000)});
+}
+</script>
+</body>
+</html>
