@@ -391,7 +391,13 @@ body.dock .m.num .t{grid-row:1}body.dock .m.num .meta{grid-row:2}body.dock .m.nu
 .tl.w{opacity:.5;filter:grayscale(1)}
 .tl.now{outline:3px solid var(--gold);outline-offset:3px}
 @media(max-width:360px){.tl-grid{grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:14px}.tl-nm{font-size:15px}}
-#plT small{display:block;font:600 11px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}</style>
+#plT small{display:block;font:600 11px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}.tpick{width:100%;height:44px;padding:0 38px 0 14px;border:1px solid var(--line);border-radius:var(--r);background:var(--fill) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23a3957f' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 12px center/16px;color:var(--ink);font:500 14px Inter,sans-serif;appearance:none;-webkit-appearance:none;cursor:pointer;text-overflow:ellipsis}
+.tpick:focus-visible{outline:2px solid var(--focus);outline-offset:2px}.tpick option{background:var(--card);color:var(--ink)}
+.tchips{display:flex;flex-wrap:wrap;gap:8px}.tchips:empty{display:none}
+.tchip{display:inline-flex;align-items:center;gap:8px;max-width:100%;padding:7px 8px 7px 14px;border:1px solid var(--gold);border-radius:99px;background:color-mix(in srgb,var(--gold) 14%,transparent);color:var(--ink);font:600 12px Inter,sans-serif;cursor:pointer}
+.tchip i{font-style:normal;font-size:16px;line-height:1;color:var(--gold);width:16px;text-align:center}.tchip.clr{border-color:var(--line);background:none;color:var(--mute);padding-right:14px}
+.tchip:hover,.tchip:focus-visible{background:color-mix(in srgb,var(--gold) 24%,transparent);outline:none}
+</style>
 </head>
 <body>
 <header class="bar" id="bar"><div class="wrap">
@@ -408,14 +414,12 @@ body.dock .m.num .t{grid-row:1}body.dock .m.num .meta{grid-row:2}body.dock .m.nu
 <p class="sub" id="sub">Loading fixtures…</p>
 </div>
 <div class="tools" id="tools" hidden>
-<div class="row1">
-<div class="seg" id="view" role="group" aria-label="Show"><span class="thumb" aria-hidden="true"></span><button data-v="all" aria-pressed="true">All</button><button data-v="ready" aria-pressed="false">To watch</button><button data-v="soon" aria-pressed="false">Coming up</button></div>
-</div>
+<div class="row1"><select id="tpick" class="tpick" aria-label="Filter by team"></select></div>
+<div class="tchips" id="tchips"></div>
 <div class="row1">
 <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" id="q" placeholder="Search teams" aria-label="Search teams"></label>
 <label class="sw"><input type="checkbox" id="showR" role="switch">Ratings</label>
 </div>
-<div class="sort" id="sortRow" hidden>Sort by <div class="seg" id="sort" role="group" aria-label="Sort"><span class="thumb" aria-hidden="true"></span><button data-v="date" aria-pressed="true">Date</button><button data-v="best" aria-pressed="false">Best</button></div></div>
 </div>
 <main id="out"></main>
 </div>
@@ -444,8 +448,8 @@ let sports=[],fx=[],teams={},updated=null,loaded=false,nowId=null;
 const LS=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem(k)||'null');localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}};
 const watched=new Set(LS('sfh-watched')||[]);
 const o=LS('sfh-opts')||{};
-const opts={view:o.view||(o.onlyR||o.hideW?'ready':'all'),showR:o.r2??true,sort:o.sort||(o.best?'best':'date')};
-const saveOpts=()=>LS('sfh-opts',{view:opts.view,sort:opts.sort,r2:opts.showR});
+const opts={showR:o.r2??true,teams:(o.teams&&typeof o.teams==='object')?o.teams:{}};
+const saveOpts=()=>LS('sfh-opts',{r2:opts.showR,teams:opts.teams});
 $('showR').checked=opts.showR;
 
 const ICON={play:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg>',
@@ -537,11 +541,9 @@ function nbaPage(rows){const mds={};rows.forEach(f=>(mds[nbaWk(f.date)]??=[]).pu
   return`<section class="grp" id="md-${w}"><div class="gh mdh"><div><h2>Week ${w}</h2></div><small>${esc(span(w))} <i>·</i> ${n?n+' to watch':g.length+' '+(g.length===1?'game':'games')+(past(w)?'':', coming up')}</small></div><div class="tl-grid">${g.map(tile).join('')}</div></section>`}).join('')}
 
 function sportPage(k){const s=sports.find(x=>x.key===k),q=$('q').value.trim().toLowerCase();
- const rows=fx.filter(f=>f.sport===k&&(!q||(f.home+' '+f.away).toLowerCase().includes(q))&&(opts.view!=='ready'||ready(f))&&(opts.view!=='soon'||(!played(f)&&f.state!=='postponed')));
- if(!rows.length){$('out').innerHTML=`<div class="empty">${q?'No teams match that search.':opts.view==='ready'?'Nothing left to watch here. Nice work.':opts.view==='soon'?'No upcoming fixtures listed yet.':'No fixtures yet. The next update will add them.'}</div>`;return}
- if(opts.showR&&opts.sort==='best'){const r=rows.filter(f=>f.vid).sort((a,b)=>(b.rating||0)-(a.rating||0)||b.date.localeCompare(a.date));
-  $('out').innerHTML=r.length?`<section class="grp"><div class="gh"><h2>Best first</h2><small>${r.length} ${r.length===1?'game':'games'}</small></div><div class="list">${r.map(f=>row(f,s)).join('')}</div></section>`:'<div class="empty">No highlights ready yet.</div>';return}
- if(k==='ucl'&&rows.every(f=>f.week)){const t=today(),mds={};rows.forEach(f=>(mds[f.week]??=[]).push(f));
+ const sel=opts.teams[k]||[],rows=fx.filter(f=>f.sport===k&&(!q||(f.home+' '+f.away).toLowerCase().includes(q))&&(!sel.length||sel.includes(f.home)||sel.includes(f.away)));
+ if(!rows.length){$('out').innerHTML=`<div class="empty">${q||sel.length?'No games match those teams.':'No fixtures yet. The next update will add them.'}</div>`;return}
+  if(k==='ucl'&&rows.every(f=>f.week)){const t=today(),mds={};rows.forEach(f=>(mds[f.week]??=[]).push(f));
   const past=w=>mds[w].some(f=>played(f)),ws=Object.keys(mds).map(Number).sort((a,b)=>past(a)!==past(b)?(past(a)?-1:1):past(a)?b-a:a-b);
   const span=g=>{const ds=[...new Set(g.map(f=>f.date))].sort(),fm=d=>toDate(d).toLocaleDateString('en-GB',{day:'numeric',month:'short'});return fm(ds[0])+(ds.length>1?' to '+fm(ds[ds.length-1]):'')};
   $('out').innerHTML=(ws.length>1?`<div class="chips" role="group" aria-label="Jump to a matchday">`+ws.map(w=>`<button data-md="${w}">Matchday ${w}</button>`).join('')+`</div>`:'')+ws.map(w=>{const g=mds[w].sort((a,b)=>(a.num||99)-(b.num||99)||(a.ko||'').localeCompare(b.ko||'')),n=g.filter(ready).length;
@@ -552,15 +554,16 @@ function sportPage(k){const s=sports.find(x=>x.key===k),q=$('q').value.trim().to
  $('out').innerHTML=keys.map(d=>{const g=days[d],n=g.filter(ready).length;
   return`<section class="grp"><div class="gh"><h2>${esc(fmtDay(d))}</h2><small>${n?n+' to watch':g.length+' '+(g.length===1?'game':'games')}</small></div><div class="list">${g.sort((a,b)=>(a.ko||'').localeCompare(b.ko||'')||a.home.localeCompare(b.home)).map(f=>row(f,s)).join('')}</div></section>`}).join('')}
 
-function segs(){for(const[id,val]of[['view',opts.view],['sort',opts.sort]]){const el=$(id),bs=[...el.querySelectorAll('button')];
- bs.forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===val));const a=bs.find(b=>b.dataset.v===val)||bs[0],th=el.querySelector('.thumb');
- if(a.offsetWidth){th.style.width=a.offsetWidth+'px';th.style.transform=`translateX(${a.offsetLeft-2}px)`}}}
+function segs(){const k=route(),pk=$('tpick'),ch=$('tchips');if(!k||!pk)return;
+ const all=[...new Set(fx.filter(f=>f.sport===k).flatMap(f=>[f.home,f.away]))].sort((a,b)=>a.localeCompare(b)),sel=(opts.teams[k]||[]).filter(t=>all.includes(t));
+ pk.innerHTML='<option value="">'+(sel.length?'Add another team':'All teams')+'</option>'+all.filter(t=>!sel.includes(t)).map(t=>`<option>${esc(t)}</option>`).join('');pk.value='';
+ ch.innerHTML=sel.length?sel.map(t=>`<button type="button" class="tchip" data-x="${esc(t)}" aria-label="Remove ${esc(t)}">${esc(t)}<i aria-hidden="true">×</i></button>`).join('')+(sel.length>1?'<button type="button" class="tchip clr" data-x="">Clear all</button>':''):''}
 
 function render(){const k=route(),s=sports.find(x=>x.key===k);navs();
  document.documentElement.style.setProperty('--c',s?s.colour:'#c4a052');
  $('eyebrow').textContent=s?(fx.find(f=>f.sport===k)?season(fx.find(f=>f.sport===k))+' season':''):new Date().toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'});
  document.body.dataset.sport=s?s.key:'';$('h1').innerHTML=s?logo(s)+esc(s.name):'This week';$('mini').textContent=s?s.name:'';
- $('tools').hidden=!s;$('sortRow').hidden=!opts.showR;
+ $('tools').hidden=!s;
  const n=fx.filter(f=>(!s||f.sport===k)&&ready(f)).length;
  const upd=updated?'Updated '+new Date(updated).toLocaleString('en-GB',{weekday:'short',hour:'2-digit',minute:'2-digit'}):'';
  $('sub').innerHTML=!loaded?'Loading fixtures…':`<b>${n} ${n===1?'highlight':'highlights'}</b> ready${upd?' · '+esc(upd):''}`;
@@ -591,7 +594,8 @@ $('mode').addEventListener('click',()=>setMode(document.documentElement.dataset.
 $('q').addEventListener('input',render);
 $('showR').addEventListener('change',()=>{opts.showR=$('showR').checked;saveOpts();render()});
 $('out').addEventListener('change',e=>{if(e.target.matches('[data-r]')){opts.showR=e.target.checked;$('showR').checked=opts.showR;saveOpts();render()}});
-for(const id of['view','sort'])$(id).addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;opts[id]=b.dataset.v;saveOpts();render()});
+$('tpick').addEventListener('change',e=>{const k=route(),v=e.target.value;if(!k||!v)return;(opts.teams[k]??=[]).push(v);saveOpts();render()});
+$('tchips').addEventListener('click',e=>{const b=e.target.closest('[data-x]'),k=route();if(!b||!k)return;opts.teams[k]=b.dataset.x?(opts.teams[k]||[]).filter(t=>t!==b.dataset.x):[];saveOpts();render()});
 $('out').addEventListener('click',e=>{const c=e.target.closest('[data-md]');if(c){document.getElementById('md-'+c.dataset.md)?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'});return}
  const p=e.target.closest('[data-play]');if(p){openPlayer(p.dataset.play);return}
  const t=e.target.closest('.tick');if(t){const id=t.dataset.t;setW(id,!watched.has(id));return}
