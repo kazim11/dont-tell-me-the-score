@@ -680,7 +680,13 @@ const ERR={2:'the video link is broken',5:'this browser cannot play it',100:'it 
 // desktop: dock beside the list; phones and tablets keep the full-screen player
 const dockMQ=matchMedia('(min-width:1100px)');
 function markNow(){document.querySelectorAll('#out article.m,#out article.tl').forEach(a=>{const on=a.dataset.id===nowId,sp=a.querySelector('.watch span');a.classList.toggle('now',on);const t=on?'Playing':watched.has(a.dataset.id)?'Again':'Watch';if(sp&&sp.textContent!==t)sp.textContent=t})}
-function dockSet(){const open=$('pl').classList.contains('on'),d=open&&dockMQ.matches;document.body.classList.toggle('dock',d);document.body.style.overflow=open&&!d?'hidden':''}
+function dockSet(){const open=$('pl').classList.contains('on'),d=open&&dockMQ.matches;
+ // the games slide to the left as the video pane comes up (and back when it closes)
+ const els=d!==document.body.classList.contains('dock')&&!matchMedia('(prefers-reduced-motion:reduce)').matches?[...document.querySelectorAll('body>.wrap,body>footer')]:[];
+ const before=els.map(e=>e.getBoundingClientRect().left);
+ document.body.classList.toggle('dock',d);
+ els.forEach((e,i)=>{const dx=before[i]-e.getBoundingClientRect().left;if(Math.abs(dx)>1)e.animate([{transform:`translateX(${dx}px)`},{transform:'none'}],{duration:600,easing:'cubic-bezier(.22,.7,.2,1)'})});
+ document.body.style.overflow=open&&!d?'hidden':''}
 dockMQ.addEventListener('change',dockSet);
 // draggable divider: the list never gets narrower than 400px, nor the video than 480px; the choice is remembered
 const sp=$('split'),LW=()=>{const w=innerWidth,lo=400/w*100,hi=100-480/w*100;return[Math.min(lo,hi),Math.max(lo,hi)]};
