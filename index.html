@@ -504,7 +504,7 @@ function drawSrc(){const v=vidsOf(cur),el=$('src');el.hidden=v.length<2;
   return `<button role="radio" aria-checked="${e.id===curVid}" data-v="${esc(e.id)}"><b>${esc(e.src||'Highlights')}</b>${meta?`<span>${meta}</span>`:''}</button>`}).join('')}
 $('src').addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(!b||b.dataset.v===curVid)return;curVid=b.dataset.v;
  blocked=false;const e2=vidsOf(cur).find(x=>x.id===curVid);if(e2?.src){srcPref[cur.sport]=e2.src;LS('sfh-src',srcPref)}
- drawSrc();cover(true,'Tap to play');if(pReady)player.cueVideoById(curVid)});
+ drawSrc();if(pReady){player.cueVideoById(curVid);go()}else cover(true,'Tap to play')});
 const api=()=>apiReady??=new Promise(res=>{window.onYouTubeIframeAPIReady=res;const s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';document.head.appendChild(s)});
 const cover=(on,msg)=>{$('cover').classList.toggle('off',!on);$('cover').classList.remove('err');if(msg){$('coverMsg').textContent=msg;$('nxt').hidden=true}};
 let pReady=false,want=false,kick=null,muted=false,tried=false,tick=null;
@@ -553,8 +553,8 @@ function watchTail(){clearInterval(tick);tick=setInterval(()=>{if(!player?.getDu
 async function openPlayer(id){cur=fx.find(f=>f.id===id);if(!cur)return;
  $('plT').textContent=cur.home+' v '+cur.away;{const sp=sports.find(x=>x.key===cur.sport);$('wm').hidden=!sp?.logo;if(sp?.logo)$('wm').src=sp.logo}
  {const v=vidsOf(cur);curVid=(v.find(e=>e.src&&e.src===srcPref[cur.sport])||v[0]).id}drawSrc();
- $('pl').classList.add('on');nowId=cur.id;dockSet();render();sizeBox();requestAnimationFrame(sizeBox);want=false;tried=false;blocked=false;$('box').classList.remove('tail');
- if(player){if(pReady){player.cueVideoById(curVid);cover(true,'Tap to play')}return}
+ $('pl').classList.add('on');nowId=cur.id;dockSet();render();sizeBox();requestAnimationFrame(sizeBox);want=true;tried=false;blocked=false;$('box').classList.remove('tail');
+ if(player){if(pReady){player.cueVideoById(curVid);go()}return}
  cover(true,'Loading the player…');
  const ok=await Promise.race([api().then(()=>1),new Promise(r=>setTimeout(()=>r(0),8000))]);
  if(!ok){cover(true,location.protocol==='https:'&&!/claude/.test(location.host)?"YouTube didn't load. Check your connection or any content blocker, then reopen this game.":"Videos can't play in this preview. They will once the app is live.");return}
@@ -572,7 +572,7 @@ function go(){if(!pReady){want=true;cover(true,'Loading the player…');return}
   kick=setTimeout(()=>{if(!playing)cover(true,"It won't start. Tap to try again")},5000)},2000)}
 function toggle(){if(!player||blocked)return;if(playing)player.pauseVideo();else if(pReady&&player.getPlayerState?.()===2)player.playVideo();else go()}
 $('cover').addEventListener('click',toggle);
-$('nxt').addEventListener('click',e=>{e.stopPropagation();const n=nextSrc();if(!n)return;blocked=false;curVid=n;drawSrc();cover(true,'Tap to play');if(pReady)player.cueVideoById(curVid)});
+$('nxt').addEventListener('click',e=>{e.stopPropagation();const n=nextSrc();if(!n)return;blocked=false;curVid=n;drawSrc();if(pReady){player.cueVideoById(curVid);go()}else cover(true,'Tap to play')});
 $('snd').addEventListener('click',()=>{if(!player)return;player.unMute();player.setVolume(100);muted=false;$('snd').hidden=true});
 function closeP(){try{player?.stopVideo()}catch(e){}$('pl').classList.remove('on');document.body.style.overflow='';document.body.classList.remove('dock');nowId=null;render();cover(true,'Tap to play')}
 $('close').addEventListener('click',closeP);
