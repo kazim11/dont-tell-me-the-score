@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T11:28:03Z",
+ "updated": "2026-12-18T11:37:17Z",
  "sports": [
   {
    "key": "laliga",
@@ -38,7 +38,7 @@
    "away": "Real Betis",
    "comp": "La Liga",
    "state": "done",
-   "vid": "y-qkM_ETHTA",
+   "vid": "n-Z3sTb-xgY",
    "id": "laliga-2026-12-06-atletico-madrid",
    "week": 15,
    "season": "2026-27",
@@ -47,9 +47,29 @@
    "score": 10,
    "vids": [
     {
+     "id": "n-Z3sTb-xgY",
+     "src": "LALIGA EA SPORTS",
+     "len": 2936
+    },
+    {
+     "id": "i7cXbrtmpp0",
+     "src": "LALIGA EA SPORTS",
+     "len": 758
+    },
+    {
      "id": "y-qkM_ETHTA",
      "src": "Premier Sports",
      "len": 544
+    },
+    {
+     "id": "z1Uoo9P8qxE",
+     "src": "LALIGA EA SPORTS",
+     "len": 195
+    },
+    {
+     "id": "jsT06gNJhqE",
+     "src": "LALIGA EA SPORTS",
+     "len": 170
     },
     {
      "id": "WlcZM86k92M",
@@ -72,8 +92,19 @@
    "rating": 1,
    "story": "Friday night at the Martínez Valero opens Matchday 16. Table: Elche are 19th on 11 points and need a lift, while Sevilla sit 5th on 25, pushing for Europe. Head-to-head: Last 5 meetings, Sevilla won 2, 3 drawn. Most recent, January 2026: a draw.",
    "score": 2,
-   "vid": "",
-   "vids": []
+   "vid": "axEJEK2pIi0",
+   "vids": [
+    {
+     "id": "axEJEK2pIi0",
+     "src": "LALIGA EA SPORTS",
+     "len": 3006
+    },
+    {
+     "id": "YPHi_6Afj34",
+     "src": "LALIGA EA SPORTS",
+     "len": 193
+    }
+   ]
   },
   {
    "sport": "laliga",
@@ -89,12 +120,27 @@
    "rating": 2,
    "story": "Levante host Alavés at the Ciutat de València. Table: Levante are 18th on 12 points, in the drop zone, and Alavés are 9th on 20 in mid-table. Head-to-head: Last 5 meetings, Levante won 1, Alavés won 2, 2 drawn. Most recent, February 2026: Levante won.",
    "score": 7,
-   "vid": "oqOG1vlsDHY",
+   "vid": "nquNf2BjZsw",
    "vids": [
+    {
+     "id": "nquNf2BjZsw",
+     "src": "LALIGA EA SPORTS",
+     "len": 2880
+    },
     {
      "id": "oqOG1vlsDHY",
      "src": "Premier Sports",
      "len": 424
+    },
+    {
+     "id": "9KgD1qUmIrs",
+     "src": "LALIGA EA SPORTS",
+     "len": 194
+    },
+    {
+     "id": "3sGftiFdnxk",
+     "src": "LALIGA EA SPORTS",
+     "len": 170
     },
     {
      "id": "sO3L26FBD4o",
@@ -117,12 +163,32 @@
    "rating": 2,
    "story": "Barcelona visit La Rosaleda as leaders. Table: Málaga are bottom on 5 points, while Barcelona top the league on 45. The biggest gap in the division, first against last. Head-to-head: Last 5 meetings, Málaga won 1, Barcelona won 3, 1 draw. Most recent, March 2018: Barcelona won.",
    "score": 6,
-   "vid": "HsNS4223-gg",
+   "vid": "ZZuW0vOZhQo",
    "vids": [
+    {
+     "id": "ZZuW0vOZhQo",
+     "src": "LALIGA EA SPORTS",
+     "len": 2886
+    },
+    {
+     "id": "LOn1ExSlrKY",
+     "src": "LALIGA EA SPORTS",
+     "len": 737
+    },
     {
      "id": "HsNS4223-gg",
      "src": "Premier Sports",
      "len": 497
+    },
+    {
+     "id": "6kxiTQhYCzk",
+     "src": "LALIGA EA SPORTS",
+     "len": 195
+    },
+    {
+     "id": "PAf22VtHH9M",
+     "src": "LALIGA EA SPORTS",
+     "len": 170
     },
     {
      "id": "YBSw7r8yYHk",
@@ -145,8 +211,19 @@
    "rating": 2,
    "story": "Racing Santander, one of the ten founding clubs of La Liga, travel to the Benito Villamarín. Table: Betis are 4th on 30 points, holding a Champions League place, and Racing are 10th on 20. Head-to-head: Last 5 meetings, Real Betis won 4, 1 draw. Most recent, December 2018: Real Betis won.",
    "score": 5,
-   "vid": "",
-   "vids": []
+   "vid": "kyvoF-lStJI",
+   "vids": [
+    {
+     "id": "kyvoF-lStJI",
+     "src": "LALIGA EA SPORTS",
+     "len": 3060
+    },
+    {
+     "id": "SoC323BTYkA",
+     "src": "LALIGA EA SPORTS",
+     "len": 195
+    }
+   ]
   },
   {
    "sport": "laliga",
@@ -162,12 +239,22 @@
    "rating": 1,
    "story": "Villarreal welcome Rayo Vallecano to the Estadio de la Cerámica. Table: Villarreal are 8th on 21 points and Rayo 13th on 18, with only three points between them. Head-to-head: Last 5 meetings, Villarreal won 3, Rayo Vallecano won 1, 1 draw. Most recent, May 2026: Rayo Vallecano won.",
    "score": 3,
-   "vid": "xsM-clkyf8c",
+   "vid": "RHa-6uov1Os",
    "vids": [
+    {
+     "id": "RHa-6uov1Os",
+     "src": "LALIGA EA SPORTS",
+     "len": 2846
+    },
     {
      "id": "xsM-clkyf8c",
      "src": "Premier Sports",
      "len": 365
+    },
+    {
+     "id": "2uSy7GLnBSg",
+     "src": "LALIGA EA SPORTS",
+     "len": 195
     }
    ]
   },
@@ -185,12 +272,27 @@
    "rating": 3,
    "story": "Valencia make the trip to the Metropolitano. Table: Atlético are 3rd on 34 points, chasing the top two, and Valencia are 15th on 16, keen to stay clear of the bottom three. Head-to-head: Last 5 meetings, Atlético Madrid won 5. Most recent, May 2026: Atlético Madrid won.",
    "score": 8,
-   "vid": "xp3-4_XX6Wg",
+   "vid": "AQJk60q-1JY",
    "vids": [
+    {
+     "id": "AQJk60q-1JY",
+     "src": "LALIGA EA SPORTS",
+     "len": 2940
+    },
     {
      "id": "xp3-4_XX6Wg",
      "src": "Premier Sports",
      "len": 329
+    },
+    {
+     "id": "_M0kCeGlO1w",
+     "src": "LALIGA EA SPORTS",
+     "len": 195
+    },
+    {
+     "id": "dDQkhQlK_Ug",
+     "src": "LALIGA EA SPORTS",
+     "len": 171
     }
    ]
   },
@@ -218,7 +320,7 @@
    "away": "Osasuna",
    "comp": "La Liga",
    "state": "done",
-   "vid": "eFlzdKct01o",
+   "vid": "LL5vc1j-xuw",
    "id": "laliga-2026-12-13-real-madrid",
    "week": 16,
    "num": 9,
@@ -228,9 +330,29 @@
    "score": 6,
    "vids": [
     {
+     "id": "LL5vc1j-xuw",
+     "src": "LALIGA EA SPORTS",
+     "len": 2985
+    },
+    {
+     "id": "9UhySK5jOYA",
+     "src": "LALIGA EA SPORTS",
+     "len": 853
+    },
+    {
      "id": "eFlzdKct01o",
      "src": "Premier Sports",
      "len": 484
+    },
+    {
+     "id": "TmGONcyqqrc",
+     "src": "LALIGA EA SPORTS",
+     "len": 194
+    },
+    {
+     "id": "3IX-3s6ZbK4",
+     "src": "LALIGA EA SPORTS",
+     "len": 171
     },
     {
      "id": "SEALhbyP9Z4",
@@ -246,7 +368,7 @@
    "away": "Getafe",
    "comp": "La Liga",
    "state": "done",
-   "vid": "G6bmjjHR6Uc",
+   "vid": "IYuVRrKQdfY",
    "id": "laliga-2026-12-13-real-sociedad",
    "week": 16,
    "num": 8,
@@ -256,9 +378,19 @@
    "score": 4,
    "vids": [
     {
+     "id": "IYuVRrKQdfY",
+     "src": "LALIGA EA SPORTS",
+     "len": 2996
+    },
+    {
      "id": "G6bmjjHR6Uc",
      "src": "Premier Sports",
      "len": 338
+    },
+    {
+     "id": "2TgB0dOla1I",
+     "src": "LALIGA EA SPORTS",
+     "len": 195
     }
    ]
   },
@@ -276,8 +408,19 @@
    "rating": 2,
    "story": "Monday night closes Matchday 16 in Barcelona. Table: Espanyol are 14th on 17 points and Celta 16th on 13, so both want breathing space above the bottom three. Head-to-head: Last 5 meetings, Espanyol won 3, Celta Vigo won 1, 1 draw. Most recent, February 2026: a draw.",
    "score": 7,
-   "vid": "",
-   "vids": []
+   "vid": "hkkVS16lPM4",
+   "vids": [
+    {
+     "id": "hkkVS16lPM4",
+     "src": "LALIGA EA SPORTS",
+     "len": 2961
+    },
+    {
+     "id": "juKx5iKW-Hg",
+     "src": "LALIGA EA SPORTS",
+     "len": 192
+    }
+   ]
   },
   {
    "sport": "laliga",
