@@ -499,7 +499,7 @@ addEventListener('focus',load);setInterval(load,15*60e3);render();load();
 let player=null,apiReady=null,cur=null,playing=false,curVid=null;
 const vidsOf=f=>f.vids?.length?f.vids:[{id:f.vid,src:'',len:0}];
 const srcPref=LS('sfh-src')||{};
-function drawSrc(){const v=vidsOf(cur),el=$('src');el.hidden=v.length<2;
+function drawSrc(){const v=vidsOf(cur),el=$('src');el.hidden=!v.length||!v[0].id;
  el.innerHTML='<div class="lab">Choose highlights</div>'+v.map(e=>{const m=e.len?Math.round(e.len/60)+' min':'';const meta=[m,e.lang==='es'?'Spanish':''].filter(Boolean).join(' · ');
   return `<button role="radio" aria-checked="${e.id===curVid}" data-v="${esc(e.id)}"><b>${esc(e.src||'Highlights')}</b>${meta?`<span>${meta}</span>`:''}</button>`}).join('')}
 $('src').addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(!b||b.dataset.v===curVid)return;curVid=b.dataset.v;
