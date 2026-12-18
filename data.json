@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T11:58:28Z",
+ "updated": "2026-12-18T12:00:43Z",
  "sports": [
   {
    "key": "laliga",
@@ -42,9 +42,9 @@
    "id": "laliga-2026-12-06-atletico-madrid",
    "week": 15,
    "season": "2026-27",
-   "rating": 3,
+   "rating": 5,
    "story": "Matchday 15 at the Metropolitano, with two of the top four meeting on a Saturday night in Madrid. Table: Atlético are 3rd on 34 points, Betis 4th on 27, so the gap to the Champions League places is on the line. Head-to-head: Last 5 meetings, Atlético Madrid won 3, Real Betis won 2. Most recent, February 2026: Real Betis won.",
-   "score": 10,
+   "score": 9.8,
    "vids": [
     {
      "id": "i7cXbrtmpp0",
@@ -86,7 +86,7 @@
    "season": "2026-27",
    "rating": 1,
    "story": "Friday night at the Martínez Valero opens Matchday 16. Table: Elche are 19th on 11 points and need a lift, while Sevilla sit 5th on 25, pushing for Europe. Head-to-head: Last 5 meetings, Sevilla won 2, 3 drawn. Most recent, January 2026: a draw.",
-   "score": 2,
+   "score": 2.0,
    "vid": "YPHi_6Afj34",
    "vids": [
     {
@@ -107,9 +107,9 @@
    "week": 16,
    "num": 2,
    "season": "2026-27",
-   "rating": 2,
+   "rating": 3,
    "story": "Levante host Alavés at the Ciutat de València. Table: Levante are 18th on 12 points, in the drop zone, and Alavés are 9th on 20 in mid-table. Head-to-head: Last 5 meetings, Levante won 1, Alavés won 2, 2 drawn. Most recent, February 2026: Levante won.",
-   "score": 7,
+   "score": 7.9,
    "vid": "oqOG1vlsDHY",
    "vids": [
     {
@@ -145,9 +145,9 @@
    "week": 16,
    "num": 4,
    "season": "2026-27",
-   "rating": 2,
+   "rating": 3,
    "story": "Barcelona visit La Rosaleda as leaders. Table: Málaga are bottom on 5 points, while Barcelona top the league on 45. The biggest gap in the division, first against last. Head-to-head: Last 5 meetings, Málaga won 1, Barcelona won 3, 1 draw. Most recent, March 2018: Barcelona won.",
-   "score": 6,
+   "score": 6.6,
    "vid": "LOn1ExSlrKY",
    "vids": [
     {
@@ -190,7 +190,7 @@
    "season": "2026-27",
    "rating": 2,
    "story": "Racing Santander, one of the ten founding clubs of La Liga, travel to the Benito Villamarín. Table: Betis are 4th on 30 points, holding a Champions League place, and Racing are 10th on 20. Head-to-head: Last 5 meetings, Real Betis won 4, 1 draw. Most recent, December 2018: Real Betis won.",
-   "score": 5,
+   "score": 5.9,
    "vid": "SoC323BTYkA",
    "vids": [
     {
@@ -213,7 +213,7 @@
    "season": "2026-27",
    "rating": 1,
    "story": "Villarreal welcome Rayo Vallecano to the Estadio de la Cerámica. Table: Villarreal are 8th on 21 points and Rayo 13th on 18, with only three points between them. Head-to-head: Last 5 meetings, Villarreal won 3, Rayo Vallecano won 1, 1 draw. Most recent, May 2026: Rayo Vallecano won.",
-   "score": 3,
+   "score": 3.9,
    "vid": "xsM-clkyf8c",
    "vids": [
     {
@@ -239,9 +239,9 @@
    "week": 16,
    "num": 6,
    "season": "2026-27",
-   "rating": 3,
+   "rating": 4,
    "story": "Valencia make the trip to the Metropolitano. Table: Atlético are 3rd on 34 points, chasing the top two, and Valencia are 15th on 16, keen to stay clear of the bottom three. Head-to-head: Last 5 meetings, Atlético Madrid won 5. Most recent, May 2026: Atlético Madrid won.",
-   "score": 8,
+   "score": 8.7,
    "vid": "xp3-4_XX6Wg",
    "vids": [
     {
@@ -275,7 +275,7 @@
    "season": "2026-27",
    "rating": 2,
    "story": "Athletic Club travel to Riazor, Deportivo's home on the Atlantic seafront. Table: Deportivo are 12th on 18 points and Athletic 7th on 23, eyeing a European place. Head-to-head: Last 5 meetings, Deportivo La Coruña won 1, Athletic Club won 3, 1 draw. Most recent, April 2018: Deportivo La Coruña won.",
-   "score": 5,
+   "score": 5.0,
    "vids": []
   },
   {
@@ -290,9 +290,9 @@
    "week": 16,
    "num": 9,
    "season": "2026-27",
-   "rating": 2,
+   "rating": 3,
    "story": "Osasuna visit the Bernabéu. Table: Real Madrid are 2nd on 37 points, chasing Barcelona at the top, and Osasuna are 12th on 19. Head-to-head: Last 5 meetings, Real Madrid won 3, Osasuna won 1, 1 draw. Most recent, February 2026: Osasuna won.",
-   "score": 6,
+   "score": 6.0,
    "vids": [
     {
      "id": "9UhySK5jOYA",
@@ -333,9 +333,9 @@
    "week": 16,
    "num": 8,
    "season": "2026-27",
-   "rating": 1,
+   "rating": 2,
    "story": "Getafe head to San Sebastián. Table: Real Sociedad are 8th on 22 points, with Getafe 18th on 13 and in the relegation places. Head-to-head: Last 5 meetings, Real Sociedad won 1, Getafe won 2, 2 drawn. Most recent, April 2026: Getafe won.",
-   "score": 4,
+   "score": 4.0,
    "vids": [
     {
      "id": "G6bmjjHR6Uc",
@@ -360,9 +360,9 @@
    "week": 16,
    "num": 10,
    "season": "2026-27",
-   "rating": 2,
+   "rating": 3,
    "story": "Monday night closes Matchday 16 in Barcelona. Table: Espanyol are 14th on 17 points and Celta 16th on 13, so both want breathing space above the bottom three. Head-to-head: Last 5 meetings, Espanyol won 3, Celta Vigo won 1, 1 draw. Most recent, February 2026: a draw.",
-   "score": 7,
+   "score": 7.3,
    "vid": "juKx5iKW-Hg",
    "vids": [
     {
@@ -522,9 +522,9 @@
    "vid": "TXNwIgaWXaI",
    "id": "nba-2026-12-16-boston-celtics",
    "season": "2026-27",
-   "rating": 3,
+   "rating": 4,
    "story": "The Wizards visit TD Garden. Records before tip-off: Boston 18-8, among the East's best, and Washington 9-17. Head-to-head: Season series Celtics lead 2-0 before tip-off; Celtics won the last meeting in December 2026.",
-   "score": 9,
+   "score": 8.8,
    "vids": [
     {
      "id": "TXNwIgaWXaI",
@@ -543,9 +543,9 @@
    "vid": "3XkpDlJQ1XM",
    "id": "nba-2026-12-16-brooklyn-nets",
    "season": "2026-27",
-   "rating": 2,
+   "rating": 3,
    "story": "Dallas head to Barclays Center. Records before tip-off: Brooklyn 9-16 and Dallas 14-10, in the thick of the West playoff race. Head-to-head: Season series Mavericks lead 1-0 before tip-off; Mavericks won the last meeting in November 2026.",
-   "score": 6,
+   "score": 6.8,
    "vids": [
     {
      "id": "3XkpDlJQ1XM",
@@ -566,7 +566,7 @@
    "season": "2026-27",
    "rating": 1,
    "story": "The Clippers visit Spectrum Center in a meeting of two teams near the bottom. Records before tip-off: Charlotte 7-17 and the Clippers 5-19. Head-to-head: Season series Clippers lead 1-0 before tip-off; Clippers won the last meeting in November 2026.",
-   "score": 2,
+   "score": 2.3,
    "vids": [
     {
      "id": "YOLmL-Qs5GQ",
@@ -587,7 +587,7 @@
    "season": "2026-27",
    "rating": 1,
    "story": "Utah come to the United Center. Records before tip-off: Chicago 10-15 and Utah 7-20, both trying to turn their seasons around. Head-to-head: First meeting of the season.",
-   "score": 2,
+   "score": 2.0,
    "vids": [
     {
      "id": "TGowvIyzVUw",
@@ -607,7 +607,7 @@
    "season": "2026-27",
    "rating": 2,
    "story": "Phoenix visit Little Caesars Arena. Records before tip-off: Detroit 15-10, in the East playoff picture, and Phoenix 11-14. Head-to-head: First meeting of the season.",
-   "score": 5,
+   "score": 4.8,
    "vid": "nvci52pEHBE",
    "vids": [
     {
@@ -629,7 +629,7 @@
    "season": "2026-27",
    "rating": 1,
    "story": "Milwaukee visit Toyota Center. Records before tip-off: Houston 19-7, near the top of the West, and Milwaukee 5-22. Head-to-head: Season series Rockets lead 1-0 before tip-off; Rockets won the last meeting in October 2026.",
-   "score": 3,
+   "score": 3.2,
    "vids": [
     {
      "id": "oGLu2CEqmVA",
@@ -649,7 +649,7 @@
    "season": "2026-27",
    "rating": 1,
    "story": "Golden State head to Gainbridge Fieldhouse. Records before tip-off: Indiana 10-15 and Golden State 14-11. Head-to-head: First meeting of the season.",
-   "score": 2,
+   "score": 2.1,
    "vid": "ksCsv6ObS30",
    "vids": [
     {
@@ -669,9 +669,9 @@
    "vid": "Uyc3o1aEmxA",
    "id": "nba-2026-12-16-memphis-grizzlies",
    "season": "2026-27",
-   "rating": 3,
+   "rating": 5,
    "story": "Miami visit FedExForum in a meeting of two winning teams. Records before tip-off: Memphis 18-9 and Miami 17-8. Head-to-head: First meeting of the season.",
-   "score": 9,
+   "score": 9.0,
    "vids": [
     {
      "id": "Uyc3o1aEmxA",
@@ -690,9 +690,9 @@
    "vid": "rbAhT_o--jQ",
    "id": "nba-2026-12-16-minnesota-timberwolves",
    "season": "2026-27",
-   "rating": 3,
+   "rating": 5,
    "story": "The Lakers visit Target Center in a clash of two of the West's top four. Records before tip-off: Minnesota 20-7 and the Lakers 19-6. Head-to-head: First meeting of the season.",
-   "score": 10,
+   "score": 10.0,
    "vids": [
     {
      "id": "rbAhT_o--jQ",
@@ -711,9 +711,9 @@
    "vid": "iPUSkpcsmYg",
    "id": "nba-2026-12-16-new-orleans-pelicans",
    "season": "2026-27",
-   "rating": 2,
+   "rating": 3,
    "story": "The Knicks visit Smoothie King Center. Records before tip-off: New Orleans 8-19 and New York 14-12. Head-to-head: First meeting of the season.",
-   "score": 7,
+   "score": 7.5,
    "vids": [
     {
      "id": "iPUSkpcsmYg",
@@ -734,7 +734,7 @@
    "season": "2026-27",
    "rating": 2,
    "story": "Sacramento visit Paycom Center. Records before tip-off: Oklahoma City 13-12 and Sacramento 3-21, the league's lowest win total. Head-to-head: Season series Thunder lead 1-0 before tip-off; Thunder won the last meeting in November 2026.",
-   "score": 5,
+   "score": 5.3,
    "vids": [
     {
      "id": "rrfNw6L6WTs",
@@ -754,7 +754,7 @@
    "season": "2026-27",
    "rating": 1,
    "story": "Cleveland visit Kia Center for an Eastern Conference game. Records before tip-off: Orlando 13-11 and Cleveland 10-16. Head-to-head: Season series Magic lead 1-0 before tip-off; Magic won the last meeting in December 2026.",
-   "score": 3,
+   "score": 3.0,
    "vid": "E2QwU8UG-gs",
    "vids": [
     {
@@ -776,7 +776,7 @@
    "season": "2026-27",
    "rating": 2,
    "story": "The Spurs, the league's best team, visit Scotiabank Arena. Records before tip-off: Toronto 10-15 and San Antonio 22-5. Head-to-head: Season series Spurs lead 1-0 before tip-off; Spurs won the last meeting in December 2026.",
-   "score": 5,
+   "score": 5.4,
    "vids": [
     {
      "id": "JTYdvfEue0s",
@@ -992,7 +992,7 @@
    "story": "Feyenoord Rotterdam visit Viking Stadion. Table: in the 36-team league phase, Viking FK are 27th on 4 points, outside the knockout places, and Feyenoord Rotterdam are 32nd on 3, outside the knockout places.",
    "num": 1,
    "rating": 2,
-   "score": 5,
+   "score": 5.0,
    "vids": [
     {
      "id": "4BwN-TznOzA",
@@ -1016,7 +1016,7 @@
    "story": "Sabah FK visit Estadio de la Cerámica. Table: in the 36-team league phase, Villarreal are 24th on 6 points, in the play-off places, and Sabah FK are 33rd on 3, outside the knockout places.",
    "num": 2,
    "rating": 2,
-   "score": 6,
+   "score": 5.4,
    "vids": [
     {
      "id": "7yLpSD8DBpk",
@@ -1039,8 +1039,8 @@
    "week": 6,
    "story": "Galatasaray visit OPAP Arena. Table: in the 36-team league phase, AEK Athens are 31st on 3 points, outside the knockout places, and Galatasaray are 14th on 9, in the play-off places. Head-to-head: One previous meeting, July 2018: AEK Athens won.",
    "num": 3,
-   "rating": 2,
-   "score": 7,
+   "rating": 3,
+   "score": 7.4,
    "vids": [
     {
      "id": "ZlvKXgOtjCU",
@@ -1069,7 +1069,7 @@
    "story": "Sporting CP visit Olimpico. Table: in the 36-team league phase, AS Roma are 26th on 5 points, outside the knockout places, and Sporting CP are 9th on 10, in the play-off places. Head-to-head: Last 3 meetings, AS Roma won 1, Sporting CP won 1, 1 draw. Most recent, July 2022: Sporting CP won.",
    "num": 4,
    "rating": 1,
-   "score": 2,
+   "score": 2.0,
    "vids": [
     {
      "id": "ho_Sf6_9vlw",
@@ -1092,8 +1092,8 @@
    "week": 6,
    "story": "Paris Saint-Germain visit Villa Park. Table: in the 36-team league phase, Aston Villa are 11th on 9 points, in the play-off places, and Paris Saint-Germain are 2nd on 13, in the top eight, on course for the last 16. Head-to-head: Last 3 meetings, Aston Villa won 1, Paris Saint-Germain won 2. Most recent, August 2026: Paris Saint-Germain won.",
    "num": 5,
-   "rating": 3,
-   "score": 9,
+   "rating": 4,
+   "score": 8.4,
    "vids": [
     {
      "id": "PEQM5FtBy1s",
@@ -1116,8 +1116,8 @@
    "week": 6,
    "story": "Manchester City visit Spotify Camp Nou. Table: in the 36-team league phase, Barcelona are 4th on 12 points, in the top eight, on course for the last 16, and Manchester City are 8th on 10, in the top eight, on course for the last 16. Head-to-head: Last 5 meetings, Barcelona won 3, Manchester City won 1, 1 draw. Most recent, July 2024: Barcelona won.",
    "num": 6,
-   "rating": 3,
-   "score": 10,
+   "rating": 5,
+   "score": 9.8,
    "vids": [
     {
      "id": "kByPhIpJ7jA",
@@ -1140,8 +1140,8 @@
    "week": 6,
    "story": "Slavia Prague visit Allianz Arena. Table: in the 36-team league phase, Bayern Munich are 16th on 8 points, in the play-off places, and Slavia Prague are 35th on 1, outside the knockout places.",
    "num": 7,
-   "rating": 2,
-   "score": 6,
+   "rating": 3,
+   "score": 6.5,
    "vids": [
     {
      "id": "pVaN5GxS0c4",
@@ -1165,7 +1165,7 @@
    "story": "RB Leipzig visit Old Trafford. Table: in the 36-team league phase, Manchester United are 20th on 7 points, in the play-off places, and RB Leipzig are 25th on 6, outside the knockout places. Head-to-head: Last 2 meetings, Manchester United won 1, RB Leipzig won 1. Most recent, December 2020: RB Leipzig won.",
    "num": 8,
    "rating": 2,
-   "score": 5,
+   "score": 4.5,
    "vids": [
     {
      "id": "n-NTrN7hK6c",
@@ -1188,8 +1188,8 @@
    "week": 6,
    "story": "Club Brugge visit Stadio Diego Armando Maradona. Table: in the 36-team league phase, Napoli are 28th on 4 points, outside the knockout places, and Club Brugge are 13th on 9, in the play-off places. Head-to-head: Last 2 meetings, Napoli won 2. Most recent, November 2015: Napoli won.",
    "num": 9,
-   "rating": 2,
-   "score": 7,
+   "rating": 3,
+   "score": 7.9,
    "vids": [
     {
      "id": "ggkEJsrw2AM",
@@ -1213,7 +1213,7 @@
    "story": "Como visit Estadio La Cartuja. Table: in the 36-team league phase, Real Betis are 6th on 12 points, in the top eight, on course for the last 16, and Como are 4th on 12, in the top eight, on course for the last 16. Head-to-head: One previous meeting, August 2025: a draw.",
    "num": 10,
    "rating": 1,
-   "score": 2,
+   "score": 2.6,
    "vids": [
     {
      "id": "jgLh6rg-Tc0",
@@ -1237,7 +1237,7 @@
    "story": "Shakhtar Donetsk visit Národny Futbalovy Stadión. Table: in the 36-team league phase, Slovan Bratislava are 36th on 0 points, outside the knockout places, and Shakhtar Donetsk are 28th on 4, outside the knockout places.",
    "num": 11,
    "rating": 1,
-   "score": 3,
+   "score": 3.3,
    "vids": [
     {
      "id": "k4nuNwmZSwY",
@@ -1261,7 +1261,7 @@
    "story": "Real Madrid visit Emirates Stadium. Table: in the 36-team league phase, Arsenal are 7th on 11 points, in the top eight, on course for the last 16, and Real Madrid are 2nd on 15, in the top eight, on course for the last 16. Head-to-head: Last 5 meetings, Arsenal won 3, Real Madrid won 1, 1 draw. Most recent, April 2025: Arsenal won.",
    "num": 12,
    "rating": 2,
-   "score": 6,
+   "score": 5.9,
    "vids": [
     {
      "id": "GaA5It0Y-ZM",
@@ -1284,8 +1284,8 @@
    "week": 6,
    "story": "Internazionale visit Signal Iduna Park. Table: in the 36-team league phase, Borussia Dortmund are 11th on 10 points, in the play-off places, and Internazionale are 13th on 9, in the play-off places. Head-to-head: Last 3 meetings, Borussia Dortmund won 1, Internazionale won 2. Most recent, January 2026: Internazionale won.",
    "num": 13,
-   "rating": 3,
-   "score": 9,
+   "rating": 4,
+   "score": 8.9,
    "vids": [
     {
      "id": "janPwj57o9M",
@@ -1308,8 +1308,8 @@
    "week": 6,
    "story": "Fenerbahce visit Raiffeisen Arena (Linz). Table: in the 36-team league phase, LASK Linz are 27th on 6 points, outside the knockout places, and Fenerbahce are 18th on 8, in the play-off places. Head-to-head: One previous meeting, July 2026: Fenerbahce won.",
    "num": 14,
-   "rating": 2,
-   "score": 6,
+   "rating": 3,
+   "score": 7.0,
    "vids": [
     {
      "id": "EqgsWhRSxZ0",
@@ -1333,7 +1333,7 @@
    "story": "Bodo/Glimt visit Stade Bollaert-Delelis. Table: in the 36-team league phase, Lens are 35th on 3 points, outside the knockout places, and Bodo/Glimt are 25th on 7, outside the knockout places.",
    "num": 15,
    "rating": 1,
-   "score": 4,
+   "score": 3.9,
    "vids": [
     {
      "id": "ySiNT5XiSEQ",
@@ -1356,8 +1356,8 @@
    "week": 6,
    "story": "FC Porto visit Anfield. Table: in the 36-team league phase, Liverpool are 6th on 12 points, in the top eight, on course for the last 16, and FC Porto are 28th on 6, outside the knockout places. Head-to-head: Last 5 meetings, Liverpool won 4, 1 draw. Most recent, November 2021: Liverpool won.",
    "num": 16,
-   "rating": 3,
-   "score": 8,
+   "rating": 4,
+   "score": 8.0,
    "vids": [
     {
      "id": "N5Lo6_1lw5A",
@@ -1380,8 +1380,8 @@
    "week": 6,
    "story": "Atlético Madrid visit Philips Stadion. Table: in the 36-team league phase, PSV Eindhoven are 31st on 4 points, outside the knockout places, and Atlético Madrid are 21st on 7, in the play-off places. Head-to-head: Last 5 meetings, Atlético Madrid won 4, 1 draw. Most recent, December 2025: Atlético Madrid won.",
    "num": 17,
-   "rating": 2,
-   "score": 6,
+   "rating": 3,
+   "score": 6.0,
    "vids": [
     {
      "id": "HeAQamQba3E",
@@ -1404,8 +1404,8 @@
    "week": 6,
    "story": "Lille visit MHPArena. Table: in the 36-team league phase, VfB Stuttgart are 20th on 7 points, in the play-off places, and Lille are 30th on 4, outside the knockout places.",
    "num": 18,
-   "rating": 1,
-   "score": 4,
+   "rating": 2,
+   "score": 4.0,
    "vids": [
     {
      "id": "ifKfMmL1iPE",
@@ -1429,7 +1429,7 @@
    "story": "Brentford visit Craven Cottage. This is a West London derby. Table: Fulham are 16th on 13 points and Brentford are 6th on 22. Head-to-head: Last 5 meetings, Fulham won 3, 2 drawn. Most recent, April 2026: a draw.",
    "num": 1,
    "rating": 2,
-   "score": 5,
+   "score": 5.4,
    "vids": [
     {
      "id": "VHh5iRImTiw",
@@ -1453,7 +1453,7 @@
    "story": "Newcastle United visit Portman Road. Table: Ipswich Town are 17th on 12 points and Newcastle United are 12th on 19. Head-to-head: Last 5 meetings, Ipswich Town won 1, Newcastle United won 3, 1 draw. Most recent, April 2025: Newcastle United won.",
    "num": 2,
    "rating": 1,
-   "score": 3,
+   "score": 3.1,
    "vids": [
     {
      "id": "0DGSrNt-w14",
@@ -1477,7 +1477,7 @@
    "story": "Leeds United visit Anfield. Table: Liverpool are 3rd on 25 points and Leeds United are 5th on 23. Head-to-head: Last 5 meetings, Liverpool won 1, Leeds United won 2, 2 drawn. Most recent, August 2026: Leeds United won.",
    "num": 3,
    "rating": 1,
-   "score": 2,
+   "score": 2.8,
    "vids": [
     {
      "id": "HPXkPNdYqPU",
@@ -1500,8 +1500,8 @@
    "week": 15,
    "story": "Chelsea visit Etihad Stadium. Table: Manchester City are 2nd on 27 points and Chelsea are 7th on 22. Head-to-head: Last 5 meetings, Manchester City won 4, 1 draw. Most recent, May 2026: Manchester City won.",
    "num": 4,
-   "rating": 3,
-   "score": 10,
+   "rating": 5,
+   "score": 9.0,
    "vids": [
     {
      "id": "1VYo6iQW1wU",
@@ -1524,8 +1524,8 @@
    "week": 15,
    "story": "AFC Bournemouth visit Emirates Stadium. Table: Arsenal are 1st on 31 points and AFC Bournemouth are 8th on 22. Head-to-head: Last 5 meetings, Arsenal won 2, AFC Bournemouth won 3. Most recent, April 2026: AFC Bournemouth won.",
    "num": 5,
-   "rating": 2,
-   "score": 7,
+   "rating": 3,
+   "score": 7.7,
    "vids": [
     {
      "id": "33rDDQhGNB8",
@@ -1549,7 +1549,7 @@
    "story": "Everton visit American Express Stadium. Table: Brighton & Hove Albion are 5th on 24 points and Everton are 13th on 18. Head-to-head: Last 5 meetings, Brighton & Hove Albion won 1, Everton won 2, 2 drawn. Most recent, January 2026: a draw.",
    "num": 6,
    "rating": 2,
-   "score": 5,
+   "score": 5.0,
    "vids": [
     {
      "id": "JfIOeL7mJnc",
@@ -1572,8 +1572,8 @@
    "week": 15,
    "story": "Nottingham Forest visit Stadium of Light. Table: Sunderland are 17th on 12 points and Nottingham Forest are 15th on 14. Head-to-head: Last 5 meetings, Sunderland won 2, Nottingham Forest won 2, 1 draw. Most recent, April 2026: Nottingham Forest won.",
    "num": 7,
-   "rating": 2,
-   "score": 7,
+   "rating": 3,
+   "score": 7.2,
    "vids": [
     {
      "id": "cv8KIaaxmHk",
@@ -1597,7 +1597,7 @@
    "story": "Aston Villa visit Coventry Building Society Arena. Table: Coventry City are 15th on 15 points and Aston Villa are 12th on 19. Head-to-head: One previous meeting, September 2026: Aston Villa won.",
    "num": 8,
    "rating": 2,
-   "score": 5,
+   "score": 5.2,
    "vids": [
     {
      "id": "ABDt8BrBzow",
@@ -1620,8 +1620,8 @@
    "week": 15,
    "story": "Manchester United visit Selhurst Park. Table: Crystal Palace are 20th on 8 points and Manchester United are 19th on 11. Points matter at the wrong end of the table. Head-to-head: Last 5 meetings, Crystal Palace won 2, Manchester United won 2, 1 draw. Most recent, March 2026: Manchester United won.",
    "num": 9,
-   "rating": 2,
-   "score": 6,
+   "rating": 3,
+   "score": 6.7,
    "vids": [
     {
      "id": "Vb5cnBk47A4",
@@ -1645,7 +1645,7 @@
    "story": "Tottenham Hotspur visit The MKM Stadium. Table: Hull City are 11th on 21 points and Tottenham Hotspur are 12th on 20. Head-to-head: Last 5 meetings, Tottenham Hotspur won 4, 1 draw. Most recent, May 2017: Tottenham Hotspur won.",
    "num": 10,
    "rating": 1,
-   "score": 3,
+   "score": 3.9,
    "vids": [
     {
      "id": "tDR5SoVwB_U",
@@ -2088,8 +2088,8 @@
    "week": 13,
    "story": "Ipswich Town visit Coventry Building Society Arena. Table: Coventry City are 16th on 12 points and Ipswich Town are 15th on 12. Head-to-head: Last 5 meetings, Ipswich Town won 5. Most recent, December 2025: Ipswich Town won.",
    "num": 1,
-   "rating": 1,
-   "score": 4,
+   "rating": 2,
+   "score": 4.5,
    "vids": [
     {
      "id": "JkUqJbGTTfA",
@@ -2112,8 +2112,8 @@
    "week": 13,
    "story": "Crystal Palace visit Stamford Bridge. This is a London derby. Table: Chelsea are 11th on 16 points and Crystal Palace are 20th on 7. Head-to-head: Last 5 meetings, Chelsea won 2, 3 drawn. Most recent, January 2026: Chelsea won.",
    "num": 2,
-   "rating": 2,
-   "score": 7,
+   "rating": 3,
+   "score": 7.9,
    "vids": [
     {
      "id": "JGD7spMUw7c",
@@ -2136,8 +2136,8 @@
    "week": 13,
    "story": "Nottingham Forest visit The MKM Stadium. Table: Hull City are 9th on 17 points and Nottingham Forest are 14th on 12. Head-to-head: Last 5 meetings, Hull City won 1, Nottingham Forest won 3, 1 draw. Most recent, May 2022: a draw.",
    "num": 3,
-   "rating": 2,
-   "score": 6,
+   "rating": 3,
+   "score": 6.0,
    "vids": [
     {
      "id": "zyKFTdDde7o",
@@ -2160,8 +2160,8 @@
    "week": 13,
    "story": "Sunderland visit Anfield. Table: Liverpool are 4th on 22 points and Sunderland are 18th on 9. Head-to-head: Last 5 meetings, Liverpool won 3, 2 drawn. Most recent, July 2026: Liverpool won.",
    "num": 4,
-   "rating": 2,
-   "score": 7,
+   "rating": 3,
+   "score": 7.4,
    "vids": [
     {
      "id": "hRdVoQOVDlg",
@@ -2184,8 +2184,8 @@
    "week": 13,
    "story": "Leeds United visit Etihad Stadium. Table: Manchester City are 2nd on 23 points and Leeds United are 7th on 20. Head-to-head: Last 5 meetings, Manchester City won 5. Most recent, February 2026: Manchester City won.",
    "num": 5,
-   "rating": 1,
-   "score": 4,
+   "rating": 2,
+   "score": 4.0,
    "vids": [
     {
      "id": "_SU3kzPwNQc",
@@ -2209,7 +2209,7 @@
    "story": "Brighton & Hove Albion visit Vitality Stadium. Table: AFC Bournemouth are 5th on 21 points and Brighton & Hove Albion are 3rd on 22. Head-to-head: Last 5 meetings, AFC Bournemouth won 2, Brighton & Hove Albion won 2, 1 draw. Most recent, January 2026: a draw.",
    "num": 6,
    "rating": 1,
-   "score": 2,
+   "score": 2.4,
    "vids": [
     {
      "id": "ruOcN-EPq7A",
@@ -2232,8 +2232,8 @@
    "week": 13,
    "story": "Everton visit Villa Park. Table: Aston Villa are 13th on 15 points and Everton are 10th on 17. Head-to-head: Last 5 meetings, Aston Villa won 2, Everton won 1, 2 drawn. Most recent, January 2026: Everton won.",
    "num": 7,
-   "rating": 2,
-   "score": 6,
+   "rating": 3,
+   "score": 6.5,
    "vids": [
     {
      "id": "TyaZREYiOas",
@@ -2256,8 +2256,8 @@
    "week": 13,
    "story": "Arsenal visit Gtech Community Stadium. This is a London derby. Table: Brentford are 6th on 20 points and Arsenal are 1st on 29. Head-to-head: Last 5 meetings, Arsenal won 3, 2 drawn. Most recent, February 2026: a draw.",
    "num": 8,
-   "rating": 3,
-   "score": 9,
+   "rating": 4,
+   "score": 8.9,
    "vids": [
     {
      "id": "l1sh5Wbc97U",
@@ -2281,7 +2281,7 @@
    "story": "Manchester United visit St. James' Park. Table: Newcastle United are 12th on 16 points and Manchester United are 19th on 8. Head-to-head: Last 5 meetings, Newcastle United won 3, Manchester United won 2. Most recent, March 2026: Newcastle United won.",
    "num": 9,
    "rating": 2,
-   "score": 6,
+   "score": 5.7,
    "vids": [
     {
      "id": "ByF7wk7r4pc",
@@ -2305,7 +2305,7 @@
    "story": "Fulham visit Tottenham Hotspur Stadium. This is a London derby. Table: Tottenham Hotspur are 8th on 18 points and Fulham are 17th on 11. Head-to-head: Last 5 meetings, Fulham won 4, 1 draw. Most recent, March 2026: Fulham won.",
    "num": 10,
    "rating": 2,
-   "score": 5,
+   "score": 4.7,
    "vids": [
     {
      "id": "DWj6G0JWc_k",
@@ -2329,7 +2329,7 @@
    "story": "Liverpool visit Stamford Bridge. Table: Chelsea are 9th on 19 points and Liverpool are 3rd on 25. Head-to-head: Last 5 meetings, Chelsea won 2, Liverpool won 2, 1 draw. Most recent, October 2026: Liverpool won.",
    "num": 1,
    "rating": 2,
-   "score": 6,
+   "score": 5.9,
    "vids": [
     {
      "id": "8iuPVFsovyw",
@@ -2353,7 +2353,7 @@
    "story": "Hull City visit Vitality Stadium. Table: AFC Bournemouth are 5th on 22 points and Hull City are 11th on 18. Head-to-head: Last 5 meetings, AFC Bournemouth won 1, Hull City won 3, 1 draw. Most recent, January 2022: Hull City won.",
    "num": 2,
    "rating": 1,
-   "score": 3,
+   "score": 3.5,
    "vids": [
     {
      "id": "YapgMGlHXLc",
@@ -2376,8 +2376,8 @@
    "week": 14,
    "story": "Crystal Palace visit Villa Park. Table: Aston Villa are 12th on 18 points and Crystal Palace are 20th on 7. Head-to-head: Last 5 meetings, Crystal Palace won 3, 2 drawn. Most recent, January 2026: a draw.",
    "num": 3,
-   "rating": 3,
-   "score": 8,
+   "rating": 4,
+   "score": 8.0,
    "vids": [
     {
      "id": "91p4SgNZ1ZQ",
@@ -2400,8 +2400,8 @@
    "week": 14,
    "story": "Ipswich Town visit Elland Road. Table: Leeds United are 7th on 20 points and Ipswich Town are 17th on 12. Head-to-head: Last 5 meetings, Leeds United won 3, Ipswich Town won 2. Most recent, December 2023: Leeds United won.",
    "num": 4,
-   "rating": 2,
-   "score": 6,
+   "rating": 3,
+   "score": 6.2,
    "vids": [
     {
      "id": "nx5jTxjOFgQ",
@@ -2424,8 +2424,8 @@
    "week": 14,
    "story": "Coventry City visit Old Trafford. Table: Manchester United are 19th on 8 points and Coventry City are 14th on 15. Head-to-head: Last 2 meetings, Manchester United won 1, Coventry City won 1. Most recent, April 2024: Manchester United won.",
    "num": 5,
-   "rating": 1,
-   "score": 4,
+   "rating": 2,
+   "score": 4.2,
    "vids": [
     {
      "id": "1xmuhIapujI",
@@ -2449,7 +2449,7 @@
    "story": "Brighton & Hove Albion visit The City Ground. Table: Nottingham Forest are 15th on 13 points and Brighton & Hove Albion are 4th on 23. Head-to-head: Last 5 meetings, Nottingham Forest won 2, Brighton & Hove Albion won 2, 1 draw. Most recent, March 2026: Brighton & Hove Albion won.",
    "num": 6,
    "rating": 1,
-   "score": 2,
+   "score": 2.0,
    "vids": [
     {
      "id": "FRK8U7Puy4U",
@@ -2472,8 +2472,8 @@
    "week": 14,
    "story": "Manchester City visit Gtech Community Stadium. Table: Brentford are 6th on 21 points and Manchester City are 2nd on 26. Head-to-head: Last 5 meetings, Manchester City won 4, 1 draw. Most recent, May 2026: Manchester City won.",
    "num": 7,
-   "rating": 3,
-   "score": 10,
+   "rating": 5,
+   "score": 10.0,
    "vids": [
     {
      "id": "yhukQhrH0Qc",
@@ -2496,8 +2496,8 @@
    "week": 14,
    "story": "Fulham visit Hill Dickinson Stadium. Table: Everton are 13th on 17 points and Fulham are 16th on 12. Head-to-head: Last 5 meetings, Everton won 3, 2 drawn. Most recent, February 2026: Everton won.",
    "num": 8,
-   "rating": 3,
-   "score": 9,
+   "rating": 4,
+   "score": 8.6,
    "vids": [
     {
      "id": "PAmpOJ7VRMA",
@@ -2520,8 +2520,8 @@
    "week": 14,
    "story": "Sunderland visit St. James' Park. This is the Tyne-Wear derby. Table: Newcastle United are 10th on 19 points and Sunderland are 18th on 9. Head-to-head: Last 5 meetings, Newcastle United won 1, Sunderland won 3, 1 draw. Most recent, March 2026: Sunderland won.",
    "num": 9,
-   "rating": 2,
-   "score": 6,
+   "rating": 3,
+   "score": 7.0,
    "vids": [
     {
      "id": "yYOmHSv4Oog",
@@ -2544,8 +2544,8 @@
    "week": 14,
    "story": "Arsenal visit Tottenham Hotspur Stadium. This is the North London derby. Table: Tottenham Hotspur are 8th on 19 points and Arsenal are 1st on 30. Head-to-head: Last 5 meetings, Tottenham Hotspur won 1, Arsenal won 4. Most recent, February 2026: Arsenal won.",
    "num": 10,
-   "rating": 3,
-   "score": 8,
+   "rating": 4,
+   "score": 8.3,
    "vids": [
     {
      "id": "duFn_kbPavM",
@@ -2572,8 +2572,8 @@
      "len": 596
     }
    ],
-   "rating": 3,
-   "score": 8
+   "rating": 4,
+   "score": 8.0
   },
   {
    "sport": "nba",
@@ -2593,8 +2593,8 @@
      "len": 595
     }
    ],
-   "rating": 1,
-   "score": 4
+   "rating": 2,
+   "score": 4.5
   },
   {
    "sport": "nba",
@@ -2614,8 +2614,8 @@
      "len": 576
     }
    ],
-   "rating": 2,
-   "score": 6
+   "rating": 3,
+   "score": 6.0
   },
   {
    "sport": "nba",
@@ -2635,8 +2635,8 @@
      "len": 573
     }
    ],
-   "rating": 3,
-   "score": 10
+   "rating": 5,
+   "score": 9.8
   },
   {
    "sport": "nba",
@@ -2656,8 +2656,8 @@
      "len": 584
     }
    ],
-   "rating": 3,
-   "score": 10
+   "rating": 5,
+   "score": 9.4
   },
   {
    "sport": "nba",
@@ -2677,8 +2677,8 @@
      "len": 556
     }
    ],
-   "rating": 2,
-   "score": 7
+   "rating": 3,
+   "score": 7.4
   },
   {
    "sport": "nba",
@@ -2698,8 +2698,8 @@
      "len": 572
     }
    ],
-   "rating": 2,
-   "score": 6
+   "rating": 3,
+   "score": 6.7
   },
   {
    "sport": "nba",
@@ -2720,7 +2720,7 @@
     }
    ],
    "rating": 2,
-   "score": 5
+   "score": 5.2
   },
   {
    "sport": "nba",
@@ -2741,7 +2741,7 @@
     }
    ],
    "rating": 1,
-   "score": 3
+   "score": 2.8
   },
   {
    "sport": "nba",
@@ -2761,8 +2761,8 @@
      "len": 592
     }
    ],
-   "rating": 1,
-   "score": 4
+   "rating": 2,
+   "score": 4.1
   },
   {
    "sport": "nba",
@@ -2782,8 +2782,8 @@
      "len": 594
     }
    ],
-   "rating": 2,
-   "score": 6
+   "rating": 3,
+   "score": 6.5
   },
   {
    "sport": "nba",
@@ -2803,8 +2803,8 @@
      "len": 591
     }
    ],
-   "rating": 2,
-   "score": 7
+   "rating": 3,
+   "score": 7.9
   },
   {
    "sport": "nba",
@@ -2824,8 +2824,8 @@
      "len": 594
     }
    ],
-   "rating": 2,
-   "score": 7
+   "rating": 3,
+   "score": 7.7
   },
   {
    "sport": "nba",
@@ -2846,7 +2846,7 @@
     }
    ],
    "rating": 1,
-   "score": 2
+   "score": 2.7
   },
   {
    "sport": "nba",
@@ -2867,7 +2867,7 @@
     }
    ],
    "rating": 2,
-   "score": 6
+   "score": 5.6
   },
   {
    "sport": "nba",
@@ -2887,8 +2887,8 @@
      "len": 585
     }
    ],
-   "rating": 2,
-   "score": 6
+   "rating": 3,
+   "score": 7.1
   },
   {
    "sport": "nba",
@@ -2909,7 +2909,7 @@
     }
    ],
    "rating": 1,
-   "score": 2
+   "score": 2.5
   },
   {
    "sport": "nba",
@@ -2929,8 +2929,8 @@
      "len": 592
     }
    ],
-   "rating": 2,
-   "score": 7
+   "rating": 3,
+   "score": 7.6
   },
   {
    "sport": "nba",
@@ -2950,8 +2950,8 @@
      "len": 554
     }
    ],
-   "rating": 2,
-   "score": 6
+   "rating": 3,
+   "score": 6.6
   },
   {
    "sport": "nba",
@@ -2971,8 +2971,8 @@
      "len": 559
     }
    ],
-   "rating": 2,
-   "score": 6
+   "rating": 3,
+   "score": 6.5
   },
   {
    "sport": "nba",
@@ -2993,7 +2993,7 @@
     }
    ],
    "rating": 2,
-   "score": 5
+   "score": 4.7
   },
   {
    "sport": "nba",
@@ -3013,8 +3013,8 @@
      "len": 593
     }
    ],
-   "rating": 2,
-   "score": 6
+   "rating": 3,
+   "score": 7.0
   },
   {
    "sport": "nba",
@@ -3034,8 +3034,8 @@
      "len": 595
     }
    ],
-   "rating": 2,
-   "score": 7
+   "rating": 3,
+   "score": 7.8
   },
   {
    "sport": "nba",
@@ -3055,8 +3055,8 @@
      "len": 567
     }
    ],
-   "rating": 2,
-   "score": 6
+   "rating": 3,
+   "score": 6.2
   },
   {
    "sport": "nba",
@@ -3076,8 +3076,8 @@
      "len": 595
     }
    ],
-   "rating": 3,
-   "score": 8
+   "rating": 4,
+   "score": 8.3
   },
   {
    "sport": "nba",
@@ -3097,8 +3097,8 @@
      "len": 596
     }
    ],
-   "rating": 1,
-   "score": 3
+   "rating": 2,
+   "score": 4.0
   },
   {
    "sport": "nba",
@@ -3119,7 +3119,7 @@
     }
    ],
    "rating": 1,
-   "score": 3
+   "score": 3.1
   },
   {
    "sport": "nba",
@@ -3140,7 +3140,7 @@
     }
    ],
    "rating": 2,
-   "score": 5
+   "score": 5.1
   },
   {
    "sport": "nba",
@@ -3160,8 +3160,8 @@
      "len": 596
     }
    ],
-   "rating": 1,
-   "score": 4
+   "rating": 2,
+   "score": 4.5
   },
   {
    "sport": "nba",
@@ -3182,7 +3182,7 @@
     }
    ],
    "rating": 1,
-   "score": 3
+   "score": 3.9
   },
   {
    "sport": "nba",
@@ -3202,8 +3202,8 @@
      "len": 592
     }
    ],
-   "rating": 3,
-   "score": 8
+   "rating": 4,
+   "score": 8.1
   },
   {
    "sport": "nba",
@@ -3223,8 +3223,8 @@
      "len": 588
     }
    ],
-   "rating": 3,
-   "score": 9
+   "rating": 4,
+   "score": 8.6
   },
   {
    "sport": "nba",
@@ -3239,7 +3239,7 @@
    "story": "Houston Rockets visit LA Clippers. Records before tip-off: LA Clippers 5-17 and Houston Rockets 18-5. Head-to-head: Second meeting of the season.",
    "vids": [],
    "rating": 1,
-   "score": 3
+   "score": 3.8
   },
   {
    "sport": "nba",
@@ -3259,8 +3259,8 @@
      "len": 583
     }
    ],
-   "rating": 2,
-   "score": 6
+   "rating": 3,
+   "score": 6.1
   },
   {
    "sport": "nba",
@@ -3281,7 +3281,7 @@
     }
    ],
    "rating": 1,
-   "score": 3
+   "score": 3.6
   },
   {
    "sport": "nba",
@@ -3301,8 +3301,8 @@
      "len": 593
     }
    ],
-   "rating": 2,
-   "score": 7
+   "rating": 3,
+   "score": 7.3
   },
   {
    "sport": "nba",
@@ -3323,7 +3323,7 @@
     }
    ],
    "rating": 2,
-   "score": 5
+   "score": 5.0
   },
   {
    "sport": "nba",
@@ -3344,7 +3344,7 @@
     }
    ],
    "rating": 2,
-   "score": 6
+   "score": 5.8
   },
   {
    "sport": "nba",
@@ -3364,8 +3364,8 @@
      "len": 588
     }
    ],
-   "rating": 3,
-   "score": 9
+   "rating": 5,
+   "score": 9.2
   },
   {
    "sport": "nba",
@@ -3386,7 +3386,7 @@
     }
    ],
    "rating": 1,
-   "score": 3
+   "score": 3.5
   },
   {
    "sport": "nba",
@@ -3407,7 +3407,7 @@
     }
    ],
    "rating": 1,
-   "score": 2
+   "score": 2.4
   },
   {
    "sport": "nba",
@@ -3427,8 +3427,8 @@
      "len": 592
     }
    ],
-   "rating": 3,
-   "score": 9
+   "rating": 4,
+   "score": 8.7
   },
   {
    "sport": "nba",
@@ -3449,7 +3449,7 @@
     }
    ],
    "rating": 2,
-   "score": 6
+   "score": 5.5
   },
   {
    "sport": "nba",
@@ -3469,8 +3469,8 @@
      "len": 595
     }
    ],
-   "rating": 2,
-   "score": 6
+   "rating": 3,
+   "score": 6.3
   },
   {
    "sport": "nba",
@@ -3491,7 +3491,7 @@
     }
    ],
    "rating": 2,
-   "score": 5
+   "score": 4.6
   },
   {
    "sport": "nba",
@@ -3512,7 +3512,7 @@
     }
    ],
    "rating": 2,
-   "score": 6
+   "score": 5.4
   },
   {
    "sport": "nba",
@@ -3532,8 +3532,8 @@
      "len": 596
     }
    ],
-   "rating": 3,
-   "score": 10
+   "rating": 5,
+   "score": 9.6
   },
   {
    "sport": "nba",
@@ -3553,8 +3553,8 @@
      "len": 574
     }
    ],
-   "rating": 1,
-   "score": 4
+   "rating": 2,
+   "score": 4.3
   },
   {
    "sport": "nba",
@@ -3575,7 +3575,7 @@
     }
    ],
    "rating": 2,
-   "score": 5
+   "score": 4.9
   },
   {
    "sport": "nba",
@@ -3595,8 +3595,8 @@
      "len": 558
     }
    ],
-   "rating": 3,
-   "score": 8
+   "rating": 4,
+   "score": 8.2
   },
   {
    "sport": "nba",
@@ -3617,7 +3617,7 @@
     }
    ],
    "rating": 2,
-   "score": 6
+   "score": 5.7
   },
   {
    "sport": "nba",
@@ -3638,7 +3638,7 @@
     }
    ],
    "rating": 1,
-   "score": 3
+   "score": 3.4
   },
   {
    "sport": "nba",
@@ -3658,8 +3658,8 @@
      "len": 589
     }
    ],
-   "rating": 2,
-   "score": 7
+   "rating": 3,
+   "score": 7.4
   },
   {
    "sport": "nba",
@@ -3679,8 +3679,8 @@
      "len": 588
     }
    ],
-   "rating": 1,
-   "score": 4
+   "rating": 2,
+   "score": 4.2
   },
   {
    "sport": "nba",
@@ -3700,8 +3700,8 @@
      "len": 591
     }
    ],
-   "rating": 3,
-   "score": 9
+   "rating": 4,
+   "score": 8.4
   },
   {
    "sport": "nba",
@@ -3721,8 +3721,8 @@
      "len": 593
     }
    ],
-   "rating": 2,
-   "score": 7
+   "rating": 3,
+   "score": 7.2
   },
   {
    "sport": "nba",
@@ -3742,8 +3742,8 @@
      "len": 588
     }
    ],
-   "rating": 1,
-   "score": 4
+   "rating": 2,
+   "score": 4.4
   },
   {
    "sport": "nba",
@@ -3763,8 +3763,8 @@
      "len": 593
     }
    ],
-   "rating": 2,
-   "score": 6
+   "rating": 3,
+   "score": 6.4
   },
   {
    "sport": "nba",
@@ -3784,8 +3784,8 @@
      "len": 572
     }
    ],
-   "rating": 2,
-   "score": 6
+   "rating": 3,
+   "score": 6.9
   },
   {
    "sport": "nba",
@@ -3805,8 +3805,8 @@
      "len": 592
     }
    ],
-   "rating": 3,
-   "score": 9
+   "rating": 4,
+   "score": 8.9
   },
   {
    "sport": "nba",
@@ -3827,7 +3827,7 @@
     }
    ],
    "rating": 2,
-   "score": 6
+   "score": 5.9
   }
  ],
  "teams": {
