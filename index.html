@@ -397,7 +397,7 @@ body.dock .m.num .t{grid-row:1}body.dock .m.num .meta{grid-row:2}body.dock .m.nu
 .tchip{display:inline-flex;align-items:center;gap:8px;max-width:100%;padding:7px 8px 7px 14px;border:1px solid var(--gold);border-radius:99px;background:color-mix(in srgb,var(--gold) 14%,transparent);color:var(--ink);font:600 12px Inter,sans-serif;cursor:pointer}
 .tchip i{font-style:normal;font-size:16px;line-height:1;color:var(--gold);width:16px;text-align:center}.tchip.clr{border-color:var(--line);background:none;color:var(--mute);padding-right:14px}
 .tchip:hover,.tchip:focus-visible{background:color-mix(in srgb,var(--gold) 24%,transparent);outline:none}
-</style>
+.tl-sc b.tbc{font:500 22px/1.4 Newsreader,serif;color:var(--mute);letter-spacing:.04em}</style>
 </head>
 <body>
 <header class="bar" id="bar"><div class="wrap">
@@ -530,7 +530,7 @@ const tlCrest=t=>{const u=teams.nba?.[t],i=esc(initials(t));return u?`<span clas
 const TLPLAY='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6a1 1 0 0 0 1.5.86l11-6.8a1 1 0 0 0 0-1.72l-11-6.8A1 1 0 0 0 8 5.2z"/></svg>';
 function tile(f){const w=watched.has(f.id),p=played(f),c=NBAC[f.home]||'#1d428a',lt=lumOf(c)>.5;
  const r=opts.showR&&f.rating?Math.max(1,Math.min(5,f.rating|0)):0,sc=r&&Number.isFinite(f.score)?Math.max(0,Math.min(10,f.score)).toFixed(1):'';
- const rt=r?`<div class="tl-rt"><span class="tl-wl">Watch score</span><span class="tl-sc">${sc?`<b>${sc}</b>`:''}<i aria-hidden="true">${RE[r-1]}</i></span><span class="tl-vd">${RL[r-1]}</span></div>`:'';
+ const rt=r?`<div class="tl-rt"><span class="tl-wl">Watch score</span><span class="tl-sc">${sc?`<b>${sc}</b>`:''}<i aria-hidden="true">${RE[r-1]}</i></span><span class="tl-vd">${RL[r-1]}</span></div>`:opts.showR?`<div class="tl-rt"><span class="tl-wl">Watch score</span><span class="tl-sc"><b class="tbc">TBC</b></span></div>`:'';
  const tick=(f.vid||p)?`<button class="tick tl-chk" data-t="${esc(f.id)}" aria-pressed="${w}" aria-label="${w?'Watched. Press to undo':'Mark as watched'}" title="${w?'Watched. Click to undo':'Mark as watched'}"><i class="box">${ICON.tick}</i></button>`:'';
  const play=f.vid?`<button class="tl-pb" data-play="${esc(f.id)}" aria-label="Watch ${esc(f.home)} v ${esc(f.away)}">${TLPLAY}</button>`:'';
  return`<article data-id="${esc(f.id)}" class="tl rv${w?' w':''}${nowId===f.id?' now':''}${lt?' lt':''}" style="--h:${c}"><div class="tl-up"><div class="tl-top"><span class="tl-cr">${tlCrest(f.home)}${tlCrest(f.away)}</span>${tick}</div><div class="tl-nm" aria-label="${esc(f.home)} v ${esc(f.away)}"><b>${esc(nbaTeam(f.home))}</b><b>v ${esc(nbaTeam(f.away))}</b></div>${play}</div><div class="tl-perf" aria-hidden="true"></div><div class="tl-stub">${rt}<div class="tl-when">${esc(tlWhen(f))}${f.ko?'<br>'+esc(ukClock(f.ko))+' UK':''}</div></div></article>`}
