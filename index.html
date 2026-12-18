@@ -59,6 +59,7 @@ button,input{font:inherit;color:inherit}a{color:inherit;text-decoration:none}
 .mini{flex:1;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font:500 16px Newsreader,Georgia,serif;font-style:italic;color:var(--mute);opacity:0;transition:opacity .3s var(--ease)}
 .bar.edge .mini{opacity:1}
 nav.top{display:flex;gap:22px}
+.brand{flex:none}nav.top a{white-space:nowrap;flex:none}
 nav.top a{position:relative;padding:6px 0;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);transition:color .3s var(--ease)}
 nav.top a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--gold);transform:scaleX(0);transition:transform .35s var(--ease)}
 nav.top a[aria-current=page]{color:var(--ink)}nav.top a[aria-current=page]::after{transform:none}
@@ -179,7 +180,12 @@ h1 .lg{width:46px;height:46px;flex:none}
 .mono{display:inline-grid;place-items:center;min-width:24px;height:24px;padding:0 4px;border-radius:6px;background:var(--c);color:#fff;font:700 8.5px/1 Inter,sans-serif;letter-spacing:.04em;font-style:normal}
 nav.tabs .mono{min-width:22px;height:20px;font-size:8px}
 nav.top .sh{display:none}
-@media(max-width:1100px){nav.top .full{display:none}nav.top .sh{display:inline}nav.top{gap:18px}}
+body.ns nav.top .full{display:none}body.ns nav.top .sh{display:inline}body.ns nav.top{gap:18px}
+body.nt nav.top{display:none}body.nt{padding-bottom:84px}body.nt .mini{display:none}
+body.nt nav.tabs{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--glass);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-top:1px solid var(--line);padding:8px 8px calc(8px + env(safe-area-inset-bottom))}
+body.nt nav.tabs a{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;font-size:10px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+body.nt nav.tabs a[aria-current=page]{color:var(--gold)}body.nt nav.tabs .ic{width:24px;height:24px;display:grid;place-items:center}
+body.nt nav.tabs .ic img{width:20px;height:20px;object-fit:contain;filter:grayscale(1) brightness(1.6);opacity:.45}body.nt nav.tabs a[aria-current=page] .ic img{filter:none;opacity:1}body.nt nav.tabs .ic svg{width:21px;height:21px}
 /* story: an editorial standfirst under each fixture */
 .story{grid-column:1/-1;margin-top:10px;padding-left:14px;border-left:2px solid var(--brass);max-width:62ch}
 .story .kick{display:block;font-size:10px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:3px}
@@ -240,6 +246,7 @@ footer p{margin:6px 0}
 #box{position:relative;width:min(100%,calc((100vh - 250px)*16/9));aspect-ratio:16/9;border-radius:6px;overflow:hidden;background:#000;box-shadow:0 0 0 1px var(--line)}
 #yt,#yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 #shield{position:absolute;inset:0;cursor:pointer}
+#snd{position:absolute;left:50%;bottom:12px;transform:translateX(-50%);z-index:3;background:var(--gold);color:#14100d;border:0;border-radius:999px;padding:10px 18px;font:600 14px Inter,system-ui,sans-serif;cursor:pointer}
 #cover{position:absolute;inset:0;background:radial-gradient(circle at 50% 40%,#231c16,#0d0a08);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;cursor:pointer;text-align:center;padding:16px}
 #cover.off{display:none}
 #cover .wm{position:absolute;right:4%;bottom:6%;height:20%;opacity:.18;filter:grayscale(1)}
@@ -302,7 +309,7 @@ footer p{margin:6px 0}
 
 <div id="pl" role="dialog" aria-modal="true" aria-label="Highlights player">
 <div class="top"><b id="plT"></b><button id="close">Done</button></div>
-<div id="stage"><div id="box"><div id="yt"></div><div id="shield" title="Play or pause"></div>
+<div id="stage"><div id="box"><div id="yt"></div><div id="shield" title="Play or pause"></div><button id="snd" hidden>Tap for sound</button>
 <div id="cover"><img class="wm" id="wm" alt="" hidden><div class="pb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg></div><div id="coverMsg">Tap to play</div></div></div></div>
 <div id="src" role="radiogroup" aria-label="Choose highlights" hidden></div>
 <div id="ctrl"><button data-s="-30">−30s</button><button data-s="-10">−10s</button><button id="pp">Play</button><button data-s="10">+10s</button><button data-s="30">+30s</button><button id="fs">Full screen</button></div>
@@ -348,8 +355,13 @@ const nextGame=k=>{const t=today();return fx.filter(x=>x.sport===k&&!played(x)&&
 
 function navs(){const r=route();
  $('nav').innerHTML=`<a href="#" ${r?'':'aria-current="page"'}>This week</a>`+sports.map(s=>`<a href="#${esc(s.key)}" ${r===s.key?'aria-current="page"':''}><span class="full">${esc(s.name)}</span><span class="sh">${esc(s.short||s.name)}</span></a>`).join('');
- $('tabs').innerHTML=`<a href="#" ${r?'':'aria-current="page"'}><span class="ic">${ICON.home}</span>This week</a>`+sports.map(s=>`<a href="#${esc(s.key)}" ${r===s.key?'aria-current="page"':''}><span class="ic">${s.logo?`<img src="${esc(s.logo)}" alt="">`:`<i class="mono" style="--c:${esc(s.colour)}">${esc((s.short||s.name).slice(0,4))}</i>`}</span>${esc(s.short||s.name)}</a>`).join('')}
+ $('tabs').innerHTML=`<a href="#" ${r?'':'aria-current="page"'}><span class="ic">${ICON.home}</span>This week</a>`+sports.map(s=>`<a href="#${esc(s.key)}" ${r===s.key?'aria-current="page"':''}><span class="ic">${s.logo?`<img src="${esc(s.logo)}" alt="">`:`<i class="mono" style="--c:${esc(s.colour)}">${esc((s.short||s.name).slice(0,4))}</i>`}</span>${esc(s.short||s.name)}</a>`).join('');fitNav()}
 
+// Header fit: full names, then short names, then the bottom tab bar, so the nav never touches the wordmark at any width or zoom
+function fitNav(){const b=document.body,n=$('nav'),br=document.querySelector('.brand');b.classList.remove('ns','nt');
+ const clash=()=>{if(getComputedStyle(n).display==='none')return false;const a=br.getBoundingClientRect(),c=n.getBoundingClientRect(),w=$('bar').querySelector('.wrap');return a.right+24>c.left||n.scrollWidth>n.clientWidth+1||w.scrollWidth>w.clientWidth+1};
+ if(clash()){b.classList.add('ns');if(clash())b.classList.add('nt')}}
+addEventListener('resize',fitNav);document.fonts?.ready.then(fitNav);
 const tickB=(id,w)=>`<button class="tick" data-t="${esc(id)}" aria-pressed="${w}" title="${w?'Watched. Click to undo':'Mark as watched'}"><i class="box">${ICON.tick}</i><span>${w?'Watched':'Mark as watched'}</span></button>`;
 function row(f,s,showLeague){const w=watched.has(f.id),p=played(f);let act;
  if(f.vid)act=`<button class="watch" data-play="${esc(f.id)}" aria-label="Watch ${esc(f.home)} v ${esc(f.away)}">${ICON.play}<span>${w?'Again':'Watch'}</span></button>`+tickB(f.id,w);
@@ -446,24 +458,39 @@ function drawSrc(){const v=vidsOf(cur),el=$('src');el.hidden=v.length<2;
   return `<button role="radio" aria-checked="${e.id===curVid}" data-v="${esc(e.id)}"><b>${esc(e.src||'Highlights')}</b>${meta?`<span>${meta}</span>`:''}</button>`}).join('')}
 $('src').addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(!b||b.dataset.v===curVid)return;curVid=b.dataset.v;
  const e2=vidsOf(cur).find(x=>x.id===curVid);if(e2?.src){srcPref[cur.sport]=e2.src;LS('sfh-src',srcPref)}
- drawSrc();cover(true,'Tap to play');$('pp').textContent='Play';if(player?.cueVideoById)player.cueVideoById(curVid)});
+ drawSrc();cover(true,'Tap to play');$('pp').textContent='Play';if(pReady)player.cueVideoById(curVid)});
 const api=()=>apiReady??=new Promise(res=>{window.onYouTubeIframeAPIReady=res;const s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';document.head.appendChild(s)});
 const cover=(on,msg)=>{$('cover').classList.toggle('off',!on);if(msg)$('coverMsg').textContent=msg};
+let pReady=false,want=false,kick=null,muted=false;
+const ERR={2:'this video link is broken',5:'this browser cannot play it',100:'the video was removed or made private',101:'its owner does not allow playing it outside YouTube',150:'its owner does not allow playing it outside YouTube',153:'YouTube could not check where it is being played'};
+function nextSrc(){const v=vidsOf(cur),i=v.findIndex(e=>e.id===curVid);return v[i+1]?.id||null}
+function failed(code){want=false;clearTimeout(kick);const n=nextSrc(),why=ERR[code]||'YouTube said no (error '+code+')';
+ if(n){curVid=n;drawSrc();cover(true,'That video won\'t play here because '+why+'. Trying the next one. Tap to play');if(pReady)player.cueVideoById(curVid)}
+ else cover(true,'This video won\'t play here because '+why+'. Error '+code+'.')}
 async function openPlayer(id){cur=fx.find(f=>f.id===id);if(!cur)return;
  $('plT').textContent=cur.home+' v '+cur.away;{const sp=sports.find(x=>x.key===cur.sport);$('wm').hidden=!sp?.logo;if(sp?.logo)$('wm').src=sp.logo}
  {const v=vidsOf(cur);curVid=(v.find(e=>e.src&&e.src===srcPref[cur.sport])||v[0]).id}drawSrc();
- $('pl').classList.add('on');document.body.style.overflow='hidden';cover(true,'Tap to play');$('pp').textContent='Play';
- const ok=await Promise.race([api().then(()=>1),new Promise(r=>setTimeout(()=>r(0),5000))]);
- if(!ok){cover(true,"Videos can't play in this preview. They will once the app is live.");return}
- if(player){player.cueVideoById(curVid);return}
+ $('pl').classList.add('on');document.body.style.overflow='hidden';want=false;$('pp').textContent='Play';
+ if(player){if(pReady){player.cueVideoById(curVid);cover(true,'Tap to play')}return}
+ cover(true,'Loading the player…');
+ const ok=await Promise.race([api().then(()=>1),new Promise(r=>setTimeout(()=>r(0),8000))]);
+ if(!ok){cover(true,location.protocol==='https:'&&!/claude/.test(location.host)?"YouTube didn't load. Check your connection or any content blocker, then reopen this game.":"Videos can't play in this preview. They will once the app is live.");return}
  player=new YT.Player('yt',{host:'https://www.youtube-nocookie.com',videoId:curVid,
-  playerVars:{controls:0,disablekb:1,fs:0,rel:0,iv_load_policy:3,modestbranding:1,playsinline:1},
-  events:{onStateChange:e=>{const S=YT.PlayerState;playing=e.data===S.PLAYING;$('pp').textContent=playing?'Pause':'Play';
-   if(e.data===S.PLAYING)cover(false);
+  playerVars:{controls:0,disablekb:1,fs:0,rel:0,iv_load_policy:3,modestbranding:1,playsinline:1,origin:location.origin,widget_referrer:location.href},
+  events:{onReady:()=>{pReady=true;if(want)go();else cover(true,'Tap to play')},
+   onError:e=>failed(e.data),
+   onStateChange:e=>{const S=YT.PlayerState;playing=e.data===S.PLAYING;$('pp').textContent=playing?'Pause':'Play';
+   if(e.data===S.PLAYING){want=false;clearTimeout(kick);cover(false);$('snd').hidden=!muted}
    else if(e.data===S.PAUSED)cover(true,'Paused. Tap to carry on');
    else if(e.data===S.ENDED){cover(true,'Finished');setW(cur.id,true)}}}})}
-function toggle(){if(!player?.playVideo)return;playing?player.pauseVideo():player.playVideo()}
+// Some phones refuse to start sound from outside YouTube's frame: if nothing starts, begin muted and offer a sound button
+function go(){if(!pReady){want=true;cover(true,'Loading the player…');return}
+ cover(true,'Starting…');player.playVideo();clearTimeout(kick);
+ kick=setTimeout(()=>{if(playing)return;muted=true;player.mute();player.playVideo();
+  kick=setTimeout(()=>{if(!playing)cover(true,"It won't start. Tap to try again")},4000)},1500)}
+function toggle(){if(playing)player.pauseVideo();else go()}
 $('cover').addEventListener('click',toggle);$('shield').addEventListener('click',toggle);$('pp').addEventListener('click',toggle);
+$('snd').addEventListener('click',()=>{if(!player)return;player.unMute();player.setVolume(100);muted=false;$('snd').hidden=true});
 $('ctrl').addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(!b||!player?.seekTo)return;player.seekTo(Math.max(0,player.getCurrentTime()+ +b.dataset.s),true)});
 $('fs').addEventListener('click',()=>{const el=$('box');(document.fullscreenElement?document.exitFullscreen():(el.requestFullscreen||el.webkitRequestFullscreen)?.call(el))?.catch?.(()=>{})});
 function closeP(){try{player?.stopVideo()}catch(e){}$('pl').classList.remove('on');document.body.style.overflow='';cover(true,'Tap to play')}
