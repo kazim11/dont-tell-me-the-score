@@ -1745,11 +1745,6 @@
      "id": "y7L6g-urAhA",
      "src": "Brentford Football Club",
      "len": 127
-    },
-    {
-     "id": "BA1TEAcJRaE",
-     "src": "Fulham Football Club",
-     "len": 122
     }
    ]
   },
@@ -1762,7 +1757,7 @@
    "away": "Newcastle United",
    "comp": "Premier League",
    "state": "done",
-   "vid": "XS18_d8uk3U",
+   "vid": "lmiNL3Ae-2I",
    "season": "2026-27",
    "week": 15,
    "story": "Newcastle United visit Portman Road. Table: Ipswich Town are 17th on 12 points and Newcastle United are 12th on 19. Head-to-head: Last 5 meetings, Ipswich Town won 1, Newcastle United won 3, 1 draw. Most recent, April 2025: Newcastle United won.",
@@ -1770,11 +1765,6 @@
    "rating": 1,
    "score": 3,
    "vids": [
-    {
-     "id": "XS18_d8uk3U",
-     "src": "Newcastle United",
-     "len": 612
-    },
     {
      "id": "lmiNL3Ae-2I",
      "src": "Telemundo Deportes",
@@ -1785,11 +1775,6 @@
      "id": "qdI2DvIPwns",
      "src": "NBC Sports",
      "len": 555
-    },
-    {
-     "id": "fkllJpTk5Gk",
-     "src": "Newcastle United",
-     "len": 130
     }
    ]
   },
@@ -1826,7 +1811,7 @@
    "away": "Chelsea",
    "comp": "Premier League",
    "state": "done",
-   "vid": "Zip_KpDYcbY",
+   "vid": "Qfz5CAzJpWk",
    "season": "2026-27",
    "week": 15,
    "story": "Chelsea visit Etihad Stadium. Table: Manchester City are 2nd on 27 points and Chelsea are 7th on 22. Head-to-head: Last 5 meetings, Manchester City won 4, 1 draw. Most recent, May 2026: Manchester City won.",
@@ -1834,11 +1819,6 @@
    "rating": 3,
    "score": 10,
    "vids": [
-    {
-     "id": "Zip_KpDYcbY",
-     "src": "Man City",
-     "len": 599
-    },
     {
      "id": "Qfz5CAzJpWk",
      "src": "Telemundo Deportes",
@@ -1911,7 +1891,7 @@
    "away": "Everton",
    "comp": "Premier League",
    "state": "done",
-   "vid": "Q2AYwIWAjfU",
+   "vid": "yYFR86uUlUg",
    "season": "2026-27",
    "week": 15,
    "story": "Everton visit American Express Stadium. Table: Brighton & Hove Albion are 5th on 24 points and Everton are 13th on 18. Head-to-head: Last 5 meetings, Brighton & Hove Albion won 1, Everton won 2, 2 drawn. Most recent, January 2026: a draw.",
@@ -1920,24 +1900,9 @@
    "score": 5,
    "vids": [
     {
-     "id": "Q2AYwIWAjfU",
-     "src": "Brighton",
-     "len": 575
-    },
-    {
      "id": "yYFR86uUlUg",
      "src": "NBC Sports",
      "len": 672
-    },
-    {
-     "id": "hGsFZ80C-50",
-     "src": "Brighton",
-     "len": 149
-    },
-    {
-     "id": "CGUsehvNLtI",
-     "src": "Everton Football Club",
-     "len": 127
     }
    ]
   },
@@ -1978,11 +1943,6 @@
      "id": "P_h-9-l0O-A",
      "src": "Sunderland AFC",
      "len": 139
-    },
-    {
-     "id": "uWw2txNHJzM",
-     "src": "Nottingham Forest FC ",
-     "len": 120
     }
    ]
   },
@@ -2018,11 +1978,6 @@
      "id": "TwVZKb6l3XU",
      "src": "Aston Villa Football Club",
      "len": 169
-    },
-    {
-     "id": "iuUZclR2xGM",
-     "src": "Coventry City FC",
-     "len": 131
     }
    ]
   },
@@ -2058,11 +2013,6 @@
      "id": "kP3uSLePNmU",
      "src": "NBC Sports",
      "len": 623
-    },
-    {
-     "id": "bscki_jMkq8",
-     "src": "Manchester United",
-     "len": 138
     },
     {
      "id": "tGEOYB4YY2s",
@@ -2558,16 +2508,6 @@
      "src": "Telemundo Deportes",
      "len": 906,
      "lang": "es"
-    },
-    {
-     "id": "WT4rt2sMvlI",
-     "src": "Coventry City FC",
-     "len": 261
-    },
-    {
-     "id": "sCAw5wK2wNk",
-     "src": "Coventry City FC",
-     "len": 165
     }
    ]
   },
@@ -2625,7 +2565,7 @@
    "away": "Nottingham Forest",
    "comp": "Premier League",
    "state": "done",
-   "vid": "7qk4ydBQURs",
+   "vid": "7pXeu5nHobY",
    "season": "2026-27",
    "week": 13,
    "story": "Nottingham Forest visit The MKM Stadium. Table: Hull City are 9th on 17 points and Nottingham Forest are 14th on 12. Head-to-head: Last 5 meetings, Hull City won 1, Nottingham Forest won 3, 1 draw. Most recent, May 2022: a draw.",
@@ -2633,11 +2573,6 @@
    "rating": 2,
    "score": 6,
    "vids": [
-    {
-     "id": "7qk4ydBQURs",
-     "src": "Nottingham Forest FC ",
-     "len": 488
-    },
     {
      "id": "7pXeu5nHobY",
      "src": "Telemundo Deportes",
@@ -2653,11 +2588,6 @@
      "id": "fnETTWkYjAY",
      "src": "Hull City",
      "len": 121
-    },
-    {
-     "id": "XCs4uKz6ZC4",
-     "src": "Nottingham Forest FC ",
-     "len": 120
     }
    ]
   },
@@ -2694,7 +2624,7 @@
    "away": "Leeds United",
    "comp": "Premier League",
    "state": "done",
-   "vid": "3W3EpuqvUyk",
+   "vid": "u6pKnrGv6s0",
    "season": "2026-27",
    "week": 13,
    "story": "Leeds United visit Etihad Stadium. Table: Manchester City are 2nd on 23 points and Leeds United are 7th on 20. Head-to-head: Last 5 meetings, Manchester City won 5. Most recent, February 2026: Manchester City won.",
@@ -2702,11 +2632,6 @@
    "rating": 1,
    "score": 4,
    "vids": [
-    {
-     "id": "3W3EpuqvUyk",
-     "src": "Man City",
-     "len": 512
-    },
     {
      "id": "u6pKnrGv6s0",
      "src": "Telemundo Deportes",
@@ -2717,11 +2642,6 @@
      "id": "yYvmLRhQ4gc",
      "src": "NBC Sports",
      "len": 504
-    },
-    {
-     "id": "xOC1zR6wsB4",
-     "src": "Man City",
-     "len": 128
     },
     {
      "id": "JlrQXI2ra9k",
@@ -2739,7 +2659,7 @@
    "away": "Brighton & Hove Albion",
    "comp": "Premier League",
    "state": "done",
-   "vid": "ff7si1leoUg",
+   "vid": "GTotaTEyBt4",
    "season": "2026-27",
    "week": 13,
    "story": "Brighton & Hove Albion visit Vitality Stadium. Table: AFC Bournemouth are 5th on 21 points and Brighton & Hove Albion are 3rd on 22. Head-to-head: Last 5 meetings, AFC Bournemouth won 2, Brighton & Hove Albion won 2, 1 draw. Most recent, January 2026: a draw.",
@@ -2748,19 +2668,9 @@
    "score": 2,
    "vids": [
     {
-     "id": "ff7si1leoUg",
-     "src": "Brighton",
-     "len": 567
-    },
-    {
      "id": "GTotaTEyBt4",
      "src": "NBC Sports",
      "len": 510
-    },
-    {
-     "id": "9JkakJsZXe4",
-     "src": "Brighton",
-     "len": 124
     }
    ]
   },
@@ -2796,11 +2706,6 @@
      "id": "WPz5uBx1exk",
      "src": "Aston Villa Football Club",
      "len": 135
-    },
-    {
-     "id": "Br4oDUlPqDY",
-     "src": "Everton Football Club",
-     "len": 121
     }
    ]
   },
@@ -2813,7 +2718,7 @@
    "away": "Arsenal",
    "comp": "Premier League",
    "state": "done",
-   "vid": "MAJ59VKHJ9A",
+   "vid": "jAx1W8qECVE",
    "season": "2026-27",
    "week": 13,
    "story": "Arsenal visit Gtech Community Stadium. This is a London derby. Table: Brentford are 6th on 20 points and Arsenal are 1st on 29. Head-to-head: Last 5 meetings, Arsenal won 3, 2 drawn. Most recent, February 2026: a draw.",
@@ -2821,11 +2726,6 @@
    "rating": 3,
    "score": 9,
    "vids": [
-    {
-     "id": "MAJ59VKHJ9A",
-     "src": "Arsenal",
-     "len": 600
-    },
     {
      "id": "jAx1W8qECVE",
      "src": "Telemundo Deportes",
@@ -2841,11 +2741,6 @@
      "id": "tWxsBjjSBqg",
      "src": "Brentford Football Club",
      "len": 126
-    },
-    {
-     "id": "mdFdSCTAmGM",
-     "src": "Arsenal",
-     "len": 121
     }
    ]
   },
@@ -2858,7 +2753,7 @@
    "away": "Manchester United",
    "comp": "Premier League",
    "state": "done",
-   "vid": "R2kX4AU0msU",
+   "vid": "azuKYPEkHIA",
    "season": "2026-27",
    "week": 13,
    "story": "Manchester United visit St. James' Park. Table: Newcastle United are 12th on 16 points and Manchester United are 19th on 8. Head-to-head: Last 5 meetings, Newcastle United won 3, Manchester United won 2. Most recent, March 2026: Newcastle United won.",
@@ -2867,35 +2762,15 @@
    "score": 6,
    "vids": [
     {
-     "id": "R2kX4AU0msU",
-     "src": "Newcastle United",
-     "len": 603
-    },
-    {
      "id": "azuKYPEkHIA",
      "src": "Telemundo Deportes",
      "len": 890,
      "lang": "es"
     },
     {
-     "id": "myJ_J82E4q0",
-     "src": "Manchester United",
-     "len": 586
-    },
-    {
      "id": "dZm9Uptb7R8",
      "src": "NBC Sports",
      "len": 566
-    },
-    {
-     "id": "1h0SAeSTQoI",
-     "src": "Manchester United",
-     "len": 141
-    },
-    {
-     "id": "_9duuMzxpaU",
-     "src": "Newcastle United",
-     "len": 139
     }
    ]
   },
@@ -2926,11 +2801,6 @@
      "src": "Telemundo Deportes",
      "len": 890,
      "lang": "es"
-    },
-    {
-     "id": "n5ScniZlmJM",
-     "src": "Fulham Football Club",
-     "len": 128
     },
     {
      "id": "OCzxxniQ1Zw",
@@ -3082,7 +2952,7 @@
    "away": "Coventry City",
    "comp": "Premier League",
    "state": "done",
-   "vid": "0Qy_G8K1xbM",
+   "vid": "6BpJblVsWUY",
    "season": "2026-27",
    "week": 14,
    "story": "Coventry City visit Old Trafford. Table: Manchester United are 19th on 8 points and Coventry City are 14th on 15. Head-to-head: Last 2 meetings, Manchester United won 1, Coventry City won 1. Most recent, April 2024: Manchester United won.",
@@ -3090,11 +2960,6 @@
    "rating": 1,
    "score": 4,
    "vids": [
-    {
-     "id": "0Qy_G8K1xbM",
-     "src": "Manchester United",
-     "len": 611
-    },
     {
      "id": "6BpJblVsWUY",
      "src": "Telemundo Deportes",
@@ -3105,16 +2970,6 @@
      "id": "PCasKTagIQc",
      "src": "NBC Sports",
      "len": 771
-    },
-    {
-     "id": "sRsIlbrt4o4",
-     "src": "Coventry City FC",
-     "len": 146
-    },
-    {
-     "id": "iQ2QuljtRi8",
-     "src": "Manchester United",
-     "len": 140
     }
    ]
   },
@@ -3127,7 +2982,7 @@
    "away": "Brighton & Hove Albion",
    "comp": "Premier League",
    "state": "done",
-   "vid": "-46bD_-3Sk8",
+   "vid": "ENbzkPOXIpg",
    "season": "2026-27",
    "week": 14,
    "story": "Brighton & Hove Albion visit The City Ground. Table: Nottingham Forest are 15th on 13 points and Brighton & Hove Albion are 4th on 23. Head-to-head: Last 5 meetings, Nottingham Forest won 2, Brighton & Hove Albion won 2, 1 draw. Most recent, March 2026: Brighton & Hove Albion won.",
@@ -3135,11 +2990,6 @@
    "rating": 1,
    "score": 2,
    "vids": [
-    {
-     "id": "-46bD_-3Sk8",
-     "src": "Brighton",
-     "len": 479
-    },
     {
      "id": "ENbzkPOXIpg",
      "src": "NBC Sports",
@@ -3149,11 +2999,6 @@
      "id": "-fgymc3Egkw",
      "src": "Nottingham Forest FC ",
      "len": 121
-    },
-    {
-     "id": "pHBbYX_jGIM",
-     "src": "Brighton",
-     "len": 119
     }
    ]
   },
@@ -3229,16 +3074,6 @@
      "src": "Telemundo Deportes",
      "len": 895,
      "lang": "es"
-    },
-    {
-     "id": "sr6WBgan4-c",
-     "src": "Everton Football Club",
-     "len": 144
-    },
-    {
-     "id": "7YsiJuINmYc",
-     "src": "Fulham Football Club",
-     "len": 129
     }
    ]
   },
