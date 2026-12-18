@@ -236,6 +236,33 @@ footer p{margin:6px 0}
  footer summary:hover{color:var(--ink)}
 }
 
+
+.m.now{background:var(--fill);box-shadow:inset 3px 0 0 var(--gold)}
+.m.now .watch{background:transparent;color:var(--gold)}
+/* desktop: the player docks on the right (60%) beside the list (40%) */
+#pinfo{display:none}
+@media(min-width:1100px){
+ body.dock>.wrap,body.dock>footer{width:40%;max-width:none;margin-left:0;margin-right:0;padding-left:32px;padding-right:28px}
+ body.dock #pl.on{display:block;position:fixed;inset:61px 0 0 40%;overflow-y:auto;background:var(--bg);border-left:1px solid var(--line);z-index:4;animation:none}
+ body.dock #pl .top{padding:22px 32px 12px}
+ body.dock #pl .top b{font-size:28px}
+ body.dock #stage{display:block;padding:0 32px}
+ body.dock #box{width:100%}
+ body.dock #ctrl{padding:14px 32px}
+ body.dock #src{display:block;max-width:none;padding:8px 32px 0}
+ body.dock #src[hidden]{display:none}
+ body.dock #src .lab{text-align:left;margin:6px 0 10px;color:var(--gold)}
+ body.dock #src button{width:100%;flex-direction:row;justify-content:space-between;align-items:center;margin-bottom:8px;padding:10px 16px;border-radius:10px;gap:16px}
+ body.dock #src button b{font-size:14px}
+ body.dock #src button span{font:400 16px Newsreader,serif;color:var(--ink);white-space:nowrap}
+ body.dock #pinfo{display:block;padding:10px 32px 40px}
+ body.dock .m{grid-template-columns:minmax(0,1fr)}
+ body.dock .m .t{grid-row:1}body.dock .m .meta{grid-row:2}body.dock .m .acts{grid-row:3;grid-column:1;margin-top:12px;flex-wrap:wrap}body.dock .m .story{grid-row:4}
+ #pinfo .story{max-width:none;margin:14px 0 22px}
+ #pinfo .pfoot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding-top:18px}
+ #pinfo .upn{background:none;border:0;color:var(--mute);font:500 13px Inter,sans-serif;cursor:pointer;padding:8px 0;text-align:right}
+ #pinfo .upn b{color:var(--ink);font-weight:600}#pinfo .upn:hover b{color:var(--gold)}
+}
 /* player */
 #pl{position:fixed;inset:0;background:#0d0a08;z-index:10;display:none;flex-direction:column;color:var(--ink)}
 #pl.on{display:flex;animation:fadein .4s var(--ease)}
@@ -243,12 +270,16 @@ footer p{margin:6px 0}
 #pl .top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:16px 20px}
 #pl .top b{font-size:22px;font-weight:500}
 #stage{position:relative;flex:1;display:flex;align-items:center;justify-content:center;padding:0 12px}
-#box{position:relative;width:min(100%,calc((100vh - 250px)*16/9));aspect-ratio:16/9;border-radius:6px;overflow:hidden;background:#000;box-shadow:0 0 0 1px var(--line)}
+#box{--band:124px;position:relative;width:min(100%,calc((100vh - 250px - 2*var(--band))*16/9));aspect-ratio:auto;height:calc(var(--bw,640px)*9/16 + 2*var(--band));border-radius:6px;overflow:hidden;background:#000;box-shadow:0 0 0 1px var(--line)}
 #yt,#yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-#shield{position:absolute;left:0;right:0;top:0;height:clamp(52px,15%,72px);background:#0d0a08;z-index:2;display:flex;align-items:center;padding:0 14px;cursor:default}
+#shield{position:absolute;left:0;right:165px;top:0;height:66px;background:#0d0a08;z-index:2;display:flex;align-items:center;padding:0 14px;cursor:default}
 #shield span{font:600 10px Inter,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--faint);opacity:.7}
-#tailc{position:absolute;left:0;right:0;top:0;bottom:56px;z-index:2;background:#0d0a08;display:none;align-items:center;justify-content:center;text-align:center;padding:16px;font:italic 15px Newsreader,serif;color:var(--mute)}
+#tailc{position:absolute;left:0;right:0;top:0;bottom:var(--band);z-index:2;background:#0d0a08;display:none;align-items:center;justify-content:center;text-align:center;padding:16px;font:italic 15px Newsreader,serif;color:var(--mute)}
 #box.tail #tailc{display:flex}
+#botc,#timec{position:absolute;left:0;right:0;z-index:2;background:#000;pointer-events:auto}
+#botc{bottom:0;height:58px}
+#timec{bottom:88px;height:34px;display:flex;align-items:center;padding:0 22px;font:500 13px Inter,system-ui,sans-serif;color:#ddd;font-variant-numeric:tabular-nums}
+#timec span{color:#999}
 #snd{position:absolute;right:10px;top:8px;z-index:3;background:var(--gold);color:#14100d;border:0;border-radius:999px;padding:10px 18px;font:600 14px Inter,system-ui,sans-serif;cursor:pointer}
 #cover{position:absolute;inset:0;z-index:4;background:radial-gradient(circle at 50% 40%,#231c16,#0d0a08);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;cursor:pointer;text-align:center;padding:16px}
 #cover.off{display:none}
@@ -312,10 +343,11 @@ footer p{margin:6px 0}
 
 <div id="pl" role="dialog" aria-modal="true" aria-label="Highlights player">
 <div class="top"><b id="plT"></b><button id="close">Done</button></div>
-<div id="stage"><div id="box"><div id="yt"></div><div id="shield" aria-hidden="true"><span>shh. title hidden</span></div><div id="tailc" aria-hidden="true">Last seconds hidden, so no other games show</div><button id="snd" hidden>Tap for sound</button>
+<div id="stage"><div id="box"><div id="yt"></div><div id="shield" aria-hidden="true"><span>shh. title hidden</span></div><div id="timec" aria-hidden="true"></div><div id="botc" aria-hidden="true"></div><div id="tailc" aria-hidden="true">Last seconds hidden, so no other games show</div><button id="snd" hidden>Tap for sound</button>
 <div id="cover"><img class="wm" id="wm" alt="" hidden><div class="pb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg></div><div id="coverMsg">Tap to play</div></div></div></div>
 <div id="src" role="radiogroup" aria-label="Choose highlights" hidden></div>
 <div id="ctrl"><button data-s="-30">−30s</button><button data-s="-10">−10s</button><button id="pp">Play</button><button data-s="10">+10s</button><button data-s="30">+30s</button><button id="fs">Full screen</button></div>
+<div id="pinfo"></div>
 </div>
 <div id="toast" role="status"><span id="tmsg"></span><button id="undo" hidden>Undo</button></div>
 
@@ -323,7 +355,7 @@ footer p{margin:6px 0}
 {
 const $=i=>document.getElementById(i);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let sports=[],fx=[],teams={},updated=null,loaded=false;
+let sports=[],fx=[],teams={},updated=null,loaded=false,nowId=null;
 const LS=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem(k)||'null');localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}};
 const watched=new Set(LS('sfh-watched')||[]);
 const o=LS('sfh-opts')||{};
@@ -367,14 +399,14 @@ function fitNav(){const b=document.body,n=$('nav'),br=document.querySelector('.b
 addEventListener('resize',fitNav);document.fonts?.ready.then(fitNav);
 const tickB=(id,w)=>`<button class="tick" data-t="${esc(id)}" aria-pressed="${w}" title="${w?'Watched. Click to undo':'Mark as watched'}"><i class="box">${ICON.tick}</i><span>${w?'Watched':'Mark as watched'}</span></button>`;
 function row(f,s,showLeague){const w=watched.has(f.id),p=played(f);let act;
- if(f.vid)act=`<button class="watch" data-play="${esc(f.id)}" aria-label="Watch ${esc(f.home)} v ${esc(f.away)}">${ICON.play}<span>${w?'Again':'Watch'}</span></button>`+tickB(f.id,w);
+ if(f.vid)act=`<button class="watch" data-play="${esc(f.id)}" aria-label="Watch ${esc(f.home)} v ${esc(f.away)}">${ICON.play}<span>${nowId===f.id?'Playing':w?'Again':'Watch'}</span></button>`+tickB(f.id,w);
  else if(f.state==='postponed')act=`<span class="state">Postponed</span>`;
  else if(p)act=`<span class="state">Highlights soon</span>`+tickB(f.id,w);
  else act=f.ko?`<div class="when"><b>${esc(ukClock(f.ko))}</b>${esc(ukDay(f.ko))} UK</div>`:`<span class="state">Time TBC</span>`;
  const bits=[f.week?({epl:'Matchweek ',laliga:'Matchday ',ucl:'Matchday '}[f.sport]||'Week ')+f.week:season(f),f.num?'Game '+f.num:'',shortDay(f.date)].filter(Boolean);
  const lead=showLeague&&s?`<span class="lgm">${s.logo?`<img src="${esc(s.logo)}" alt="">`:''}${esc(s.name)}</span>`:'';
  const meta=[rating(f),lead,`<span class="when2">${bits.map(esc).join(' <i>·</i> ')}</span>`].filter(Boolean).join('');
- return`<article data-id="${esc(f.id)}" class="m rv${w?' w':''}" style="--c:${esc(s?.colour||'#151515')}">
+ return`<article data-id="${esc(f.id)}" class="m rv${w?' w':''}${nowId===f.id?' now':''}" style="--c:${esc(s?.colour||'#151515')}">
  <div class="t"><div>${crest(f.sport,f.home)}<b>${esc(f.home)}</b></div><div>${crest(f.sport,f.away)}<b>${esc(f.away)}</b></div></div>
  <div class="acts">${act}</div><div class="meta">${meta}</div>
  ${story(f)}</article>`}
@@ -420,7 +452,7 @@ function render(){const k=route(),s=sports.find(x=>x.key===k);navs();
  const n=fx.filter(f=>(!s||f.sport===k)&&ready(f)).length;
  const upd=updated?'Updated '+new Date(updated).toLocaleString('en-GB',{weekday:'short',hour:'2-digit',minute:'2-digit'}):'';
  $('sub').innerHTML=!loaded?'Loading fixtures…':`<b>${n} ${n===1?'highlight':'highlights'}</b> ready${upd?' · '+esc(upd):''}`;
- if(!loaded)return;s?sportPage(k):home();segs();reveal()}
+ if(!loaded)return;s?sportPage(k):home();segs();reveal();if(nowId)drawInfo()}
 
 /* one calm entrance per row, staggered; rows already seen stay put */
 const seen=new Set(),io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');seen.add(e.target.dataset.id);io.unobserve(e.target)}}),{rootMargin:'0px 0px -6% 0px'});
@@ -466,6 +498,17 @@ const api=()=>apiReady??=new Promise(res=>{window.onYouTubeIframeAPIReady=res;co
 const cover=(on,msg)=>{$('cover').classList.toggle('off',!on);if(msg)$('coverMsg').textContent=msg};
 let pReady=false,want=false,kick=null,muted=false,tried=false,tick=null;
 const ERR={2:'the video link is broken',5:'this browser cannot play it',100:'it was removed or made private',101:'it is blocked here (owner setting or not available in your country)',150:'it is blocked here (owner setting or not available in your country)',152:'it is blocked here',153:'YouTube could not check which site is playing it'};
+// desktop: dock beside the list; phones and tablets keep the full-screen player
+const dockMQ=matchMedia('(min-width:1100px)');
+function dockSet(){const open=$('pl').classList.contains('on'),d=open&&dockMQ.matches;document.body.classList.toggle('dock',d);document.body.style.overflow=open&&!d?'hidden':''}
+dockMQ.addEventListener('change',dockSet);
+function upNext(){const ids=[...new Set([...document.querySelectorAll('#out [data-play]')].map(b=>b.dataset.play))].filter(i=>!watched.has(i)||i===cur.id),i=ids.indexOf(cur.id);
+ const n=ids.find((x,j)=>j>i&&x!==cur.id)||ids.find(x=>x!==cur.id);return n?fx.find(f=>f.id===n):null}
+function drawInfo(){if(!cur)return;const n=upNext();
+ $('pinfo').innerHTML=story(cur)+`<div class="pfoot">${tickB(cur.id,watched.has(cur.id))}${n?`<button class="upn" data-play="${esc(n.id)}">Up next: <b>${esc(n.home)} v ${esc(n.away)}</b> ›</button>`:''}</div>`}
+$('pinfo').addEventListener('click',e=>{const p=e.target.closest('[data-play]');if(p){openPlayer(p.dataset.play);return}
+ const t=e.target.closest('.tick');if(t){const id=t.dataset.t;setW(id,!watched.has(id));return}
+ const v=e.target.closest('[data-rv]');if(v){showT.add(v.dataset.rv);render()}});
 function nextSrc(){const v=vidsOf(cur),i=v.findIndex(e=>e.id===curVid);return v[i+1]?.id||null}
 function failed(code){clearTimeout(kick);const n=nextSrc(),why=ERR[code]||'YouTube refused it';console.warn('YouTube error',code,curVid);
  if(n){curVid=n;drawSrc();cover(true,`Skipped one video: ${why} (error ${code}). Loading the next…`);
@@ -473,22 +516,29 @@ function failed(code){clearTimeout(kick);const n=nextSrc(),why=ERR[code]||'YouTu
  else{want=false;cover(true,`No video for this game will play here: ${why} (error ${code}).`)}}
 // The title is never shown: a full cover until the video plays and whenever it is paused (YouTube then shows other videos),
 // a strip over YouTube's title bar while it plays, and a cover over the last seconds (end-screen suggestions)
-function watchTail(){clearInterval(tick);tick=setInterval(()=>{if(!player?.getDuration)return;const d=player.getDuration(),t=player.getCurrentTime();
+// Frame sizing: the iframe is taller than 16:9 by two black bands, so YouTube letterboxes the picture: its title bar sits in the top band
+// and its whole control stack in the bottom band. Covers hide the title, the chapter names and the 'More videos' row; the scrub bar stays usable.
+function sizeBox(){const b=$('box');if(b)b.style.setProperty('--bw',b.clientWidth+'px')}
+const mmss=t=>{t=Math.max(0,Math.floor(t||0));return Math.floor(t/60)+':'+String(t%60).padStart(2,'0')}
+addEventListener('resize',sizeBox);
+// Captions off: YouTube may switch them on from the viewer's own settings
+const noCC=()=>{try{player.unloadModule('captions');player.unloadModule('cc');player.setOption('captions','track',{})}catch(e){}};
+function watchTail(){clearInterval(tick);tick=setInterval(()=>{if(!player?.getDuration)return;const d=player.getDuration(),t=player.getCurrentTime();$('timec').innerHTML=d?mmss(t)+' <span>/ '+mmss(d)+'</span>':'';
  const tail=d>30&&d-t<=12;$('box').classList.toggle('tail',tail&&playing)},400)}
 async function openPlayer(id){cur=fx.find(f=>f.id===id);if(!cur)return;
  $('plT').textContent=cur.home+' v '+cur.away;{const sp=sports.find(x=>x.key===cur.sport);$('wm').hidden=!sp?.logo;if(sp?.logo)$('wm').src=sp.logo}
  {const v=vidsOf(cur);curVid=(v.find(e=>e.src&&e.src===srcPref[cur.sport])||v[0]).id}drawSrc();
- $('pl').classList.add('on');document.body.style.overflow='hidden';want=false;tried=false;$('pp').textContent='Play';$('box').classList.remove('tail');
+ $('pl').classList.add('on');nowId=cur.id;dockSet();render();sizeBox();requestAnimationFrame(sizeBox);want=false;tried=false;$('pp').textContent='Play';$('box').classList.remove('tail');
  if(player){if(pReady){player.cueVideoById(curVid);cover(true,'Tap to play')}return}
  cover(true,'Loading the player…');
  const ok=await Promise.race([api().then(()=>1),new Promise(r=>setTimeout(()=>r(0),8000))]);
  if(!ok){cover(true,location.protocol==='https:'&&!/claude/.test(location.host)?"YouTube didn't load. Check your connection or any content blocker, then reopen this game.":"Videos can't play in this preview. They will once the app is live.");return}
  player=new YT.Player('yt',{host:'https://www.youtube-nocookie.com',videoId:curVid,
   playerVars:{controls:1,fs:0,rel:0,iv_load_policy:3,modestbranding:1,playsinline:1,cc_load_policy:0,origin:location.origin,widget_referrer:location.href},
-  events:{onReady:()=>{pReady=true;watchTail();if(want)go();else cover(true,'Tap to play')},
+  events:{onReady:()=>{pReady=true;noCC();watchTail();if(want)go();else cover(true,'Tap to play')},
    onError:e=>failed(e.data),
    onStateChange:e=>{const S=YT.PlayerState;playing=e.data===S.PLAYING;$('pp').textContent=playing?'Pause':'Play';
-   if(e.data===S.PLAYING){want=false;tried=true;clearTimeout(kick);cover(false);$('snd').hidden=!muted}
+   if(e.data===S.PLAYING){noCC();want=false;tried=true;clearTimeout(kick);cover(false);$('snd').hidden=!muted}
    else if(e.data===S.PAUSED&&tried)cover(true,'Paused. Tap to carry on');
    else if(e.data===S.ENDED){cover(true,'Finished');setW(cur.id,true)}}}})}
 // Some phones refuse to start sound from outside YouTube's frame: if nothing starts, begin muted and offer a sound button
@@ -501,7 +551,7 @@ $('cover').addEventListener('click',toggle);$('pp').addEventListener('click',tog
 $('snd').addEventListener('click',()=>{if(!player)return;player.unMute();player.setVolume(100);muted=false;$('snd').hidden=true});
 $('ctrl').addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(!b||!player?.seekTo)return;player.seekTo(Math.max(0,player.getCurrentTime()+ +b.dataset.s),true)});
 $('fs').addEventListener('click',()=>{const el=$('box');(document.fullscreenElement?document.exitFullscreen():(el.requestFullscreen||el.webkitRequestFullscreen)?.call(el))?.catch?.(()=>{})});
-function closeP(){try{player?.stopVideo()}catch(e){}$('pl').classList.remove('on');document.body.style.overflow='';cover(true,'Tap to play')}
+function closeP(){try{player?.stopVideo()}catch(e){}$('pl').classList.remove('on');document.body.style.overflow='';document.body.classList.remove('dock');nowId=null;render();cover(true,'Tap to play')}
 $('close').addEventListener('click',closeP);
 addEventListener('keydown',e=>{if(!$('pl').classList.contains('on'))return;if(e.key==='Escape')closeP();if(e.key===' '){e.preventDefault();toggle()}
  if(e.key==='k'||e.key==='K')toggle();const j={j:-10,l:10,J:-10,L:10,ArrowLeft:-10,ArrowRight:10}[e.key];if(j&&player?.seekTo)player.seekTo(Math.max(0,player.getCurrentTime()+j),true)});
