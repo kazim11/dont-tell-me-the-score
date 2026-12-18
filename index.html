@@ -249,7 +249,7 @@ footer p{margin:6px 0}
 #pinfo{display:none}
 @media(min-width:1100px){
  body.dock>.wrap,body.dock>footer{width:var(--lw,40%);max-width:none;margin-left:0;margin-right:0;padding-left:32px;padding-right:28px}
- body.dock #pl.on{display:block;position:fixed;inset:61px 0 0 var(--lw,40%);overflow-y:auto;background:var(--bg);border-left:1px solid var(--line);z-index:4;animation:none}
+ body.dock #pl.on{display:block;position:fixed;inset:61px 0 0 var(--lw,40%);overflow-y:auto;background:var(--bg);border-left:1px solid var(--line);z-index:4;animation:dockIn .6s var(--ease) both}
  body.dock #pl .top{padding:22px 32px 12px}
  body.dock #pl .top b{font-size:28px}
  body.dock #stage{display:block;padding:0 32px}
@@ -308,7 +308,29 @@ body.dock .m.num .gn{width:40px;height:46px;padding-right:8px}body.dock .m.num .
 body.dock .m.num .t{grid-row:1}body.dock .m.num .meta{grid-row:2}body.dock .m.num .acts{grid-column:2;grid-row:3}body.dock .m.num .story{grid-column:1/-1;grid-row:4}
 /* player */
 #pl{position:fixed;inset:0;background:#0d0a08;z-index:10;display:none;flex-direction:column;color:var(--ink)}
-#pl.on{display:flex;animation:fadein .4s var(--ease)}
+#pl.on{display:flex;animation:sheetIn .55s var(--ease) both}
+@keyframes sheetIn{from{opacity:0;transform:translateY(5%)}to{opacity:1;transform:none}}
+@keyframes dockIn{from{opacity:0;transform:translateX(36px)}to{opacity:1;transform:none}}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes boxIn{from{opacity:0;transform:scale(.97)}to{opacity:1;transform:none}}
+@keyframes drawLine{0%{transform:scaleY(0);opacity:1}55%{transform:scaleY(1);opacity:1}100%{transform:scaleY(1);opacity:0}}
+#pl.on .top{animation:rise .6s var(--ease) .12s both}
+#pl.on #box{animation:boxIn .7s var(--ease) .2s both}
+#pl.on #src{animation:rise .6s var(--ease) .34s both}
+#pl.on #keys{animation:rise .6s var(--ease) .42s both}
+#pl.on #pinfo{animation:rise .6s var(--ease) .5s both}
+body.dock #pl.on::before{content:"";position:absolute;left:-1px;top:0;bottom:0;width:2px;background:var(--gold);transform-origin:top;pointer-events:none;animation:drawLine 1s var(--ease) both}
+/* loading: three brass shapes (circle, square, triangle) hop in turn, with a thin light sweeping the bottom edge */
+#cover .ld{display:none;align-items:flex-end;justify-content:center;gap:12px;height:76px}
+#cover.busy .ld{display:flex}
+#cover.busy .pb{display:none}
+#cover .ld i{display:block;width:16px;height:16px;background:var(--gold);animation:hop 1.3s var(--ease) infinite both}
+#cover .ld i:nth-child(1){border-radius:50%}
+#cover .ld i:nth-child(2){border-radius:2px;animation-delay:.16s}
+#cover .ld i:nth-child(3){background:none;width:0;height:0;border-left:9px solid transparent;border-right:9px solid transparent;border-bottom:16px solid var(--gold);animation-delay:.32s}
+@keyframes hop{0%,100%{transform:translateY(0) scale(.8);opacity:.35}35%{transform:translateY(-14px) scale(1);opacity:1}60%{transform:translateY(0) scale(.95);opacity:.8}}
+#cover.busy::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:35%;background:linear-gradient(90deg,transparent,var(--gold),transparent);animation:sweep 1.8s ease-in-out infinite}
+@keyframes sweep{from{transform:translateX(-100%)}to{transform:translateX(300%)}}
 @keyframes fadein{from{opacity:0}}
 #pl .top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:16px 20px}
 #pl .top b{font-size:22px;font-weight:500}
@@ -435,7 +457,7 @@ body.dock .m.num .t{grid-row:1}body.dock .m.num .meta{grid-row:2}body.dock .m.nu
 <div id="pl" role="dialog" aria-modal="true" aria-label="Highlights player">
 <div class="top"><b id="plT"></b><button id="close">Done</button></div>
 <div id="stage"><div id="box"><div id="yt"></div><div id="shield" aria-hidden="true"><span>shh. title hidden</span></div><div id="timec" aria-hidden="true"></div><div id="botc" aria-hidden="true"></div><div id="tailc" aria-hidden="true">Last seconds hidden, so no other games show</div><button id="snd" hidden>Tap for sound</button>
-<div id="cover"><img class="wm" id="wm" alt="" hidden><div class="pb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg></div><div id="coverMsg">Tap to play</div><button id="nxt" type="button" hidden>Try the next source</button></div></div></div>
+<div id="cover"><img class="wm" id="wm" alt="" hidden><div class="pb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg></div><div class="ld" aria-hidden="true"><i></i><i></i><i></i></div><div id="coverMsg">Tap to play</div><button id="nxt" type="button" hidden>Try the next source</button></div></div></div>
 <div id="src" role="radiogroup" aria-label="Choose highlights" hidden></div>
 <div id="keys" aria-label="Keyboard shortcuts"><span><kbd>Space</kbd> pause</span><span><kbd>←</kbd> <kbd>→</kbd> or <kbd>J</kbd> <kbd>L</kbd> back and forward 10 seconds</span><span><kbd>F</kbd> full screen</span></div>
 <div id="pinfo"></div>
@@ -608,7 +630,7 @@ $('out').addEventListener('click',e=>{const c=e.target.closest('[data-md]');if(c
  const p=e.target.closest('[data-play]');if(p){openPlayer(p.dataset.play);return}
  const t=e.target.closest('.tick');if(t){const id=t.dataset.t;setW(id,!watched.has(id));return}
  const v=e.target.closest('[data-rv]');if(v){showT.add(v.dataset.rv);render()}});
-let refocus=false;addEventListener('focus',()=>{if(!refocus)load()});setInterval(load,15*60e3);render();load();
+let refocus=false;setTimeout(()=>{try{api()}catch(e){}},300);addEventListener('focus',()=>{if(!refocus)load()});setInterval(load,15*60e3);render();load();
 
 /* ---- player: YouTube's own controls, title and suggestions are always hidden ---- */
 let player=null,apiReady=null,cur=null,playing=false,curVid=null;
@@ -622,7 +644,7 @@ $('src').addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(!b
  blocked=false;const e2=vidsOf(cur).find(x=>x.id===curVid);if(e2?.src){srcPref[cur.sport]=e2.src;LS('sfh-src',srcPref)}
  drawSrc();if(pReady){player.cueVideoById(curVid);go()}else cover(true,'Tap to play')});
 const api=()=>apiReady??=new Promise(res=>{window.onYouTubeIframeAPIReady=res;const s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';document.head.appendChild(s)});
-const cover=(on,msg)=>{$('cover').classList.toggle('off',!on);$('cover').classList.remove('err');if(msg){$('coverMsg').textContent=msg;$('nxt').hidden=true}};
+const cover=(on,msg)=>{$('cover').classList.toggle('off',!on);$('cover').classList.remove('err');if(msg){$('coverMsg').textContent=msg;$('nxt').hidden=true;$('cover').classList.toggle('busy',/^(Loading|Starting)/.test(msg))}};
 let pReady=false,want=false,kick=null,muted=false,tried=false,tick=null;
 const ERR={2:'the video link is broken',5:'this browser cannot play it',100:'it was removed or made private',101:'it is blocked here (owner setting or not available in your country)',150:'it is blocked here (owner setting or not available in your country)',152:'it is blocked here',153:'YouTube could not check which site is playing it'};
 // desktop: dock beside the list; phones and tablets keep the full-screen player
@@ -672,13 +694,14 @@ async function openPlayer(id){cur=fx.find(f=>f.id===id);if(!cur)return;
  {const wl=cur.sport==='nba'?'Week '+nbaWk(ukDate(cur)):cur.week?({epl:'Matchweek ',laliga:'Matchday ',ucl:'Matchday '}[cur.sport]||'Week ')+cur.week:'';const pt=$('plT');pt.textContent='';const k=document.createElement('small');k.textContent=[wl,cur.sport==='nba'?tlWhen(cur):shortDay(cur.date)].filter(Boolean).join(' · ');pt.append(k,cur.home+' v '+cur.away)}{const sp=sports.find(x=>x.key===cur.sport);$('wm').hidden=!sp?.logo;if(sp?.logo)$('wm').src=sp.logo}
  {const v=vidsOf(cur);curVid=(v.find(e=>e.src&&e.src===srcPref[cur.sport])||v[0]).id}drawSrc();
  $('pl').classList.add('on');nowId=cur.id;dockSet();markNow();segs();drawInfo();sizeBox();requestAnimationFrame(sizeBox);want=true;tried=false;blocked=false;$('box').classList.remove('tail');
- if(player){if(pReady){player.cueVideoById(curVid);go()}return}
+ if(player){if(pReady){if(muted){player.unMute();muted=false;$('snd').hidden=true}player.cueVideoById(curVid);go()}return}
  cover(true,'Loading the player…');
  const ok=await Promise.race([api().then(()=>1),new Promise(r=>setTimeout(()=>r(0),8000))]);
  if(!ok){cover(true,location.protocol==='https:'&&!/claude/.test(location.host)?"YouTube didn't load. Check your connection or any content blocker, then reopen this game.":"Videos can't play in this preview. They will once the app is live.");return}
  player=new YT.Player('yt',{host:'https://www.youtube-nocookie.com',videoId:curVid,
   playerVars:{controls:1,fs:0,rel:0,iv_load_policy:3,modestbranding:1,playsinline:1,cc_load_policy:0,origin:location.origin,widget_referrer:location.href},
   events:{onReady:()=>{pReady=true;noCC();watchTail();if(want)go();else cover(true,'Tap to play')},
+   onAutoplayBlocked:()=>{if(want||tried)muteStart()},
    onError:e=>failed(e.data),
    onStateChange:e=>{const S=YT.PlayerState;playing=e.data===S.PLAYING;
    if(e.data===S.PLAYING){noCC();want=false;tried=true;clearTimeout(kick);cover(false);$('snd').hidden=!muted}
@@ -686,8 +709,10 @@ async function openPlayer(id){cur=fx.find(f=>f.id===id);if(!cur)return;
 // Some phones refuse to start sound from outside YouTube's frame: if nothing starts, begin muted and offer a sound button
 function go(){if(!pReady){want=true;cover(true,'Loading the player…');return}
  tried=true;cover(true,'Starting…');player.playVideo();clearTimeout(kick);
- kick=setTimeout(()=>{if(playing)return;muted=true;player.mute();player.playVideo();
-  kick=setTimeout(()=>{if(!playing)cover(true,"It won't start. Tap to try again")},5000)},2000)}
+ // Start with sound. Only if the browser reports the start was blocked (or nothing happens for a long while) fall back to muted.
+ kick=setTimeout(()=>{if(playing)return;muteStart()},8000)}
+function muteStart(){clearTimeout(kick);if(playing||muted)return;muted=true;player.mute();player.playVideo();
+ kick=setTimeout(()=>{if(!playing)cover(true,"It won't start. Tap to try again")},6000)}
 function toggle(){if(!player||blocked)return;if(playing)player.pauseVideo();else if(pReady&&player.getPlayerState?.()===2)player.playVideo();else go()}
 $('cover').addEventListener('click',toggle);
 $('nxt').addEventListener('click',e=>{e.stopPropagation();const n=nextSrc();if(!n)return;blocked=false;curVid=n;drawSrc();if(pReady){player.cueVideoById(curVid);go()}else cover(true,'Tap to play')});
