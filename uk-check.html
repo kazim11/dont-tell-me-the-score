@@ -21,7 +21,8 @@ button.ghost{background:none;color:var(--ink);border-color:var(--line)}
 ul{list-style:none;margin:18px 0 0;padding:0}
 li{padding:9px 0;border-top:1px solid var(--line);font-size:14px;display:flex;justify-content:space-between;gap:12px}
 li span:last-child{color:var(--mute);white-space:nowrap}
-#yt{position:fixed;left:-9999px;top:0;width:200px;height:113px}
+#yt{position:fixed;right:0;bottom:0;width:200px;height:113px;opacity:.02;pointer-events:none}
+.warn{color:#e0916b}
 </style>
 </head>
 <body>
@@ -36,10 +37,11 @@ li span:last-child{color:var(--mute);white-space:nowrap}
 {
 const $=i=>document.getElementById(i);
 const BLOCKED=new Set([100,101,150]);
+const GOOD_CONTROL='dQw4w9WgXcQ',BAD_CONTROL='AAAAAAAAAAA';
 let player=null,ready=null,cur=null;
 const api=()=>ready??=new Promise(res=>{window.onYouTubeIframeAPIReady=res;const s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';document.head.appendChild(s)});
 function probe(id){return new Promise(res=>{let done=false;const fin=v=>{if(done)return;done=true;clearTimeout(t);cur=null;res(v)};
- const t=setTimeout(()=>fin('ok'),5000);
+ const t=setTimeout(()=>fin('unclear'),9000);
  cur={fin};
  try{player.mute();player.loadVideoById(id)}catch(e){fin('error')}})}
 async function start(){
@@ -52,19 +54,23 @@ async function start(){
  await new Promise(res=>{player=new YT.Player('yt',{host:'https://www.youtube-nocookie.com',height:'113',width:'200',playerVars:{controls:0,playsinline:1,rel:0},
   events:{onReady:res,
    onError:e=>{cur&&cur.fin(BLOCKED.has(e.data)?'blocked':'error')},
-   onStateChange:e=>{if(cur&&(e.data===1||e.data===3))cur.fin('ok')}}})});
- const bad=[];let n=0;
+   onStateChange:e=>{if(cur&&e.data===1){try{player.pauseVideo()}catch(_){}cur.fin('ok')}}}})});
+ $('stat').textContent='Testing the check itself...';
+ const c1=await probe(BAD_CONTROL),c2=await probe(GOOD_CONTROL);
+ if(c1!=='blocked'||c2!=='ok'){$('stat').innerHTML='<span class="warn">The check could not run properly on this device (test videos gave '+c1+' and '+c2+'). Please try again with Wi-Fi on and the tab open.</span>';$('go').disabled=false;return}
+ const bad=[],unclear=[];let n=0;
  for(const x of uniq){
   const r=await probe(x.e.id);n++;
-  if(r!=='ok'){bad.push({id:x.e.id,game:x.fx.id,src:x.e.src||''});
+  if(r==='unclear')unclear.push(x.e.id);
+  if(r!=='ok'){if(r!=='unclear')bad.push({id:x.e.id,game:x.fx.id,src:x.e.src||''});
    const li=document.createElement('li');li.innerHTML='<span></span><span></span>';
-   li.children[0].textContent=x.fx.home+' v '+x.fx.away;li.children[1].textContent=(x.e.src||'Video')+(r==='error'?' (error)':'');$('out').appendChild(li)}
+   li.children[0].textContent=x.fx.home+' v '+x.fx.away;li.children[1].textContent=(x.e.src||'Video')+(r==='error'?' (error)':r==='unclear'?' (did not start)':'');$('out').appendChild(li)}
   $('fill').style.width=(100*n/uniq.length)+'%';
   $('stat').textContent='Checked '+n+' of '+uniq.length+'. Blocked so far: '+bad.length;
  }
  try{player.stopVideo()}catch(e){}
  try{localStorage.setItem('sfh-bad',JSON.stringify(bad.map(b=>b.id)))}catch(e){}
- $('stat').textContent='Done. Checked '+uniq.length+', blocked '+bad.length+'.';
+ $('stat').textContent='Done. Checked '+uniq.length+', blocked '+bad.length+(unclear.length?', did not start '+unclear.length+' (run again if many)':'')+'.';
  window.__bad=bad;$('go').disabled=false;$('copy').disabled=false;
 }
 $('go').addEventListener('click',start);
