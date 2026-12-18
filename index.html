@@ -695,6 +695,9 @@ $('src').addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(!b
  drawSrc();if(pReady){player.cueVideoById(curVid);go()}else cover(true,'Tap to play')});
 const api=()=>apiReady??=new Promise(res=>{window.onYouTubeIframeAPIReady=res;const s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';document.head.appendChild(s)});
 const cover=(on,msg)=>{$('cover').classList.toggle('off',!on);$('cover').classList.remove('err');if(msg){$('coverMsg').textContent=msg;$('nxt').hidden=true;$('cover').classList.toggle('busy',/^(Loading|Starting)/.test(msg))}};
+// Warm-up: once the page is idle, load YouTube's player so the first Watch starts quickly
+for(const h of['https://www.youtube-nocookie.com','https://i.ytimg.com','https://www.youtube.com']){const l=document.createElement('link');l.rel='preconnect';l.href=h;document.head.appendChild(l)}
+(window.requestIdleCallback||(f=>setTimeout(f,1500)))(()=>api().then(()=>{if(!player)mkPlayer()}),{timeout:4000});
 let pReady=false,want=false,kick=null,muted=false,tried=false,tick=null;
 const ERR={2:'the video link is broken',5:'this browser cannot play it',100:'it was removed or made private',101:'it is blocked here (owner setting or not available in your country)',150:'it is blocked here (owner setting or not available in your country)',152:'it is blocked here',153:'YouTube could not check which site is playing it'};
 // desktop: dock beside the list; phones and tablets keep the full-screen player
@@ -750,13 +753,14 @@ async function openPlayer(id){cur=fx.find(f=>f.id===id);if(!cur)return;
  {const wl=cur.sport==='nba'?'Week '+nbaWk(ukDate(cur)):cur.week?({epl:'Matchweek ',laliga:'Matchday ',ucl:'Matchday '}[cur.sport]||'Week ')+cur.week:'';const pt=$('plT');pt.textContent='';const k=document.createElement('small');k.textContent=[wl,cur.sport==='nba'?tlWhen(cur):shortDay(cur.date)].filter(Boolean).join(' · ');pt.append(k,cur.home+' v '+cur.away)}{const sp=sports.find(x=>x.key===cur.sport);$('wm').hidden=!sp?.logo;if(sp?.logo)$('wm').src=sp.logo}
  {const v=vidsOf(cur);curVid=(v.find(e=>e.src&&e.src===srcPref[cur.sport])||v[0]).id}drawSrc();
  $('pl').classList.add('on');nowId=cur.id;dockSet();markNow();segs();drawInfo();sizeBox();requestAnimationFrame(sizeBox);want=true;tried=false;blocked=false;$('box').classList.remove('tail');
- if(player){if(pReady){if(muted){player.unMute();muted=false;$('snd').hidden=true}player.cueVideoById(curVid);go()}return}
+ if(player){if(pReady){if(muted){player.unMute();muted=false;$('snd').hidden=true}player.cueVideoById(curVid);go()}else cover(true,'Loading the player…');return}
  cover(true,'Loading the player…');
  const ok=await Promise.race([api().then(()=>1),new Promise(r=>setTimeout(()=>r(0),8000))]);
  if(!ok){cover(true,location.protocol==='https:'&&!/claude/.test(location.host)?"YouTube didn't load. Check your connection or any content blocker, then reopen this game.":"Videos can't play in this preview. They will once the app is live.");return}
- player=new YT.Player('yt',{host:'https://www.youtube-nocookie.com',videoId:curVid,
+ mkPlayer()}
+function mkPlayer(){if(player)return;player=new YT.Player('yt',{host:'https://www.youtube-nocookie.com',...(curVid?{videoId:curVid}:{}),
   playerVars:{controls:1,fs:0,rel:0,iv_load_policy:3,modestbranding:1,playsinline:1,cc_load_policy:0,origin:location.origin,widget_referrer:location.href},
-  events:{onReady:()=>{pReady=true;noCC();watchTail();if(want)go();else cover(true,'Tap to play')},
+  events:{onReady:()=>{pReady=true;noCC();watchTail();if(curVid&&player.getVideoData&&!player.getVideoData()?.video_id)player.cueVideoById(curVid);if(want)go();else if(curVid)cover(true,'Tap to play')},
    onAutoplayBlocked:()=>{if(want||tried)muteStart()},
    onError:e=>failed(e.data),
    onStateChange:e=>{const S=YT.PlayerState;playing=e.data===S.PLAYING;
