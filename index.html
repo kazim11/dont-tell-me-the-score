@@ -144,7 +144,8 @@ h1 .lg{width:46px;height:46px;flex:none}
 .tick{height:38px;padding:0 14px 0 12px;border-radius:99px;border:1px solid var(--line);background:none;color:var(--mute);display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:600;letter-spacing:.04em;white-space:nowrap;cursor:pointer;transition:border-color .35s var(--ease),color .35s var(--ease),background .35s var(--ease)}
 .tick[aria-pressed=true]{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 18%,transparent);color:var(--ok)}
 .tick .box{width:18px;height:18px;border-radius:5px;border:1.5px solid currentColor;display:grid;place-items:center;flex:none}
-.tick .box svg{width:12px;height:12px;opacity:0;transition:opacity .25s}
+.tick .box svg{width:12px;height:12px;opacity:0;transition:opacity .25s;stroke-dasharray:24;stroke-dashoffset:24}
+.tick[aria-pressed=true] .box svg{stroke-dashoffset:0;transition:opacity .25s,stroke-dashoffset .35s var(--ease) .08s}
 .tick[aria-pressed=true] .box{background:var(--ok);border-color:var(--ok);color:var(--bg)}.tick[aria-pressed=true] .box svg{opacity:1}
 @media(max-width:560px){
  .m{grid-template-columns:minmax(0,1fr)}
@@ -312,23 +313,26 @@ body.dock .m.num .t{grid-row:1}body.dock .m.num .meta{grid-row:2}body.dock .m.nu
 @keyframes sheetIn{from{opacity:0;transform:translateY(5%)}to{opacity:1;transform:none}}
 @keyframes dockIn{from{opacity:0;transform:translateX(36px)}to{opacity:1;transform:none}}
 @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-@keyframes boxIn{from{opacity:0;transform:scale(.97)}to{opacity:1;transform:none}}
+@keyframes boxOpen{from{clip-path:inset(0 50% 0 50%)}to{clip-path:inset(0)}}
+@keyframes ruleIn{from{transform:scaleX(0);opacity:1}to{transform:scaleX(1);opacity:.35}}
 @keyframes drawLine{0%{transform:scaleY(0);opacity:1}55%{transform:scaleY(1);opacity:1}100%{transform:scaleY(1);opacity:0}}
 #pl.on .top{animation:rise .6s var(--ease) .12s both}
-#pl.on #box{animation:boxIn .7s var(--ease) .2s both}
+#pl.on #box{animation:boxOpen .8s var(--ease) .2s backwards}
+#pl .top{position:relative}
+#pl.on .top::after{content:"";position:absolute;left:20px;right:20px;bottom:0;height:2px;background:var(--gold);transform-origin:left;pointer-events:none;animation:ruleIn .9s var(--ease) .1s both}
+body.dock #pl.on .top::after{left:32px;right:32px}
 #pl.on #src{animation:rise .6s var(--ease) .34s both}
 #pl.on #keys{animation:rise .6s var(--ease) .42s both}
 #pl.on #pinfo{animation:rise .6s var(--ease) .5s both}
 body.dock #pl.on::before{content:"";position:absolute;left:-1px;top:0;bottom:0;width:2px;background:var(--gold);transform-origin:top;pointer-events:none;animation:drawLine 1s var(--ease) both}
-/* loading: three brass shapes (circle, square, triangle) hop in turn, with a thin light sweeping the bottom edge */
-#cover .ld{display:none;align-items:flex-end;justify-content:center;gap:12px;height:76px}
-#cover.busy .ld{display:flex}
+/* loading: one brass shape turns circle, square, triangle inside a turning ring */
+#cover .ld{display:none;position:relative;width:64px;height:64px;margin-bottom:8px}
+#cover.busy .ld{display:block}
 #cover.busy .pb{display:none}
-#cover .ld i{display:block;width:16px;height:16px;background:var(--gold);animation:hop 1.3s var(--ease) infinite both}
-#cover .ld i:nth-child(1){border-radius:50%}
-#cover .ld i:nth-child(2){border-radius:2px;animation-delay:.16s}
-#cover .ld i:nth-child(3){background:none;width:0;height:0;border-left:9px solid transparent;border-right:9px solid transparent;border-bottom:16px solid var(--gold);animation-delay:.32s}
-@keyframes hop{0%,100%{transform:translateY(0) scale(.8);opacity:.35}35%{transform:translateY(-14px) scale(1);opacity:1}60%{transform:translateY(0) scale(.95);opacity:.8}}
+#cover .ld::before{content:"";position:absolute;inset:0;border:2px solid rgba(196,160,82,.25);border-top-color:var(--gold);border-radius:50%;animation:spin 1.6s linear infinite}
+#cover .ld b{position:absolute;inset:20px;background:var(--gold);animation:shape 3.6s var(--ease) infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes shape{0%,100%{border-radius:50%;clip-path:none;transform:scale(1)}30%,33%{border-radius:2px;transform:scale(.9) rotate(90deg)}66%{border-radius:2px;clip-path:polygon(50% 0,100% 100%,0 100%);transform:scale(1.15) rotate(180deg)}90%{border-radius:50%;clip-path:none}}
 #cover.busy::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:35%;background:linear-gradient(90deg,transparent,var(--gold),transparent);animation:sweep 1.8s ease-in-out infinite}
 @keyframes sweep{from{transform:translateX(-100%)}to{transform:translateX(300%)}}
 @keyframes fadein{from{opacity:0}}
@@ -471,7 +475,7 @@ body.dock #pl.on::before{content:"";position:absolute;left:-1px;top:0;bottom:0;w
 <div id="pl" role="dialog" aria-modal="true" aria-label="Highlights player">
 <div class="top"><b id="plT"></b><button id="close">Done</button></div>
 <div id="stage"><div id="box"><div id="yt"></div><div id="shield" aria-hidden="true"><span>shh. title hidden</span></div><div id="timec" aria-hidden="true"></div><div id="botc" aria-hidden="true"></div><div id="tailc" aria-hidden="true">Last seconds hidden, so no other games show</div><button id="snd" hidden>Tap for sound</button>
-<div id="cover"><img class="wm" id="wm" alt="" hidden><div class="pb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg></div><div class="ld" aria-hidden="true"><i></i><i></i><i></i></div><div id="coverMsg">Tap to play</div><button id="nxt" type="button" hidden>Try the next source</button></div></div></div>
+<div id="cover"><img class="wm" id="wm" alt="" hidden><div class="pb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg></div><div class="ld" aria-hidden="true"><b></b></div><div id="coverMsg">Tap to play</div><button id="nxt" type="button" hidden>Try the next source</button></div></div></div>
 <div id="src" role="radiogroup" aria-label="Choose highlights" hidden></div>
 <div id="keys" aria-label="Keyboard shortcuts"><span><kbd>Space</kbd> pause</span><span><kbd>←</kbd> <kbd>→</kbd> or <kbd>J</kbd> <kbd>L</kbd> back and forward 10 seconds</span><span><kbd>F</kbd> full screen</span></div>
 <div id="pinfo"></div>
