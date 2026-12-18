@@ -422,7 +422,21 @@ body.dock #pl.on::before{content:"";position:absolute;left:-1px;top:0;bottom:0;w
 .tchip i{font-style:normal;font-size:16px;line-height:1;color:var(--gold);width:16px;text-align:center}.tchip.clr{border-color:var(--line);background:none;color:var(--mute);padding-right:14px}
 .tchip:hover,.tchip:focus-visible{background:color-mix(in srgb,var(--gold) 24%,transparent);outline:none}
 .tl-sc b.tbc{font:500 22px/1.4 Newsreader,serif;color:var(--mute);letter-spacing:.04em}.dayh{display:flex;justify-content:space-between;align-items:baseline;margin:28px 0 0;padding-bottom:8px;border-bottom:1px solid var(--line)}.dayh h3{font:500 22px Newsreader,serif;margin:0}.dayh small{font-size:11px;color:var(--mute);font-weight:600;letter-spacing:.14em;text-transform:uppercase}.dayh+.tl-grid{margin-top:14px}
-.tl-up{box-shadow:inset 0 0 0 100vmax rgba(20,16,13,.0)}</style>
+.tl-up{box-shadow:inset 0 0 0 100vmax rgba(20,16,13,.0)}.lmenu{display:grid;grid-template-columns:1fr;gap:12px;margin-top:26px}
+@media(min-width:640px){.lmenu{grid-template-columns:1fr 1fr}}
+.lcard{display:flex;align-items:center;gap:16px;min-width:0;padding:18px 18px 18px 20px;border:1px solid var(--line);border-left:4px solid var(--c);border-radius:var(--r);background:var(--fill);color:var(--ink);text-decoration:none;transition:background .3s var(--ease),border-color .3s var(--ease)}
+.lcard:hover,.lcard:focus-visible{background:var(--hover);border-color:var(--c);outline:none}.lcard:focus-visible{box-shadow:0 0 0 2px var(--focus)}
+.lc-logo{flex:none;display:grid;place-items:center}.lc-logo .lg{width:48px;height:48px}
+.lc-t{display:grid;gap:3px;min-width:0;flex:1}.lc-t b{font:500 24px/1.15 Newsreader,Georgia,serif;overflow-wrap:break-word}.lc-t small{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.lc-go{flex:none;color:var(--mute);display:grid;place-items:center}.lc-go svg{width:18px;height:18px}
+@media(hover:hover){.lcard:hover .lc-go{color:var(--gold);transform:translateX(3px)}.lc-go{transition:transform .3s var(--ease),color .3s}}
+.spot{margin-top:26px;padding:20px 20px 22px;border:1px solid var(--line);border-top:3px solid var(--c);border-radius:var(--r);background:var(--fill);display:grid;gap:14px}
+.spot .eb{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}.spot .eb i{font-style:normal;color:var(--faint)}
+.sp-t{display:grid;gap:4px;justify-items:start;font:500 26px/1.15 Newsreader,Georgia,serif}.sp-t em{font:italic 400 18px Newsreader,serif;color:var(--mute)}.sp-t b{font-weight:500;min-width:0;overflow-wrap:break-word}
+.sp-m{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;font-size:12px;color:var(--mute);letter-spacing:.04em}.sp-m i{font-style:normal;color:var(--faint)}
+.sp-w{justify-self:start;min-width:160px;justify-content:center}
+.sp-tm{display:flex;align-items:center;gap:12px;min-width:0}.sp-tm .cr{width:30px;height:30px}.sp-tm b{min-width:0}.sp-t em{margin-left:42px}.sp-w{width:auto!important;padding:0 22px 0 18px!important}.sp-w span{position:static!important;width:auto!important;height:auto!important;clip:auto!important;overflow:visible!important}
+</style>
 </head>
 <body>
 <header class="bar" id="bar"><div class="wrap">
@@ -435,7 +449,7 @@ body.dock #pl.on::before{content:"";position:absolute;left:-1px;top:0;bottom:0;w
 <div class="wrap">
 <div class="head">
 <div class="eyebrow" id="eyebrow"></div>
-<h1 id="h1">This week</h1>
+<h1 id="h1">Leagues</h1>
 <p class="sub" id="sub">Loading fixtures…</p>
 </div>
 <div class="tools" id="tools" hidden>
@@ -503,8 +517,8 @@ const rating=f=>{if(!opts.showR||!f.rating)return'';const r=Math.max(1,Math.min(
 const nextGame=k=>{const t=today();return fx.filter(x=>x.sport===k&&!played(x)&&x.state!=='postponed'&&x.date>=t&&x.ko).sort((a,b)=>a.ko.localeCompare(b.ko))[0]};
 
 function navs(){const r=route();
- $('nav').innerHTML=`<a href="#" ${r?'':'aria-current="page"'}>This week</a>`+sports.map(s=>`<a href="#${esc(s.key)}" ${r===s.key?'aria-current="page"':''}><span class="full">${esc(s.name)}</span><span class="sh">${esc(s.short||s.name)}</span></a>`).join('');
- $('tabs').innerHTML=`<a href="#" ${r?'':'aria-current="page"'}><span class="ic">${ICON.home}</span>This week</a>`+sports.map(s=>`<a href="#${esc(s.key)}" ${r===s.key?'aria-current="page"':''}><span class="ic">${s.logo?`<img src="${esc(s.logo)}" alt="">`:`<i class="mono" style="--c:${esc(s.colour)}">${esc((s.short||s.name).slice(0,4))}</i>`}</span>${esc(s.short||s.name)}</a>`).join('');fitNav()}
+ $('nav').innerHTML=`<a href="#" ${r?'':'aria-current="page"'}>Leagues</a>`+sports.map(s=>`<a href="#${esc(s.key)}" ${r===s.key?'aria-current="page"':''}><span class="full">${esc(s.name)}</span><span class="sh">${esc(s.short||s.name)}</span></a>`).join('');
+ $('tabs').innerHTML=`<a href="#" ${r?'':'aria-current="page"'}><span class="ic">${ICON.home}</span>Leagues</a>`+sports.map(s=>`<a href="#${esc(s.key)}" ${r===s.key?'aria-current="page"':''}><span class="ic">${s.logo?`<img src="${esc(s.logo)}" alt="">`:`<i class="mono" style="--c:${esc(s.colour)}">${esc((s.short||s.name).slice(0,4))}</i>`}</span>${esc(s.short||s.name)}</a>`).join('');fitNav()}
 
 // Header fit: full names, then short names, then the bottom tab bar, so the nav never touches the wordmark at any width or zoom
 function fitNav(){const b=document.body,n=$('nav'),br=document.querySelector('.brand');b.classList.remove('ns','nt');
@@ -531,18 +545,19 @@ function story(f){if(!f.story)return'';const m=f.story.match(/^(.*?)\s*((?:Table
  const blk=tb&&!showT.has(f.id)&&fx.filter(g=>g.id!==f.id&&g.sport===f.sport&&(g.ko||g.date)<(f.ko||f.date)&&played(g)&&!watched.has(g.id)&&[g.home,g.away].some(t=>t===f.home||t===f.away)).sort((a,b)=>(b.ko||b.date).localeCompare(a.ko||a.date))[0];
  return`<div class="story"><span class="kick">${f.sport==='nba'?'Before tip-off':'Before kick-off'}</span><p>${esc(bg)}</p>${tb?blk?`<p class="tb locked">${f.sport==='nba'?'Records':'Table'} and head-to-head hidden until you watch ${esc(blk.home)} v ${esc(blk.away)}. <button class="reveal" data-rv="${esc(f.id)}">Show anyway</button></p>`:`<p class="tb">${esc(tb).replace(/\s*Head-to-head:\s*/,'</p><p class="tb"><span class="h2h">Head-to-head</span> ')}</p>`:''}</div>`}
 
+const spotlight=()=>{ /* best-rated unwatched game with a video in the latest seven days that have played games, across all leagues */
+  const g=fx.filter(f=>f.vid&&played(f)&&f.rating&&Number.isFinite(f.score));if(!g.length)return'';
+  const last=g.map(f=>f.date).sort().pop(),d=toDate(last);d.setDate(d.getDate()-6);const from=d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+  const w=g.filter(f=>f.date>=from),pool=w.filter(f=>!watched.has(f.id)).length?w.filter(f=>!watched.has(f.id)):w;
+  const f=pool.sort((a,b)=>b.score-a.score||(b.ko||b.date).localeCompare(a.ko||a.date))[0],s=sports.find(x=>x.key===f.sport);
+  return`<section class="spot" style="--c:${esc(s?.colour||'#c4a052')}" aria-label="Spotlight"><span class="eb">Spotlight <i>·</i> best rated this week</span>
+   <div class="sp-t"><span class="sp-tm">${crest(f.sport,f.home)}<b>${esc(f.home)}</b></span><em>v</em><span class="sp-tm">${crest(f.sport,f.away)}<b>${esc(f.away)}</b></span></div>
+   <div class="sp-m">${rating(f)}<span>${s?esc(s.name):''} <i>·</i> ${esc(shortDay(f.date))}</span></div>
+   <button class="watch sp-w" data-play="${esc(f.id)}" aria-label="Watch ${esc(f.home)} v ${esc(f.away)}">${ICON.play}<span>Watch</span></button></section>`};
 function home(){
- /* front page: per league, the two best-rated games from the last 7 days.
-    With Ratings off it shows the two newest instead, so nothing hints at how good a game was */
- const wk=(()=>{const d=new Date();d.setDate(d.getDate()-7);return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())})(),t=today();
- const pick=k=>{const g=fx.filter(f=>f.sport===k&&f.date>=wk&&f.date<=t&&played(f));
-  return opts.showR?g.filter(f=>f.rating).sort((a,b)=>(b.score||0)-(a.score||0)||(b.rating||0)-(a.rating||0)||b.date.localeCompare(a.date)).slice(0,2)
-   :g.filter(f=>f.vid).sort((a,b)=>b.date.localeCompare(a.date)||(b.ko||'').localeCompare(a.ko||'')).slice(0,2)};
- const best=sports.map(s=>{const g=pick(s.key);return`<section class="grp"><div class="gh"><h2><a href="#${esc(s.key)}" class="ghl">${s.logo?`<img src="${esc(s.logo)}" alt="">`:`<i class="mono" style="--c:${esc(s.colour)}">${esc((s.short||s.name).slice(0,4))}</i>`}${esc(s.name)}</a></h2><small>${opts.showR?'Best of the week':'Latest this week'}</small></div>
-  <div class="list">${g.length?g.map(f=>row(f,s)).join(''):'<p class="none">No games in the last seven days.</p>'}</div>
-  <a class="more" href="#${esc(s.key)}">All ${esc(s.name)} games ${ICON.chev}</a></section>`}).join('');
- const sw=`<label class="sw homesw"><input type="checkbox" data-r ${opts.showR?'checked':''} role="switch">Ratings</label>`;
- $('out').innerHTML=sw+best}
+ /* home: a simple menu of leagues. Counts only say how many highlights are waiting, never anything about a result */
+ $('out').innerHTML=(opts.showR?spotlight():'')+`<nav class="lmenu" aria-label="Leagues">`+sports.map(s=>{const n=fx.filter(f=>f.sport===s.key&&ready(f)).length;
+  return`<a class="lcard" href="#${esc(s.key)}" style="--c:${esc(s.colour)}"><span class="lc-logo">${logo(s)}</span><span class="lc-t"><b>${esc(s.name)}</b><small>${n?n+' '+(n===1?'highlight':'highlights')+' to watch':'All caught up'}</small></span><span class="lc-go" aria-hidden="true">${ICON.chev}</span></a>`}).join('')+`</nav>`}
 
 
 /* NBA page: weeks run Monday to Sunday, Week 1 = 19 Oct 2026 (US dates). Each game is a ticket in its home team's colour */
@@ -592,7 +607,7 @@ function segs(){const k=route(),pk=$('tpick'),ch=$('tchips');if(!k||!pk)return;
 function render(){const k=route(),s=sports.find(x=>x.key===k);navs();
  document.documentElement.style.setProperty('--c',s?s.colour:'#c4a052');
  $('eyebrow').textContent=s?(fx.find(f=>f.sport===k)?season(fx.find(f=>f.sport===k))+' season':''):new Date().toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'});
- document.body.dataset.sport=s?s.key:'';$('h1').innerHTML=s?logo(s)+esc(s.name):'This week';$('mini').textContent=s?s.name:'';
+ document.body.dataset.sport=s?s.key:'';$('h1').innerHTML=s?logo(s)+esc(s.name):'Choose a league';$('mini').textContent=s?s.name:'';
  $('tools').hidden=!s;
  const n=fx.filter(f=>(!s||f.sport===k)&&ready(f)).length;
  const upd=updated?'Updated '+new Date(updated).toLocaleString('en-GB',{weekday:'short',hour:'2-digit',minute:'2-digit'}):'';
@@ -614,7 +629,8 @@ async function load(){try{const r=await fetch('data.json?t='+Date.now(),{cache:'
  sports=(d.sports||[]).filter(s=>s&&s.key&&s.name);fx=(d.fixtures||[]).filter(f=>f.sport&&f.home&&f.away&&f.date);updated=d.updated||null;teams=d.teams||{};loaded=true;render()}
  catch(e){$('sub').textContent='Could not load fixtures. Try reloading.'}}
 const pos={};let lastR=location.hash;addEventListener('scroll',()=>{pos[lastR]=scrollY},{passive:true});
-addEventListener('hashchange',()=>{lastR=location.hash;render();scrollTo(0,pos[lastR]||0)});
+/* each league is its own space: switching closes and stops the video pane, clears team filters and search, and starts at the top */
+addEventListener('hashchange',()=>{if(cur||$('pl').classList.contains('on'))closeP();opts.teams={};saveOpts();$('q').value='';for(const k in pos)delete pos[k];lastR=location.hash;render();scrollTo(0,0);cur=null});
 addEventListener('resize',segs);
 /* light or dark: dark is the default; the choice is remembered on this device */
 const setMode=t=>{document.documentElement.dataset.theme=t;LS('sfh-theme',t);$('tc').content=t==='light'?'#f4eee3':'#14100d';
