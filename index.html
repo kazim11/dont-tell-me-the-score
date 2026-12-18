@@ -374,7 +374,9 @@ body.dock .m.num .t{grid-row:1}body.dock .m.num .meta{grid-row:2}body.dock .m.nu
 .tl .tl-chk[aria-pressed=true]{background:#fffdf8;border-color:#fffdf8;color:var(--ok)}
 .tl .tl-chk[aria-pressed=true] .box{background:transparent;color:#2f5a22}
 .tl .tl-chk[aria-pressed=true] .box svg{opacity:1}
-.tl-nm{display:grid;gap:1px;padding-right:44px;font:600 16px/1.15 Newsreader,Georgia,serif;overflow-wrap:anywhere}
+.tl{container-type:inline-size}
+.tl-nm{display:grid;gap:1px;padding-right:44px;font:600 16px/1.15 Newsreader,Georgia,serif;white-space:nowrap}
+@supports(width:1cqw){.tl-nm{font-size:clamp(10.5px,calc((100cqw - 62px)/7.5),16px)}}
 .tl-nm b{font-weight:600}
 .tl-pb{position:absolute;right:10px;bottom:10px;width:38px;height:38px;border-radius:50%;border:1.5px solid currentColor;background:rgba(255,255,255,.14);color:inherit;display:grid;place-items:center;padding:0 0 0 2px;cursor:pointer;transition:background .3s var(--ease)}
 .tl-pb svg{width:55%;height:55%;fill:currentColor;display:block}
@@ -390,14 +392,15 @@ body.dock .m.num .t{grid-row:1}body.dock .m.num .meta{grid-row:2}body.dock .m.nu
 .tl-when{font:500 11px/1.5 ui-monospace,"SF Mono",Menlo,monospace;color:var(--mute)}
 .tl.w{opacity:.5;filter:grayscale(1)}
 .tl.now{outline:3px solid var(--gold);outline-offset:3px}
-@media(max-width:360px){.tl-grid{grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:14px}.tl-nm{font-size:15px}}
+@media(max-width:360px){.tl-grid{grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:14px}.tl-nm{padding-right:36px}.tl-pb{width:30px;height:30px;right:8px;bottom:8px}}
 #plT small{display:block;font:600 11px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}.tpick{width:100%;height:44px;padding:0 38px 0 14px;border:1px solid var(--line);border-radius:var(--r);background:var(--fill) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23a3957f' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 12px center/16px;color:var(--ink);font:500 14px Inter,sans-serif;appearance:none;-webkit-appearance:none;cursor:pointer;text-overflow:ellipsis}
 .tpick:focus-visible{outline:2px solid var(--focus);outline-offset:2px}.tpick option{background:var(--card);color:var(--ink)}
 .tchips{display:flex;flex-wrap:wrap;gap:8px}.tchips:empty{display:none}
 .tchip{display:inline-flex;align-items:center;gap:8px;max-width:100%;padding:7px 8px 7px 14px;border:1px solid var(--gold);border-radius:99px;background:color-mix(in srgb,var(--gold) 14%,transparent);color:var(--ink);font:600 12px Inter,sans-serif;cursor:pointer}
 .tchip i{font-style:normal;font-size:16px;line-height:1;color:var(--gold);width:16px;text-align:center}.tchip.clr{border-color:var(--line);background:none;color:var(--mute);padding-right:14px}
 .tchip:hover,.tchip:focus-visible{background:color-mix(in srgb,var(--gold) 24%,transparent);outline:none}
-.tl-sc b.tbc{font:500 22px/1.4 Newsreader,serif;color:var(--mute);letter-spacing:.04em}</style>
+.tl-sc b.tbc{font:500 22px/1.4 Newsreader,serif;color:var(--mute);letter-spacing:.04em}.dayh{display:flex;justify-content:space-between;align-items:baseline;margin:28px 0 0;padding-bottom:8px;border-bottom:1px solid var(--line)}.dayh h3{font:500 22px Newsreader,serif;margin:0}.dayh small{font-size:11px;color:var(--mute);font-weight:600;letter-spacing:.14em;text-transform:uppercase}.dayh+.tl-grid{margin-top:14px}
+.tl-up{box-shadow:inset 0 0 0 100vmax rgba(20,16,13,.0)}</style>
 </head>
 <body>
 <header class="bar" id="bar"><div class="wrap">
@@ -523,22 +526,27 @@ function home(){
 /* NBA page: weeks run Monday to Sunday, Week 1 = 19 Oct 2026 (US dates). Each game is a ticket in its home team's colour */
 const NBAC={"Atlanta Hawks":"#c8102e","Boston Celtics":"#008348","Brooklyn Nets":"#000000","Charlotte Hornets":"#008ca8","Chicago Bulls":"#ce1141","Cleveland Cavaliers":"#860038","Dallas Mavericks":"#0064b1","Denver Nuggets":"#0e2240","Detroit Pistons":"#1d428a","Golden State Warriors":"#fdb927","Houston Rockets":"#ce0e2d","Indiana Pacers":"#0c2340","LA Clippers":"#12173f","Los Angeles Lakers":"#552583","Memphis Grizzlies":"#5d76a9","Miami Heat":"#98002e","Milwaukee Bucks":"#00471b","Minnesota Timberwolves":"#266092","New Orleans Pelicans":"#0a2240","New York Knicks":"#1d428a","Oklahoma City Thunder":"#007ac1","Orlando Magic":"#0150b5","Philadelphia 76ers":"#1d428a","Phoenix Suns":"#29127a","Portland Trail Blazers":"#e03a3e","Sacramento Kings":"#5a2d81","San Antonio Spurs":"#000000","Toronto Raptors":"#d91244","Utah Jazz":"#4e008e","Washington Wizards":"#e31837"},NBAW0=Date.UTC(2026,9,19);
 const nbaWk=d=>{const[y,m,dd]=d.split('-').map(Number);return Math.floor((Date.UTC(y,m-1,dd)-NBAW0)/6048e5)+1};
+const ukDate=f=>f.ko?new Date(f.ko).toLocaleDateString('en-CA',{timeZone:'Europe/London'}):f.date;
+const muteC=h=>{const a=[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)),b=[0x4a,0x42,0x38];return'#'+a.map((x,i)=>Math.round(x*.58+b[i]*.42).toString(16).padStart(2,'0')).join('')};
 const nbaTeam=n=>n.replace(/^(Golden State|New Orleans|Oklahoma City|San Antonio|New York|Los Angeles|\S+)\s+/,'');
 const lumOf=h=>{const n=parseInt(h.slice(1),16),f=v=>{v/=255;return v<=.03928?v/12.92:Math.pow((v+.055)/1.055,2.4)};return .2126*f(n>>16)+.7152*f(n>>8&255)+.0722*f(n&255)};
 const tlWhen=f=>(f.ko?new Date(f.ko).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'long',timeZone:'Europe/London'}):toDate(f.date).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'long'})).replace(',','');
 const tlCrest=t=>{const u=teams.nba?.[t],i=esc(initials(t));return u?`<span class="tlc"><img src="${esc(u)}" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('${i}'))"></span>`:`<span class="tlc">${i}</span>`};
 const TLPLAY='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6a1 1 0 0 0 1.5.86l11-6.8a1 1 0 0 0 0-1.72l-11-6.8A1 1 0 0 0 8 5.2z"/></svg>';
-function tile(f){const w=watched.has(f.id),p=played(f),c=NBAC[f.home]||'#1d428a',lt=lumOf(c)>.5;
+function tile(f){const w=watched.has(f.id),p=played(f),c=muteC(NBAC[f.home]||'#1d428a'),lt=lumOf(c)>.5;
  const r=opts.showR&&f.rating?Math.max(1,Math.min(5,f.rating|0)):0,sc=r&&Number.isFinite(f.score)?Math.max(0,Math.min(10,f.score)).toFixed(1):'';
  const rt=r?`<div class="tl-rt"><span class="tl-wl">Watch score</span><span class="tl-sc">${sc?`<b>${sc}</b>`:''}<i aria-hidden="true">${RE[r-1]}</i></span><span class="tl-vd">${RL[r-1]}</span></div>`:opts.showR?`<div class="tl-rt"><span class="tl-wl">Watch score</span><span class="tl-sc"><b class="tbc">TBC</b></span></div>`:'';
  const tick=(f.vid||p)?`<button class="tick tl-chk" data-t="${esc(f.id)}" aria-pressed="${w}" aria-label="${w?'Watched. Press to undo':'Mark as watched'}" title="${w?'Watched. Click to undo':'Mark as watched'}"><i class="box">${ICON.tick}</i></button>`:'';
  const play=f.vid?`<button class="tl-pb" data-play="${esc(f.id)}" aria-label="Watch ${esc(f.home)} v ${esc(f.away)}">${TLPLAY}</button>`:'';
- return`<article data-id="${esc(f.id)}" class="tl rv${w?' w':''}${nowId===f.id?' now':''}${lt?' lt':''}" style="--h:${c}"><div class="tl-up"><div class="tl-top"><span class="tl-cr">${tlCrest(f.home)}${tlCrest(f.away)}</span>${tick}</div><div class="tl-nm" aria-label="${esc(f.home)} v ${esc(f.away)}"><b>${esc(nbaTeam(f.home))}</b><b>v ${esc(nbaTeam(f.away))}</b></div>${play}</div><div class="tl-perf" aria-hidden="true"></div><div class="tl-stub">${rt}<div class="tl-when">${esc(tlWhen(f))}${f.ko?'<br>'+esc(ukClock(f.ko))+' UK':''}</div></div></article>`}
-function nbaPage(rows){const mds={};rows.forEach(f=>(mds[nbaWk(f.date)]??=[]).push(f));
+ return`<article data-id="${esc(f.id)}" class="tl rv${w?' w':''}${nowId===f.id?' now':''}${lt?' lt':''}" style="--h:${c}"><div class="tl-up"><div class="tl-top"><span class="tl-cr">${tlCrest(f.home)}${tlCrest(f.away)}</span>${tick}</div><div class="tl-nm" aria-label="${esc(f.home)} v ${esc(f.away)}"><b>${esc(nbaTeam(f.home))}</b><b>v ${esc(nbaTeam(f.away))}</b></div>${play}</div><div class="tl-perf" aria-hidden="true"></div><div class="tl-stub">${rt}<div class="tl-when">${f.ko?esc(ukClock(f.ko))+' UK':'Time TBC'}</div></div></article>`}
+function nbaPage(rows){const mds={};rows.forEach(f=>(mds[nbaWk(ukDate(f))]??=[]).push(f));
  const past=w=>mds[w].some(f=>played(f)),ws=Object.keys(mds).map(Number).sort((a,b)=>past(a)!==past(b)?(past(a)?-1:1):past(a)?b-a:a-b);
  const span=w=>{const a=new Date(NBAW0+(w-1)*6048e5),b=new Date(NBAW0+(w-1)*6048e5+6*864e5),fm=x=>x.toLocaleDateString('en-GB',{day:'numeric',month:'short',timeZone:'UTC'});return fm(a)+' to '+fm(b)};
- $('out').innerHTML=(ws.length>1?`<div class="chips" role="group" aria-label="Jump to a week">`+ws.map(w=>`<button data-md="${w}">Week ${w}</button>`).join('')+`</div>`:'')+ws.map(w=>{const g=mds[w].sort((a,b)=>(a.ko||a.date).localeCompare(b.ko||b.date)||a.home.localeCompare(b.home)),n=g.filter(ready).length;
-  return`<section class="grp" id="md-${w}"><div class="gh mdh"><div><h2>Week ${w}</h2></div><small>${esc(span(w))} <i>·</i> ${n?n+' to watch':g.length+' '+(g.length===1?'game':'games')+(past(w)?'':', coming up')}</small></div><div class="tl-grid">${g.map(tile).join('')}</div></section>`}).join('')}
+ $('out').innerHTML=(ws.length>1?`<div class="chips" role="group" aria-label="Jump to a week">`+ws.map(w=>`<button data-md="${w}">Week ${w}</button>`).join('')+`</div>`:'')+ws.map(w=>{const g=mds[w],n=g.filter(ready).length,days={};g.forEach(f=>(days[ukDate(f)]??=[]).push(f));
+  const dp=d=>days[d].some(played),dk=Object.keys(days).sort((a,b)=>dp(a)!==dp(b)?(dp(a)?-1:1):dp(a)?b.localeCompare(a):a.localeCompare(b));
+  const dh=d=>toDate(d).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'long'}).replace(',','');
+  return`<section class="grp" id="md-${w}"><div class="gh mdh"><div><h2>Week ${w}</h2></div><small>${esc(span(w))} <i>·</i> ${n?n+' to watch':g.length+' '+(g.length===1?'game':'games')+(past(w)?'':', coming up')}</small></div>`+dk.map(d=>{const x=days[d].sort((a,b)=>(dp(d)?-1:1)*((a.ko||a.date).localeCompare(b.ko||b.date))||a.home.localeCompare(b.home));
+   return`<div class="dayh"><h3>${esc(dh(d))}</h3><small>${x.length} ${x.length===1?'game':'games'}</small></div><div class="tl-grid">${x.map(tile).join('')}</div>`}).join('')+`</section>`}).join('')}
 
 function sportPage(k){const s=sports.find(x=>x.key===k),q=$('q').value.trim().toLowerCase();
  const sel=opts.teams[k]||[],rows=fx.filter(f=>f.sport===k&&(!q||(f.home+' '+f.away).toLowerCase().includes(q))&&(!sel.length||sel.includes(f.home)||sel.includes(f.away)));
@@ -661,7 +669,7 @@ let lastT='';
 function watchTail(){clearInterval(tick);tick=setInterval(()=>{if(!player?.getDuration)return;const d=player.getDuration(),t=player.getCurrentTime();{const h=d?mmss(t)+' <span>/ '+mmss(d)+'</span>':'';if(h!==lastT){lastT=h;$('timec').innerHTML=h}}
  const tail=d>30&&d-t<=12;$('box').classList.toggle('tail',tail&&playing)},400)}
 async function openPlayer(id){cur=fx.find(f=>f.id===id);if(!cur)return;
- {const wl=cur.sport==='nba'?'Week '+nbaWk(cur.date):cur.week?({epl:'Matchweek ',laliga:'Matchday ',ucl:'Matchday '}[cur.sport]||'Week ')+cur.week:'';const pt=$('plT');pt.textContent='';const k=document.createElement('small');k.textContent=[wl,cur.sport==='nba'?tlWhen(cur):shortDay(cur.date)].filter(Boolean).join(' · ');pt.append(k,cur.home+' v '+cur.away)}{const sp=sports.find(x=>x.key===cur.sport);$('wm').hidden=!sp?.logo;if(sp?.logo)$('wm').src=sp.logo}
+ {const wl=cur.sport==='nba'?'Week '+nbaWk(ukDate(cur)):cur.week?({epl:'Matchweek ',laliga:'Matchday ',ucl:'Matchday '}[cur.sport]||'Week ')+cur.week:'';const pt=$('plT');pt.textContent='';const k=document.createElement('small');k.textContent=[wl,cur.sport==='nba'?tlWhen(cur):shortDay(cur.date)].filter(Boolean).join(' · ');pt.append(k,cur.home+' v '+cur.away)}{const sp=sports.find(x=>x.key===cur.sport);$('wm').hidden=!sp?.logo;if(sp?.logo)$('wm').src=sp.logo}
  {const v=vidsOf(cur);curVid=(v.find(e=>e.src&&e.src===srcPref[cur.sport])||v[0]).id}drawSrc();
  $('pl').classList.add('on');nowId=cur.id;dockSet();markNow();segs();drawInfo();sizeBox();requestAnimationFrame(sizeBox);want=true;tried=false;blocked=false;$('box').classList.remove('tail');
  if(player){if(pReady){player.cueVideoById(curVid);go()}return}
