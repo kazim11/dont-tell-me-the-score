@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T11:21:44Z",
+ "updated": "2026-12-18T11:28:03Z",
  "sports": [
   {
    "key": "laliga",
@@ -431,7 +431,7 @@
    "season": "2026-27",
    "rating": 3,
    "story": "The Wizards visit TD Garden. Records before tip-off: Boston 18-8, among the East's best, and Washington 9-17. Head-to-head: Season series Celtics lead 2-0 before tip-off; Celtics won the last meeting in December 2026.",
-   "score": 8,
+   "score": 9,
    "vids": [
     {
      "id": "TXNwIgaWXaI",
@@ -452,7 +452,7 @@
    "season": "2026-27",
    "rating": 2,
    "story": "Dallas head to Barclays Center. Records before tip-off: Brooklyn 9-16 and Dallas 14-10, in the thick of the West playoff race. Head-to-head: Season series Mavericks lead 1-0 before tip-off; Mavericks won the last meeting in November 2026.",
-   "score": 7,
+   "score": 6,
    "vids": [
     {
      "id": "3XkpDlJQ1XM",
@@ -473,7 +473,7 @@
    "season": "2026-27",
    "rating": 1,
    "story": "The Clippers visit Spectrum Center in a meeting of two teams near the bottom. Records before tip-off: Charlotte 7-17 and the Clippers 5-19. Head-to-head: Season series Clippers lead 1-0 before tip-off; Clippers won the last meeting in November 2026.",
-   "score": 3,
+   "score": 2,
    "vids": [
     {
      "id": "YOLmL-Qs5GQ",
@@ -534,9 +534,9 @@
    "vid": "oGLu2CEqmVA",
    "id": "nba-2026-12-16-houston-rockets",
    "season": "2026-27",
-   "rating": 2,
+   "rating": 1,
    "story": "Milwaukee visit Toyota Center. Records before tip-off: Houston 19-7, near the top of the West, and Milwaukee 5-22. Head-to-head: Season series Rockets lead 1-0 before tip-off; Rockets won the last meeting in October 2026.",
-   "score": 5,
+   "score": 3,
    "vids": [
     {
      "id": "oGLu2CEqmVA",
@@ -556,7 +556,7 @@
    "season": "2026-27",
    "rating": 1,
    "story": "Golden State head to Gainbridge Fieldhouse. Records before tip-off: Indiana 10-15 and Golden State 14-11. Head-to-head: First meeting of the season.",
-   "score": 3,
+   "score": 2,
    "vid": "ksCsv6ObS30",
    "vids": [
     {
@@ -641,7 +641,7 @@
    "season": "2026-27",
    "rating": 2,
    "story": "Sacramento visit Paycom Center. Records before tip-off: Oklahoma City 13-12 and Sacramento 3-21, the league's lowest win total. Head-to-head: Season series Thunder lead 1-0 before tip-off; Thunder won the last meeting in November 2026.",
-   "score": 6,
+   "score": 5,
    "vids": [
     {
      "id": "rrfNw6L6WTs",
@@ -661,7 +661,7 @@
    "season": "2026-27",
    "rating": 1,
    "story": "Cleveland visit Kia Center for an Eastern Conference game. Records before tip-off: Orlando 13-11 and Cleveland 10-16. Head-to-head: Season series Magic lead 1-0 before tip-off; Magic won the last meeting in December 2026.",
-   "score": 4,
+   "score": 3,
    "vid": "E2QwU8UG-gs",
    "vids": [
     {
@@ -683,7 +683,7 @@
    "season": "2026-27",
    "rating": 2,
    "story": "The Spurs, the league's best team, visit Scotiabank Arena. Records before tip-off: Toronto 10-15 and San Antonio 22-5. Head-to-head: Season series Spurs lead 1-0 before tip-off; Spurs won the last meeting in December 2026.",
-   "score": 6,
+   "score": 5,
    "vids": [
     {
      "id": "JTYdvfEue0s",
@@ -2460,6 +2460,1281 @@
      "len": 191
     }
    ]
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-03",
+   "home": "Miami Heat",
+   "away": "Washington Wizards",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "uU071Q71f3w",
+   "id": "nba-2026-12-03-miami-heat",
+   "season": "2026-27",
+   "story": "Washington Wizards visit Miami Heat. Records before tip-off: Miami Heat 13-7 and Washington Wizards 7-14. Head-to-head: First meeting of the season.",
+   "vids": [
+    {
+     "id": "uU071Q71f3w",
+     "src": "Gametime Highlights",
+     "len": 596
+    }
+   ],
+   "rating": 3,
+   "score": 8
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-03",
+   "home": "Chicago Bulls",
+   "away": "Cleveland Cavaliers",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "yaKR6bsWW2U",
+   "id": "nba-2026-12-03-chicago-bulls",
+   "season": "2026-27",
+   "story": "Cleveland Cavaliers visit Chicago Bulls. Records before tip-off: Chicago Bulls 8-12 and Cleveland Cavaliers 9-12. Head-to-head: Meeting number 3 this season.",
+   "vids": [
+    {
+     "id": "yaKR6bsWW2U",
+     "src": "Gametime Highlights",
+     "len": 595
+    }
+   ],
+   "rating": 1,
+   "score": 4
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-03",
+   "home": "Portland Trail Blazers",
+   "away": "Utah Jazz",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "f7ZH7i8x150",
+   "id": "nba-2026-12-03-portland-trail-blazers",
+   "season": "2026-27",
+   "story": "Utah Jazz visit Portland Trail Blazers. Records before tip-off: Portland Trail Blazers 14-7 and Utah Jazz 5-17. Head-to-head: Second meeting of the season.",
+   "vids": [
+    {
+     "id": "f7ZH7i8x150",
+     "src": "Gametime Highlights",
+     "len": 576
+    }
+   ],
+   "rating": 2,
+   "score": 6
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-04",
+   "home": "Atlanta Hawks",
+   "away": "Philadelphia 76ers",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "SCF76xCucnw",
+   "id": "nba-2026-12-04-atlanta-hawks",
+   "season": "2026-27",
+   "story": "Philadelphia 76ers visit Atlanta Hawks. Records before tip-off: Atlanta Hawks 13-8 and Philadelphia 76ers 18-5. Head-to-head: First meeting of the season.",
+   "vids": [
+    {
+     "id": "SCF76xCucnw",
+     "src": "Gametime Highlights",
+     "len": 573
+    }
+   ],
+   "rating": 3,
+   "score": 10
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-04",
+   "home": "Dallas Mavericks",
+   "away": "San Antonio Spurs",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "TYSfC6VP8pY",
+   "id": "nba-2026-12-04-dallas-mavericks",
+   "season": "2026-27",
+   "story": "San Antonio Spurs visit Dallas Mavericks. Records before tip-off: Dallas Mavericks 12-9 and San Antonio Spurs 18-5. Head-to-head: Meeting number 3 this season.",
+   "vids": [
+    {
+     "id": "TYSfC6VP8pY",
+     "src": "Gametime Highlights",
+     "len": 584
+    }
+   ],
+   "rating": 3,
+   "score": 10
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-05",
+   "home": "Detroit Pistons",
+   "away": "Boston Celtics",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "QL81vbAkgUE",
+   "id": "nba-2026-12-05-detroit-pistons",
+   "season": "2026-27",
+   "story": "Boston Celtics visit Detroit Pistons. Records before tip-off: Detroit Pistons 14-7 and Boston Celtics 14-8. Head-to-head: Second meeting of the season.",
+   "vids": [
+    {
+     "id": "QL81vbAkgUE",
+     "src": "Gametime Highlights",
+     "len": 556
+    }
+   ],
+   "rating": 2,
+   "score": 7
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-05",
+   "home": "Portland Trail Blazers",
+   "away": "Memphis Grizzlies",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "AbyxD1IHsRs",
+   "id": "nba-2026-12-05-portland-trail-blazers",
+   "season": "2026-27",
+   "story": "Memphis Grizzlies visit Portland Trail Blazers. Records before tip-off: Portland Trail Blazers 15-7 and Memphis Grizzlies 15-8. Head-to-head: Second meeting of the season.",
+   "vids": [
+    {
+     "id": "AbyxD1IHsRs",
+     "src": "Gametime Highlights",
+     "len": 572
+    }
+   ],
+   "rating": 2,
+   "score": 6
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-06",
+   "home": "Houston Rockets",
+   "away": "Phoenix Suns",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "WG3H5sw4ufc",
+   "id": "nba-2026-12-06-houston-rockets",
+   "season": "2026-27",
+   "story": "Phoenix Suns visit Houston Rockets. Records before tip-off: Houston Rockets 17-5 and Phoenix Suns 10-11. Head-to-head: Meeting number 3 this season.",
+   "vids": [
+    {
+     "id": "WG3H5sw4ufc",
+     "src": "Gametime Highlights",
+     "len": 595
+    }
+   ],
+   "rating": 2,
+   "score": 5
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-06",
+   "home": "Utah Jazz",
+   "away": "Milwaukee Bucks",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "fINksjQyuwU",
+   "id": "nba-2026-12-06-utah-jazz",
+   "season": "2026-27",
+   "story": "Milwaukee Bucks visit Utah Jazz. Records before tip-off: Utah Jazz 5-18 and Milwaukee Bucks 5-18. Head-to-head: First meeting of the season.",
+   "vids": [
+    {
+     "id": "fINksjQyuwU",
+     "src": "Gametime Highlights",
+     "len": 592
+    }
+   ],
+   "rating": 1,
+   "score": 3
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-06",
+   "home": "Cleveland Cavaliers",
+   "away": "Orlando Magic",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "wf1iZ6Uo-sw",
+   "id": "nba-2026-12-06-cleveland-cavaliers",
+   "season": "2026-27",
+   "story": "Orlando Magic visit Cleveland Cavaliers. Records before tip-off: Cleveland Cavaliers 10-12 and Orlando Magic 10-10. Head-to-head: First meeting of the season.",
+   "vids": [
+    {
+     "id": "wf1iZ6Uo-sw",
+     "src": "Gametime Highlights",
+     "len": 592
+    }
+   ],
+   "rating": 1,
+   "score": 4
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-06",
+   "home": "New York Knicks",
+   "away": "Washington Wizards",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "n4ePVj11pFk",
+   "id": "nba-2026-12-06-new-york-knicks",
+   "season": "2026-27",
+   "story": "Washington Wizards visit New York Knicks. Records before tip-off: New York Knicks 12-10 and Washington Wizards 7-15. Head-to-head: First meeting of the season.",
+   "vids": [
+    {
+     "id": "n4ePVj11pFk",
+     "src": "Gametime Highlights",
+     "len": 594
+    }
+   ],
+   "rating": 2,
+   "score": 6
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-06",
+   "home": "Minnesota Timberwolves",
+   "away": "LA Clippers",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "nbCW6fqPgO4",
+   "id": "nba-2026-12-06-minnesota-timberwolves",
+   "season": "2026-27",
+   "story": "LA Clippers visit Minnesota Timberwolves. Records before tip-off: Minnesota Timberwolves 17-6 and LA Clippers 5-16. Head-to-head: Meeting number 3 this season.",
+   "vids": [
+    {
+     "id": "nbCW6fqPgO4",
+     "src": "Gametime Highlights",
+     "len": 591
+    }
+   ],
+   "rating": 2,
+   "score": 7
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-06",
+   "home": "Oklahoma City Thunder",
+   "away": "Los Angeles Lakers",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "9fmFf8uWncQ",
+   "id": "nba-2026-12-06-oklahoma-city-thunder",
+   "season": "2026-27",
+   "story": "Los Angeles Lakers visit Oklahoma City Thunder. Records before tip-off: Oklahoma City Thunder 11-11 and Los Angeles Lakers 17-5. Head-to-head: First meeting of the season.",
+   "vids": [
+    {
+     "id": "9fmFf8uWncQ",
+     "src": "Gametime Highlights",
+     "len": 594
+    }
+   ],
+   "rating": 2,
+   "score": 7
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-06",
+   "home": "Denver Nuggets",
+   "away": "Sacramento Kings",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "LJpbkY4sFyY",
+   "id": "nba-2026-12-06-denver-nuggets",
+   "season": "2026-27",
+   "story": "Sacramento Kings visit Denver Nuggets. Records before tip-off: Denver Nuggets 11-9 and Sacramento Kings 2-19. Head-to-head: First meeting of the season.",
+   "vids": [
+    {
+     "id": "LJpbkY4sFyY",
+     "src": "Gametime Highlights",
+     "len": 595
+    }
+   ],
+   "rating": 1,
+   "score": 2
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-07",
+   "home": "Indiana Pacers",
+   "away": "Miami Heat",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "aujeUtBgEOM",
+   "id": "nba-2026-12-07-indiana-pacers",
+   "season": "2026-27",
+   "story": "Miami Heat visit Indiana Pacers. Records before tip-off: Indiana Pacers 8-14 and Miami Heat 14-7. Head-to-head: Second meeting of the season.",
+   "vids": [
+    {
+     "id": "aujeUtBgEOM",
+     "src": "Gametime Highlights",
+     "len": 565
+    }
+   ],
+   "rating": 2,
+   "score": 6
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-07",
+   "home": "Toronto Raptors",
+   "away": "Charlotte Hornets",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "C8qBCZ_SDSw",
+   "id": "nba-2026-12-07-toronto-raptors",
+   "season": "2026-27",
+   "story": "Charlotte Hornets visit Toronto Raptors. Records before tip-off: Toronto Raptors 8-13 and Charlotte Hornets 5-15. Head-to-head: First meeting of the season.",
+   "vids": [
+    {
+     "id": "C8qBCZ_SDSw",
+     "src": "Gametime Highlights",
+     "len": 585
+    }
+   ],
+   "rating": 2,
+   "score": 6
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-07",
+   "home": "Chicago Bulls",
+   "away": "Brooklyn Nets",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "oG8i4mUIo0E",
+   "id": "nba-2026-12-07-chicago-bulls",
+   "season": "2026-27",
+   "story": "Brooklyn Nets visit Chicago Bulls. Records before tip-off: Chicago Bulls 8-13 and Brooklyn Nets 6-15. Head-to-head: Second meeting of the season.",
+   "vids": [
+    {
+     "id": "oG8i4mUIo0E",
+     "src": "Gametime Highlights",
+     "len": 584
+    }
+   ],
+   "rating": 1,
+   "score": 2
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-07",
+   "home": "New Orleans Pelicans",
+   "away": "Golden State Warriors",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "-eWCVPCchu4",
+   "id": "nba-2026-12-07-new-orleans-pelicans",
+   "season": "2026-27",
+   "story": "Golden State Warriors visit New Orleans Pelicans. Records before tip-off: New Orleans Pelicans 7-16 and Golden State Warriors 11-10. Head-to-head: Meeting number 3 this season.",
+   "vids": [
+    {
+     "id": "-eWCVPCchu4",
+     "src": "Gametime Highlights",
+     "len": 592
+    }
+   ],
+   "rating": 2,
+   "score": 7
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-08",
+   "home": "Atlanta Hawks",
+   "away": "Boston Celtics",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "LUpPp9SEkzw",
+   "id": "nba-2026-12-08-atlanta-hawks",
+   "season": "2026-27",
+   "story": "Boston Celtics visit Atlanta Hawks. Records before tip-off: Atlanta Hawks 14-8 and Boston Celtics 15-8. Head-to-head: Second meeting of the season.",
+   "vids": [
+    {
+     "id": "LUpPp9SEkzw",
+     "src": "Gametime Highlights",
+     "len": 554
+    }
+   ],
+   "rating": 2,
+   "score": 6
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-08",
+   "home": "Memphis Grizzlies",
+   "away": "San Antonio Spurs",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "HyHcHGxpnv0",
+   "id": "nba-2026-12-08-memphis-grizzlies",
+   "season": "2026-27",
+   "story": "San Antonio Spurs visit Memphis Grizzlies. Records before tip-off: Memphis Grizzlies 16-8 and San Antonio Spurs 19-5. Head-to-head: First meeting of the season.",
+   "vids": [
+    {
+     "id": "HyHcHGxpnv0",
+     "src": "Gametime Highlights",
+     "len": 559
+    }
+   ],
+   "rating": 2,
+   "score": 6
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-10",
+   "home": "Charlotte Hornets",
+   "away": "New York Knicks",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "vCaaOYT5Ens",
+   "id": "nba-2026-12-10-charlotte-hornets",
+   "season": "2026-27",
+   "story": "New York Knicks visit Charlotte Hornets. Records before tip-off: Charlotte Hornets 5-16 and New York Knicks 12-11. Head-to-head: First meeting of the season.",
+   "vids": [
+    {
+     "id": "vCaaOYT5Ens",
+     "src": "Gametime Highlights",
+     "len": 570
+    }
+   ],
+   "rating": 2,
+   "score": 5
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-10",
+   "home": "Orlando Magic",
+   "away": "Chicago Bulls",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "_Doj7-ojwno",
+   "id": "nba-2026-12-10-orlando-magic",
+   "season": "2026-27",
+   "story": "Chicago Bulls visit Orlando Magic. Records before tip-off: Orlando Magic 11-10 and Chicago Bulls 8-14. Head-to-head: First meeting of the season.",
+   "vids": [
+    {
+     "id": "_Doj7-ojwno",
+     "src": "Gametime Highlights",
+     "len": 593
+    }
+   ],
+   "rating": 2,
+   "score": 6
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-10",
+   "home": "Washington Wizards",
+   "away": "Indiana Pacers",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "yrmXf4RrzUw",
+   "id": "nba-2026-12-10-washington-wizards",
+   "season": "2026-27",
+   "story": "Indiana Pacers visit Washington Wizards. Records before tip-off: Washington Wizards 8-15 and Indiana Pacers 9-14. Head-to-head: Second meeting of the season.",
+   "vids": [
+    {
+     "id": "yrmXf4RrzUw",
+     "src": "Gametime Highlights",
+     "len": 595
+    }
+   ],
+   "rating": 2,
+   "score": 7
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-10",
+   "home": "Philadelphia 76ers",
+   "away": "Detroit Pistons",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "i_-T5_AfU3U",
+   "id": "nba-2026-12-10-philadelphia-76ers",
+   "season": "2026-27",
+   "story": "Detroit Pistons visit Philadelphia 76ers. Records before tip-off: Philadelphia 76ers 18-6 and Detroit Pistons 14-8. Head-to-head: Meeting number 3 this season.",
+   "vids": [
+    {
+     "id": "i_-T5_AfU3U",
+     "src": "Gametime Highlights",
+     "len": 567
+    }
+   ],
+   "rating": 2,
+   "score": 6
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-10",
+   "home": "Brooklyn Nets",
+   "away": "New Orleans Pelicans",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "CiwVcF4_L8k",
+   "id": "nba-2026-12-10-brooklyn-nets",
+   "season": "2026-27",
+   "story": "New Orleans Pelicans visit Brooklyn Nets. Records before tip-off: Brooklyn Nets 7-15 and New Orleans Pelicans 7-17. Head-to-head: Second meeting of the season.",
+   "vids": [
+    {
+     "id": "CiwVcF4_L8k",
+     "src": "Gametime Highlights",
+     "len": 595
+    }
+   ],
+   "rating": 3,
+   "score": 8
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-10",
+   "home": "Miami Heat",
+   "away": "Cleveland Cavaliers",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "T521Kj0K_ww",
+   "id": "nba-2026-12-10-miami-heat",
+   "season": "2026-27",
+   "story": "Cleveland Cavaliers visit Miami Heat. Records before tip-off: Miami Heat 14-8 and Cleveland Cavaliers 10-13. Head-to-head: Meeting number 3 this season.",
+   "vids": [
+    {
+     "id": "T521Kj0K_ww",
+     "src": "Gametime Highlights",
+     "len": 596
+    }
+   ],
+   "rating": 1,
+   "score": 3
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-10",
+   "home": "Milwaukee Bucks",
+   "away": "Toronto Raptors",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "7ElEx9szLL4",
+   "id": "nba-2026-12-10-milwaukee-bucks",
+   "season": "2026-27",
+   "story": "Toronto Raptors visit Milwaukee Bucks. Records before tip-off: Milwaukee Bucks 5-19 and Toronto Raptors 9-13. Head-to-head: Meeting number 3 this season.",
+   "vids": [
+    {
+     "id": "7ElEx9szLL4",
+     "src": "Gametime Highlights",
+     "len": 589
+    }
+   ],
+   "rating": 1,
+   "score": 3
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-10",
+   "home": "Dallas Mavericks",
+   "away": "Portland Trail Blazers",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "3hSeWoLDTsw",
+   "id": "nba-2026-12-10-dallas-mavericks",
+   "season": "2026-27",
+   "story": "Portland Trail Blazers visit Dallas Mavericks. Records before tip-off: Dallas Mavericks 12-10 and Portland Trail Blazers 15-8. Head-to-head: First meeting of the season.",
+   "vids": [
+    {
+     "id": "3hSeWoLDTsw",
+     "src": "Gametime Highlights",
+     "len": 595
+    }
+   ],
+   "rating": 2,
+   "score": 5
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-10",
+   "home": "Phoenix Suns",
+   "away": "Oklahoma City Thunder",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "lHig3WTF0DQ",
+   "id": "nba-2026-12-10-phoenix-suns",
+   "season": "2026-27",
+   "story": "Oklahoma City Thunder visit Phoenix Suns. Records before tip-off: Phoenix Suns 10-12 and Oklahoma City Thunder 11-12. Head-to-head: Second meeting of the season.",
+   "vids": [
+    {
+     "id": "lHig3WTF0DQ",
+     "src": "Gametime Highlights",
+     "len": 596
+    }
+   ],
+   "rating": 1,
+   "score": 4
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-10",
+   "home": "Golden State Warriors",
+   "away": "Denver Nuggets",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "sNijGhYgbok",
+   "id": "nba-2026-12-10-golden-state-warriors",
+   "season": "2026-27",
+   "story": "Denver Nuggets visit Golden State Warriors. Records before tip-off: Golden State Warriors 12-10 and Denver Nuggets 12-9. Head-to-head: Second meeting of the season.",
+   "vids": [
+    {
+     "id": "sNijGhYgbok",
+     "src": "Gametime Highlights",
+     "len": 587
+    }
+   ],
+   "rating": 1,
+   "score": 3
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-10",
+   "home": "Los Angeles Lakers",
+   "away": "Utah Jazz",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "rwN_i_QiB3o",
+   "id": "nba-2026-12-10-los-angeles-lakers",
+   "season": "2026-27",
+   "story": "Utah Jazz visit Los Angeles Lakers. Records before tip-off: Los Angeles Lakers 18-5 and Utah Jazz 6-18. Head-to-head: Meeting number 4 this season.",
+   "vids": [
+    {
+     "id": "rwN_i_QiB3o",
+     "src": "Gametime Highlights",
+     "len": 592
+    }
+   ],
+   "rating": 3,
+   "score": 8
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-10",
+   "home": "Sacramento Kings",
+   "away": "Minnesota Timberwolves",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "EB2mCxZVYLA",
+   "id": "nba-2026-12-10-sacramento-kings",
+   "season": "2026-27",
+   "story": "Minnesota Timberwolves visit Sacramento Kings. Records before tip-off: Sacramento Kings 2-20 and Minnesota Timberwolves 18-6. Head-to-head: Second meeting of the season.",
+   "vids": [
+    {
+     "id": "EB2mCxZVYLA",
+     "src": "Gametime Highlights",
+     "len": 588
+    }
+   ],
+   "rating": 3,
+   "score": 9
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-10",
+   "home": "LA Clippers",
+   "away": "Houston Rockets",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "",
+   "id": "nba-2026-12-10-la-clippers",
+   "season": "2026-27",
+   "story": "Houston Rockets visit LA Clippers. Records before tip-off: LA Clippers 5-17 and Houston Rockets 18-5. Head-to-head: Second meeting of the season.",
+   "vids": [],
+   "rating": 1,
+   "score": 3
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-11",
+   "home": "Boston Celtics",
+   "away": "San Antonio Spurs",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "huMcoh-fY3s",
+   "id": "nba-2026-12-11-boston-celtics",
+   "season": "2026-27",
+   "story": "San Antonio Spurs visit Boston Celtics. Records before tip-off: Boston Celtics 16-8 and San Antonio Spurs 20-5. Head-to-head: Second meeting of the season.",
+   "vids": [
+    {
+     "id": "huMcoh-fY3s",
+     "src": "Gametime Highlights",
+     "len": 583
+    }
+   ],
+   "rating": 2,
+   "score": 6
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-12",
+   "home": "Memphis Grizzlies",
+   "away": "Milwaukee Bucks",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "2p44Oxd2Mfc",
+   "id": "nba-2026-12-12-memphis-grizzlies",
+   "season": "2026-27",
+   "story": "Milwaukee Bucks visit Memphis Grizzlies. Records before tip-off: Memphis Grizzlies 16-9 and Milwaukee Bucks 5-20. Head-to-head: First meeting of the season.",
+   "vids": [
+    {
+     "id": "2p44Oxd2Mfc",
+     "src": "Gametime Highlights",
+     "len": 593
+    }
+   ],
+   "rating": 1,
+   "score": 3
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-12",
+   "home": "Washington Wizards",
+   "away": "Charlotte Hornets",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "wtQSG9Y7Byc",
+   "id": "nba-2026-12-12-washington-wizards",
+   "season": "2026-27",
+   "story": "Charlotte Hornets visit Washington Wizards. Records before tip-off: Washington Wizards 9-15 and Charlotte Hornets 5-17. Head-to-head: Meeting number 4 this season.",
+   "vids": [
+    {
+     "id": "wtQSG9Y7Byc",
+     "src": "Gametime Highlights",
+     "len": 593
+    }
+   ],
+   "rating": 2,
+   "score": 7
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-12",
+   "home": "Philadelphia 76ers",
+   "away": "Orlando Magic",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "We35av22Llw",
+   "id": "nba-2026-12-12-philadelphia-76ers",
+   "season": "2026-27",
+   "story": "Orlando Magic visit Philadelphia 76ers. Records before tip-off: Philadelphia 76ers 18-7 and Orlando Magic 11-11. Head-to-head: Second meeting of the season.",
+   "vids": [
+    {
+     "id": "We35av22Llw",
+     "src": "Gametime Highlights",
+     "len": 567
+    }
+   ],
+   "rating": 2,
+   "score": 5
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-12",
+   "home": "Cleveland Cavaliers",
+   "away": "Golden State Warriors",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "FfiySkxwLUI",
+   "id": "nba-2026-12-12-cleveland-cavaliers",
+   "season": "2026-27",
+   "story": "Golden State Warriors visit Cleveland Cavaliers. Records before tip-off: Cleveland Cavaliers 10-14 and Golden State Warriors 13-10. Head-to-head: First meeting of the season.",
+   "vids": [
+    {
+     "id": "FfiySkxwLUI",
+     "src": "Gametime Highlights",
+     "len": 586
+    }
+   ],
+   "rating": 2,
+   "score": 6
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-12",
+   "home": "Miami Heat",
+   "away": "New York Knicks",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "0HgNDiBmT0s",
+   "id": "nba-2026-12-12-miami-heat",
+   "season": "2026-27",
+   "story": "New York Knicks visit Miami Heat. Records before tip-off: Miami Heat 15-8 and New York Knicks 13-11. Head-to-head: Second meeting of the season.",
+   "vids": [
+    {
+     "id": "0HgNDiBmT0s",
+     "src": "Gametime Highlights",
+     "len": 588
+    }
+   ],
+   "rating": 3,
+   "score": 9
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-12",
+   "home": "Phoenix Suns",
+   "away": "Minnesota Timberwolves",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "SZJ29vYqInY",
+   "id": "nba-2026-12-12-phoenix-suns",
+   "season": "2026-27",
+   "story": "Minnesota Timberwolves visit Phoenix Suns. Records before tip-off: Phoenix Suns 10-13 and Minnesota Timberwolves 18-7. Head-to-head: First meeting of the season.",
+   "vids": [
+    {
+     "id": "SZJ29vYqInY",
+     "src": "Gametime Highlights",
+     "len": 575
+    }
+   ],
+   "rating": 1,
+   "score": 3
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-12",
+   "home": "Utah Jazz",
+   "away": "Denver Nuggets",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "oE8RK2UfTDI",
+   "id": "nba-2026-12-12-utah-jazz",
+   "season": "2026-27",
+   "story": "Denver Nuggets visit Utah Jazz. Records before tip-off: Utah Jazz 7-18 and Denver Nuggets 12-10. Head-to-head: Second meeting of the season.",
+   "vids": [
+    {
+     "id": "oE8RK2UfTDI",
+     "src": "Gametime Highlights",
+     "len": 591
+    }
+   ],
+   "rating": 1,
+   "score": 2
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-12",
+   "home": "Portland Trail Blazers",
+   "away": "Atlanta Hawks",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "hq38fsoS44M",
+   "id": "nba-2026-12-12-portland-trail-blazers",
+   "season": "2026-27",
+   "story": "Atlanta Hawks visit Portland Trail Blazers. Records before tip-off: Portland Trail Blazers 15-9 and Atlanta Hawks 14-9. Head-to-head: First meeting of the season.",
+   "vids": [
+    {
+     "id": "hq38fsoS44M",
+     "src": "Gametime Highlights",
+     "len": 592
+    }
+   ],
+   "rating": 3,
+   "score": 9
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-13",
+   "home": "Brooklyn Nets",
+   "away": "Boston Celtics",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "5BPbvZyNBD4",
+   "id": "nba-2026-12-13-brooklyn-nets",
+   "season": "2026-27",
+   "story": "Boston Celtics visit Brooklyn Nets. Records before tip-off: Brooklyn Nets 8-15 and Boston Celtics 17-8. Head-to-head: Second meeting of the season.",
+   "vids": [
+    {
+     "id": "5BPbvZyNBD4",
+     "src": "Gametime Highlights",
+     "len": 595
+    }
+   ],
+   "rating": 2,
+   "score": 6
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-13",
+   "home": "Oklahoma City Thunder",
+   "away": "Toronto Raptors",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "8yn8rQ_Yf-I",
+   "id": "nba-2026-12-13-oklahoma-city-thunder",
+   "season": "2026-27",
+   "story": "Toronto Raptors visit Oklahoma City Thunder. Records before tip-off: Oklahoma City Thunder 12-12 and Toronto Raptors 10-13. Head-to-head: First meeting of the season.",
+   "vids": [
+    {
+     "id": "8yn8rQ_Yf-I",
+     "src": "Gametime Highlights",
+     "len": 595
+    }
+   ],
+   "rating": 2,
+   "score": 6
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-13",
+   "home": "Indiana Pacers",
+   "away": "Detroit Pistons",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "AoSPmLmqtlA",
+   "id": "nba-2026-12-13-indiana-pacers",
+   "season": "2026-27",
+   "story": "Detroit Pistons visit Indiana Pacers. Records before tip-off: Indiana Pacers 9-15 and Detroit Pistons 15-8. Head-to-head: First meeting of the season.",
+   "vids": [
+    {
+     "id": "AoSPmLmqtlA",
+     "src": "Gametime Highlights",
+     "len": 595
+    }
+   ],
+   "rating": 2,
+   "score": 5
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-13",
+   "home": "Chicago Bulls",
+   "away": "Houston Rockets",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "MIrxpgtt1iQ",
+   "id": "nba-2026-12-13-chicago-bulls",
+   "season": "2026-27",
+   "story": "Houston Rockets visit Chicago Bulls. Records before tip-off: Chicago Bulls 9-14 and Houston Rockets 19-5. Head-to-head: First meeting of the season.",
+   "vids": [
+    {
+     "id": "MIrxpgtt1iQ",
+     "src": "Gametime Highlights",
+     "len": 591
+    }
+   ],
+   "rating": 2,
+   "score": 6
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-13",
+   "home": "San Antonio Spurs",
+   "away": "LA Clippers",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "u-mTwezJZws",
+   "id": "nba-2026-12-13-san-antonio-spurs",
+   "season": "2026-27",
+   "story": "LA Clippers visit San Antonio Spurs. Records before tip-off: San Antonio Spurs 20-6 and LA Clippers 5-18. Head-to-head: Second meeting of the season.",
+   "vids": [
+    {
+     "id": "u-mTwezJZws",
+     "src": "Gametime Highlights",
+     "len": 596
+    }
+   ],
+   "rating": 3,
+   "score": 10
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-13",
+   "home": "Sacramento Kings",
+   "away": "New Orleans Pelicans",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "gbmERYpYluA",
+   "id": "nba-2026-12-13-sacramento-kings",
+   "season": "2026-27",
+   "story": "New Orleans Pelicans visit Sacramento Kings. Records before tip-off: Sacramento Kings 3-20 and New Orleans Pelicans 7-18. Head-to-head: Meeting number 3 this season.",
+   "vids": [
+    {
+     "id": "gbmERYpYluA",
+     "src": "Gametime Highlights",
+     "len": 574
+    }
+   ],
+   "rating": 1,
+   "score": 4
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-14",
+   "home": "Charlotte Hornets",
+   "away": "Toronto Raptors",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "Y7hNUjGIGVw",
+   "id": "nba-2026-12-14-charlotte-hornets",
+   "season": "2026-27",
+   "story": "Toronto Raptors visit Charlotte Hornets. Records before tip-off: Charlotte Hornets 6-17 and Toronto Raptors 10-14. Head-to-head: Second meeting of the season.",
+   "vids": [
+    {
+     "id": "Y7hNUjGIGVw",
+     "src": "Gametime Highlights",
+     "len": 595
+    }
+   ],
+   "rating": 2,
+   "score": 5
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-14",
+   "home": "Detroit Pistons",
+   "away": "Brooklyn Nets",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "n_zfIF03KL8",
+   "id": "nba-2026-12-14-detroit-pistons",
+   "season": "2026-27",
+   "story": "Brooklyn Nets visit Detroit Pistons. Records before tip-off: Detroit Pistons 15-9 and Brooklyn Nets 8-16. Head-to-head: Second meeting of the season.",
+   "vids": [
+    {
+     "id": "n_zfIF03KL8",
+     "src": "Gametime Highlights",
+     "len": 558
+    }
+   ],
+   "rating": 3,
+   "score": 8
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-14",
+   "home": "Orlando Magic",
+   "away": "Philadelphia 76ers",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "bVgoJ6q1XlY",
+   "id": "nba-2026-12-14-orlando-magic",
+   "season": "2026-27",
+   "story": "Philadelphia 76ers visit Orlando Magic. Records before tip-off: Orlando Magic 12-11 and Philadelphia 76ers 18-8. Head-to-head: Meeting number 3 this season.",
+   "vids": [
+    {
+     "id": "bVgoJ6q1XlY",
+     "src": "Gametime Highlights",
+     "len": 568
+    }
+   ],
+   "rating": 2,
+   "score": 6
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-14",
+   "home": "Boston Celtics",
+   "away": "Washington Wizards",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "XCiBkJnDc4o",
+   "id": "nba-2026-12-14-boston-celtics",
+   "season": "2026-27",
+   "story": "Washington Wizards visit Boston Celtics. Records before tip-off: Boston Celtics 18-8 and Washington Wizards 9-16. Head-to-head: Second meeting of the season.",
+   "vids": [
+    {
+     "id": "XCiBkJnDc4o",
+     "src": "Gametime Highlights",
+     "len": 594
+    }
+   ],
+   "rating": 1,
+   "score": 3
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-14",
+   "home": "Chicago Bulls",
+   "away": "Miami Heat",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "iUA1alBAmbk",
+   "id": "nba-2026-12-14-chicago-bulls",
+   "season": "2026-27",
+   "story": "Miami Heat visit Chicago Bulls. Records before tip-off: Chicago Bulls 10-14 and Miami Heat 16-8. Head-to-head: First meeting of the season.",
+   "vids": [
+    {
+     "id": "iUA1alBAmbk",
+     "src": "Gametime Highlights",
+     "len": 589
+    }
+   ],
+   "rating": 2,
+   "score": 7
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-14",
+   "home": "Dallas Mavericks",
+   "away": "Milwaukee Bucks",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "sCdHLA0Pkho",
+   "id": "nba-2026-12-14-dallas-mavericks",
+   "season": "2026-27",
+   "story": "Milwaukee Bucks visit Dallas Mavericks. Records before tip-off: Dallas Mavericks 13-10 and Milwaukee Bucks 5-21. Head-to-head: First meeting of the season.",
+   "vids": [
+    {
+     "id": "sCdHLA0Pkho",
+     "src": "Gametime Highlights",
+     "len": 588
+    }
+   ],
+   "rating": 1,
+   "score": 4
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-14",
+   "home": "Memphis Grizzlies",
+   "away": "Golden State Warriors",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "ydiAI9cs5XM",
+   "id": "nba-2026-12-14-memphis-grizzlies",
+   "season": "2026-27",
+   "story": "Golden State Warriors visit Memphis Grizzlies. Records before tip-off: Memphis Grizzlies 17-9 and Golden State Warriors 14-10. Head-to-head: Meeting number 3 this season.",
+   "vids": [
+    {
+     "id": "ydiAI9cs5XM",
+     "src": "Gametime Highlights",
+     "len": 591
+    }
+   ],
+   "rating": 3,
+   "score": 9
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-14",
+   "home": "Houston Rockets",
+   "away": "New York Knicks",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "GvLlnxFEjvM",
+   "id": "nba-2026-12-14-houston-rockets",
+   "season": "2026-27",
+   "story": "New York Knicks visit Houston Rockets. Records before tip-off: Houston Rockets 19-6 and New York Knicks 13-12. Head-to-head: First meeting of the season.",
+   "vids": [
+    {
+     "id": "GvLlnxFEjvM",
+     "src": "Gametime Highlights",
+     "len": 593
+    }
+   ],
+   "rating": 2,
+   "score": 7
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-14",
+   "home": "Phoenix Suns",
+   "away": "Atlanta Hawks",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "NgymGRpT_dU",
+   "id": "nba-2026-12-14-phoenix-suns",
+   "season": "2026-27",
+   "story": "Atlanta Hawks visit Phoenix Suns. Records before tip-off: Phoenix Suns 10-14 and Atlanta Hawks 15-9. Head-to-head: First meeting of the season.",
+   "vids": [
+    {
+     "id": "NgymGRpT_dU",
+     "src": "Gametime Highlights",
+     "len": 588
+    }
+   ],
+   "rating": 1,
+   "score": 4
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-14",
+   "home": "Utah Jazz",
+   "away": "Minnesota Timberwolves",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "ZghFwrZixAE",
+   "id": "nba-2026-12-14-utah-jazz",
+   "season": "2026-27",
+   "story": "Minnesota Timberwolves visit Utah Jazz. Records before tip-off: Utah Jazz 7-19 and Minnesota Timberwolves 19-7. Head-to-head: Second meeting of the season.",
+   "vids": [
+    {
+     "id": "ZghFwrZixAE",
+     "src": "Gametime Highlights",
+     "len": 593
+    }
+   ],
+   "rating": 2,
+   "score": 6
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-14",
+   "home": "Los Angeles Lakers",
+   "away": "New Orleans Pelicans",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "6bCY1t7PcQM",
+   "id": "nba-2026-12-14-los-angeles-lakers",
+   "season": "2026-27",
+   "story": "New Orleans Pelicans visit Los Angeles Lakers. Records before tip-off: Los Angeles Lakers 18-6 and New Orleans Pelicans 8-18. Head-to-head: Second meeting of the season.",
+   "vids": [
+    {
+     "id": "6bCY1t7PcQM",
+     "src": "Gametime Highlights",
+     "len": 572
+    }
+   ],
+   "rating": 2,
+   "score": 6
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-15",
+   "home": "Cleveland Cavaliers",
+   "away": "San Antonio Spurs",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "oVbh0ujW4sc",
+   "id": "nba-2026-12-15-cleveland-cavaliers",
+   "season": "2026-27",
+   "story": "San Antonio Spurs visit Cleveland Cavaliers. Records before tip-off: Cleveland Cavaliers 10-15 and San Antonio Spurs 21-6. Head-to-head: First meeting of the season.",
+   "vids": [
+    {
+     "id": "oVbh0ujW4sc",
+     "src": "Gametime Highlights",
+     "len": 592
+    }
+   ],
+   "rating": 3,
+   "score": 9
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-15",
+   "home": "Portland Trail Blazers",
+   "away": "Denver Nuggets",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "d3NzlbcMZKY",
+   "id": "nba-2026-12-15-portland-trail-blazers",
+   "season": "2026-27",
+   "story": "Denver Nuggets visit Portland Trail Blazers. Records before tip-off: Portland Trail Blazers 15-10 and Denver Nuggets 13-10. Head-to-head: Second meeting of the season.",
+   "vids": [
+    {
+     "id": "d3NzlbcMZKY",
+     "src": "Gametime Highlights",
+     "len": 585
+    }
+   ],
+   "rating": 2,
+   "score": 6
   }
  ],
  "teams": {
