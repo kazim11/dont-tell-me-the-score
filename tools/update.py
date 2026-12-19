@@ -71,6 +71,9 @@ try:  # BBC iPlayer links (Premier League). A change on the BBC page must never 
     dd = json.load(open(data)); a, k, x = bbc.link(dd['fixtures'])
     json.dump(dd, open(data, 'w'), ensure_ascii=False, indent=1)
     print('BBC links added', a, 'kept', k, 'dropped', x)
+    dd = json.load(open(data)); dd['motd'] = bbc.motd(dd.get('motd'))
+    json.dump(dd, open(data, 'w'), ensure_ascii=False, indent=1)
+    print('Match of the Day episodes', len(dd['motd']))
 except BaseException as e:
     print('BBC step skipped:', type(e).__name__)
 print('videos checked', len(flags), 'without a video', flags.count('NONE'), 'short only', flags.count('SHORT'))

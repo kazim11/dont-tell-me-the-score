@@ -2,7 +2,9 @@
 import sys, json, re
 old, new = (json.load(open(p)) for p in sys.argv[1:3])
 bad = []
-if set(old) != set(new): bad.append('top-level keys changed')
+if set(old) - set(new) or set(new) - set(old) - {'motd'}: bad.append('top-level keys changed')
+for x in new.get('motd', []):
+    if set(x) != {'url', 'len', 'date', 'expires'} or not x['url'].startswith('https://www.bbc.co.uk/iplayer/episode/'): bad.append('bad Match of the Day entry')
 keys = set().union(*[set(f) for f in old['fixtures']]) | {'ext'}
 oldf = {f['id']: f for f in old['fixtures']}; newf = {f['id']: f for f in new['fixtures']}
 if not set(oldf) <= set(newf): bad.append('fixtures removed')
