@@ -40,6 +40,23 @@ EPL_DERBIES = [
 UCL_ELITE = {"real-madrid", "barcelona", "bayern-munich", "manchester-city", "liverpool", "arsenal", "paris-saint-germain",
     "internazionale", "chelsea", "atletico-madrid", "borussia-dortmund", "juventus", "ac-milan", "napoli",
     "bayer-leverkusen", "manchester-united", "tottenham-hotspur", "newcastle-united", "aston-villa"}
+# Club prestige: how much pull a club has with fans and the media, known before kick-off.
+BIG_A = {"real-madrid", "barcelona", "bayern-munich", "manchester-city", "liverpool", "arsenal", "paris-saint-germain",
+    "manchester-united", "chelsea", "internazionale", "juventus", "ac-milan", "atletico-madrid", "tottenham-hotspur"}
+BIG_B = {"napoli", "borussia-dortmund", "newcastle-united", "aston-villa", "bayer-leverkusen", "sevilla", "as-roma",
+    "benfica", "fc-porto", "sporting-cp", "athletic-club", "real-sociedad", "villarreal", "real-betis", "psv-eindhoven",
+    "galatasaray", "lazio", "atalanta", "leeds-united", "everton", "west-ham-united"}
+NBA_MARQUEE = {"los-angeles-lakers", "boston-celtics", "golden-state-warriors", "new-york-knicks", "chicago-bulls", "miami-heat"}
+
+def prestige(a, b):
+    """0-65. 20 per top club, 8 per second-tier club, +25 when two top clubs meet, +10 for top v second tier."""
+    ta = 20 if a in BIG_A else 8 if a in BIG_B else 0
+    tb = 20 if b in BIG_A else 8 if b in BIG_B else 0
+    p = ta + tb
+    if ta == 20 and tb == 20: p += 25
+    elif 20 in (ta, tb) and 8 in (ta, tb): p += 10
+    return p
+
 LEAGUE = {"laliga": ("esp.1", LALIGA_DERBIES), "epl": ("eng.1", EPL_DERBIES), "ucl": ("uefa.champions", [])}
 
 NBA_RIVALS = [
@@ -83,6 +100,8 @@ def soccer_score(comp, table, sport):
     if is_pair(hs, as_, LEAGUE[sport][1]): st += 45
     if abs(rh - ra) <= 3: st += 15
     if min(rh, ra) <= 2: st += 10
+    st += prestige(hs, as_)
+    if comp.get("geoBroadcasts") or comp.get("broadcasts"): st += 5
     st = min(st, 100)
     # drama
     goals = []
@@ -108,14 +127,15 @@ def soccer_score(comp, table, sport):
         leader = new
     total = len(goals)
     margin = abs(g[h["id"]] - g[a["id"]])
-    dr = min(total * 8, 40) + late * 10 + late_swing * 12 + changes * 8 + reds * 8 + pens * 4
+    dr = min(total * 14, 85) + late * 10 + late_swing * 12 + changes * 8 + reds * 8 + pens * 4
     if margin <= 1 and total > 0: dr += 15
-    if margin >= 4: dr -= 15
+    if margin >= 4: dr -= 8
+    if min(g[h['id']], g[a['id']]) >= 1 and total >= 3: dr += 8  # both sides scoring
     if total == 0: dr -= 10
     # underdog (ranked 6+ places lower) avoided defeat
     hw = h.get("winner"); aw = a.get("winner")
     if (rh - ra >= 6 and not aw) or (ra - rh >= 6 and not hw): dr += 15
-    return st, max(0, min(dr, 100))
+    return st, max(0, dr)
 
 # ---------- NBA ----------
 def nba_score(ev):
@@ -135,6 +155,8 @@ def nba_score(ev):
     nat = [b for b in comp.get("geoBroadcasts", []) if b.get("market", {}).get("type") == "National"]
     if any(b["media"]["shortName"] not in ("NBA TV", "NBA League Pass") for b in nat): st += 30
     if is_pair(hs, as_, NBA_RIVALS): st += 20
+    if hs in NBA_MARQUEE: st += 8
+    if as_ in NBA_MARQUEE: st += 8
     st = min(st, 100)
 
     s = get(f"{API}/basketball/nba/summary?event={ev['id']}")
@@ -176,25 +198,30 @@ def nba_score(ev):
     dr += 20 if winner_def >= 15 else 10 if winner_def >= 10 else 0
     if top_pts >= 40: dr += 10
     if margin > 20: dr -= 15
-    return st, max(0, min(dr, 100))
+    return st, max(0, dr)
 
-RANGE = {1: (2, 4), 2: (5, 7), 3: (8, 10)}
+# Five levels: 5 💎 Don't miss (9.0-10), 4 🔥 Must watch (8.0-8.9), 3 🍿 Worth a watch (6.0-7.9),
+# 2 🙂 Casual watch (4.0-5.9), 1 😴 Skip (2.0-3.9). Share of games, best first: 8%, 12%, 30%, 30%, 20%.
+RANGE = {5: (9.0, 10.0), 4: (8.0, 8.9), 3: (6.0, 7.9), 2: (4.0, 5.9), 1: (2.0, 3.9)}
+SHARE = [(5, .08), (4, .12), (3, .30), (2, .30), (1, .20)]
 
 def band(items):
-    """items: list of (id, total, stakes). Top ~20% -> 3, bottom ~30% -> 1, else 2. High stakes never 1.
-    Also a 1-10 score: spread by rank inside the band's range (😴 2-4, 🍿 5-7, 🔥 8-10)."""
+    """items: list of (id, total, stakes) for one league. Ranked best first into five levels.
+    High-stakes games (stakes >= 60) never go below level 2. Score spread by rank inside the level's range."""
     order = sorted(items, key=lambda x: -x[1])
     n = len(order); out = {}
-    n3 = max(1, round(n * .2)); n1 = round(n * .3)
+    cuts, acc = [], 0.0
+    for lvl, sh in SHARE:
+        acc += sh; cuts.append((lvl, round(acc * n)))
     for i, (fid, tot, st) in enumerate(order):
-        r = 3 if i < n3 else 1 if i >= n - n1 else 2
-        if st >= 60 and r < 2: r = 2
-        out[fid] = [r, None]
-    for r, (lo, hi) in RANGE.items():
-        ids = [fid for fid, _, _ in order if out[fid][0] == r]
+        lvl = next(l for l, c in cuts if i < c) if i < cuts[-1][1] else 1
+        if st >= 60 and lvl < 2: lvl = 2
+        out[fid] = [lvl, None]
+    for lvl, (lo, hi) in RANGE.items():
+        ids = [fid for fid, _, _ in order if out[fid][0] == lvl]
         k = len(ids)
         for j, fid in enumerate(ids):
-            out[fid][1] = hi if k == 1 else round(hi - (hi - lo) * j / (k - 1))
+            out[fid][1] = round(lo + (hi - lo) * .75, 1) if k == 1 else round(hi - (hi - lo) * j / (k - 1), 1)
     return {fid: tuple(v) for fid, v in out.items()}
 
 def main():
@@ -226,7 +253,11 @@ def main():
                 res[fid] = nba_score(ev)
     ratings = {}
     for sport in ("laliga", "epl", "ucl", "nba"):
-        items = [(fid, .4 * s + .6 * d, s) for fid, (s, d) in res.items() if fid.startswith(sport)]
+        lg = {fid: v for fid, v in res.items() if fid.startswith(sport)}
+        ds = sorted(d for _, d in lg.values())
+        # Drama as a percentile within the league (0-100): no ceiling, so top games do not tie.
+        pct = lambda d: 100.0 * (sum(1 for x in ds if x < d) + .5 * sum(1 for x in ds if x == d)) / len(ds)
+        items = [(fid, .4 * s + .6 * pct(d), s) for fid, (s, d) in lg.items()]
         ratings.update(band(items))
     for f in done:
         r, sc = ratings.get(f["id"], (None, None))
