@@ -1,4 +1,6 @@
-{"version":"1.20.6","date":"2026-12-19","releases":[
+{"version":"1.20.8","date":"2026-12-19","releases":[
+{"v":"1.20.8","date":"2026-12-19","notes":["Desktop video player has a visible full screen icon again, which opens YouTube's own full screen. The home page tag line uses two different fonts."]},
+{"v":"1.20.7","date":"2026-12-19","notes":["Week and day headers now stick and shrink as you scroll in every browser, not just the ones with scroll-driven animations."]},
 {"v":"1.20.6","date":"2026-12-19","notes":["Week, matchday and day headers no longer take the league colour. They keep the frosted look and shrink-on-scroll on desktop, as on phones."]},
 {"v":"1.20.5","date":"2026-12-19","notes":["The row of league links is back in the desktop top bar, with league colours on hover and selection and readable text while the colour fades in. Phones keep the menu button. The player bar changes stay."]},
 {"v":"1.20.4","date":"2026-12-19","notes":["The gold \"the Score\" in the app title is darker in light mode so it is easier to read."]},

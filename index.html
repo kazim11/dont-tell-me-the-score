@@ -398,8 +398,7 @@ body.dock #pl.on::before{content:"";position:absolute;left:-1px;top:0;bottom:0;w
  /* 2. week and day headings stick under the top bar and shrink a little as their section scrolls away */
  .grp{view-timeline:--g block}
  .gh{position:sticky;top:61px;z-index:3;background:var(--bg);padding-top:8px}
- .gh>div:first-child{transform-origin:left center;animation:ghShrink linear both;animation-timeline:--g;animation-range:exit 0% exit 70%}
- @keyframes ghShrink{to{transform:scale(.84)}}
+ .gh>div:first-child{transform-origin:left center}
  /* 3. a thin line in the league colour grows across the top as you scroll */
  /* 5. the Spotlight eases up to full size as it reaches the middle of the screen */
  .spot{animation:spotIn linear both;animation-timeline:view();animation-range:entry 10% cover 45%}
@@ -598,7 +597,8 @@ body[data-sport]:not([data-sport=""]) .head .sub{opacity:.92}
 body[data-sport]:not([data-sport=""]) .head .vtag{color:rgba(255,255,255,.7)}
 body[data-sport]:not([data-sport=""]) .tools{margin-top:18px}
 /* Home page: tag line, league menu in each league's header colour, coming soon */
-body:not([data-sport]) h1,body[data-sport=""] h1{font-size:clamp(30px,8.6vw,52px);line-height:1.06;text-wrap:balance;margin:12px 0 12px}
+body:not([data-sport]) h1,body[data-sport=""] h1{font-size:clamp(22px,8.8vw,56px);line-height:1.04;margin:12px 0 12px}
+.tg{display:block;flex:1;min-width:0}.tg1,.tg2{display:block}.tg1{font:700 1em/1.04 "Space Grotesk",system-ui,sans-serif;letter-spacing:-.02em}.tg2{margin-top:.5em;font:400 .32em/1.2 "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.22em;text-transform:uppercase;color:var(--em,var(--gold))}
 .lm-h{display:flex;justify-content:space-between;margin:26px 0 10px;font:700 10px "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
 .lmenu{margin-top:0}
 .lcard{border:0;border-left:0;background:var(--c);color:#fff;box-shadow:0 6px 14px rgba(0,0,0,.22)}
@@ -608,8 +608,8 @@ body:not([data-sport]) h1,body[data-sport=""] h1{font-size:clamp(30px,8.6vw,52px
 .lsoon{gap:10px}
 .lcs{display:flex;align-items:center;justify-content:space-between;gap:12px;min-width:0;padding:14px 18px;border:1.5px dashed var(--line);border-left:6px solid var(--c);border-radius:var(--r);color:var(--ink)}
 .lcs .lc-t b{font-size:18px}.lcs-tag{flex:none;font:700 9px "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--line);border-radius:99px;padding:5px 9px;color:var(--mute)}
-/* Week and day headers: frosted glass on desktop too, same as phones */
-.gh{background:var(--glass);-webkit-backdrop-filter:blur(20px) saturate(1.7);backdrop-filter:blur(20px) saturate(1.7)}
+/* Week and day headers: sticky and frosted glass in every browser */
+.gh{position:sticky;top:61px;z-index:3;padding-top:8px;background:var(--glass);-webkit-backdrop-filter:blur(20px) saturate(1.7);backdrop-filter:blur(20px) saturate(1.7)}
 /* Top bar: the league colour leaks in on scroll; league links use their header colour on hover and when selected */
 #bk{position:absolute;inset:0;z-index:-1;background:var(--c);opacity:0;pointer-events:none;will-change:opacity}
 .bar.cv .brand span,.bar.cv .mini{color:var(--bt)}.bar.cv .brand em{color:var(--be)}.bar.cv nav.top a:not([aria-current]):not(:hover):not(:focus-visible){color:var(--bt)}.bar.cv .mode,.bar.cv #lgBtn{color:var(--bt);border-color:color-mix(in srgb,var(--bt) 40%,transparent)}
@@ -623,6 +623,8 @@ nav.tabs a[style][aria-current=page]{color:var(--ink)}nav.tabs a[style][aria-cur
 #pl .top{justify-content:flex-start}
 #pl .top #plT{flex:1;min-width:0}
 #pl .top #snd{margin-right:0}
+#fsb{display:none}
+@media(min-width:1100px){#box{position:relative}#fsb{display:grid;position:absolute;right:14px;bottom:88px;z-index:6;place-items:center;width:36px;height:36px;border:0;background:none;color:#fff;cursor:pointer;opacity:.9}#fsb:hover,#fsb:focus-visible{opacity:1;outline:none;color:var(--gold)}#timec{right:56px}}
 /* Light mode: more contrast */
 :root[data-theme=light] .tl{background:#fffefb;box-shadow:0 0 0 1px rgba(60,40,15,.28),0 10px 22px rgba(60,40,10,.26)}
 :root[data-theme=light] .tl-up{background:color-mix(in srgb,var(--h) 100%,#000 0%);background:oklch(from var(--h) calc(l - .02) calc(c * 1.25) h)}
@@ -662,7 +664,7 @@ nav.tabs a[style][aria-current=page]{color:var(--ink)}nav.tabs a[style][aria-cur
 <main id="out"></main>
 </div>
 <footer>
-<details id="chg"><summary>Version <span id="ver">1.20.6</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.20.8</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
@@ -670,7 +672,7 @@ nav.tabs a[style][aria-current=page]{color:var(--ink)}nav.tabs a[style][aria-cur
 
 <div id="pl" role="dialog" aria-modal="true" aria-label="Highlights player">
 <div class="top"><b id="plT"></b><button id="snd" type="button" hidden aria-label="Unmute"></button><button id="close" type="button" aria-label="Close video"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
-<div id="stage"><div id="box"><div id="yt"></div><div id="shield" aria-hidden="true"><span>shh. title hidden</span></div><div id="timec" aria-hidden="true"></div><div id="botc" aria-hidden="true"></div><div id="tailc" aria-hidden="true">Last seconds hidden, so no other games show</div>
+<div id="stage"><div id="box"><button id="fsb" type="button" aria-label="Full screen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button><div id="yt"></div><div id="shield" aria-hidden="true"><span>shh. title hidden</span></div><div id="timec" aria-hidden="true"></div><div id="botc" aria-hidden="true"></div><div id="tailc" aria-hidden="true">Last seconds hidden, so no other games show</div>
 <div id="adnote" hidden>Advert, your highlight starts next</div><div id="cover"><img class="wm" id="wm" alt="" hidden><div class="pb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg></div><div class="ld" aria-hidden="true"><b></b></div><div id="coverMsg">Tap to play</div><button id="nxt" type="button" hidden>Try the next source</button></div></div></div>
 <div id="pc" aria-label="Video controls"><button id="pcBack" type="button" aria-label="Back 10 seconds">-10</button><button id="pcPlay" type="button" aria-label="Play or pause"><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg></button><button id="pcFwd" type="button" aria-label="Forward 10 seconds">+10</button><input id="pcSeek" type="range" min="0" max="1000" value="0" aria-label="Position in the video"><span id="pcT"></span></div>
 <div id="src" role="radiogroup" aria-label="Choose highlights" hidden></div>
@@ -839,7 +841,7 @@ function render(){const k=route(),s=sports.find(x=>x.key===k);navs();
  if(lastRoute!==null&&lastRoute!==k){const o=$('out');o.classList.remove('pg');void o.offsetWidth;o.classList.add('pg');setTimeout(()=>o.classList.remove('pg'),320)}lastRoute=k;
  document.documentElement.style.setProperty('--c',s?s.colour:'#c4a052');
  $('eyebrow').textContent=s?(fx.find(f=>f.sport===k)?season(fx.find(f=>f.sport===k))+' season':''):new Date().toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'});
- document.body.dataset.sport=s?s.key:'';$('h1').innerHTML=s?logo(s)+esc(dn(s)):'The cinema of sport.<br>Spoiler free.';$('mini').textContent=s?s.name:'';
+ document.body.dataset.sport=s?s.key:'';$('h1').innerHTML=s?logo(s)+esc(dn(s)):'<span class="tg"><span class="tg1">The cinema of sport.</span><span class="tg2">Spoiler free.</span></span>';$('mini').textContent=s?s.name:'';
  $('tools').hidden=!s;
  const n=fx.filter(f=>(!s||f.sport===k)&&ready(f)).length;
  
@@ -866,6 +868,14 @@ addEventListener('scroll',()=>$('bar').classList.toggle('edge',scrollY>40),{pass
  new MutationObserver(()=>requestAnimationFrame(meas)).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
  addEventListener('scroll',()=>{if(!q){q=1;requestAnimationFrame(upd)}},{passive:true});addEventListener('resize',meas);addEventListener('hashchange',()=>requestAnimationFrame(meas));document.fonts?.ready.then(meas);
  window.__measBar=meas;new MutationObserver(()=>requestAnimationFrame(meas)).observe($('out'),{childList:true})}
+
+// Week and day headers: once stuck under the top bar they shrink as their section scrolls away. Plain scroll + rAF so it works in every browser.
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){let q=0,prev=new Map();
+ const run=()=>{q=0;const gs=document.querySelectorAll('.grp>.gh');if(!gs.length)return;const top=parseFloat(getComputedStyle(gs[0]).top)||0,vh=innerHeight,rd=[];
+  for(const g of gs){const r=g.getBoundingClientRect(),b=g.parentElement.getBoundingClientRect().bottom;if(b<top-40||r.top>vh)continue;const rem=b-(top+r.height);rd.push([g,r.top<=top+1?Math.min(1,Math.max(0,1-rem/110)):0])}
+  for(const [g,v] of rd){const k=Math.round(v*50)/50;if(prev.get(g)===k)continue;prev.set(g,k);const d=g.firstElementChild;d.style.transform=k?'scale('+(1-.16*k).toFixed(3)+')':''}};
+ const go=()=>{if(!q){q=1;requestAnimationFrame(run)}};
+ addEventListener('scroll',go,{passive:true});addEventListener('resize',go);new MutationObserver(()=>{prev=new Map();go()}).observe($('out'),{childList:true,subtree:true})}
 
 let tt,undoFn=null;const toast=(m,u)=>{$('tmsg').textContent=m;undoFn=u||null;$('undo').hidden=!u;$('toast').classList.add('on');clearTimeout(tt);tt=setTimeout(()=>$('toast').classList.remove('on'),u?5000:2200)};
 $('undo').addEventListener('click',()=>{const f=undoFn;undoFn=null;$('toast').classList.remove('on');f?.()});
@@ -1049,6 +1059,7 @@ $('pcBack').addEventListener('click',()=>skip(-10));$('pcFwd').addEventListener(
  $('pcSeek').addEventListener('change',e=>seekTo(e.target.value,true))}
 const skip=d=>{if(player?.seekTo&&pReady)player.seekTo(Math.max(0,player.getCurrentTime()+d),true)};
 const fullscreen=()=>{const f=player&&player.getIframe&&player.getIframe();if(!f)return;const d=document,fe=d.fullscreenElement||d.webkitFullscreenElement;if(fe)(d.exitFullscreen||d.webkitExitFullscreen).call(d);else{const r=(f.requestFullscreen||f.webkitRequestFullscreen)?.call(f);r&&r.catch&&r.catch(()=>{})}};
+$('fsb').addEventListener('click',fullscreen);
 addEventListener('blur',()=>setTimeout(()=>{const a=document.activeElement;if(a&&a.tagName==='IFRAME'&&$('pl').classList.contains('on')){refocus=true;a.blur();window.focus();setTimeout(()=>{refocus=false},400)}},60));
 addEventListener('keydown',e=>{if(!$('pl').classList.contains('on')||e.ctrlKey||e.metaKey||e.altKey)return;
  const t=e.target,tag=t&&t.tagName;if(tag==='INPUT'||tag==='TEXTAREA'||tag==='SELECT'||t?.isContentEditable||t?.getAttribute?.('role')==='separator')return;
