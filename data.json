@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:03:51Z",
+ "updated": "2026-12-19T23:44:12Z",
  "sports": [
   {
    "key": "laliga",
@@ -489,8 +489,19 @@
    "num": 4,
    "season": "2026-27",
    "story": "Saturday night under the lights at Spotify Camp Nou. Lamine Yamal leads the hosts, while Real Sociedad bring Mikel Oyarzabal, who scored Spain's winner in the Euro 2024 final. Table: Barcelona lead on 48 points from 17 games, eight clear of Real Madrid, and have won their last five in all competitions. Real Sociedad are 6th on 25. Head-to-head: Last 5 meetings, Barcelona won 3, Real Sociedad won 2. Most recent, January 2026: Real Sociedad won.",
-   "vids": [],
-   "vid": "",
+   "vids": [
+    {
+     "id": "y4r-IIDVqWY",
+     "src": "LALIGA EA SPORTS",
+     "len": 194
+    },
+    {
+     "id": "eI0LgvGgLqs",
+     "src": "LALIGA EA SPORTS",
+     "len": 168
+    }
+   ],
+   "vid": "y4r-IIDVqWY",
    "rating": 3,
    "score": 6.5
   },
