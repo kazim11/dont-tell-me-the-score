@@ -1,4 +1,5 @@
-{"version":"1.12.4","date":"2026-12-19","releases":[
+{"version":"1.12.5","date":"2026-12-19","releases":[
+{"v":"1.12.5","date":"2026-12-19","notes":["On phones the source (channel and length) now always shows under the video, even when a game has only one."]},
 {"v":"1.12.4","date":"2026-12-19","notes":["On phones the video pane is much shorter: the empty black space above and below the picture is trimmed. The title and bottom covers are unchanged."]},
 {"v":"1.12.3","date":"2026-12-19","notes":["Removed the thin scroll line at the top. On phones only YouTube's own position bar is used. The top bar and tab bar now use an iOS Liquid Glass look: a floating, frosted tab bar. The close button is now just a larger cross."]},
 {"v":"1.12.2","date":"2026-12-19","notes":["On phones the picture now follows your finger as you drag the position slider under the video."]},
