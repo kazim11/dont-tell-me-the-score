@@ -1,0 +1,48 @@
+# One-off probe (test branch only): shows the SHAPE of the BBC iPlayer group page data (field names and types, never text).
+name: BBC probe
+on:
+  push:
+    branches: [test]
+    paths: ['.github/workflows/bbc-probe.yml']
+  workflow_dispatch:
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Shape of the data
+        run: |
+          curl -s -m 30 -A "Mozilla/5.0 (compatible; personal-highlights-checker)" -o /tmp/p.html https://www.bbc.co.uk/iplayer/group/m002hrg6
+          python3 - <<'PY'
+          import re, json
+          h = open('/tmp/p.html', encoding='utf8').read()
+          for m in re.finditer(r'<script[^>]*>(.*?)</script>', h, re.S):
+              s = m.group(1)
+              if '__IPLAYER_REDUX_STATE__' in s:
+                  j = s[s.index('{'):s.rindex('}') + 1]
+                  d = json.loads(j); print('redux state top keys:', list(d)[:20])
+                  def walk(o, path, out):
+                      if isinstance(o, dict):
+                          if 'id' in o and ('title' in o or 'subtitle' in o) and len(out) < 1:
+                              out.append((path, {k: type(v).__name__ if isinstance(v, (str, int, float)) and k not in ('type', 'id') else (v if k == 'type' else type(v).__name__) for k, v in o.items()}))
+                          for k, v in o.items(): walk(v, path + '/' + k, out)
+                      elif isinstance(o, list):
+                          for i, v in enumerate(o[:50]): walk(v, path + '[]', out)
+                  eps = []
+                  def find(o):
+                      if isinstance(o, dict):
+                          if o.get('type') == 'episode' or 'programme_type' in o: eps.append(o)
+                          for v in o.values(): find(v)
+                      elif isinstance(o, list):
+                          for v in o: find(v)
+                  find(d); print('episode objects:', len(eps))
+                  print('outsideUKResponse:', type(d['outsideUKResponse']).__name__, str(d['outsideUKResponse'])[:60] if isinstance(d['outsideUKResponse'], (bool, int)) else '')
+                  if eps:
+                      e = eps[0]
+                      print('episode keys:', {k: (v if isinstance(v, (bool, int, float)) else type(v).__name__) for k, v in e.items()})
+                      print('episode types:', sorted({x.get('type') for x in eps}), 'programme_type values:', sorted({str(x.get('programme_type')) for x in eps}))
+                      print('nested keys:', {k: list(v)[:12] for k, v in e.items() if isinstance(v, dict)})
+                      print('lengths of title, subtitle, id:', [len(str(e.get(k, ''))) for k in ('title', 'subtitle', 'id')])
+                      print('date-like fields:', {k: re.sub(r'\d', '9', str(v)) for k, v in eps[0].items() if isinstance(v, (str, int)) and re.search(r'date|time|avail|expire|release', k, re.I)})
+                      print('id format:', re.sub(r'[a-z0-9]', 'x', str(eps[0].get('id'))))
+          PY
