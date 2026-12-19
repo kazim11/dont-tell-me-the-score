@@ -111,5 +111,11 @@ jobs:
                   print('result keys', {k: (v if isinstance(v, (bool, int, float)) else (re.sub(r'[A-Za-z]', 'a', re.sub(r'\\d', '9', v))[:30] if isinstance(v, str) and len(v) < 40 else type(v).__name__)) for k, v in r0.items()})
                   for k, v in r0.items():
                       if isinstance(v, dict): print('  nested', k, {a: (type(b).__name__ if not isinstance(b, (int, bool)) else b) for a, b in list(v.items())[:12]})
+                  ep0 = [x['episode'] for x in r]
+                  mask = lambda t: re.sub(r'[A-Za-z]+', 'a', re.sub(r'\\d', '9', str(t)))[:50]
+                  print('labels shapes', sorted({json.dumps({k: mask(v) for k, v in x['labels'].items()}) for x in ep0})[:4])
+                  print('title/subtitle keys', list(ep0[0]['title']), list(ep0[0]['subtitle']), 'synopsis keys', list(ep0[0]['synopsis']))
+                  print('version keys', [sorted(x['versions'][0]) for x in ep0][:2], 'durations', [x['versions'][0].get('duration') for x in ep0])
+                  print('live flags', [x['live'] for x in ep0])
                   print('types seen', sorted({str(x.get('type')) for x in out}))
           PY
