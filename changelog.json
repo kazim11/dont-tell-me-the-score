@@ -1,4 +1,5 @@
-{"version":"1.22.5","date":"2026-12-19","releases":[
+{"version":"1.22.6","date":"2026-12-19","releases":[
+{"v":"1.22.6","date":"2026-12-19","notes":["Sticky week and matchday headers are now slightly frosted and see-through, so the tickets scrolling underneath show blurred through them. Simpler and works in more browsers."]},
 {"v":"1.22.5","date":"2026-12-19","notes":["BBC iPlayer links now show how long the programme is, in minutes."]},
 {"v":"1.22.4","date":"2026-12-19","notes":["The Liquid Glass look on sticky headers is stronger and easier to see: more blur, a brighter light edge and a clearer shadow. Browsers without blur get a solid header instead."]},
 {"v":"1.22.3","date":"2026-12-19","notes":["Week, matchweek, matchday and day headers get a Liquid Glass look as they stick under the top bar: the glass fades in, with a soft light edge and a gentle shadow, in dark and light mode. Also fixed a script error in the highlight source list."]},
