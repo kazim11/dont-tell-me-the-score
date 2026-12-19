@@ -89,9 +89,10 @@ def motd(old=None):
         end = str((v.get('availability') or {}).get('end', ''))
         if not dm or not end: continue
         out['https://www.bbc.co.uk/iplayer/episode/' + e['id']] = {'url': 'https://www.bbc.co.uk/iplayer/episode/' + e['id'], 'len': dur(v),
-            'date': f"{dm.group(3)}-{dm.group(2)}-{dm.group(1)}", 'expires': end}
+            'date': f"{dm.group(3)}-{dm.group(2)}-{dm.group(1)}", 'expires': end[:10], 'end': end}
     def alive(x):
-        t = datetime.datetime.fromisoformat(x['expires'].replace('Z', '+00:00'))
+        e = x.get('end') or (x['expires'] if len(x['expires']) > 10 else x['expires'] + 'T23:59:59Z')
+        t = datetime.datetime.fromisoformat(e.replace('Z', '+00:00'))
         return (t if t.tzinfo else t.replace(tzinfo=datetime.timezone.utc)) > now
-    keep = [x for x in out.values() if alive(x)]
+    keep = [{'url': x['url'], 'len': x['len'], 'date': x['date'], 'expires': x['expires'][:10]} for x in out.values() if alive(x)]
     return sorted(keep, key=lambda x: x['date'], reverse=True)
