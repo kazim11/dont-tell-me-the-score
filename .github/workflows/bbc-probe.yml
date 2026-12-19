@@ -106,5 +106,10 @@ jobs:
                       elif isinstance(o, list):
                           for v in o: find(v, out, depth + 1)
                   out = []; find(d, out); print('episode-type objects', len(out), 'distinct ids', len({x['id'] for x in out}))
+                  r = d['entities']['results']; print('results type', type(r).__name__, len(r))
+                  r0 = r[0] if isinstance(r, list) else list(r.values())[0]
+                  print('result keys', {k: (v if isinstance(v, (bool, int, float)) else (re.sub(r'[A-Za-z]', 'a', re.sub(r'\\d', '9', v))[:30] if isinstance(v, str) and len(v) < 40 else type(v).__name__)) for k, v in r0.items()})
+                  for k, v in r0.items():
+                      if isinstance(v, dict): print('  nested', k, {a: (type(b).__name__ if not isinstance(b, (int, bool)) else b) for a, b in list(v.items())[:12]})
                   print('types seen', sorted({str(x.get('type')) for x in out}))
           PY
