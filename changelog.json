@@ -1,4 +1,5 @@
-{"version":"1.7.1","date":"2026-12-19","releases":[
+{"version":"1.7.2","date":"2026-12-19","releases":[
+{"v":"1.7.2","date":"2026-12-19","notes":["Timings panel now logs the player state, to find out why videos start slowly."]},
 {"v":"1.7.1","date":"2026-12-19","notes":["Videos are preloaded when you hover over or touch a game, so Watch can start from the buffer."]},
 {"v":"1.7.0","date":"2026-12-19","notes":["Watch ratings reworked: big clubs and heavily covered games count for more, goals carry more weight, and games no longer tie at the top."]},
 {"v":"1.6.1","date":"2026-12-19","notes":["Hidden Timings panel (add ?debug=1 to the address) to measure how long videos take to start."]},

@@ -337,6 +337,7 @@ body.dock #pl.on::before{content:"";position:absolute;left:-1px;top:0;bottom:0;w
 @keyframes sweep{from{transform:translateX(-100%)}to{transform:translateX(300%)}}
 @keyframes fadein{from{opacity:0}}
 #tm{position:fixed;left:8px;bottom:8px;z-index:60;max-width:min(92vw,340px);padding:10px 12px;border-radius:8px;background:rgba(0,0,0,.82);color:#e8d9b5;font:11px/1.45 ui-monospace,Menlo,monospace;white-space:pre-wrap;pointer-events:none}
+#adnote{position:absolute;left:50%;bottom:10px;transform:translateX(-50%);z-index:5;background:rgba(0,0,0,.8);color:#e8d9b5;padding:6px 12px;border-radius:99px;font:600 12px Inter,system-ui,sans-serif;white-space:nowrap;pointer-events:none}
 #pl .top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:16px 20px}
 #pl .top b{font-size:22px;font-weight:500}
 #stage{position:relative;flex:1;display:flex;align-items:center;justify-content:center;padding:0 12px}
@@ -484,7 +485,7 @@ body.dock #pl.on::before{content:"";position:absolute;left:-1px;top:0;bottom:0;w
 <main id="out"></main>
 </div>
 <footer>
-<details id="chg"><summary>Version <span id="ver">1.7.1</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.7.2</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
@@ -493,7 +494,7 @@ body.dock #pl.on::before{content:"";position:absolute;left:-1px;top:0;bottom:0;w
 <div id="pl" role="dialog" aria-modal="true" aria-label="Highlights player">
 <div class="top"><b id="plT"></b><button id="close">Done</button></div>
 <div id="stage"><div id="box"><div id="yt"></div><div id="shield" aria-hidden="true"><span>shh. title hidden</span></div><div id="timec" aria-hidden="true"></div><div id="botc" aria-hidden="true"></div><div id="tailc" aria-hidden="true">Last seconds hidden, so no other games show</div><button id="snd" hidden>Tap for sound</button>
-<div id="cover"><img class="wm" id="wm" alt="" hidden><div class="pb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg></div><div class="ld" aria-hidden="true"><b></b></div><div id="coverMsg">Tap to play</div><button id="nxt" type="button" hidden>Try the next source</button></div></div></div>
+<div id="adnote" hidden>Ad playing. Your highlight starts next.</div><div id="cover"><img class="wm" id="wm" alt="" hidden><div class="pb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg></div><div class="ld" aria-hidden="true"><b></b></div><div id="coverMsg">Tap to play</div><button id="nxt" type="button" hidden>Try the next source</button></div></div></div>
 <div id="src" role="radiogroup" aria-label="Choose highlights" hidden></div>
 <div id="keys" aria-label="Keyboard shortcuts"><span><kbd>Space</kbd> pause</span><span><kbd>←</kbd> <kbd>→</kbd> or <kbd>J</kbd> <kbd>L</kbd> back and forward 10 seconds</span><span><kbd>F</kbd> full screen</span></div>
 <div id="pinfo"></div>
@@ -705,12 +706,15 @@ const cover=(on,msg)=>{$('cover').classList.toggle('off',!on);$('cover').classLi
 {let warmed=false;const warm=e=>{if(warmed||!e.target.closest?.('[data-play]'))return;warmed=true;for(const h of['https://www.youtube-nocookie.com','https://i.ytimg.com','https://www.youtube.com']){const l=document.createElement('link');l.rel='preconnect';l.href=h;document.head.appendChild(l)}api()};
 document.addEventListener('pointerover',warm,{passive:true});document.addEventListener('touchstart',warm,{passive:true})}
 // Timings (only shown with ?debug=1; ?debug=0 turns it off). Records stages from pressing Watch to the video playing. No titles, scores or results.
-const tm={api:0,run:null,runs:[],t0:0,on:(()=>{try{const q=new URLSearchParams(location.search).get('debug');if(q==='1')localStorage.setItem('sfh-debug','1');if(q==='0')localStorage.removeItem('sfh-debug');return localStorage.getItem('sfh-debug')==='1'}catch(e){return false}})(),
- start(pre,rdy){this.t0=performance.now();this.run={n:this.runs.length+1,pre,rdy,st:[],done:false};this.runs.unshift(this.run);this.runs.length=Math.min(this.runs.length,4)},
+const tm={lvl:(()=>{try{return +(localStorage.getItem('sfh-debug')||0)}catch(e){return 0}})(),smp:null,api:0,run:null,runs:[],t0:0,on:(()=>{try{const q=new URLSearchParams(location.search).get('debug');if(q==='1'||q==='2')localStorage.setItem('sfh-debug',q);if(q==='0')localStorage.removeItem('sfh-debug');return localStorage.getItem('sfh-debug')==='1'||localStorage.getItem('sfh-debug')==='2'}catch(e){return false}})(),
+ start(pre,rdy){this.t0=performance.now();this.run={n:this.runs.length+1,pre,rdy,st:[],lg:[],done:false};clearInterval(this.smp);if(this.on){const r=this.run;let last='';this.smp=setInterval(()=>{if(performance.now()-this.t0>25000||this.run!==r){clearInterval(this.smp);return}this.l('tick',true)},500)}this.adCheck(false);this.runs.unshift(this.run);this.runs.length=Math.min(this.runs.length,4)},
+ l(label,quiet){const r=this.run;if(!r||!this.on||!player?.getPlayerState)return;try{const d=Math.round(player.getDuration?.()||0),c=Math.round(player.getCurrentTime?.()||0),st=player.getPlayerState(),k=label+' st'+st+' dur'+d+' at'+c,last=r.lg[r.lg.length-1];if(quiet&&last&&last.slice(last.indexOf(' ')+1)===k.slice(k.indexOf(' ')+1))return;r.lg.push(Math.round(performance.now()-this.t0)+' '+k);this.adCheck(d)}catch(e){}this.draw()},
+ // Suspected ad: the player is running (or loading) but its length is not the highlight's length
+ adCheck(d){if(this.lvl<2)return;const n=document.getElementById('adnote');const want=(vidsOf(cur||{}).find(e=>e.id===curVid)||{}).len;const st=player?.getPlayerState?.();const ad=d&&want&&Math.abs(d-want)>8&&(st===1||st===3);if(n)n.hidden=!ad;if(ad)document.getElementById('cover')?.classList.add('off');this.ad=!!ad},
  m(label){const r=this.run;if(!r||r.done)return;r.st.push([label,Math.round(performance.now()-this.t0)]);this.draw()},
  s(code){const r=this.run;if(!r||r.done)return;if(code===3&&!r.buf){r.buf=1;this.m('Buffering')}if(code===1){r.done=true;r.st.push(['Playing',Math.round(performance.now()-this.t0)]);r.muted=muted;r.pre2=this.pre||'not preloaded';this.pre=null;this.draw()}},
  draw(){if(!this.on)return;let el=document.getElementById('tm');if(!el){el=document.createElement('div');el.id='tm';el.setAttribute('aria-hidden','true');document.body.appendChild(el)}
-  el.textContent=this.runs.map(r=>'Run '+r.n+(r.pre?' | player ready before click':' | player built on click')+(r.done?(r.muted?' | muted':' | sound')+' | '+r.pre2:' | waiting')+'\n'+(this.api&&this.api<this.t0?'script ready before click\n':'')+r.st.map(x=>x[0]+': '+x[1]+' ms').join('\n')).join('\n\n')}};
+  el.textContent=this.runs.map(r=>'Run '+r.n+(r.pre?' | player ready before click':' | player built on click')+(r.done?(r.muted?' | muted':' | sound')+' | '+r.pre2:' | waiting')+'\n'+(this.api&&this.api<this.t0?'script ready before click\n':'')+r.st.map(x=>x[0]+': '+x[1]+' ms').join('\n')+(r.lg.length?'\n--\n'+r.lg.slice(-9).join('\n'):'')).join('\n\n')}};
 // Preload: when a pointer or finger reaches a game, buffer its video (muted, paused, invisible) so pressing Watch can start from the buffer.
 const pre={id:null,ready:false,t:null};
 function prime(f){if(!f||!pReady||!player||$('pl').classList.contains('on')||tm.run&&!tm.run.done&&$('pl').classList.contains('on'))return;const v=pickVid(f);if(!v||pre.id===v)return;
@@ -781,13 +785,13 @@ async function openPlayer(id){cur=fx.find(f=>f.id===id);if(!cur)return;tm.start(
  mkPlayer(curVid);watchBuild()}
 // If the player never gets ready (for example it was built early and the browser held it back), rebuild it once, visibly
 function watchBuild(){setTimeout(()=>{if(pReady||!$('pl').classList.contains('on')||!player)return;try{player.destroy()}catch(e){}player=null;hasVid=false;if(!$('yt')){const d=document.createElement('div');d.id='yt';$('box').prepend(d)}mkPlayer(curVid)},6000)}
-function mkPlayer(vid){if(player)return;muted=!soundOn;hasVid=!!vid;player=new YT.Player('yt',{host:'https://www.youtube-nocookie.com',...(vid?{videoId:vid}:{}),
+function mkPlayer(vid){if(player)return;muted=!soundOn;hasVid=!!vid;player=new YT.Player('yt',{host:new URLSearchParams(location.search).get('yth')==='1'?'https://www.youtube.com':'https://www.youtube-nocookie.com',...(vid?{videoId:vid}:{}),
   playerVars:{autoplay:vid?1:0,mute:soundOn?0:1,controls:1,fs:0,rel:0,iv_load_policy:3,modestbranding:1,playsinline:1,cc_load_policy:0,origin:location.origin,widget_referrer:location.href},
   events:{onReady:()=>{pReady=true;tm.m('Player ready');noCC();watchTail();if(want)go();else if(curVid)cover(true,'Tap to play')},
    onAutoplayBlocked:()=>{if(want||tried)muteStart()},
    onError:e=>failed(e.data),
    onStateChange:e=>{const S=YT.PlayerState;if(pre.id&&!$('pl').classList.contains('on')){if(e.data===S.PLAYING){player.pauseVideo();pre.ready=true}else if(e.data===S.ENDED)pre.id=null;return}
-   playing=e.data===S.PLAYING;tm.s(e.data);
+   playing=e.data===S.PLAYING;tm.l('state '+e.data);tm.s(e.data);
    if(e.data===S.PLAYING){noCC();want=false;tried=true;clearTimeout(kick);cover(false);$('snd').hidden=!muted}
    else if(e.data===S.ENDED){cover(true,'Finished');setW(cur.id,true)}}}})}
 
