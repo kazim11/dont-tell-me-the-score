@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:26:01Z",
+ "updated": "2026-12-19T22:30:32Z",
  "sports": [
   {
    "key": "laliga",
@@ -1640,7 +1640,8 @@
    "ext": [
     {
      "src": "BBC iPlayer",
-     "url": "https://www.bbc.co.uk/iplayer/episode/m0035m4p"
+     "url": "https://www.bbc.co.uk/iplayer/episode/m0035m4p",
+     "len": 3540
     }
    ]
   },
@@ -1670,7 +1671,8 @@
    "ext": [
     {
      "src": "BBC iPlayer",
-     "url": "https://www.bbc.co.uk/iplayer/episode/m0035lq3"
+     "url": "https://www.bbc.co.uk/iplayer/episode/m0035lq3",
+     "len": 4200
     }
    ]
   },
@@ -1700,7 +1702,8 @@
    "ext": [
     {
      "src": "BBC iPlayer",
-     "url": "https://www.bbc.co.uk/iplayer/episode/m003629m"
+     "url": "https://www.bbc.co.uk/iplayer/episode/m003629m",
+     "len": 600
     }
    ]
   },
@@ -1730,7 +1733,8 @@
    "ext": [
     {
      "src": "BBC iPlayer",
-     "url": "https://www.bbc.co.uk/iplayer/episode/m003629q"
+     "url": "https://www.bbc.co.uk/iplayer/episode/m003629q",
+     "len": 600
     }
    ]
   },
@@ -1760,7 +1764,8 @@
    "ext": [
     {
      "src": "BBC iPlayer",
-     "url": "https://www.bbc.co.uk/iplayer/episode/m003629w"
+     "url": "https://www.bbc.co.uk/iplayer/episode/m003629w",
+     "len": 600
     }
    ]
   },
@@ -1790,7 +1795,8 @@
    "ext": [
     {
      "src": "BBC iPlayer",
-     "url": "https://www.bbc.co.uk/iplayer/episode/m00362b1"
+     "url": "https://www.bbc.co.uk/iplayer/episode/m00362b1",
+     "len": 480
     }
    ]
   },
@@ -1820,7 +1826,8 @@
    "ext": [
     {
      "src": "BBC iPlayer",
-     "url": "https://www.bbc.co.uk/iplayer/episode/m00362b3"
+     "url": "https://www.bbc.co.uk/iplayer/episode/m00362b3",
+     "len": 600
     }
    ]
   },
@@ -1850,7 +1857,8 @@
    "ext": [
     {
      "src": "BBC iPlayer",
-     "url": "https://www.bbc.co.uk/iplayer/episode/m00362by"
+     "url": "https://www.bbc.co.uk/iplayer/episode/m00362by",
+     "len": 480
     }
    ]
   },
@@ -1880,7 +1888,8 @@
    "ext": [
     {
      "src": "BBC iPlayer",
-     "url": "https://www.bbc.co.uk/iplayer/episode/m00362c1"
+     "url": "https://www.bbc.co.uk/iplayer/episode/m00362c1",
+     "len": 480
     }
    ]
   },
@@ -1910,7 +1919,8 @@
    "ext": [
     {
      "src": "BBC iPlayer",
-     "url": "https://www.bbc.co.uk/iplayer/episode/m00362hd"
+     "url": "https://www.bbc.co.uk/iplayer/episode/m00362hd",
+     "len": 600
     }
    ]
   },
@@ -1940,7 +1950,8 @@
    "ext": [
     {
      "src": "BBC iPlayer",
-     "url": "https://www.bbc.co.uk/iplayer/episode/m00362hy"
+     "url": "https://www.bbc.co.uk/iplayer/episode/m00362hy",
+     "len": 600
     }
    ]
   },
@@ -1970,7 +1981,8 @@
    "ext": [
     {
      "src": "BBC iPlayer",
-     "url": "https://www.bbc.co.uk/iplayer/episode/m00362jk"
+     "url": "https://www.bbc.co.uk/iplayer/episode/m00362jk",
+     "len": 600
     }
    ]
   },
