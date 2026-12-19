@@ -71,7 +71,7 @@ def link(fixtures):
 MOTD_URL = 'https://www.bbc.co.uk/iplayer/episodes/b007t9y1/match-of-the-day'
 
 def motd(old=None):
-    """Match of the Day episodes as [{url, len, date, expires}], newest first. Only finished (not live) episodes still available.
+    """Match of the Day episodes as [{url, len, date, expires}], newest first. Finished episodes still available, plus the one airing now (live: true).
     Read: id, length text, the broadcast date shown on the page and the availability end time. Titles and descriptions are never kept."""
     h = urllib.request.urlopen(urllib.request.Request(MOTD_URL, headers={'User-Agent': UA}), timeout=30).read().decode('utf8', 'ignore')
     for m in re.finditer(r'<script[^>]*>(.*?)</script>', h, re.S):
@@ -83,16 +83,18 @@ def motd(old=None):
     for x in (old or []): out[x['url']] = x
     for r in d['entities']['results']:
         e = r['episode']
-        if e.get('live'): continue
         v = (e.get('versions') or [{}])[0]
         dm = re.fullmatch(r'(\d\d)/(\d\d)/(\d{4})', str((e.get('subtitle') or {}).get('default', '')).strip())
         end = str((v.get('availability') or {}).get('end', ''))
         if not dm or not end: continue
         out['https://www.bbc.co.uk/iplayer/episode/' + e['id']] = {'url': 'https://www.bbc.co.uk/iplayer/episode/' + e['id'], 'len': dur(v),
-            'date': f"{dm.group(3)}-{dm.group(2)}-{dm.group(1)}", 'expires': end[:10], 'end': end}
+            'date': f"{dm.group(3)}-{dm.group(2)}-{dm.group(1)}", 'expires': end[:10], 'end': end, **({'live': True} if e.get('live') else {})}
+    seen_live = {u for u, x in out.items() if x.get('live') and 'end' in x}
+    for u, x in out.items():
+        if x.get('live') and u not in seen_live: x.pop('live')  # an old live flag is cleared once the page no longer says live
     def alive(x):
         e = x.get('end') or (x['expires'] if len(x['expires']) > 10 else x['expires'] + 'T23:59:59Z')
         t = datetime.datetime.fromisoformat(e.replace('Z', '+00:00'))
         return (t if t.tzinfo else t.replace(tzinfo=datetime.timezone.utc)) > now
-    keep = [{'url': x['url'], 'len': x['len'], 'date': x['date'], 'expires': x['expires'][:10]} for x in out.values() if alive(x)]
+    keep = [{'url': x['url'], 'len': x['len'], 'date': x['date'], 'expires': x['expires'][:10], **({'live': True} if x.get('live') else {})} for x in out.values() if alive(x)]
     return sorted(keep, key=lambda x: x['date'], reverse=True)
