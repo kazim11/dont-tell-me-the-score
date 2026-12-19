@@ -3,6 +3,7 @@ never titles, teams, scores or results.  Usage: python3 -I tools/update.py data.
 Steps: 1 mark finished or postponed games, 2 add new NBA games, 3 link highlight videos (14-day window, no
 fallback), 4 re-rate. Needs env YOUTUBE_API_KEY."""
 import sys, os, re, json, subprocess, datetime, unicodedata, urllib.request
+FAST = '--fast' in sys.argv  # fast lane: only flips, new NBA games at night, videos (newest 50 uploads), ratings if a game finished
 here = os.path.dirname(os.path.abspath(__file__)); data = os.path.abspath(sys.argv[1])
 API = "https://site.api.espn.com/apis/site/v2/sports/"
 PATH = {'epl': 'soccer/eng.1', 'laliga': 'soccer/esp.1', 'ucl': 'soccer/uefa.champions', 'nba': 'basketball/nba'}
@@ -43,20 +44,23 @@ for f in d['fixtures']:
 # 1b. new football fixtures for the next 3 weeks
 sys.path.insert(0, here); import football
 added = {}
-for sp in ('epl', 'laliga', 'ucl'):
+for sp in (() if FAST else ('epl', 'laliga', 'ucl')):
     new = football.build(d['fixtures'], sp, datetime.date.today(), datetime.date.today() + datetime.timedelta(days=21))
     d['fixtures'] += new; added[sp] = len(new)
 json.dump(d, open(data, 'w'), ensure_ascii=False, indent=1)
 print('finished', flipped['done'], 'postponed', flipped['postponed'], 'kick-off times filled', kos, 'new football fixtures', added)
 
 # 2. new NBA games (US Eastern date is about today minus 5 hours)
+NIGHT = FAST and not (0 <= datetime.datetime.now(datetime.timezone.utc).hour < 8)  # NBA games finish overnight (UK)
 et = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=5)).date()
-print(run(os.path.join(here, 'build_nba.py'), data, (et - datetime.timedelta(days=3)).isoformat(), et.isoformat()).strip())
+nba_out = '' if NIGHT else run(os.path.join(here, 'build_nba.py'), data, (et - datetime.timedelta(days=3)).isoformat(), et.isoformat()).strip()
+print(nba_out or 'NBA step skipped')
 
 # 3. highlights, 4. ratings (score.py prints drama figures, so its output is discarded)
-out = run(os.path.join(here, 'collect_api.py'), data, '--write')
+out = run(os.path.join(here, 'collect_api.py'), data, '--write', *(['--depth=50'] if FAST else []))
 flags = [l.split()[1] for l in out.splitlines() if re.match(r'^[a-z]+-\d{4}-\d\d-\d\d-', l)]
 print('videos checked', len(flags), 'without a video', flags.count('NONE'), 'short only', flags.count('SHORT'))
-run(os.path.join(here, 'score.py'), data, '--write')
+if not FAST or flipped['done'] or 'new games 0' not in nba_out.replace('NBA step skipped', 'new games 0'):
+    run(os.path.join(here, 'score.py'), data, '--write')
 left = {s: sum(1 for f in json.load(open(data))['fixtures'] if f['sport'] == s and f['state'] == 'pre' and f['date'] >= today) for s in PATH}
 print('upcoming fixtures in the app', left)
