@@ -60,7 +60,7 @@ button,input{font:inherit;color:inherit}a{color:inherit;text-decoration:none}
 .appicon .mark circle{fill:#c9a227}
 .brand span{white-space:nowrap}
 .brand span{font:500 18px/1 "Space Grotesk",system-ui,sans-serif;letter-spacing:.01em}.brand em{color:var(--gold)}
-.mini{flex:1;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font:500 16px "Space Grotesk",system-ui,sans-serif;font-style:italic;color:var(--mute);opacity:0;transition:opacity .3s var(--ease)}
+.mini{display:none!important;flex:1;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font:500 16px "Space Grotesk",system-ui,sans-serif;font-style:italic;color:var(--mute);opacity:0;transition:opacity .3s var(--ease)}
 .bar.edge .mini{opacity:1}
 nav.top{display:flex;gap:22px}
 .brand{flex:none}nav.top a{white-space:nowrap;flex:none}
@@ -611,6 +611,7 @@ nav.top{gap:8px}nav.top a[style]{padding:6px 10px;border-radius:99px;transition:
 nav.top a[style]::after{display:none}
 nav.top a[style]:not([aria-current]):hover,nav.top a[style]:focus-visible{background:var(--c);color:#fff;outline:none}
 nav.top a[style][aria-current=page]{background:var(--c);color:#fff}
+.bar.lk nav.top a[style][aria-current=page],.bar.lk nav.top a[style]:not([aria-current]):hover{background:#fff;color:var(--c)}
 nav.tabs a[style][aria-current=page]{color:var(--ink)}nav.tabs a[style][aria-current=page] .mono{outline:2px solid var(--c);outline-offset:2px}
 /* Video pane: mute sits right next to close at every width */
 #pl .top{justify-content:flex-start}
@@ -660,7 +661,7 @@ nav.tabs a[style][aria-current=page]{color:var(--ink)}nav.tabs a[style][aria-cur
 <main id="out"></main>
 </div>
 <footer>
-<details id="chg"><summary>Version <span id="ver">1.19.2</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.19.3</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
