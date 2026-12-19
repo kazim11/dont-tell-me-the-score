@@ -1,0 +1,18 @@
+"""Safety check before an automatic data commit. Usage: validate.py OLD.json NEW.json. Prints only pass or a short reason."""
+import sys, json, re
+old, new = (json.load(open(p)) for p in sys.argv[1:3])
+bad = []
+if set(old) != set(new): bad.append('top-level keys changed')
+keys = set().union(*[set(f) for f in old['fixtures']])
+oldf = {f['id']: f for f in old['fixtures']}; newf = {f['id']: f for f in new['fixtures']}
+if not set(oldf) <= set(newf): bad.append('fixtures removed')
+if old.get('sports') != new.get('sports') or old.get('teams') != new.get('teams'): bad.append('sports or teams changed')
+WORDS = re.compile(r"\b(won|win|wins|winner|beat|beats|defeat|defeated|lost|loss|comeback|thriller|upset|final score|scored|goal)\b", re.I)
+for i, f in newf.items():
+    if set(f) - keys: bad.append('unknown field in a fixture')
+    if f['state'] not in ('pre', 'done', 'postponed'): bad.append('bad state')
+    o = oldf.get(i)
+    if o is None or o.get('story') != f.get('story'):
+        if WORDS.search(f.get('story', '')): bad.append('result wording in a story')
+    if o and o['state'] == 'done' and f['state'] != 'done': bad.append('a finished game went back')
+print('FAIL: ' + '; '.join(sorted(set(bad))) if bad else 'ok'); sys.exit(1 if bad else 0)
