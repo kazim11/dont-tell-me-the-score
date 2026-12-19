@@ -1,4 +1,5 @@
-{"version":"1.7.4","date":"2026-12-19","releases":[
+{"version":"1.7.5","date":"2026-12-19","releases":[
+{"v":"1.7.5","date":"2026-12-19","notes":["Video pane no longer fades in, so the player is fully visible when it starts. Plus a bare player test page."]},
 {"v":"1.7.4","date":"2026-12-19","notes":["Timings panel now shows whether a preloaded video was reused and which YouTube domain is used."]},
 {"v":"1.7.3","date":"2026-12-19","notes":["If YouTube plays an advert before a highlight, you now see it with a note that your highlight starts next, instead of a black screen."]},
 {"v":"1.7.2","date":"2026-12-19","notes":["Timings panel now logs the player state, to find out why videos start slowly."]},

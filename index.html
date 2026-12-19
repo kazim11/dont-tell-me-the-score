@@ -310,14 +310,13 @@ body.dock .m.num .t{grid-row:1}body.dock .m.num .meta{grid-row:2}body.dock .m.nu
 /* player */
 #pl{position:fixed;inset:0;background:#0d0a08;z-index:10;display:flex;visibility:hidden;pointer-events:none;flex-direction:column;color:var(--ink)}
 #pl.on{visibility:visible;pointer-events:auto;animation:sheetIn .55s var(--ease) both}
-@keyframes sheetIn{from{opacity:0;transform:translateY(5%)}to{opacity:1;transform:none}}
-@keyframes dockIn{from{opacity:0;transform:translateX(36px)}to{opacity:1;transform:none}}
+@keyframes sheetIn{from{transform:translateY(5%)}to{transform:none}}
+@keyframes dockIn{from{transform:translateX(36px)}to{transform:none}}
 @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 @keyframes boxOpen{from{opacity:0;transform:scale(.97)}to{opacity:1;transform:none}}
 @keyframes ruleIn{from{transform:scaleX(0);opacity:1}to{transform:scaleX(1);opacity:.35}}
 @keyframes drawLine{0%{transform:scaleY(0);opacity:1}55%{transform:scaleY(1);opacity:1}100%{transform:scaleY(1);opacity:0}}
 #pl.on .top{animation:rise .6s var(--ease) .12s both}
-#pl.on #box{animation:boxOpen .7s var(--ease) .2s backwards}
 #pl .top{position:relative}
 #pl.on .top::after{content:"";position:absolute;left:20px;right:20px;bottom:0;height:2px;background:var(--gold);transform-origin:left;pointer-events:none;animation:ruleIn .9s var(--ease) .1s both}
 body.dock #pl.on .top::after{left:32px;right:32px}
@@ -485,7 +484,7 @@ body.dock #pl.on::before{content:"";position:absolute;left:-1px;top:0;bottom:0;w
 <main id="out"></main>
 </div>
 <footer>
-<details id="chg"><summary>Version <span id="ver">1.7.4</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.7.5</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
@@ -780,7 +779,7 @@ async function openPlayer(id){cur=fx.find(f=>f.id===id);if(!cur)return;tm.start(
  {const wl=cur.sport==='nba'?'Week '+nbaWk(ukDate(cur)):cur.week?({epl:'Matchweek ',laliga:'Matchday ',ucl:'Matchday '}[cur.sport]||'Week ')+cur.week:'';const pt=$('plT');pt.textContent='';const k=document.createElement('small');k.textContent=[wl,cur.sport==='nba'?tlWhen(cur):shortDay(cur.date)].filter(Boolean).join(' · ');pt.append(k,cur.home+' v '+cur.away)}{const sp=sports.find(x=>x.key===cur.sport);$('wm').hidden=!sp?.logo;if(sp?.logo)$('wm').src=sp.logo}
  curVid=pickVid(cur);drawSrc();
  $('pl').classList.add('on');nowId=cur.id;dockSet();markNow();segs();drawInfo();sizeBox();requestAnimationFrame(sizeBox);want=true;tried=false;blocked=false;$('box').classList.remove('tail');
- if(player){if(pReady)go(true);else{cover(true,'Loading the player…');watchBuild()}return}
+ if(player){if(pReady)requestAnimationFrame(()=>requestAnimationFrame(()=>go(true)));else{cover(true,'Loading the player…');watchBuild()}return}
  cover(true,'Loading the player…');
  const ok=await Promise.race([api().then(()=>1),new Promise(r=>setTimeout(()=>r(0),8000))]);
  if(!ok){cover(true,location.protocol==='https:'&&!/claude/.test(location.host)?"YouTube didn't load. Check your connection or any content blocker, then reopen this game.":"Videos can't play in this preview. They will once the app is live.");return}
@@ -801,7 +800,7 @@ function mkPlayer(vid){if(player)return;muted=!soundOn;hasVid=!!vid;player=new Y
 // Start muted straight away (browsers always allow that) and offer "Tap for sound". Once you have tapped for sound, later videos start with sound,
 // and fall back to muted if the browser refuses. One player is reused: a new game only swaps the video.
 function go(load){if(!pReady){want=true;cover(true,'Loading the player…');return}
- tried=true;cover(true,'Starting…');clearTimeout(kick);tm.m(load||!hasVid?'Video requested':'Play requested');
+ tried=true;cover(true,'Starting…');clearTimeout(kick);if(tm.on){const c=getComputedStyle($('pl')),b=$('box').getBoundingClientRect();tm.m('Frame at play: '+c.visibility+', opacity '+c.opacity+', '+Math.round(b.width)+'x'+Math.round(b.height))}setTimeout(()=>{if(!playing&&player.getPlayerState?.()===2&&$('pl').classList.contains('on'))player.playVideo()},700);tm.m(load||!hasVid?'Video requested':'Play requested');
  if(soundOn){if(muted){player.unMute();muted=false}}else if(!muted){player.mute();muted=true}
  $('snd').hidden=true;
  if(pre.id===curVid){tm.pre=pre.ready?'preloaded and buffered':'preloading';tm.m(pre.ready?'Reused preload (buffered)':'Reused preload (still loading)');const t=player.getCurrentTime?.()||0;if(pre.ready&&t>1.5){player.seekTo(0,true);tm.m('Seek to start (preload was at '+Math.round(t)+'s)')}pre.id=null;player.playVideo()}else if(load||!hasVid){hasVid=true;pre.id=null;tm.m('Fresh load of video');player.loadVideoById(curVid)}else{tm.m('Play only');player.playVideo()}
