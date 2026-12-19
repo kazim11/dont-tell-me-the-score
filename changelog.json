@@ -1,4 +1,5 @@
-{"version":"1.19.3","date":"2026-12-19","releases":[
+{"version":"1.19.4","date":"2026-12-19","releases":[
+{"v":"1.19.4","date":"2026-12-19","notes":["Home page tag line is now two lines: The cinema of sport. Spoiler free."]},
 {"v":"1.19.3","date":"2026-12-19","notes":["The league name no longer appears next to the app title when you scroll. Once the league colour has filled the top bar, the selected league link turns white with coloured text so it stays visible."]},
 {"v":"1.19.2","date":"2026-12-19","notes":["Desktop video player now has a full screen button, with the title covers kept on in full screen. Light mode has more contrast: stronger ticket edges and shadows, richer ticket colours and darker secondary text."]},
 {"v":"1.19.1","date":"2026-12-19","notes":["Removed the All teams drop-down and team chips. The search box stays."]},
