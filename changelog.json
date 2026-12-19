@@ -1,4 +1,5 @@
-{"version":"1.15.0","date":"2026-12-19","releases":[
+{"version":"1.15.1","date":"2026-12-19","releases":[
+{"v":"1.15.1","date":"2026-12-19","notes":["Tickets: club crests now sit deeper in their inset wells."]},
 {"v":"1.15.0","date":"2026-12-19","notes":["Tickets: club crests now sit in a soft inset ring, the play button is slightly raised, and ten stub holes show the watch score."]},
 {"v":"1.14.0","date":"2026-12-19","notes":["Removed the mark as watched feature. The play button now sits at the top right of each ticket, and game titles get more room. Video start now waits a little longer before trying again."]},
 {"v":"1.13.7","date":"2026-12-19","notes":["Phones: removed the thin line under the video title."]},
