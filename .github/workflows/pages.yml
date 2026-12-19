@@ -41,6 +41,7 @@ jobs:
         with:
           ref: test
           path: test
+          fetch-depth: 0
 
       - name: Build site folder
         run: |
@@ -49,8 +50,15 @@ jobs:
           if [ -d test ]; then
             mkdir -p _site/test
             rsync -a --exclude '.git' --exclude '.github' test/ _site/test/
-            # keep the test copy's fixtures and notes fresh from main
-            cp main/data.json _site/test/data.json
+            # Use the test branch's own data.json if it changed it (for example
+            # new ratings); otherwise keep the fixtures fresh from main.
+            base=$(git -C test merge-base origin/main HEAD)
+            if git -C test diff --quiet "$base" HEAD -- data.json; then
+              cp main/data.json _site/test/data.json
+              echo "test data.json: using main's"
+            else
+              echo "test data.json: using the test branch's own"
+            fi
             # mark it as a test copy and keep it out of search engines
             sed -i 's|<title>|<meta name="robots" content="noindex"><title>TEST · |' _site/test/index.html
           fi
