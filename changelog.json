@@ -1,4 +1,5 @@
-{"version":"1.13.3","date":"2026-12-19","releases":[
+{"version":"1.13.4","date":"2026-12-19","releases":[
+{"v":"1.13.4","date":"2026-12-19","notes":["The app name is now left-aligned next to the menu button."]},
 {"v":"1.13.3","date":"2026-12-19","notes":["The league menu button is now on the left of the logo."]},
 {"v":"1.13.2","date":"2026-12-19","notes":["When a video starts muted, the mute button pulses and a Tap to unmute label appears for a few seconds."]},
 {"v":"1.13.1","date":"2026-12-19","notes":["The mute button is now a simple outline speaker icon, styled like the close button."]},
