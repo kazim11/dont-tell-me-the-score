@@ -385,7 +385,6 @@ body.dock #pl.on::before{content:"";position:absolute;left:-1px;top:0;bottom:0;w
 #toast button{height:32px;padding:0 14px;border-radius:99px;border:0;background:var(--gold);color:#14100d;font-weight:600;cursor:pointer}
 #toast button[hidden]{display:none}
 /* Scroll effects: run on the compositor (transform and opacity only), only where the browser supports scroll-driven animation and the viewer has not asked for reduced motion */
-#prog{display:none}
 @media (prefers-reduced-motion:no-preference){@supports (animation-timeline:view()){
  /* 1. tickets and rows rise in, in a gentle stagger across each row */
  .rv{opacity:1;transform:none;transition:none;animation:rvIn linear both;animation-timeline:view();animation-range:entry 0% entry 55%}
@@ -399,8 +398,6 @@ body.dock #pl.on::before{content:"";position:absolute;left:-1px;top:0;bottom:0;w
  .gh>div:first-child{transform-origin:left center;animation:ghShrink linear both;animation-timeline:--g;animation-range:exit 0% exit 70%}
  @keyframes ghShrink{to{transform:scale(.84)}}
  /* 3. a thin line in the league colour grows across the top as you scroll */
- #prog{display:block;position:fixed;top:0;left:0;right:0;height:2px;z-index:7;background:var(--c,var(--gold));transform-origin:left;transform:scaleX(0);pointer-events:none;animation:progGrow linear both;animation-timeline:scroll(root)}
- @keyframes progGrow{to{transform:scaleX(1)}}
  /* 5. the Spotlight eases up to full size as it reaches the middle of the screen */
  .spot{animation:spotIn linear both;animation-timeline:view();animation-range:entry 10% cover 45%}
  @keyframes spotIn{from{transform:scale(.96)}}
@@ -442,7 +439,7 @@ body:not(.dock) #pl{--ink:#eee4d3;--mute:#a3957f;--faint:#6f6354;--line:rgba(214
  body.pin #pl .top{padding:8px 12px}
  body.pin #pl .top b{font-size:16px;line-height:1.25;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
  body.pin #pl .top b small{display:none}
- body.pin #pl .top button{min-height:40px;border-color:var(--gold);color:var(--gold)}
+ body.pin #pl .top button{min-height:44px;min-width:44px;padding:0;font-size:22px;line-height:1;border-color:var(--gold);color:var(--gold)}
  body.pin #stage{flex:none;padding:0;display:block;overflow:hidden}
  /* same frame as everywhere else (title strip, bottom covers, black bands); the top 58px of black band is cropped to save room, the title strip still covers the rest of the top band */
  body.pin #box{width:100%;margin:-58px 0 0;border-radius:0}
@@ -453,8 +450,7 @@ body:not(.dock) #pl{--ink:#eee4d3;--mute:#a3957f;--faint:#6f6354;--line:rgba(214
  #pcPlay svg{width:20px;height:20px;fill:currentColor}#pcPlay .i-pause{display:none}#pcPlay.pl .i-pause{display:block}#pcPlay.pl .i-play{display:none}
  #pcSeek{flex:1;min-width:0;height:44px;accent-color:var(--gold);background:none}
  #pcT{flex:none;font:500 12px Inter,system-ui,sans-serif;color:var(--mute);font-variant-numeric:tabular-nums;min-width:74px;text-align:right}
- body.pin #pc{display:flex;align-items:center;gap:8px;padding:2px 12px 0}
- body.pin #pc button{display:none}
+ body.pin #pc{display:none}
  body.pin #src{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;padding:6px 12px 10px;max-width:none;margin:0;scrollbar-width:none}
  body.pin #src::-webkit-scrollbar{display:none}
  body.pin #src .lab,body.pin #src .xl,body.pin #src.one{display:none}
@@ -539,10 +535,18 @@ body:not(.dock) #pl{--ink:#eee4d3;--mute:#a3957f;--faint:#6f6354;--line:rgba(214
 .top3 ol{list-style:none;margin:0;padding:0 16px 8px}.top3 li{display:flex;align-items:center;gap:12px;padding:12px 0;border-top:1px solid var(--line)}
 .t3n{font:500 26px Newsreader,serif;color:var(--faint);width:22px;flex:none}.t3t{display:grid;gap:6px;min-width:0;flex:1;justify-items:start}.t3t b{font:500 18px/1.2 Newsreader,serif;overflow-wrap:break-word}.t3t em{font-style:italic;color:var(--mute);font-size:15px}
 .top3 .watch{flex:none}
+/* Liquid Glass (iOS style): small fixed surfaces only (top bar, tab bar). Never on tickets or the video frame. */
+.bar{-webkit-backdrop-filter:blur(20px) saturate(1.7);backdrop-filter:blur(20px) saturate(1.7);box-shadow:inset 0 -1px 0 rgba(255,255,255,.06)}
+@media(max-width:1099px){
+ nav.tabs,body.nt nav.tabs{left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));padding:6px;border:1px solid rgba(255,255,255,.16);border-radius:30px;-webkit-backdrop-filter:blur(22px) saturate(1.8);backdrop-filter:blur(22px) saturate(1.8);box-shadow:inset 0 1px 0 rgba(255,255,255,.22),inset 0 -1px 0 rgba(0,0,0,.12),0 10px 28px rgba(0,0,0,.28)}
+ nav.tabs a,body.nt nav.tabs a{padding:6px 0;border-radius:24px;transition:background .25s var(--ease)}
+ nav.tabs a[aria-current=page],body.nt nav.tabs a[aria-current=page]{background:rgba(196,160,82,.18);box-shadow:inset 0 1px 0 rgba(255,255,255,.18)}
+ body,body.nt{padding-bottom:104px}
+}
+@media(prefers-reduced-transparency:reduce){.bar,nav.tabs,body.nt nav.tabs{-webkit-backdrop-filter:none;backdrop-filter:none;background:var(--bg,#14100d)}}
 </style>
 </head>
 <body>
-<div id="prog" aria-hidden="true"></div>
 <header class="bar" id="bar"><div class="wrap">
 <a class="brand" href="#" aria-label="Don't Tell Me the Score, home"><span class="appicon" aria-hidden="true"><svg class="mark" viewBox="22.123046875 44 165.75390625 100" aria-hidden="true"><g fill="currentColor" transform="translate(28.123046875 124)"><path transform="translate(0.00 0) scale(0.03516 -0.03516)" d="M572 -22Q370 -22 238.5 64.0Q107 150 78 306L357 354Q400 198 581 198Q667 198 716.5 230.5Q766 263 766 313Q766 398 622 428L429 468Q107 534 107 785Q107 946 236.0 1039.0Q365 1132 577 1132Q776 1132 894.0 1051.0Q1012 970 1043 834L777 787Q759 844 711.0 880.5Q663 917 581 917Q507 917 457.0 885.5Q407 854 407 804Q407 762 439.5 732.5Q472 703 551 687L752 647Q1072 582 1072 345Q1072 235 1008.0 152.5Q944 70 831.0 24.0Q718 -22 572 -22Z"/><path transform="translate(38.92 0) scale(0.03516 -0.03516)" d="M428 647V0H128V1490H422V904Q471 1013 555.0 1072.5Q639 1132 763 1132Q937 1132 1042.5 1020.0Q1148 908 1148 711V0H847V659Q847 763 793.5 822.0Q740 881 645 881Q549 881 488.5 819.5Q428 758 428 647Z"/><path transform="translate(82.34 0) scale(0.03516 -0.03516)" d="M428 647V0H128V1490H422V904Q471 1013 555.0 1072.5Q639 1132 763 1132Q937 1132 1042.5 1020.0Q1148 908 1148 711V0H847V659Q847 763 793.5 822.0Q740 881 645 881Q549 881 488.5 819.5Q428 758 428 647Z"/></g><circle cx="163.876953125" cy="117" r="8" fill="var(--gold)"/></svg></span><span>Don't Tell Me <em>the Score</em></span></a>
 <span class="mini" id="mini" aria-hidden="true"></span>
@@ -568,14 +572,14 @@ body:not(.dock) #pl{--ink:#eee4d3;--mute:#a3957f;--faint:#6f6354;--line:rgba(214
 <main id="out"></main>
 </div>
 <footer>
-<details id="chg"><summary>Version <span id="ver">1.12.2</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.12.3</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
 <nav class="tabs" id="tabs" aria-label="Sections"></nav>
 
 <div id="pl" role="dialog" aria-modal="true" aria-label="Highlights player">
-<div class="top"><b id="plT"></b><button id="close" type="button" aria-label="Close video">&#10005; Close</button></div>
+<div class="top"><b id="plT"></b><button id="close" type="button" aria-label="Close video">&#10005;</button></div>
 <div id="stage"><div id="box"><div id="yt"></div><div id="shield" aria-hidden="true"><span>shh. title hidden</span></div><div id="timec" aria-hidden="true"></div><div id="botc" aria-hidden="true"></div><div id="tailc" aria-hidden="true">Last seconds hidden, so no other games show</div><button id="snd" hidden>Tap for sound</button>
 <div id="adnote" hidden>Advert, your highlight starts next</div><div id="cover"><img class="wm" id="wm" alt="" hidden><div class="pb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg></div><div class="ld" aria-hidden="true"><b></b></div><div id="coverMsg">Tap to play</div><button id="nxt" type="button" hidden>Try the next source</button></div></div></div>
 <div id="pc" aria-label="Video controls"><button id="pcBack" type="button" aria-label="Back 10 seconds">-10</button><button id="pcPlay" type="button" aria-label="Play or pause"><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg></button><button id="pcFwd" type="button" aria-label="Forward 10 seconds">+10</button><input id="pcSeek" type="range" min="0" max="1000" value="0" aria-label="Position in the video"><span id="pcT"></span></div>
