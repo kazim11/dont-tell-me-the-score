@@ -350,6 +350,7 @@ body.dock #pl.on::before{content:"";position:absolute;left:-1px;top:0;bottom:0;w
 #botc{bottom:0;height:58px}
 #timec{bottom:88px;height:34px;display:flex;align-items:center;padding:0 22px;font:500 13px Inter,system-ui,sans-serif;color:#ddd;font-variant-numeric:tabular-nums}
 #timec span{color:#999}
+#snd.on{background:rgba(20,16,13,.6);color:#eee4d3;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
 #snd{position:absolute;right:10px;top:8px;z-index:3;background:var(--gold);color:#14100d;border:0;border-radius:999px;padding:10px 18px;font:600 14px Inter,system-ui,sans-serif;cursor:pointer}
 #cover{position:absolute;inset:0;z-index:4;background:radial-gradient(circle at 50% 40%,#231c16,#0d0a08);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;cursor:pointer;text-align:center;padding:16px}
 #cover{transition:opacity .3s var(--ease),visibility 0s}
@@ -580,7 +581,7 @@ body.pin,body.pin.nt{padding-bottom:24px;padding-top:var(--plh,0px)}
 <main id="out"></main>
 </div>
 <footer>
-<details id="chg"><summary>Version <span id="ver">1.12.16</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.12.17</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
@@ -906,7 +907,7 @@ function mkPlayer(vid){if(player)return;ctlMode=wantCtl();muted=!soundOn;hasVid=
    onError:e=>failed(e.data),
    onStateChange:e=>{const S=YT.PlayerState;
    playing=e.data===S.PLAYING;tm.l('state '+e.data);tm.s(e.data);
-   if(e.data===S.PLAYING){noCC();want=false;tried=true;clearTimeout(kick);cover(false);$('snd').hidden=!muted}
+   if(e.data===S.PLAYING){noCC();want=false;tried=true;clearTimeout(kick);cover(false);$('snd').hidden=false;drawSnd()}
    else if(e.data===S.ENDED){cover(true,'Finished');setW(cur.id,true)}}}})}
 
 // Some phones refuse to start sound from outside YouTube's frame: if nothing starts, begin muted and offer a sound button
@@ -923,7 +924,8 @@ function muteStart(){clearTimeout(kick);if(playing)return;if(!muted){muted=true;
 function toggle(){if(!player||blocked)return;if(playing)player.pauseVideo();else if(pReady&&player.getPlayerState?.()===2)player.playVideo();else go()}
 $('cover').addEventListener('click',toggle);
 $('nxt').addEventListener('click',e=>{e.stopPropagation();const n=nextSrc();if(!n)return;blocked=false;curVid=n;drawSrc();if(pReady)go(true);else cover(true,'Tap to play')});
-$('snd').addEventListener('click',()=>{if(!player)return;player.unMute();player.setVolume(100);muted=false;soundOn=true;$('snd').hidden=true});
+function drawSnd(){const b=$('snd');b.textContent=muted?'\u{1F507} Tap to unmute':'\u{1F50A} Sound on';b.classList.toggle('on',!muted);b.setAttribute('aria-pressed',String(!muted))}
+$('snd').addEventListener('click',()=>{if(!player)return;if(muted){player.unMute();player.setVolume(100);muted=false;soundOn=true}else{player.mute();muted=true;soundOn=false}drawSnd()});
 let seekDrag=false;
 function closeP(){try{player?.stopVideo()}catch(e){}$('pl').classList.remove('on');document.body.style.overflow='';document.body.classList.remove('dock','pin');plh();nowId=null;markNow();segs();cover(true,'Tap to play')}
 $('close').addEventListener('click',closeP);
