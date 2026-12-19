@@ -51,3 +51,19 @@ def secs(l):
     s = 0
     for x in (l.split(':') if l else ['0']): s = s * 60 + int(x)
     return s
+
+def _uk_blocked():
+    import os
+    try: return set(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'uk_blocked.json'))))
+    except Exception: return set()
+
+def embeddable(vid):
+    """True if the owner allows playing outside YouTube (oembed returns 200) and the video is not
+    in uk_blocked.json (IDs that failed on a real UK device, from app/uk-check.html)."""
+    import urllib.error
+    if vid in _uk_blocked(): return False
+    try:
+        urllib.request.urlopen(f"https://www.youtube.com/oembed?format=json&url=https://www.youtube.com/watch?v={vid}", timeout=20)
+        return True
+    except urllib.error.HTTPError:
+        return False

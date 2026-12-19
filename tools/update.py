@@ -1,0 +1,62 @@
+"""Routine data update, run by .github/workflows/update-data.yml (no AI). Safe for a public log: it prints counts only,
+never titles, teams, scores or results.  Usage: python3 -I tools/update.py data.json
+Steps: 1 mark finished or postponed games, 2 add new NBA games, 3 link highlight videos (14-day window, no
+fallback), 4 re-rate. Needs env YOUTUBE_API_KEY."""
+import sys, os, re, json, subprocess, datetime, unicodedata, urllib.request
+here = os.path.dirname(os.path.abspath(__file__)); data = os.path.abspath(sys.argv[1])
+API = "https://site.api.espn.com/apis/site/v2/sports/"
+PATH = {'epl': 'soccer/eng.1', 'laliga': 'soccer/esp.1', 'ucl': 'soccer/uefa.champions', 'nba': 'basketball/nba'}
+
+def get(u):
+    with urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"}), timeout=30) as r:
+        return json.load(r)
+
+def slug(t):
+    for l in t.get('links', []):
+        m = re.search(r"/_/(?:name/\w+/|id/\d+/)([a-z0-9-]+)$", l.get('href', ''))
+        if m: return m.group(1)
+    return re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFKD", t['displayName']).encode("ascii", "ignore").decode().lower()).strip("-")
+
+def run(*cmd, quiet=False):
+    r = subprocess.run([sys.executable, '-I', *cmd], capture_output=True, text=True, cwd=here)
+    if r.returncode:  # only the last line of the error is shown (error type, never data)
+        last = (r.stderr.strip().splitlines() or [''])[-1][:160]
+        sys.exit(f"step failed: {os.path.basename(cmd[0])} (exit {r.returncode}) {last}")
+    return r.stdout
+
+# 1. finished / postponed
+d = json.load(open(data)); today = datetime.date.today().isoformat(); cache = {}; kos = 0; flipped = {'done': 0, 'postponed': 0}
+for f in d['fixtures']:
+    if not ((f['state'] == 'pre' and f['date'] <= today) or not f.get('ko')): continue  # also fills in missing kick-off times
+    key = (f['sport'], f['date'])
+    if key not in cache:
+        try: cache[key] = get(f"{API}{PATH[f['sport']]}/scoreboard?dates={f['date'].replace('-', '')}").get('events', [])
+        except Exception: cache[key] = []
+    for e in cache[key]:
+        h = next((c for c in e['competitions'][0]['competitors'] if c['homeAway'] == 'home'), None)
+        if not h or f"{f['sport']}-{f['date']}-{slug(h['team'])}" != f['id']: continue
+        if not f.get('ko'): f['ko'] = e['date'].replace('Z', ':00Z') if len(e['date']) == 17 else e['date']; kos += 1
+        if f['state'] != 'pre' or f['date'] > today: continue
+        t = e['status']['type']
+        if t.get('completed'): f['state'] = 'done'; flipped['done'] += 1
+        elif t.get('name') == 'STATUS_POSTPONED': f['state'] = 'postponed'; flipped['postponed'] += 1
+# 1b. new football fixtures for the next 3 weeks
+sys.path.insert(0, here); import football
+added = {}
+for sp in ('epl', 'laliga', 'ucl'):
+    new = football.build(d['fixtures'], sp, datetime.date.today(), datetime.date.today() + datetime.timedelta(days=21))
+    d['fixtures'] += new; added[sp] = len(new)
+json.dump(d, open(data, 'w'), ensure_ascii=False, indent=1)
+print('finished', flipped['done'], 'postponed', flipped['postponed'], 'kick-off times filled', kos, 'new football fixtures', added)
+
+# 2. new NBA games (US Eastern date is about today minus 5 hours)
+et = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=5)).date()
+print(run(os.path.join(here, 'build_nba.py'), data, (et - datetime.timedelta(days=3)).isoformat(), et.isoformat()).strip())
+
+# 3. highlights, 4. ratings (score.py prints drama figures, so its output is discarded)
+out = run(os.path.join(here, 'collect_api.py'), data, '--write')
+flags = [l.split()[1] for l in out.splitlines() if re.match(r'^[a-z]+-\d{4}-\d\d-\d\d-', l)]
+print('videos checked', len(flags), 'without a video', flags.count('NONE'), 'short only', flags.count('SHORT'))
+run(os.path.join(here, 'score.py'), data, '--write')
+left = {s: sum(1 for f in json.load(open(data))['fixtures'] if f['sport'] == s and f['state'] == 'pre' and f['date'] >= today) for s in PATH}
+print('upcoming fixtures in the app', left)

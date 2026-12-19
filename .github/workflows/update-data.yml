@@ -1,0 +1,55 @@
+# Routine, no-AI data update: new fixtures, finished games, highlight links and ratings. Changes data.json only.
+# Runs 4 times a day (UK winter times 07:15, 15:45, 19:15, 23:45; in summer time they run an hour later by the UK clock).
+# On the test branch it does a dry run only: it checks everything works but commits nothing.
+# The log prints counts only. Never add steps that print titles, teams or results.
+name: Update data
+
+on:
+  schedule:
+    - cron: '15 7 * * *'
+    - cron: '45 15 * * *'
+    - cron: '15 19 * * *'
+    - cron: '45 23 * * *'
+  workflow_dispatch:
+  push:
+    branches: [test]
+    paths: ['.github/workflows/update-data.yml', 'tools/**']
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Update data.json
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: |
+          cp data.json /tmp/old.json
+          python3 -I tools/update.py data.json
+      - name: Safety check
+        run: python3 -I tools/validate.py /tmp/old.json data.json
+      - name: Commit and publish (main only)
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- data.json; then echo "No changes"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data.json
+          git commit -m "Update data"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          gh workflow run pages.yml --ref main
