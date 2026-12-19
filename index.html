@@ -447,6 +447,7 @@ body.dock #pl.on::before{content:"";position:absolute;left:-1px;top:0;bottom:0;w
 .tl.w{opacity:.5;filter:grayscale(1)}
 .m.up,.tl.up{opacity:.55;filter:grayscale(1)}
 .lvd{display:inline-flex;align-items:center;gap:7px;font:600 11px/1 Inter,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
+.lvd.aw{letter-spacing:.08em;color:var(--mute)}.lvd.aw i{background:#d9a441;animation:none;box-shadow:none}
 .lvd i{width:9px;height:9px;border-radius:50%;background:#e5252a;box-shadow:0 0 0 0 rgba(229,37,42,.6);animation:lvp 1.8s ease-out infinite}
 .when b .lvd{font-size:13px}
 @keyframes lvp{70%{box-shadow:0 0 0 8px rgba(229,37,42,0)}100%{box-shadow:0 0 0 0 rgba(229,37,42,0)}}
@@ -517,7 +518,7 @@ body.dock #pl.on::before{content:"";position:absolute;left:-1px;top:0;bottom:0;w
 <main id="out"></main>
 </div>
 <footer>
-<details id="chg"><summary>Version <span id="ver">1.10.0</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.10.1</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
@@ -563,9 +564,11 @@ const ukDay=iso=>new Date(iso).toLocaleDateString('en-GB',{weekday:'short',timeZ
 const ukClock=iso=>new Date(iso).toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/London'});
 const liveNow=f=>f.state!=='done'&&f.state!=='postponed'&&f.ko&&(()=>{const d=Date.now()-Date.parse(f.ko);return d>=0&&d<2*36e5})();
 const notYet=f=>!f.vid&&f.state!=='done'&&f.state!=='postponed'&&f.ko&&Date.parse(f.ko)>Date.now();
+const awaitHl=f=>!f.vid&&f.state!=='postponed'&&(f.state==='done'||(f.ko&&Date.now()-Date.parse(f.ko)>=2*36e5));
+const AWAIT='<span class="lvd aw" role="img" aria-label="Finished, awaiting highlights"><i></i>Awaiting highlights</span>';
 const LIVE='<span class="lvd" role="img" aria-label="Live now"><i></i>Live</span>';
 const whenRow=f=>liveNow(f)?`<b>${LIVE}</b>`:`<b>${esc(ukClock(f.ko))}</b>${esc(ukDay(f.ko))} UK`;
-const whenTile=f=>liveNow(f)?LIVE:f.ko?esc(ukClock(f.ko))+' UK':'Time TBC';
+const whenTile=f=>liveNow(f)?LIVE:awaitHl(f)?AWAIT:f.ko?esc(ukClock(f.ko))+' UK':'Time TBC';
 const played=f=>f.state==='done'||(f.state!=='postponed'&&f.ko&&Date.now()-new Date(f.ko)>3*36e5);
 const ready=f=>f.vid&&!watched.has(f.id);
 const season=f=>{if(f.season)return f.season;const [y,m]=f.date.split('-').map(Number),a=m>=(f.sport==='nba'?10:8)?y:y-1;return a+'-'+String(a+1).slice(2)};
@@ -589,7 +592,7 @@ const tickB=(id,w)=>`<button class="tick" data-t="${esc(id)}" aria-pressed="${w}
 function row(f,s,showLeague,numbered){const w=watched.has(f.id),p=played(f);let act;
  if(f.vid)act=`<button class="watch" data-play="${esc(f.id)}" aria-label="Watch ${esc(f.home)} v ${esc(f.away)}">${ICON.play}<span>${nowId===f.id?'Playing':w?'Again':'Watch'}</span></button>`+tickB(f.id,w);
  else if(f.state==='postponed')act=`<span class="state">Postponed</span>`;
- else if(p)act=`<span class="state">Highlights soon</span>`+tickB(f.id,w);
+ else if(awaitHl(f))act=`<span class="state">${AWAIT}</span>`+(p?tickB(f.id,w):'');
  else act=f.ko?`<div class="when">${whenRow(f)}</div>`:`<span class="state">Time TBC</span>`;
  const bits=numbered&&f.num?[shortDay(f.date)]:[f.week?({epl:'Matchweek ',laliga:'Matchday ',ucl:'Matchday '}[f.sport]||'Week ')+f.week:season(f),f.num?'Game '+f.num:'',shortDay(f.date)].filter(Boolean);
  const lead=showLeague&&s?`<span class="lgm">${s.logo?`<img src="${esc(s.logo)}" alt="">`:''}${esc(s.name)}</span>`:'';
@@ -856,7 +859,7 @@ addEventListener('keydown',e=>{if(!$('pl').classList.contains('on')||e.ctrlKey||
 }
 document.getElementById('chg').addEventListener('toggle',function(e){const b=document.getElementById('chgB');if(!e.target.open||b.dataset.l)return;b.dataset.l=1;fetch('changelog.json').then(r=>r.json()).then(d=>{b.textContent='';d.releases.forEach(r=>{const h=document.createElement('h4');h.textContent='Version '+r.v+' ';const m=document.createElement('small');m.textContent=r.date;h.append(m);const u=document.createElement('ul');r.notes.forEach(n=>{const l=document.createElement('li');l.textContent=n;u.append(l)});b.append(h,u)})}).catch(()=>{b.textContent='Change notes are unavailable.'})});
 (function(){const t=document.getElementById('vtag');t.textContent='v'+document.getElementById('ver').textContent;t.addEventListener('click',e=>{e.preventDefault();const d=document.getElementById('chg');d.open=true;d.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'center'})})})();
-(function(){let sig='';const paint=()=>{if(!loaded)return;const m=new Map(fx.map(f=>[f.id,f]));document.querySelectorAll('#out article[data-id]').forEach(a=>{const f=m.get(a.dataset.id);if(!f||f.vid||played(f))return;const lv=liveNow(f),up=!!notYet(f);a.classList.toggle('up',up);const w=a.querySelector('.tl-when'),r=a.querySelector('.when');if(a.dataset.lv!==String(lv)){a.dataset.lv=lv;if(w)w.innerHTML=whenTile(f);else if(r)r.innerHTML=whenRow(f)}})};setInterval(()=>{if(!document.hidden)paint()},60e3);document.addEventListener('visibilitychange',()=>{if(!document.hidden)paint()})})();
+(function(){const paint=()=>{if(!loaded)return;const m=new Map(fx.map(f=>[f.id,f]));document.querySelectorAll('#out article[data-id]').forEach(a=>{const f=m.get(a.dataset.id);if(!f||f.vid)return;const lv=liveNow(f),aw=awaitHl(f),k=lv?'l':aw?'a':'p';a.classList.toggle('up',!!notYet(f));if(a.dataset.lv===k)return;a.dataset.lv=k;const w=a.querySelector('.tl-when');if(w){w.innerHTML=whenTile(f);return}const r=a.querySelector('.when');if(r){r.innerHTML=whenRow(f);return}const st=a.querySelector('.state');if(st&&aw)st.innerHTML=AWAIT})};setInterval(()=>{if(!document.hidden)paint()},60e3);document.addEventListener('visibilitychange',()=>{if(!document.hidden)paint()})})();
 </script>
 </body>
 </html>

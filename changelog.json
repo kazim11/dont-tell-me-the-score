@@ -1,5 +1,6 @@
-{"version":"1.10.0","date":"2026-12-19","releases":[
-{"v":"1.10.0","date":"2026-12-19","notes":["Subtle scroll effects: tickets rise in, week headings stick and shrink, a thin progress line, faint drifting shapes and a gentle Spotlight zoom. Switched off if your device is set to reduce motion."]},
+{"version":"1.10.1","date":"2026-12-19","releases":[
+{"v": "1.10.1", "date": "2026-12-19", "notes": ["Games that have finished but have no highlights yet show an amber Awaiting highlights marker."]},
+{"v": "1.10.0", "date": "2026-12-19", "notes": ["Subtle scroll effects: tickets rise in, week headings stick and shrink, a thin progress line, faint drifting shapes and a gentle Spotlight zoom. Switched off if your device is set to reduce motion."]},
 {"v": "1.9.0", "date": "2026-12-19", "notes": ["Games that are on now show a pulsing red Live dot in place of the kick-off time.", "Games that have not started yet are greyed out."]},
 {"v": "1.8.2", "date": "2026-12-19", "notes": ["Every page now only lists games that have finished or will have finished within the next 24 hours."]},
 {"v": "1.8.1", "date": "2026-12-19", "notes": ["Version number now shows subtly at the top of every page. Tap it to jump to the change notes."]},
