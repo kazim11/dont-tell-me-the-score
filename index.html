@@ -607,9 +607,11 @@ body:not([data-sport]) h1,body[data-sport=""] h1{font-size:clamp(22px,8.8vw,56px
 .lcard:hover,.lcard:focus-visible{background:var(--c);filter:brightness(1.12);border-color:transparent}
 .lc-t b{font-size:22px}.lcard .lc-t small{color:rgba(255,255,255,.82)}.lcard .lc-go{color:rgba(255,255,255,.85)}
 @media(hover:hover){.lcard:hover .lc-go{color:#fff}}
-.lsoon{gap:10px}
+.lsoon{gap:12px}
+/* every league card is the same size, whatever the name */
+.lcard,.lcs{box-sizing:border-box;height:104px;min-width:0}.lcard .lc-t b,.lcs .lc-t b{font-size:22px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .lcs{display:flex;align-items:center;justify-content:space-between;gap:12px;min-width:0;padding:14px 18px;border:1.5px dashed var(--line);border-left:6px solid var(--c);border-radius:var(--r);color:var(--ink)}
-.lcs .lc-t b{font-size:18px}.lcs-tag{flex:none;font:700 9px "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--line);border-radius:99px;padding:5px 9px;color:var(--mute)}
+.lcs-tag{flex:none;font:700 9px "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--line);border-radius:99px;padding:5px 9px;color:var(--mute)}
 /* Week and day headers: sticky and frosted glass in every browser */
 .gh{position:sticky;top:61px;z-index:3;padding-top:8px;background:var(--glass);-webkit-backdrop-filter:blur(20px) saturate(1.7);backdrop-filter:blur(20px) saturate(1.7)}
 /* Top bar: the league colour leaks in on scroll; league links use their header colour on hover and when selected */
@@ -684,7 +686,7 @@ nav.tabs .ic .fl{width:18px;height:12px;margin:0}body.menu nav.tabs .ic .fl{widt
 <main id="out"></main>
 </div>
 <footer>
-<details id="chg"><summary>Version <span id="ver">1.22.0</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.22.1</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
