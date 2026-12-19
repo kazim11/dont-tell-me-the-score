@@ -1,4 +1,5 @@
-{"version":"1.20.8","date":"2026-12-19","releases":[
+{"version":"1.21.0","date":"2026-12-19","releases":[
+{"v":"1.21.0","date":"2026-12-19","notes":["Each league now has its flag beside its name: on the home menu, Coming soon cards, the top bar, the menu and the page headers."]},
 {"v":"1.20.8","date":"2026-12-19","notes":["Desktop video player has a visible full screen icon again, which opens YouTube's own full screen. The home page tag line uses two different fonts."]},
 {"v":"1.20.7","date":"2026-12-19","notes":["Week and day headers now stick and shrink as you scroll in every browser, not just the ones with scroll-driven animations."]},
 {"v":"1.20.6","date":"2026-12-19","notes":["Week, matchday and day headers no longer take the league colour. They keep the frosted look and shrink-on-scroll on desktop, as on phones."]},

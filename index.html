@@ -625,6 +625,11 @@ nav.tabs a[style][aria-current=page]{color:var(--ink)}nav.tabs a[style][aria-cur
 #pl .top #snd{margin-right:0}
 #fsb{display:none}
 @media(min-width:1100px){#box{position:relative}#fsb{display:grid;position:absolute;right:14px;bottom:88px;z-index:6;place-items:center;width:36px;height:36px;border:0;background:none;color:#fff;cursor:pointer;opacity:.9}#fsb:hover,#fsb:focus-visible{opacity:1;outline:none;color:var(--gold)}#timec{right:56px}}
+.fl{width:20px;height:13.3px;flex:none;border-radius:2px;outline:1px solid rgba(128,128,128,.55);outline-offset:0;margin-right:8px;vertical-align:-1px}
+h1 .fl{width:44px;height:29px;border-radius:3px;margin-right:14px;vertical-align:baseline;align-self:center}
+nav.top .fl{margin-right:7px}nav.top a{display:inline-flex;align-items:center}
+nav.tabs .ic .fl{width:22px;height:14.7px;margin:0}body.menu nav.tabs .ic .fl{width:24px;height:16px}
+.lcs .fl{margin-right:9px}
 /* Light mode: more contrast */
 :root[data-theme=light] .tl{background:#fffefb;box-shadow:0 0 0 1px rgba(60,40,15,.28),0 10px 22px rgba(60,40,10,.26)}
 :root[data-theme=light] .tl-up{background:color-mix(in srgb,var(--h) 100%,#000 0%);background:oklch(from var(--h) calc(l - .02) calc(c * 1.25) h)}
@@ -640,7 +645,7 @@ nav.tabs a[style][aria-current=page]{color:var(--ink)}nav.tabs a[style][aria-cur
 </style>
 </head>
 <body>
-<header class="bar" id="bar"><i id="bk" aria-hidden="true"></i><div class="wrap">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="f-en" viewBox="0 0 30 20"><rect width="30" height="20" fill="#fff"/><rect x="12.5" width="5" height="20" fill="#ce1124"/><rect y="7.5" width="30" height="5" fill="#ce1124"/></symbol><symbol id="f-es" viewBox="0 0 30 20"><rect width="30" height="20" fill="#aa151b"/><rect y="5" width="30" height="10" fill="#f1bf00"/></symbol><symbol id="f-us" viewBox="0 0 30 20"><rect width="30" height="20" fill="#fff"/><rect y="0.00" width="30" height="1.54" fill="#b22234"/><rect y="3.08" width="30" height="1.54" fill="#b22234"/><rect y="6.15" width="30" height="1.54" fill="#b22234"/><rect y="9.23" width="30" height="1.54" fill="#b22234"/><rect y="12.31" width="30" height="1.54" fill="#b22234"/><rect y="15.38" width="30" height="1.54" fill="#b22234"/><rect y="18.46" width="30" height="1.54" fill="#b22234"/><rect width="13" height="10.8" fill="#3c3b6e"/><circle cx="2.0" cy="1.2" r=".5" fill="#fff"/><circle cx="4.8" cy="1.2" r=".5" fill="#fff"/><circle cx="7.6" cy="1.2" r=".5" fill="#fff"/><circle cx="10.4" cy="1.2" r=".5" fill="#fff"/><circle cx="3.4" cy="2.8" r=".5" fill="#fff"/><circle cx="6.2" cy="2.8" r=".5" fill="#fff"/><circle cx="9.0" cy="2.8" r=".5" fill="#fff"/><circle cx="11.8" cy="2.8" r=".5" fill="#fff"/><circle cx="2.0" cy="4.4" r=".5" fill="#fff"/><circle cx="4.8" cy="4.4" r=".5" fill="#fff"/><circle cx="7.6" cy="4.4" r=".5" fill="#fff"/><circle cx="10.4" cy="4.4" r=".5" fill="#fff"/><circle cx="3.4" cy="6.0" r=".5" fill="#fff"/><circle cx="6.2" cy="6.0" r=".5" fill="#fff"/><circle cx="9.0" cy="6.0" r=".5" fill="#fff"/><circle cx="11.8" cy="6.0" r=".5" fill="#fff"/><circle cx="2.0" cy="7.6" r=".5" fill="#fff"/><circle cx="4.8" cy="7.6" r=".5" fill="#fff"/><circle cx="7.6" cy="7.6" r=".5" fill="#fff"/><circle cx="10.4" cy="7.6" r=".5" fill="#fff"/></symbol><symbol id="f-eu" viewBox="0 0 30 20"><rect width="30" height="20" fill="#039"/><circle cx="15.00" cy="4.00" r=".95" fill="#fc0"/><circle cx="18.00" cy="4.80" r=".95" fill="#fc0"/><circle cx="20.20" cy="7.00" r=".95" fill="#fc0"/><circle cx="21.00" cy="10.00" r=".95" fill="#fc0"/><circle cx="20.20" cy="13.00" r=".95" fill="#fc0"/><circle cx="18.00" cy="15.20" r=".95" fill="#fc0"/><circle cx="15.00" cy="16.00" r=".95" fill="#fc0"/><circle cx="12.00" cy="15.20" r=".95" fill="#fc0"/><circle cx="9.80" cy="13.00" r=".95" fill="#fc0"/><circle cx="9.00" cy="10.00" r=".95" fill="#fc0"/><circle cx="9.80" cy="7.00" r=".95" fill="#fc0"/><circle cx="12.00" cy="4.80" r=".95" fill="#fc0"/></symbol></defs></svg><header class="bar" id="bar"><i id="bk" aria-hidden="true"></i><div class="wrap">
 <button id="lgBtn" type="button" aria-label="Leagues" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg></button>
 <a class="brand" href="#" aria-label="Don't Tell Me the Score, home"><span class="appicon" aria-hidden="true"><svg class="mark" viewBox="22.123046875 44 165.75390625 100" aria-hidden="true"><g fill="currentColor" transform="translate(28.123046875 124)"><path transform="translate(0.00 0) scale(0.03516 -0.03516)" d="M572 -22Q370 -22 238.5 64.0Q107 150 78 306L357 354Q400 198 581 198Q667 198 716.5 230.5Q766 263 766 313Q766 398 622 428L429 468Q107 534 107 785Q107 946 236.0 1039.0Q365 1132 577 1132Q776 1132 894.0 1051.0Q1012 970 1043 834L777 787Q759 844 711.0 880.5Q663 917 581 917Q507 917 457.0 885.5Q407 854 407 804Q407 762 439.5 732.5Q472 703 551 687L752 647Q1072 582 1072 345Q1072 235 1008.0 152.5Q944 70 831.0 24.0Q718 -22 572 -22Z"/><path transform="translate(38.92 0) scale(0.03516 -0.03516)" d="M428 647V0H128V1490H422V904Q471 1013 555.0 1072.5Q639 1132 763 1132Q937 1132 1042.5 1020.0Q1148 908 1148 711V0H847V659Q847 763 793.5 822.0Q740 881 645 881Q549 881 488.5 819.5Q428 758 428 647Z"/><path transform="translate(82.34 0) scale(0.03516 -0.03516)" d="M428 647V0H128V1490H422V904Q471 1013 555.0 1072.5Q639 1132 763 1132Q937 1132 1042.5 1020.0Q1148 908 1148 711V0H847V659Q847 763 793.5 822.0Q740 881 645 881Q549 881 488.5 819.5Q428 758 428 647Z"/></g><circle cx="163.876953125" cy="117" r="8" fill="var(--gold)"/></svg></span><span>Don't Tell Me <em>the Score</em></span></a>
 <span class="mini" id="mini" aria-hidden="true"></span>
@@ -664,7 +669,7 @@ nav.tabs a[style][aria-current=page]{color:var(--ink)}nav.tabs a[style][aria-cur
 <main id="out"></main>
 </div>
 <footer>
-<details id="chg"><summary>Version <span id="ver">1.20.8</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.21.0</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
@@ -724,14 +729,15 @@ const ready=f=>f.vid&&!watched.has(f.id);
 const season=f=>{if(f.season)return f.season;const [y,m]=f.date.split('-').map(Number),a=m>=(f.sport==='nba'?10:8)?y:y-1;return a+'-'+String(a+1).slice(2)};
 const initials=n=>{const w=String(n).replace(/[^\p{L}\p{N} ]/gu,'').split(/\s+/).filter(Boolean);return(w.length>1?w.slice(0,2).map(x=>x[0]).join(''):(w[0]||'?').slice(0,3)).toUpperCase()};
 const crest=(sp,t)=>{const u=teams[sp]?.[t];return u?`<i class="cr img"><img src="${esc(u)}" alt="" width="24" height="24" loading="lazy" decoding="async" onerror="const i=this.parentNode;i.className='cr';i.textContent='${esc(initials(t))}'"></i>`:`<i class="cr">${esc(initials(t))}</i>`};
+const FLAG={epl:'en',laliga:'es',ucl:'eu',nba:'us'},fl=k=>k?`<svg class="fl" viewBox="0 0 30 20" aria-hidden="true"><use href="#f-${k}"/></svg>`:'';
 const logo=s=>`<span class="lg" style="--c:${esc(s.colour)}">${s.logo?`<img src="${esc(s.logo)}" alt="">`:`<b>${esc(s.mono||s.name[0])}</b>`}</span>`;
 const RL=['Skip','Casual watch','Worth a watch','Must watch',"Don't miss"],RE=['😴','🙂','🍿','🔥','💎'];
 const rating=f=>{if(!opts.showR||!f.rating)return'';const r=Math.max(1,Math.min(5,f.rating|0));const sc=Number.isFinite(f.score)?`<b class="sc">${Math.max(0,Math.min(10,f.score)).toFixed(1)}</b>`:'';return`<span class="fire r${r}" title="${RL[r-1]}"><span aria-hidden="true">${RE[r-1]}</span>${sc}${RL[r-1]}</span>`};
 const nextGame=k=>{const t=today();return fx.filter(x=>x.sport===k&&!played(x)&&x.state!=='postponed'&&x.date>=t&&x.ko).sort((a,b)=>a.ko.localeCompare(b.ko))[0]};
 
 function navs(){const r=route();
- $('nav').innerHTML=`<a href="#" ${r?'':'aria-current="page"'}>Leagues</a>`+sports.map(s=>`<a href="#${esc(s.key)}" style="--c:${esc(brandC(s))}" ${r===s.key?'aria-current="page"':''}><span class="full">${esc(s.name)}</span><span class="sh">${esc(s.short||s.name)}</span></a>`).join('');
- $('tabs').innerHTML=`<a href="#" ${r?'':'aria-current="page"'}><span class="ic">${ICON.home}</span>Leagues</a>`+sports.map(s=>`<a href="#${esc(s.key)}" style="--c:${esc(brandC(s))}" ${r===s.key?'aria-current="page"':''}><span class="ic">${s.logo?`<img src="${esc(s.logo)}" alt="">`:`<i class="mono" style="--c:${esc(s.colour)}">${esc(s.mono||(s.short||s.name).slice(0,4))}</i>`}</span>${esc(s.short||s.name)}</a>`).join('');fitNav()}
+ $('nav').innerHTML=`<a href="#" ${r?'':'aria-current="page"'}>Leagues</a>`+sports.map(s=>`<a href="#${esc(s.key)}" style="--c:${esc(brandC(s))}" ${r===s.key?'aria-current="page"':''}>${fl(FLAG[s.key])}<span class="full">${esc(s.name)}</span><span class="sh">${esc(s.short||s.name)}</span></a>`).join('');
+ $('tabs').innerHTML=`<a href="#" ${r?'':'aria-current="page"'}><span class="ic">${ICON.home}</span>Leagues</a>`+sports.map(s=>`<a href="#${esc(s.key)}" style="--c:${esc(brandC(s))}" ${r===s.key?'aria-current="page"':''}><span class="ic">${FLAG[s.key]?fl(FLAG[s.key]):s.logo?`<img src="${esc(s.logo)}" alt="">`:`<i class="mono" style="--c:${esc(s.colour)}">${esc(s.mono||(s.short||s.name).slice(0,4))}</i>`}</span>${esc(s.short||s.name)}</a>`).join('');fitNav()}
 
 // Header fit: full names, then short names, then the bottom tab bar, so the nav never touches the wordmark at any width or zoom
 function fitNav(){const b=document.body,n=$('nav'),br=document.querySelector('.brand');b.classList.remove('ns','nt');
@@ -769,12 +775,12 @@ const spotlight=()=>{ /* best-rated unwatched game with a video in the latest se
    <button class="watch sp-w" data-play="${esc(f.id)}" aria-label="Watch ${esc(f.home)} v ${esc(f.away)}">${ICON.play}<span>Watch</span></button></section>`};
 const DN={ucl:'UEFA Champions League'},dn=s=>DN[s.key]||s.name,brandC=s=>s.key==='ucl'?'#2f5bc4':s.colour;
 const REGION={epl:'England',laliga:'Spain',ucl:'Europe',nba:'United States'};
-const SOON=[{n:'NFL',d:'National Football League',c:'#013369'},{n:'FA Cup',d:'England',c:'#9b1b30'},{n:'UEFA Nations League',d:'International',c:'#0d6b8a'}];
+const SOON=[{n:'NFL',d:'National Football League',c:'#013369',f:'us'},{n:'FA Cup',d:'England',c:'#9b1b30',f:'en'},{n:'UEFA Nations League',d:'International',c:'#0d6b8a',f:'eu'}];
 function home(){
  /* home: a menu of leagues, available now and coming soon. Counts only say how many highlights are waiting, never anything about a result */
  $('out').innerHTML=(opts.showR?spotlight():'')+`<h2 class="lm-h"><span>Available now</span><span>${sports.length} leagues</span></h2><nav class="lmenu" aria-label="Leagues">`+[...sports].sort((a,b)=>(['epl','laliga','ucl','nba'].indexOf(a.key)+1||9)-(['epl','laliga','ucl','nba'].indexOf(b.key)+1||9)).map(s=>{const n=fx.filter(f=>f.sport===s.key&&ready(f)).length;
-  return`<a class="lcard" href="#${esc(s.key)}" style="--c:${esc(brandC(s))}"><span class="lc-t"><b>${esc(dn(s))}</b><small>${esc(REGION[s.key]||'')}</small></span><span class="lc-go" aria-hidden="true">${ICON.chev}</span></a>`}).join('')+`</nav>`
- +`<h2 class="lm-h"><span>Coming soon</span><span>${SOON.length} more</span></h2><div class="lmenu lsoon">`+SOON.map(x=>`<div class="lcs" style="--c:${x.c}"><span class="lc-t"><b>${esc(x.n)}</b><small>${esc(x.d)}</small></span><span class="lcs-tag">Soon</span></div>`).join('')+`</div>`}
+  return`<a class="lcard" href="#${esc(s.key)}" style="--c:${esc(brandC(s))}"><span class="lc-t"><b>${fl(FLAG[s.key])}${esc(dn(s))}</b><small>${esc(REGION[s.key]||'')}</small></span><span class="lc-go" aria-hidden="true">${ICON.chev}</span></a>`}).join('')+`</nav>`
+ +`<h2 class="lm-h"><span>Coming soon</span><span>${SOON.length} more</span></h2><div class="lmenu lsoon">`+SOON.map(x=>`<div class="lcs" style="--c:${x.c}"><span class="lc-t"><b>${fl(x.f)}${esc(x.n)}</b><small>${esc(x.d)}</small></span><span class="lcs-tag">Soon</span></div>`).join('')+`</div>`}
 
 
 /* NBA page: weeks run Monday to Sunday, Week 1 = 19 Oct 2026 (US dates). Each game is a ticket in its home team's colour */
@@ -841,7 +847,7 @@ function render(){const k=route(),s=sports.find(x=>x.key===k);navs();
  if(lastRoute!==null&&lastRoute!==k){const o=$('out');o.classList.remove('pg');void o.offsetWidth;o.classList.add('pg');setTimeout(()=>o.classList.remove('pg'),320)}lastRoute=k;
  document.documentElement.style.setProperty('--c',s?s.colour:'#c4a052');
  $('eyebrow').textContent=s?(fx.find(f=>f.sport===k)?season(fx.find(f=>f.sport===k))+' season':''):new Date().toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'});
- document.body.dataset.sport=s?s.key:'';$('h1').innerHTML=s?logo(s)+esc(dn(s)):'<span class="tg"><span class="tg1">The cinema of sport.</span><span class="tg2">Spoiler free.</span></span>';$('mini').textContent=s?s.name:'';
+ document.body.dataset.sport=s?s.key:'';$('h1').innerHTML=s?fl(FLAG[s.key])+esc(dn(s)):'<span class="tg"><span class="tg1">The cinema of sport.</span><span class="tg2">Spoiler free.</span></span>';$('mini').textContent=s?s.name:'';
  $('tools').hidden=!s;
  const n=fx.filter(f=>(!s||f.sport===k)&&ready(f)).length;
  
