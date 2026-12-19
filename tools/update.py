@@ -3,7 +3,7 @@ never titles, teams, scores or results.  Usage: python3 -I tools/update.py data.
 Steps: 1 mark finished or postponed games, 2 add new NBA games, 3 link highlight videos (14-day window, no
 fallback), 4 re-rate. Needs env YOUTUBE_API_KEY."""
 import sys, os, re, json, subprocess, datetime, unicodedata, urllib.request
-here = os.path.dirname(os.path.abspath(__file__)); data = sys.argv[1]
+here = os.path.dirname(os.path.abspath(__file__)); data = os.path.abspath(sys.argv[1])
 API = "https://site.api.espn.com/apis/site/v2/sports/"
 PATH = {'epl': 'soccer/eng.1', 'laliga': 'soccer/esp.1', 'ucl': 'soccer/uefa.champions', 'nba': 'basketball/nba'}
 
