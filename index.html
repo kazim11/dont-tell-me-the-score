@@ -385,7 +385,7 @@ body.dock #pl.on::before{content:"";position:absolute;left:-1px;top:0;bottom:0;w
 #toast button{height:32px;padding:0 14px;border-radius:99px;border:0;background:var(--gold);color:#14100d;font-weight:600;cursor:pointer}
 #toast button[hidden]{display:none}
 /* Scroll effects: run on the compositor (transform and opacity only), only where the browser supports scroll-driven animation and the viewer has not asked for reduced motion */
-#prog,#shapes{display:none}
+#prog{display:none}
 @media (prefers-reduced-motion:no-preference){@supports (animation-timeline:view()){
  /* 1. tickets and rows rise in, in a gentle stagger across each row */
  .rv{opacity:1;transform:none;transition:none;animation:rvIn linear both;animation-timeline:view();animation-range:entry 0% entry 55%}
@@ -401,17 +401,35 @@ body.dock #pl.on::before{content:"";position:absolute;left:-1px;top:0;bottom:0;w
  /* 3. a thin line in the league colour grows across the top as you scroll */
  #prog{display:block;position:fixed;top:0;left:0;right:0;height:2px;z-index:7;background:var(--c,var(--gold));transform-origin:left;transform:scaleX(0);pointer-events:none;animation:progGrow linear both;animation-timeline:scroll(root)}
  @keyframes progGrow{to{transform:scaleX(1)}}
- /* 4. faint Bauhaus shapes drift slower than the page */
- #shapes{display:block;position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
- #shapes i{position:absolute;opacity:.07;will-change:transform;animation:drift linear both;animation-timeline:scroll(root)}
- #shapes i:nth-child(1){width:min(46vw,380px);aspect-ratio:1;border:2px solid var(--gold);border-radius:50%;right:-8vw;top:18vh}
- #shapes i:nth-child(2){width:0;height:0;border-left:min(14vw,110px) solid transparent;border-right:min(14vw,110px) solid transparent;border-bottom:min(24vw,190px) solid var(--gold);left:-4vw;top:62vh;animation-name:drift2}
- @keyframes drift{to{transform:translateY(-22vh) rotate(25deg)}}
- @keyframes drift2{to{transform:translateY(16vh) rotate(-18deg)}}
  /* 5. the Spotlight eases up to full size as it reaches the middle of the screen */
  .spot{animation:spotIn linear both;animation-timeline:view();animation-range:entry 10% cover 45%}
  @keyframes spotIn{from{transform:scale(.96)}}
 }}
+/* Small touches (transform and opacity only; the video player is never touched) */
+@media (prefers-reduced-motion:no-preference){
+ /* 1. the watched tick draws itself and pops */
+ @keyframes tkPop{0%{transform:scale(.7)}60%{transform:scale(1.14)}100%{transform:none}}
+ .tick.pop .box{animation:tkPop .42s var(--ease)}
+ /* 2. buttons dip when pressed */
+ .watch,.tick,.tl-pb,.lcard,.mode{transition-property:background,color,border-color,transform;transition-duration:.3s,.3s,.3s,.16s}
+ .watch:active,.tick:active,.tl-pb:active,.lcard:active,.mode:active{transform:scale(.94)}
+ /* 3. tickets lift on hover (mouse only) */
+ .tl{transition:opacity .3s var(--ease),filter .3s var(--ease),transform .3s var(--ease),box-shadow .3s var(--ease)}
+ @media(hover:hover){.tl:hover{transform:translateY(-3px);box-shadow:0 1px 0 var(--line),0 12px 24px rgba(0,0,0,.28)}}
+ /* 4. folded weeks and days ease open */
+ @keyframes foldIn{from{opacity:0;transform:translateY(-8px)}}
+ .fo{animation:foldIn .35s var(--ease)}
+ /* 5. the rating emoji settles in */
+ @keyframes emIn{from{opacity:0;transform:scale(.55)}60%{transform:scale(1.16)}}
+ .fire>span[aria-hidden]{animation:emIn .5s var(--ease) backwards;animation-delay:calc(var(--d,0ms) + 120ms)}
+ /* 6. moving between leagues fades the new page in */
+ @keyframes pgIn{from{opacity:0}}
+ .pg{animation:pgIn .25s var(--ease)}
+ /* 7. the live dot breathes (opacity and size only) */
+ .lvd i{box-shadow:0 0 7px 1px rgba(229,37,42,.5);animation:lvb 2.6s ease-in-out infinite}
+ .lvd.aw i{animation:none;box-shadow:none}
+ @keyframes lvb{50%{opacity:.45;transform:scale(.82)}}
+}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 
 /* NBA tickets */
@@ -492,7 +510,7 @@ body.dock #pl.on::before{content:"";position:absolute;left:-1px;top:0;bottom:0;w
 </style>
 </head>
 <body>
-<div id="prog" aria-hidden="true"></div><div id="shapes" aria-hidden="true"><i></i><i></i></div>
+<div id="prog" aria-hidden="true"></div>
 <header class="bar" id="bar"><div class="wrap">
 <a class="brand" href="#" aria-label="Don't Tell Me the Score, home"><span class="appicon" aria-hidden="true"><svg class="mark" viewBox="22.123046875 44 165.75390625 100" aria-hidden="true"><g fill="currentColor" transform="translate(28.123046875 124)"><path transform="translate(0.00 0) scale(0.03516 -0.03516)" d="M572 -22Q370 -22 238.5 64.0Q107 150 78 306L357 354Q400 198 581 198Q667 198 716.5 230.5Q766 263 766 313Q766 398 622 428L429 468Q107 534 107 785Q107 946 236.0 1039.0Q365 1132 577 1132Q776 1132 894.0 1051.0Q1012 970 1043 834L777 787Q759 844 711.0 880.5Q663 917 581 917Q507 917 457.0 885.5Q407 854 407 804Q407 762 439.5 732.5Q472 703 551 687L752 647Q1072 582 1072 345Q1072 235 1008.0 152.5Q944 70 831.0 24.0Q718 -22 572 -22Z"/><path transform="translate(38.92 0) scale(0.03516 -0.03516)" d="M428 647V0H128V1490H422V904Q471 1013 555.0 1072.5Q639 1132 763 1132Q937 1132 1042.5 1020.0Q1148 908 1148 711V0H847V659Q847 763 793.5 822.0Q740 881 645 881Q549 881 488.5 819.5Q428 758 428 647Z"/><path transform="translate(82.34 0) scale(0.03516 -0.03516)" d="M428 647V0H128V1490H422V904Q471 1013 555.0 1072.5Q639 1132 763 1132Q937 1132 1042.5 1020.0Q1148 908 1148 711V0H847V659Q847 763 793.5 822.0Q740 881 645 881Q549 881 488.5 819.5Q428 758 428 647Z"/></g><circle cx="163.876953125" cy="117" r="8" fill="var(--gold)"/></svg></span><span>Don't Tell Me <em>the Score</em></span></a>
 <span class="mini" id="mini" aria-hidden="true"></span>
@@ -518,7 +536,7 @@ body.dock #pl.on::before{content:"";position:absolute;left:-1px;top:0;bottom:0;w
 <main id="out"></main>
 </div>
 <footer>
-<details id="chg"><summary>Version <span id="ver">1.10.1</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.11.0</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
@@ -626,7 +644,7 @@ function home(){
 /* NBA page: weeks run Monday to Sunday, Week 1 = 19 Oct 2026 (US dates). Each game is a ticket in its home team's colour */
 const fold=new Set((()=>{const v=LS('sfh-fold');return Array.isArray(v)?v:[]})());
 const foldBtn=(k,id,label,tag)=>{const c=fold.has(k);return`<${tag}><button type="button" class="fh" data-fold="${k}" aria-expanded="${!c}" aria-controls="${id}"><i class="fc" aria-hidden="true">${ICON.chev}</i>${label}</button></${tag}>`};
-function setFold(k,c){c?fold.add(k):fold.delete(k);LS('sfh-fold',[...fold]);document.querySelectorAll(`[data-fold="${k}"]`).forEach(b=>{b.setAttribute('aria-expanded',!c);const t=document.getElementById(b.getAttribute('aria-controls'));if(t)t.hidden=c})}
+function setFold(k,c){c?fold.add(k):fold.delete(k);LS('sfh-fold',[...fold]);document.querySelectorAll(`[data-fold="${k}"]`).forEach(b=>{b.setAttribute('aria-expanded',!c);const t=document.getElementById(b.getAttribute('aria-controls'));if(t){t.hidden=c;if(!c){t.classList.remove('fo');void t.offsetWidth;t.classList.add('fo');setTimeout(()=>t.classList.remove('fo'),400)}}})}
 const NBAC={"Atlanta Hawks":"#c8102e","Boston Celtics":"#008348","Brooklyn Nets":"#000000","Charlotte Hornets":"#008ca8","Chicago Bulls":"#ce1141","Cleveland Cavaliers":"#860038","Dallas Mavericks":"#0064b1","Denver Nuggets":"#0e2240","Detroit Pistons":"#1d428a","Golden State Warriors":"#fdb927","Houston Rockets":"#ce0e2d","Indiana Pacers":"#0c2340","LA Clippers":"#12173f","Los Angeles Lakers":"#552583","Memphis Grizzlies":"#5d76a9","Miami Heat":"#98002e","Milwaukee Bucks":"#00471b","Minnesota Timberwolves":"#266092","New Orleans Pelicans":"#0a2240","New York Knicks":"#1d428a","Oklahoma City Thunder":"#007ac1","Orlando Magic":"#0150b5","Philadelphia 76ers":"#1d428a","Phoenix Suns":"#29127a","Portland Trail Blazers":"#e03a3e","Sacramento Kings":"#5a2d81","San Antonio Spurs":"#000000","Toronto Raptors":"#d91244","Utah Jazz":"#4e008e","Washington Wizards":"#e31837"},NBAW0=Date.UTC(2026,9,19);
 const nbaWk=d=>{const[y,m,dd]=d.split('-').map(Number);return Math.floor((Date.UTC(y,m-1,dd)-NBAW0)/6048e5)+1};
 const ukDate=f=>f.ko?new Date(f.ko).toLocaleDateString('en-CA',{timeZone:'Europe/London'}):f.date;
@@ -681,7 +699,9 @@ function segs(){const k=route(),pk=$('tpick'),ch=$('tchips');if(!k||!pk)return;
  pk.innerHTML='<option value="">'+(sel.length?'Add another team':'All teams')+'</option>'+all.filter(t=>!sel.includes(t)).map(t=>`<option>${esc(t)}</option>`).join('');pk.value='';
  ch.innerHTML=sel.length?sel.map(t=>`<button type="button" class="tchip" data-x="${esc(t)}" aria-label="Remove ${esc(t)}">${esc(t)}<i aria-hidden="true">×</i></button>`).join('')+(sel.length>1?'<button type="button" class="tchip clr" data-x="">Clear all</button>':''):''}
 
+let lastRoute=null;
 function render(){const k=route(),s=sports.find(x=>x.key===k);navs();
+ if(lastRoute!==null&&lastRoute!==k){const o=$('out');o.classList.remove('pg');void o.offsetWidth;o.classList.add('pg');setTimeout(()=>o.classList.remove('pg'),320)}lastRoute=k;
  document.documentElement.style.setProperty('--c',s?s.colour:'#c4a052');
  $('eyebrow').textContent=s?(fx.find(f=>f.sport===k)?season(fx.find(f=>f.sport===k))+' season':''):new Date().toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'});
  document.body.dataset.sport=s?s.key:'';$('h1').innerHTML=s?logo(s)+esc(s.name):'Choose a league';$('mini').textContent=s?s.name:'';
