@@ -620,7 +620,7 @@ body.menu nav.tabs a[aria-current=page],body.menu.nt nav.tabs a[aria-current=pag
 <main id="out"></main>
 </div>
 <footer>
-<details id="chg"><summary>Version <span id="ver">1.16.4</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.16.5</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
@@ -872,7 +872,7 @@ const tm={lvl:(()=>{try{return +(localStorage.getItem('sfh-debug')||0)}catch(e){
   el.textContent='Host: '+ytHost().replace('https://www.','')+' | change with &yth=1 or &yth=0 | debug level '+this.lvl+'\n\n'+this.runs.map(r=>'Run '+r.n+(r.pre?' | player ready before click':' | player built on click')+(r.done?(r.muted?' | muted':' | sound')+' | '+r.pre2:' | waiting')+'\n'+(this.api&&this.api<this.t0?'script ready before click\n':'')+r.st.map(x=>x[0]+': '+x[1]+' ms').join('\n')+(r.lg.length?'\n--\n'+r.lg.slice(-9).join('\n'):'')).join('\n\n')}};
 // The player uses youtube.com.
 const ytHost=()=>'https://www.youtube.com';
-let pReady=false,want=false,kick=null,rk=null,muted=false,tried=false,tick=null,soundOn=false,hasVid=false;
+let pReady=false,want=false,kick=null,rk=null,rk2=null,rebuilt=false,muted=false,tried=false,tick=null,soundOn=false,hasVid=false;
 const ERR={2:'the video link is broken',5:'this browser cannot play it',100:'it was removed or made private',101:'it is blocked here (owner setting or not available in your country)',150:'it is blocked here (owner setting or not available in your country)',152:'it is blocked here',153:'YouTube could not check which site is playing it'};
 // desktop: dock beside the list; phones and tablets keep the full-screen player
 const dockMQ=matchMedia('(min-width:1100px)');
@@ -930,15 +930,15 @@ function watchTail(){clearInterval(tick);tick=setInterval(()=>{if(document.hidde
 async function openPlayer(id){cur=fx.find(f=>f.id===id);if(!cur)return;tm.start(!!player,pReady);
  {const wl=cur.sport==='nba'?'Week '+nbaWk(ukDate(cur)):cur.week?({epl:'Matchweek ',laliga:'Matchday ',ucl:'Matchday '}[cur.sport]||'Week ')+cur.week:'';const pt=$('plT');pt.textContent='';const k=document.createElement('small');k.textContent=[wl,cur.sport==='nba'?tlWhen(cur):shortDay(cur.date)].filter(Boolean).join(' · ');pt.append(k,cur.home+' v '+cur.away)}{const sp=sports.find(x=>x.key===cur.sport);$('wm').hidden=!sp?.logo;if(sp?.logo)$('wm').src=sp.logo}
  curVid=pickVid(cur);drawSrc();
- $('pl').classList.add('on');nowId=cur.id;dockSet();markNow();segs();drawInfo();sizeBox();requestAnimationFrame(sizeBox);want=true;tried=false;blocked=false;$('box').classList.remove('tail');
+ $('pl').classList.add('on');nowId=cur.id;dockSet();markNow();segs();drawInfo();sizeBox();requestAnimationFrame(sizeBox);want=true;tried=false;blocked=false;rebuilt=false;$('box').classList.remove('tail');
  if(player&&ctlMode!==wantCtl()){try{player.destroy()}catch(e){}player=null;pReady=false;hasVid=false;if(!$('yt')){const d=document.createElement('div');d.id='yt';$('box').prepend(d)}}
  if(player){if(pReady)requestAnimationFrame(()=>requestAnimationFrame(()=>go(true)));else{cover(true,'Loading the player…');watchBuild()}return}
  cover(true,'Loading the player…');
  const ok=await Promise.race([api().then(()=>1),new Promise(r=>setTimeout(()=>r(0),8000))]);
  if(!ok){cover(true,location.protocol==='https:'&&!/claude/.test(location.host)?"YouTube didn't load. Check your connection or any content blocker, then reopen this game.":"Videos can't play in this preview. They will once the app is live.");return}
- mkPlayer(curVid);watchBuild()}
+ mkPlayer();watchBuild()}
 // If the player never gets ready (for example it was built early and the browser held it back), rebuild it once, visibly
-function watchBuild(){setTimeout(()=>{if(pReady||!$('pl').classList.contains('on')||!player)return;try{player.destroy()}catch(e){}player=null;hasVid=false;if(!$('yt')){const d=document.createElement('div');d.id='yt';$('box').prepend(d)}mkPlayer(curVid)},6000)}
+function watchBuild(){setTimeout(()=>{if(pReady||!$('pl').classList.contains('on')||!player)return;try{player.destroy()}catch(e){}player=null;hasVid=false;if(!$('yt')){const d=document.createElement('div');d.id='yt';$('box').prepend(d)}mkPlayer()},6000)}
 const wantCtl=()=>1;let ctlMode=1;
 function mkPlayer(vid){if(player)return;ctlMode=wantCtl();muted=!soundOn;hasVid=!!vid;player=new YT.Player('yt',{host:ytHost(),...(vid?{videoId:vid}:{}),
   playerVars:{autoplay:vid?1:0,mute:soundOn?0:1,controls:wantCtl(),fs:innerWidth<1100?1:0,rel:0,iv_load_policy:3,modestbranding:1,playsinline:1,cc_load_policy:0,origin:location.origin,widget_referrer:location.href},
@@ -957,7 +957,8 @@ function go(load){if(!pReady){want=true;cover(true,'Loading the player…');retu
  tried=true;cover(true,'Starting…');clearTimeout(kick);if(tm.on){const c=getComputedStyle($('pl')),b=$('box').getBoundingClientRect();tm.m('Frame at play: '+c.visibility+', opacity '+c.opacity+', '+Math.round(b.width)+'x'+Math.round(b.height))}setTimeout(()=>{if(!playing&&player.getPlayerState?.()===2&&$('pl').classList.contains('on'))player.playVideo()},700);tm.m(load||!hasVid?'Video requested':'Play requested');
  if(soundOn){if(muted){player.unMute();muted=false}}else if(!muted){player.mute();muted=true}
  $('snd').hidden=true;
- clearTimeout(rk);rk=setTimeout(()=>{if(playing||!$('pl').classList.contains('on')||!player?.getPlayerState)return;const st=player.getPlayerState();if((st===-1||st===5)&&!(player.getCurrentTime?.()>0)){tm.m('Not started: loading again');player.loadVideoById(curVid)}},4000);
+ clearTimeout(rk);rk=setTimeout(()=>{if(playing||!$('pl').classList.contains('on')||!player?.getPlayerState)return;const st=player.getPlayerState();if((st===-1||st===5)&&!(player.getCurrentTime?.()>0)){tm.m('Not started: loading again');player.loadVideoById(curVid);
+  clearTimeout(rk2);rk2=setTimeout(()=>{if(playing||!$('pl').classList.contains('on')||!player?.getPlayerState||rebuilt)return;const s2=player.getPlayerState();if((s2===-1||s2===5)&&!(player.getCurrentTime?.()>0)){rebuilt=true;tm.m('Still not started: rebuilding the player');try{player.destroy()}catch(e){}player=null;pReady=false;hasVid=false;want=true;if(!$('yt')){const d=document.createElement('div');d.id='yt';$('box').prepend(d)}cover(true,'Loading the player…');mkPlayer()}},4000)}},4000);
  if(load||!hasVid){hasVid=true;tm.m('Fresh load of video');player.loadVideoById(curVid)}else{tm.m('Play only');player.playVideo()}
  kick=setTimeout(()=>{if(playing)return;if(player.getPlayerState?.()===3){kick=setTimeout(()=>{if(!playing)muteStart()},6000);return}muteStart()},soundOn?2500:6000)}
 function muteStart(){clearTimeout(kick);if(playing)return;if(!muted){muted=true;player.mute();player.playVideo()}
