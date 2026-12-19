@@ -28,8 +28,6 @@ jobs:
                           for k, v in o.items(): walk(v, path + '/' + k, out)
                       elif isinstance(o, list):
                           for i, v in enumerate(o[:50]): walk(v, path + '[]', out)
-                  out = []; walk(d, '', out)
-                  for p, f in out: print('episode-like object at', p); print(json.dumps(f)[:1500])
                   eps = []
                   def find(o):
                       if isinstance(o, dict):
@@ -38,7 +36,13 @@ jobs:
                       elif isinstance(o, list):
                           for v in o: find(v)
                   find(d); print('episode objects:', len(eps))
+                  print('outsideUKResponse:', type(d['outsideUKResponse']).__name__, str(d['outsideUKResponse'])[:60] if isinstance(d['outsideUKResponse'], (bool, int)) else '')
                   if eps:
+                      e = eps[0]
+                      print('episode keys:', {k: (v if isinstance(v, (bool, int, float)) else type(v).__name__) for k, v in e.items()})
+                      print('episode types:', sorted({x.get('type') for x in eps}), 'programme_type values:', sorted({str(x.get('programme_type')) for x in eps}))
+                      print('nested keys:', {k: list(v)[:12] for k, v in e.items() if isinstance(v, dict)})
+                      print('lengths of title, subtitle, id:', [len(str(e.get(k, ''))) for k in ('title', 'subtitle', 'id')])
                       print('date-like fields:', {k: re.sub(r'\d', '9', str(v)) for k, v in eps[0].items() if isinstance(v, (str, int)) and re.search(r'date|time|avail|expire|release', k, re.I)})
                       print('id format:', re.sub(r'[a-z0-9]', 'x', str(eps[0].get('id'))))
           PY
