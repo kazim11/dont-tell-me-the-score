@@ -1,6 +1,6 @@
 import sys, json, re, unicodedata
 import os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from yt import search, secs
+from yt import search, secs, embeddable
 
 d_sport = ''
 
@@ -76,7 +76,7 @@ if __name__ == '__main__':
                 if v['id'] in seen: continue
                 seen.add(v['id'])
                 if recent(v['ago']) and has(v['title'], h) and has(v['title'], a) and v['len']:
-                    cands.append(v)
+                    if embeddable(v['id']): cands.append(v)
         pick = None
         for i, t in enumerate(tiers if d_sport != 'epl' else []):
             tc = [v for v in cands if t(v)]

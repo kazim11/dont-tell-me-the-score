@@ -1,0 +1,47 @@
+{
+ "_note": "Kazim's sources, 18 Dec 2026. Only these YouTube channels, no fallbacks. Names must match the channel name YouTube shows.",
+ "laliga": {
+  "channels": [
+   "Premier Sports",
+   "Sky Sports Football",
+   "LALIGA EA SPORTS"
+  ],
+  "ids": [
+   "UCTj2CVogkBMbPejYWPh9GmA",
+   "UCZ7wY7MRDSygp63HIEfdQZA",
+   "UCTv-XvfzLX3i4IGWAm4sbmA"
+  ],
+  "playlist": "PLfBEcn1DYYHk"
+ },
+ "epl": {
+  "channels": [
+   "Sky Sports Football",
+   "Sky Sports Premier League"
+  ],
+  "ids": [
+   "UCZ7wY7MRDSygp63HIEfdQZA",
+   "UCNAf1k0yIjyGu3k9BwAg3lg"
+  ],
+  "playlist": "PLUY_YSABhemI",
+  "only_playlist_ids": [
+   "UCNAf1k0yIjyGu3k9BwAg3lg"
+  ]
+ },
+ "ucl": {
+  "channels": [
+   "TNT Sports Football"
+  ],
+  "ids": [
+   "UC4i_9WvfPRTuRWEaWyfKuFw"
+  ]
+ },
+ "nba": {
+  "channels": [
+   "GAMETIME HIGHLIGHTS",
+   "Gametime Highlights"
+  ],
+  "ids": [
+   "UC0LrZO9wORIqn_aRJtKdgfA"
+  ]
+ }
+}
