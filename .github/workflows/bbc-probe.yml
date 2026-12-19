@@ -41,6 +41,9 @@ jobs:
                       e = eps[0]
                       print('episode keys:', {k: (v if isinstance(v, (bool, int, float)) else type(v).__name__) for k, v in e.items()})
                       print('episode types:', sorted({x.get('type') for x in eps}), 'programme_type values:', sorted({str(x.get('programme_type')) for x in eps}))
+                      v0 = (e.get('versions') or [{}])[0]
+                      print('version keys:', {k: (v if isinstance(v, (bool, int, float)) else (re.sub(r'[A-Za-z]', 'a', re.sub(r'\d', '9', v)) if isinstance(v, str) and len(v) < 20 else type(v).__name__)) for k, v in v0.items()})
+                      print('versions per episode:', sorted({len(x.get('versions') or []) for x in eps}))
                       print('nested keys:', {k: list(v)[:12] for k, v in e.items() if isinstance(v, dict)})
                       print('lengths of title, subtitle, id:', [len(str(e.get(k, ''))) for k in ('title', 'subtitle', 'id')])
                       print('date-like fields:', {k: re.sub(r'\d', '9', str(v)) for k, v in eps[0].items() if isinstance(v, (str, int)) and re.search(r'date|time|avail|expire|release', k, re.I)})

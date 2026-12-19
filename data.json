@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:22:26Z",
+ "updated": "2026-12-19T22:26:01Z",
  "sports": [
   {
    "key": "laliga",
@@ -145,19 +145,8 @@
    "story": "Racing Santander, one of the ten founding clubs of La Liga, travel to the Benito Villamarín. Table: Betis are 4th on 30 points, holding a Champions League place, and Racing are 10th on 20. Head-to-head: Last 5 meetings, Real Betis won 4, 1 draw. Most recent, December 2018: Real Betis won.",
    "score": 4.6,
    "ko": "2026-12-12T20:00:00Z",
-   "vids": [
-    {
-     "id": "EjZFsrjkHsE",
-     "src": "Premier Sports",
-     "len": 301
-    },
-    {
-     "id": "3dxNA_hJkZU",
-     "src": "Premier Sports",
-     "len": 74
-    }
-   ],
-   "vid": "EjZFsrjkHsE"
+   "vids": [],
+   "vid": ""
   },
   {
    "sport": "laliga",
