@@ -699,7 +699,7 @@ nav.tabs .ic .fl{width:18px;height:12px;margin:0}body.menu nav.tabs .ic .fl{widt
 <main id="out"></main>
 </div>
 <footer>
-<details id="chg"><summary>Version <span id="ver">1.22.16</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.22.17</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
@@ -842,8 +842,9 @@ function top3(){ /* three best-rated played games with a video from the last 30 
  if(!opts.showR)return'';const d=new Date();d.setDate(d.getDate()-30);const from=d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
  const g=fx.filter(f=>f.sport==='nba'&&f.vid&&played(f)&&f.rating&&Number.isFinite(f.score)&&ukDate(f)>=from).sort((a,b)=>b.score-a.score||(b.ko||b.date).localeCompare(a.ko||a.date)).slice(0,3);if(!g.length)return'';
  return`<details class="top3"><summary>Top 3 rated games this month</summary><ol>${g.map((f,i)=>`<li><span class="t3n">${i+1}</span><span class="t3t"><b>${esc(f.home)} <em>v</em> ${esc(f.away)}</b>${rating(f)}</span><button class="watch" data-play="${esc(f.id)}" aria-label="Watch ${esc(f.home)} v ${esc(f.away)}">${ICON.play}<span>Watch</span></button></li>`).join('')}</ol></details>`}
-function motdBar(k,g,ds){if(k!=='epl'||!motd.length)return'';const a=ds[0],b=new Date(toDate(ds[ds.length-1]).getTime()+864e5).toISOString().slice(0,10);
- const ep=motd.filter(m=>m.date>=a&&m.date<=b).sort((x,y)=>x.date.localeCompare(y.date));
+function motdBar(k,ds,d){if(k!=='epl'||!motd.length)return'';const a=ds[0],b=new Date(toDate(ds[ds.length-1]).getTime()+864e5).toISOString().slice(0,10),asc=[...ds].sort();
+ const own=m=>asc.filter(x=>x<=m.date).pop()||asc[0];
+ const ep=motd.filter(m=>m.date>=a&&m.date<=b&&own(m)===d).sort((x,y)=>x.date.localeCompare(y.date));
  return ep.map(m=>{const dt=toDate(m.date).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',timeZone:'UTC'}),ex=m.expires?'<i> · </i>until '+toDate(m.expires).toLocaleDateString('en-GB',{day:'numeric',month:'short',timeZone:'UTC'}):'';
   return`<a class="motd" href="${esc(m.url)}" target="_blank" rel="noopener" aria-label="Match of the Day, ${esc(dt)}, opens BBC iPlayer in a new tab"><span class="mk">BBC iPlayer</span><b>Match of the Day</b><span class="md">${esc(dt)}${m.len?'<i> · </i>'+Math.round(m.len/60)+' min':''}${ex}</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></svg></a>`}).join('')}
 function leaguePage(k,rows){const nb=k==='nba',wkOf=f=>nb?nbaWk(ukDate(f)):(f.week||0),mds={};rows.forEach(f=>(mds[wkOf(f)]??=[]).push(f));
@@ -855,7 +856,7 @@ function leaguePage(k,rows){const nb=k==='nba',wkOf=f=>nb?nbaWk(ukDate(f)):(f.we
  $('out').innerHTML=(nb?top3():'')+(ws.length>1?`<div class="chips" role="group" aria-label="Jump to a section">`+ws.map(w=>`<button data-md="${w}">${esc(lab(w))}</button>`).join('')+`</div>`:'')+ws.map(w=>{const g=mds[w],n=g.filter(ready).length,days={};g.forEach(f=>(days[ukDate(f)]??=[]).push(f));
   const dp=d=>days[d].some(played),dk=Object.keys(days).sort((a,b)=>dp(a)!==dp(b)?(dp(a)?-1:1):dp(a)?b.localeCompare(a):a.localeCompare(b)),wk=k+':w'+w;
   return`<section class="grp" id="md-${w}"><div class="gh mdh"><div>${foldBtn(wk,'fb-'+k+'-w'+w,esc(lab(w)),'h2')}</div><small><span class="sp">${esc(span(w))}</span> <i>·</i> ${g.length+' '+(g.length===1?'game':'games')+(past(w)?'':', coming up')}</small></div><div class="fb" id="fb-${k}-w${w}"${fold.has(wk)?' hidden':''}>`+dk.map(d=>{const x=days[d].sort((a,b)=>(dp(d)?-1:1)*((a.ko||a.date).localeCompare(b.ko||b.date))||a.home.localeCompare(b.home)),dk2=k+':d'+d;
-   return`<div class="dayh">${foldBtn(dk2,'fb-'+k+'-d'+d,esc(dh(d)),'h3')}<small>${x.length} ${x.length===1?'game':'games'}</small></div><div class="tl-grid" id="fb-${k}-d${d}"${fold.has(dk2)?' hidden':''}>${x.map(tile).join('')}</div>`}).join('')+motdBar(k,g,Object.keys(days).sort())+`</div></section>`}).join('')}
+   return`<div class="dayh">${foldBtn(dk2,'fb-'+k+'-d'+d,esc(dh(d)),'h3')}<small>${x.length} ${x.length===1?'game':'games'}</small></div><div class="tl-grid" id="fb-${k}-d${d}"${fold.has(dk2)?' hidden':''}>${x.map(tile).join('')}</div>`+motdBar(k,Object.keys(days),d)}).join('')+`</div></section>`}).join('')}
 
 function sportPage(k){const s=sports.find(x=>x.key===k),q=$('q').value.trim().toLowerCase();
  const sel=[],rows=fx.filter(f=>f.sport===k&&(!q||(f.home+' '+f.away).toLowerCase().includes(q))&&(!sel.length||sel.includes(f.home)||sel.includes(f.away)));
