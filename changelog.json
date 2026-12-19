@@ -1,4 +1,5 @@
-{"version":"1.21.2","date":"2026-12-19","releases":[
+{"version":"1.21.3","date":"2026-12-19","releases":[
+{"v":"1.21.3","date":"2026-12-19","notes":["With the video docked on desktop, week, matchday and day headers now fill the whole list pane instead of leaving gaps at the sides."]},
 {"v":"1.21.2","date":"2026-12-19","notes":["Home page tag line: italic serif first line over a bold gold second line."]},
 {"v":"1.21.1","date":"2026-12-19","notes":["A large Tap for sound button appears on the video while it is muted, and goes away once sound is on."]},
 {"v":"1.21.0","date":"2026-12-19","notes":["Each league now has its flag beside its name: on the home menu, Coming soon cards, the top bar, the menu and the page headers."]},
