@@ -463,7 +463,7 @@ body:not(.dock) #pl{--ink:#eee4d3;--mute:#a3957f;--faint:#6f6354;--line:rgba(214
 /* NBA tickets */
 .tl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px;margin-top:16px}
 .tl{position:relative;display:flex;flex-direction:column;border-radius:16px;background:var(--card);box-shadow:0 1px 0 var(--line),0 6px 16px rgba(0,0,0,.18);transition:opacity .3s var(--ease),filter .3s var(--ease)}
-.tl-up{position:relative;flex:1;min-height:160px;padding:10px 10px 10px;border-radius:16px 16px 0 0;background:var(--h);color:#fff;display:flex;flex-direction:column;justify-content:space-between;gap:12px}
+.tl-up{position:relative;flex:none;height:176px;padding:10px 10px 10px;border-radius:16px 16px 0 0;background:var(--h);color:#fff;display:flex;flex-direction:column;justify-content:space-between;gap:12px}
 .tl.lt .tl-up{color:#1d1712}
 .tl-top{display:flex;justify-content:space-between;align-items:flex-start;gap:6px}
 .tl-cr{display:flex;gap:4px}
@@ -484,7 +484,7 @@ body:not(.dock) #pl{--ink:#eee4d3;--mute:#a3957f;--faint:#6f6354;--line:rgba(214
 .tl-perf{position:relative;border-top:2px dashed var(--line);margin:0 14px}
 .tl-perf::before,.tl-perf::after{content:"";position:absolute;top:-9px;width:16px;height:16px;border-radius:50%;background:var(--bg)}
 .tl-perf::before{left:-22px}.tl-perf::after{right:-22px}
-.tl-stub{padding:10px 12px 12px;display:grid;gap:10px;color:var(--ink)}
+.tl-stub{padding:10px 12px 12px;display:grid;gap:10px;align-content:start;min-height:120px;color:var(--ink)}
 .tl-rt{display:grid;gap:2px}
 .tl-wl{font:600 10px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
 .tl-sc{display:flex;align-items:center;gap:8px}.tl-sc b{font:500 30px/1 Newsreader,serif;letter-spacing:-.01em}.tl-sc i{font-style:normal;font-size:18px}
@@ -588,7 +588,7 @@ body.pin,body.pin.nt{padding-bottom:24px;padding-top:var(--plh,0px)}
 <main id="out"></main>
 </div>
 <footer>
-<details id="chg"><summary>Version <span id="ver">1.12.7</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.12.8</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
