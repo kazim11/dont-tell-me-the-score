@@ -36,3 +36,27 @@ def match(ep, f):
     if not (d0 <= pub <= d0 + datetime.timedelta(days=3)): return False
     F.d_sport = f['sport']
     return F.has(ep['text'], f['home']) and F.has(ep['text'], f['away'])
+
+def available(pid):
+    """Is the episode page still there? Counts only; nothing from the page is kept."""
+    try:
+        h = urllib.request.urlopen(urllib.request.Request('https://www.bbc.co.uk/iplayer/episode/' + pid, headers={'User-Agent': UA}), timeout=30).read().decode('utf8', 'ignore')
+    except Exception:
+        return False
+    return not re.search(r'no longer available|not available|has expired', h, re.I)
+
+def link(fixtures):
+    """Set fixture['ext'] = [{'src': 'BBC iPlayer', 'url': ...}] for EPL games from the last 14 days. Returns (added, kept, dropped)."""
+    eps = fetch(); today = datetime.date.today(); added = kept = dropped = 0
+    for f in fixtures:
+        if f['sport'] != 'epl' or f['state'] != 'done': continue
+        if (today - datetime.date.fromisoformat(f['date'])).days > 14: continue
+        hits = sorted((e for e in eps if match(e, f)), key=lambda e: e['pub'], reverse=True)
+        old = f.get('ext') or []
+        if hits:
+            new = [{'src': 'BBC iPlayer', 'url': 'https://www.bbc.co.uk/iplayer/episode/' + hits[0]['id']}]
+            added += 0 if new == old else 1; kept += 1 if new == old else 0; f['ext'] = new
+        elif old:
+            if available(old[0]['url'].rsplit('/', 1)[-1]): kept += 1
+            else: del f['ext']; dropped += 1
+    return added, kept, dropped
