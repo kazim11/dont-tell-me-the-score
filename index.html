@@ -253,7 +253,7 @@ footer p{margin:6px 0}.vtag{display:block;font:500 11px/1 "Space Mono",ui-monosp
 @media(min-width:1100px){
  body.dock>.wrap,body.dock>footer{width:var(--lw,40%);max-width:none;margin-left:0;margin-right:0;padding-left:32px;padding-right:28px}
  body.dock #pl.on{display:block;position:fixed;inset:61px 0 0 var(--lw,40%);overflow-y:auto;background:var(--bg);border-left:1px solid var(--line);z-index:4}
- body.dock #pl .top{padding:8px 12px}
+ body.dock #pl .top{padding:8px 32px}
  body.dock #pl .top b{font-size:16px;line-height:1.25;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
  body.dock #pl .top b small{display:none}
  body.dock #pl .top button{min-height:44px;min-width:44px;padding:0;font-size:22px;line-height:1;border-color:var(--gold);color:var(--gold)}
@@ -501,7 +501,9 @@ body:not(.dock) #pl{--ink:#eee4d3;--mute:#a3957f;--faint:#6f6354;--line:rgba(214
 .lvd i{width:9px;height:9px;border-radius:50%;background:#e5252a;box-shadow:0 0 0 0 rgba(229,37,42,.6);animation:lvp 1.8s ease-out infinite}
 .when b .lvd{font-size:13px}
 @keyframes lvp{70%{box-shadow:0 0 0 8px rgba(229,37,42,0)}100%{box-shadow:0 0 0 0 rgba(229,37,42,0)}}
-.tl.now{outline:2px solid var(--gold);outline-offset:3px}
+.tl.now{outline:2px solid var(--gold);outline-offset:0}
+.tl.now .tl-perf::before,.tl.now .tl-perf::after{box-sizing:border-box;border:2px solid var(--gold)}.tl.now .tl-perf::before{clip-path:inset(0 0 0 50%)}.tl.now .tl-perf::after{clip-path:inset(0 50% 0 0)}
+:root[data-theme=light] .tl.now .tl-perf::before,:root[data-theme=light] .tl.now .tl-perf::after{border-color:var(--em)}
 .tl.now::after{content:"NOW PLAYING";position:absolute;left:50%;top:-3px;transform:translate(-50%,-50%);background:var(--gold);color:#14100d;font:700 10px/1 "Space Mono",ui-monospace,monospace;letter-spacing:.12em;padding:6px 10px;border-radius:99px;white-space:nowrap;z-index:3;pointer-events:none}
 :root[data-theme=light] .tl.now{outline-color:var(--em)}:root[data-theme=light] .tl.now::after{background:var(--em);color:#fff}
 @media(max-width:360px){.tl-grid{grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:14px}.tl-nm{padding-right:44px}.tl-pb{width:40px;height:40px;right:8px;bottom:8px}}
@@ -680,6 +682,12 @@ nav.tabs .ic .fl{width:18px;height:12px;margin:0}body.menu nav.tabs .ic .fl{widt
 .motd.lv{border-color:#d4262c}
 @keyframes lvp{50%{opacity:.3}}
 @media(prefers-reduced-motion:reduce){.motd .liv u{animation:none}}
+#pl .eq{display:none;flex:none;align-items:flex-end;gap:2px;width:16px;height:16px;margin-right:-2px}
+#pl.isp .eq{display:inline-flex}
+#pl .eq u{flex:1;height:100%;background:var(--gold);border-radius:1px;transform-origin:bottom;animation:eqb 1s ease-in-out infinite}
+#pl .eq u:nth-child(2){animation-delay:-.4s}#pl .eq u:nth-child(3){animation-delay:-.75s}
+@keyframes eqb{0%,100%{transform:scaleY(.3)}50%{transform:scaleY(1)}}
+@media(prefers-reduced-motion:reduce){#pl .eq u{animation:none}#pl .eq u:nth-child(1){transform:scaleY(.5)}#pl .eq u:nth-child(2){transform:scaleY(1)}#pl .eq u:nth-child(3){transform:scaleY(.7)}}
 </style>
 </head>
 <body>
@@ -706,14 +714,14 @@ nav.tabs .ic .fl{width:18px;height:12px;margin:0}body.menu nav.tabs .ic .fl{widt
 <main id="out"></main>
 </div>
 <footer>
-<details id="chg"><summary>Version <span id="ver">1.22.20</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.22.22</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
 <nav class="tabs" id="tabs" aria-label="Sections"></nav>
 
 <div id="pl" role="dialog" aria-modal="true" aria-label="Highlights player">
-<div class="top"><b id="plT"></b><button id="sndPill" type="button" hidden aria-label="Unmute, tap for sound"><span>Tap for sound</span></button><button id="snd" type="button" hidden aria-label="Unmute"></button><button id="close" type="button" aria-label="Close video"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+<div class="top"><i class="eq" aria-hidden="true"><u></u><u></u><u></u></i><b id="plT"></b><button id="sndPill" type="button" hidden aria-label="Unmute, tap for sound"><span>Tap for sound</span></button><button id="snd" type="button" hidden aria-label="Unmute"></button><button id="close" type="button" aria-label="Close video"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
 <div id="stage"><div id="box"><button id="fsb" type="button" aria-label="Full screen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button><div id="yt"></div><div id="shield" aria-hidden="true"><span>shh. title hidden</span></div><div id="timec" aria-hidden="true"></div><div id="botc" aria-hidden="true"></div><div id="tailc" aria-hidden="true">Last seconds hidden, so no other games show</div>
 <div id="adnote" hidden>Advert, your highlight starts next</div><div id="cover"><img class="wm" id="wm" alt="" hidden><div class="pb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg></div><div class="ld" aria-hidden="true"><b></b></div><div id="coverMsg">Tap to play</div><button id="nxt" type="button" hidden>Try the next source</button></div></div></div>
 <div id="pc" aria-label="Video controls"><button id="pcBack" type="button" aria-label="Back 10 seconds">-10</button><button id="pcPlay" type="button" aria-label="Play or pause"><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg></button><button id="pcFwd" type="button" aria-label="Forward 10 seconds">+10</button><input id="pcSeek" type="range" min="0" max="1000" value="0" aria-label="Position in the video"><span id="pcT"></span></div>
@@ -1065,7 +1073,7 @@ function mkPlayer(vid){if(player)return;ctlMode=wantCtl();muted=!soundOn;hasVid=
    onAutoplayBlocked:()=>{if(want||tried)muteStart()},
    onError:e=>failed(e.data),
    onStateChange:e=>{const S=YT.PlayerState;
-   playing=e.data===S.PLAYING;tm.l('state '+e.data);tm.s(e.data);
+   playing=e.data===S.PLAYING;if(e.data!==S.BUFFERING)$('pl').classList.toggle('isp',playing);tm.l('state '+e.data);tm.s(e.data);
    if(e.data===S.PLAYING){noCC();want=false;tried=true;clearTimeout(kick);cover(false);$('snd').hidden=false;drawSnd()}
    else if(e.data===S.ENDED){cover(true,'Finished');setW(cur.id,true)}}}})}
 
@@ -1096,7 +1104,7 @@ $('lgBtn').addEventListener('click',e=>{e.stopPropagation();m(!document.body.cla
 document.addEventListener('click',e=>{if(document.body.classList.contains('menu')&&!e.target.closest('#tabs'))m(false)});
 $('tabs').addEventListener('click',e=>{if(e.target.closest('a'))m(false)});
 addEventListener('hashchange',()=>m(false));addEventListener('keydown',e=>{if(e.key==='Escape')m(false)})}
-function closeP(){try{player?.stopVideo()}catch(e){}$('pl').classList.remove('on');document.body.style.overflow='';document.body.classList.remove('dock','pin');plh();nowId=null;markNow();segs();cover(true,'Tap to play')}
+function closeP(){try{player?.stopVideo()}catch(e){}$('pl').classList.remove('on','isp');document.body.style.overflow='';document.body.classList.remove('dock','pin');plh();nowId=null;markNow();segs();cover(true,'Tap to play')}
 $('close').addEventListener('click',closeP);
 // Keyboard: works wherever focus is in the page. Focus is pulled back out of YouTube's frame after a click on it,
 // so the same keys behave the same either way.
