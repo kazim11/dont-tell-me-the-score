@@ -53,6 +53,7 @@ def one_team_fallback(f, pool, fixtures):
         if not match(v, f, names=False): continue
         a, b = F.has(v['title'], f['home']), F.has(v['title'], f['away'])
         if a == b: continue
+        if not re.search(r'(?<![a-z0-9])(v|vs)(?![a-z0-9])', v['title'].lower()): continue  # must read like a match title (X v Y), not a feature on one club
         team = f['home'] if a else f['away']
         d0 = datetime.date.fromisoformat(f['date'])
         others = [g for g in fixtures if g['id'] != f['id'] and g['sport'] == f['sport'] and team in (g['home'], g['away'])
