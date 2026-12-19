@@ -1,4 +1,6 @@
-{"version":"1.12.5","date":"2026-12-19","releases":[
+{"version":"1.12.7","date":"2026-12-19","releases":[
+{"v":"1.12.7","date":"2026-12-19","notes":["Phones: new full screen button for the video (it keeps the title covers), and the layout is zoomed out slightly to fit more on screen."]},
+{"v":"1.12.6","date":"2026-12-19","notes":["On phones the bottom tab bar hides while a video is open, so the list has more room."]},
 {"v":"1.12.5","date":"2026-12-19","notes":["On phones the source (channel and length) now always shows under the video, even when a game has only one."]},
 {"v":"1.12.4","date":"2026-12-19","notes":["On phones the video pane is much shorter: the empty black space above and below the picture is trimmed. The title and bottom covers are unchanged."]},
 {"v":"1.12.3","date":"2026-12-19","notes":["Removed the thin scroll line at the top. On phones only YouTube's own position bar is used. The top bar and tab bar now use an iOS Liquid Glass look: a floating, frosted tab bar. The close button is now just a larger cross."]},
