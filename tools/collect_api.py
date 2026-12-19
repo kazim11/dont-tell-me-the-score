@@ -45,12 +45,13 @@ def match(v, f):
 if __name__ == '__main__':
     data = sys.argv[1]; args = [a for a in sys.argv[2:] if not a.startswith('--')]
     only = args[0].split(',') if args else list(SRC)
-    d = json.load(open(data)); pools = {s: load_pool(s) for s in only}
+    depth = next((int(a.split('=')[1]) for a in sys.argv if a.startswith('--depth=')), 400)  # fast lane reads only the newest uploads
+    d = json.load(open(data)); pools = {s: load_pool(s, depth) for s in only}
     dropped = {}
     cutoff = (datetime.date.today() - datetime.timedelta(days=14)).isoformat()  # older games with a video are left alone
     for f in d['fixtures']:
         if f['state'] != 'done' or f['sport'] not in only: continue
-        if f.get('vid') and f['date'] < cutoff and '--all' not in sys.argv: continue
+        if f.get('vid') and (f['date'] < cutoff or depth < 400) and '--all' not in sys.argv: continue  # shallow (fast) reads only fill games with no video
         hits = [(i, v) for i, v in pools[f['sport']].items() if match(v, f)]
         keep = []
         for i, v in hits:
