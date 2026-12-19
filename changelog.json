@@ -1,5 +1,5 @@
 {"version":"1.12.14","date":"2026-12-19","releases":[
-{"v":"1.12.14","date":"2026-12-19","notes":["Phones: YouTube's own full screen button is back, in place of our own full screen. Note YouTube may show the video title in its full screen."]},
+{"v":"1.12.14","date":"2026-12-19","notes":["Phones: Test: YouTube's own full screen button is back next to ours. YouTube may show the video title in its full screen."]},
 {"v":"1.12.13","date":"2026-12-19","notes":["Full screen: the position slider can now be dragged, and the controls stay up while you drag."]},
 {"v":"1.12.12","date":"2026-12-19","notes":["Phones and tablets: the week or matchday heading now spans the full screen width."]},
 {"v":"1.12.11","date":"2026-12-19","notes":["The week or matchday heading is now frosted glass when it sticks at the top while you scroll."]},
