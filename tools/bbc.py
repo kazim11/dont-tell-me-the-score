@@ -26,8 +26,14 @@ def fetch(url=URL):
     out = {}
     for e in eps:
         text = ' '.join(str(x) for x in (e.get('title'), e.get('subtitle'), e.get('editorial_title'), (e.get('synopses') or {}).get('small')) if x)
-        out[e['id']] = {'id': e['id'], 'pub': e.get('release_date_time', ''), 'text': text}
+        out[e['id']] = {'id': e['id'], 'pub': e.get('release_date_time', ''), 'text': text, 'len': dur((e.get('versions') or [{}])[0])}
     return list(out.values())
+
+def dur(version):
+    """Length in seconds from BBC's own duration text ('10 mins', '1h 10m'). Whole minutes only; 0 if not given."""
+    t = str((version.get('duration') or {}).get('text', ''))
+    h = re.search(r'(\d+)\s*h', t); m = re.search(r'(\d+)\s*m', t)
+    return (int(h.group(1)) * 3600 if h else 0) + (int(m.group(1)) * 60 if m else 0)
 
 def match(ep, f):
     """Both clubs named in the programme text and released 0-3 days after the game's date."""
@@ -54,7 +60,7 @@ def link(fixtures):
         hits = sorted((e for e in eps if match(e, f)), key=lambda e: e['pub'], reverse=True)
         old = f.get('ext') or []
         if hits:
-            new = [{'src': 'BBC iPlayer', 'url': 'https://www.bbc.co.uk/iplayer/episode/' + hits[0]['id']}]
+            new = [{'src': 'BBC iPlayer', 'url': 'https://www.bbc.co.uk/iplayer/episode/' + hits[0]['id'], 'len': hits[0]['len']}]
             added += 0 if new == old else 1; kept += 1 if new == old else 0; f['ext'] = new
         elif old:
             if available(old[0]['url'].rsplit('/', 1)[-1]): kept += 1
