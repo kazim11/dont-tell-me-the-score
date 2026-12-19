@@ -1,4 +1,5 @@
-{"version":"1.22.9","date":"2026-12-19","releases":[
+{"version":"1.22.10","date":"2026-12-19","releases":[
+{"v":"1.22.10","date":"2026-12-19","notes":["Sticky week and matchday headers now look like an iPhone navigation bar: a flat frosted fill, strong blur with colour boost, and a fine line along the bottom."]},
 {"v":"1.22.9","date":"2026-12-19","notes":["Sticky week and matchday headers are even more frosted and have square corners, full width."]},
 {"v":"1.22.8","date":"2026-12-19","notes":["Sticky week and matchday headers are more frosted: a milkier fill and a stronger blur."]},
 {"v":"1.22.7","date":"2026-12-19","notes":["Sticky week and matchday headers look more like Liquid Glass: clearer see-through fill, stronger blur and colour boost, bright light edges and a soft glow. When stuck they round off and pull in slightly from the sides."]},
