@@ -218,7 +218,7 @@ body.nt nav.tabs .ic img{width:20px;height:20px;object-fit:contain;filter:graysc
 
 footer{max-width:760px;margin:56px auto 0;padding:22px 22px 52px;font-size:13px;color:var(--faint);border-top:1px solid var(--line)}
 footer details{margin-bottom:10px}footer summary{cursor:pointer;font:italic 500 15px Newsreader,serif;color:var(--mute)}
-footer p{margin:6px 0}
+footer p{margin:6px 0}#chgB h4{margin:12px 0 4px;font:600 13px Newsreader,serif;color:var(--mute)}#chgB h4 small{font-weight:400;color:var(--faint)}#chgB ul{margin:0;padding-left:18px}
 
 /* motion: slow, quiet, no bounce */
 .rv{opacity:0;transform:translateY(8px);transition:opacity .7s var(--ease),transform .8s var(--ease);transition-delay:var(--d,0ms)}
@@ -483,6 +483,7 @@ body.dock #pl.on::before{content:"";position:absolute;left:-1px;top:0;bottom:0;w
 <main id="out"></main>
 </div>
 <footer>
+<details id="chg"><summary>Version <span id="ver">1.5.0</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
@@ -799,6 +800,7 @@ addEventListener('keydown',e=>{if(!$('pl').classList.contains('on')||e.ctrlKey||
  else if(k==='ArrowRight'||k==='l'||k==='L'){e.preventDefault();skip(10)}
  else if(k==='f'||k==='F'){e.preventDefault();fullscreen()}});
 }
+document.getElementById('chg').addEventListener('toggle',function(e){const b=document.getElementById('chgB');if(!e.target.open||b.dataset.l)return;b.dataset.l=1;fetch('changelog.json').then(r=>r.json()).then(d=>{b.textContent='';d.releases.forEach(r=>{const h=document.createElement('h4');h.textContent='Version '+r.v+' ';const m=document.createElement('small');m.textContent=r.date;h.append(m);const u=document.createElement('ul');r.notes.forEach(n=>{const l=document.createElement('li');l.textContent=n;u.append(l)});b.append(h,u)})}).catch(()=>{b.textContent='Change notes are unavailable.'})});
 </script>
 </body>
 </html>
