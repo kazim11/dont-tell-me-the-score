@@ -1,4 +1,6 @@
-{"version":"1.12.19","date":"2026-12-19","releases":[
+{"version":"1.13.1","date":"2026-12-19","releases":[
+{"v":"1.13.1","date":"2026-12-19","notes":["The mute button is now a simple outline speaker icon, styled like the close button."]},
+{"v":"1.13.0","date":"2026-12-19","notes":["Phones: the bottom bar is gone. A league button in the top bar opens a frosted menu, so nothing takes up vertical space."]},
 {"v":"1.12.19","date":"2026-12-19","notes":["If the first video does not start, the app now loads it again after 2.5 seconds on its own."]},
 {"v":"1.12.18","date":"2026-12-19","notes":["The mute button now sits in the top bar next to the close button."]},
 {"v":"1.12.17","date":"2026-12-19","notes":["The sound button stays on the picture and switches between mute and unmute."]},
