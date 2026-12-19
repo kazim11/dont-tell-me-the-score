@@ -1,4 +1,7 @@
-{"version":"1.21.5","date":"2026-12-19","releases":[
+{"version":"1.22.0","date":"2026-12-19","releases":[
+{"v":"1.22.0","date":"2026-12-19","notes":["Full screen now keeps the title covers on. YouTube's own full screen is off, because it shows the video title. Our full screen fills the screen with the picture, hiding the title strip and control bar. Devices that cannot do this (such as iPhone) show no full screen button."]},
+{"v":"1.21.7","date":"2026-12-19","notes":["Fixed oversized league flags on the home cards and restored the Tap for sound button styling."]},
+{"v":"1.21.6","date":"2026-12-19","notes":["League flags are smaller in the menus, top bar and cards, and a little smaller in page headers."]},
 {"v":"1.21.5","date":"2026-12-19","notes":["Removed our own full screen icon on desktop. YouTube's own full screen icon is left uncovered, as on phones."]},
 {"v":"1.21.4","date":"2026-12-19","notes":["The Tap for sound button now sits in the player bar, just left of the mute button, instead of over the video."]},
 {"v":"1.21.3","date":"2026-12-19","notes":["With the video docked on desktop, week, matchday and day headers now fill the whole list pane instead of leaving gaps at the sides."]},
