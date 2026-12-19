@@ -23,10 +23,30 @@ ALIAS = {'Manchester City': ['man city', 'manchester city'], 'Manchester United'
          'Newcastle United': ['newcastle'], 'Leeds United': ['leeds'], 'Coventry City': ['coventry'], 'Hull City': ['hull'],
          'Aston Villa': ['aston villa', 'villa'], 'Crystal Palace': ['palace']}
 
+EXTRA = {}  # spellings learned from ESPN (short name, nickname, location), filled by learn_espn_names()
+
+def learn_espn_names():
+    """Add every club's own short name and nickname from ESPN to the matcher. Failure is harmless: the fixed ALIAS list still works."""
+    import urllib.request
+    for code in ('eng.1', 'esp.1', 'uefa.champions'):
+        try:
+            req = urllib.request.Request(f'https://site.api.espn.com/apis/site/v2/sports/soccer/{code}/teams?limit=100', headers={'User-Agent': 'Mozilla/5.0'})
+            teams = json.load(urllib.request.urlopen(req, timeout=30))['sports'][0]['leagues'][0]['teams']
+        except Exception:
+            continue
+        for t in teams:
+            t = t['team']; names = []
+            for k in ('shortDisplayName', 'nickname', 'name', 'location'):
+                n = norm(t.get(k) or '').strip()
+                if len(n) >= 4 and n not in GENERIC and n not in names: names.append(n)
+            EXTRA.setdefault(t['displayName'], []).extend(n for n in names if n not in EXTRA.get(t['displayName'], []))
+    return sum(len(v) for v in EXTRA.values())
+
 def keys(team):
-    if team in ALIAS: return ALIAS[team]
+    if team in ALIAS: return ALIAS[team] + [k for k in EXTRA.get(team, []) if k not in ALIAS[team]]
     toks = [t for t in norm(team).split() if t not in GENERIC and len(t) > 2]
-    return toks[-1:] if d_sport == 'nba' else toks
+    base = toks[-1:] if d_sport == 'nba' else toks
+    return base + ([] if d_sport == 'nba' else [k for k in EXTRA.get(team, []) if k not in base])
 
 def has(text, team):
     t = ' ' + norm(text) + ' '

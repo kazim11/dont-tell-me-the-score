@@ -59,6 +59,13 @@ print(nba_out or 'NBA step skipped')
 # 3. highlights, 4. ratings (score.py prints drama figures, so its output is discarded)
 out = run(os.path.join(here, 'collect_api.py'), data, '--write', *(['--depth=50'] if FAST else []))
 flags = [l.split()[1] for l in out.splitlines() if re.match(r'^[a-z]+-\d{4}-\d\d-\d\d-', l)]
+now = datetime.datetime.now(datetime.timezone.utc)
+late = [f['id'] for f in json.load(open(data))['fixtures'] if f['state'] == 'done' and not f.get('vid') and f.get('ko')
+        and now - datetime.datetime.fromisoformat(f['ko'].replace('Z', '+00:00')) > datetime.timedelta(hours=24)
+        and now - datetime.datetime.fromisoformat(f['ko'].replace('Z', '+00:00')) < datetime.timedelta(days=10)]
+print('games still without a video after 24 hours:', len(late))
+if os.environ.get('GITHUB_STEP_SUMMARY') and late:  # ids hold only the date and home club, never results
+    open(os.environ['GITHUB_STEP_SUMMARY'], 'a').write('Still without a video after 24 hours: ' + ', '.join(late) + '\n')
 print('videos checked', len(flags), 'without a video', flags.count('NONE'), 'short only', flags.count('SHORT'))
 if not FAST or flipped['done'] or 'new games 0' not in nba_out.replace('NBA step skipped', 'new games 0'):
     run(os.path.join(here, 'score.py'), data, '--write')
