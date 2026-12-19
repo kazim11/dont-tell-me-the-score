@@ -1,4 +1,5 @@
-{"version":"1.11.0","date":"2026-12-19","releases":[
+{"version":"1.11.1","date":"2026-12-19","releases":[
+{"v":"1.11.1","date":"2026-12-19","notes":["Ticking a game as watched now updates just that ticket instead of redrawing the whole page, so it is instant."]},
 {"v":"1.11.0","date":"2026-12-19","notes":["Small touches: the watched tick draws itself, buttons dip when pressed, tickets lift on hover, weeks and days ease open, rating emoji settle in, leagues fade in and the live dot breathes. The drifting background shapes were removed."]},
 {"v": "1.10.2", "date": "2026-12-19", "notes": ["Games finished over 24 hours ago with no highlights now say No highlights available.", "Games played over 48 hours ago no longer show the time they were played."]},
 {"v": "1.10.1", "date": "2026-12-19", "notes": ["Games that have finished but have no highlights yet show an amber Awaiting highlights marker."]},

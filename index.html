@@ -414,7 +414,7 @@ body.dock #pl.on::before{content:"";position:absolute;left:-1px;top:0;bottom:0;w
  .watch,.tick,.tl-pb,.lcard,.mode{transition-property:background,color,border-color,transform;transition-duration:.3s,.3s,.3s,.16s}
  .watch:active,.tick:active,.tl-pb:active,.lcard:active,.mode:active{transform:scale(.94)}
  /* 3. tickets lift on hover (mouse only) */
- .tl{transition:opacity .3s var(--ease),filter .3s var(--ease),transform .3s var(--ease),box-shadow .3s var(--ease)}
+ .tl{transition:opacity .3s var(--ease),transform .3s var(--ease),box-shadow .3s var(--ease)}
  @media(hover:hover){.tl:hover{transform:translateY(-3px);box-shadow:0 1px 0 var(--line),0 12px 24px rgba(0,0,0,.28)}}
  /* 4. folded weeks and days ease open */
  @keyframes foldIn{from{opacity:0;transform:translateY(-8px)}}
@@ -537,7 +537,7 @@ body.dock #pl.on::before{content:"";position:absolute;left:-1px;top:0;bottom:0;w
 <main id="out"></main>
 </div>
 <footer>
-<details id="chg"><summary>Version <span id="ver">1.11.0</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.11.1</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
@@ -722,7 +722,16 @@ addEventListener('scroll',()=>$('bar').classList.toggle('edge',scrollY>40),{pass
 
 let tt,undoFn=null;const toast=(m,u)=>{$('tmsg').textContent=m;undoFn=u||null;$('undo').hidden=!u;$('toast').classList.add('on');clearTimeout(tt);tt=setTimeout(()=>$('toast').classList.remove('on'),u?5000:2200)};
 $('undo').addEventListener('click',()=>{const f=undoFn;undoFn=null;$('toast').classList.remove('on');f?.()});
-function setW(id,on,quiet){on?watched.add(id):watched.delete(id);LS('sfh-watched',[...watched]);render();
+// Ticking updates just that ticket, the week count and the open pane, instead of redrawing the whole page. Anything unusual falls back to a full redraw.
+function patchW(id,on){const k=route();if(!k||!loaded)return false;
+ const arts=[...document.querySelectorAll(`#out article[data-id="${CSS.escape(id)}"]`)];if(!arts.length||!arts.every(a=>a.classList.contains('tl')))return false;
+ const f=fx.find(x=>x.id===id);if(!f)return false;const sm=[];
+ for(const g of new Set(arts.map(a=>a.closest('.grp')))){if(!g)continue;const h=g.querySelector('.gh small');if(!h||!f.vid)continue;const m=/(\d+) to watch/i.exec(h.textContent);const nn=(m?+m[1]:0)+(on?-1:1);if(!m||nn<=0)return false;sm.push([h,nn])}
+ arts.forEach(a=>{a.classList.toggle('w',on);a.querySelectorAll('.tick').forEach(t=>{t.setAttribute('aria-pressed',on);t.title=on?'Watched. Click to undo':'Mark as watched';if(t.hasAttribute('aria-label'))t.setAttribute('aria-label',on?'Watched. Press to undo':'Mark as watched');const l=t.querySelector('span');if(l)l.textContent=on?'Watched':'Mark as watched'})});
+ sm.forEach(([h,nn])=>{h.innerHTML=h.innerHTML.replace(/\d+( to watch)/i,nn+'$1')});
+ const n=fx.filter(x=>x.sport===k&&ready(x)).length,b=$('sub').querySelector('b');if(b)b.textContent=n+' '+(n===1?'highlight':'highlights');
+ if(nowId)drawInfo();return true}
+function setW(id,on,quiet){on?watched.add(id):watched.delete(id);LS('sfh-watched',[...watched]);if(!patchW(id,on))render();
  document.querySelector(`.tick[data-t="${CSS.escape(id)}"]`)?.classList.add('pop');
  if(!quiet)toast(on?'Marked as watched':'Moved back to unwatched',()=>setW(id,!on,true))}
 let lastRaw='';
