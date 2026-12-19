@@ -117,5 +117,7 @@ jobs:
                   print('title/subtitle keys', list(ep0[0]['title']), list(ep0[0]['subtitle']), 'synopsis keys', list(ep0[0]['synopsis']))
                   print('version keys', [sorted(x['versions'][0]) for x in ep0][:2], 'durations', [x['versions'][0].get('duration') for x in ep0])
                   print('live flags', [x['live'] for x in ep0])
+                  print('subtitle shapes', sorted({mask(x['subtitle']['default']) for x in ep0}))
+                  print('availability', [json.dumps({k: (mask(v) if not isinstance(v, dict) else {a: mask(b) for a, b in v.items()}) for k, v in x['versions'][0]['availability'].items()}) if isinstance(x['versions'][0]['availability'], dict) else mask(x['versions'][0]['availability']) for x in ep0][:3])
                   print('types seen', sorted({str(x.get('type')) for x in out}))
           PY
