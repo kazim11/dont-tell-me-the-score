@@ -84,3 +84,27 @@ jobs:
           print('MOTD text shapes', sorted({shape(e['text']) for e in eps}))
           print('MOTD ids look like', sorted({re.sub(r'[a-z0-9]', 'x', e['id']) for e in eps}))
           PY
+      - name: Match of the Day page raw shape (no text)
+        run: |
+          curl -s -m 30 -A "Mozilla/5.0 (compatible; personal-highlights-checker)" -L -o /tmp/m.html -w "status=%{http_code} bytes=%{size_download}\n" https://www.bbc.co.uk/iplayer/episodes/b007t9y1/match-of-the-day
+          echo "episode links: $(grep -o '/iplayer/episode/[a-z0-9]\{8\}' /tmp/m.html | sort -u | wc -l)"
+          echo "state markers: $(grep -c -E '__IPLAYER_REDUX_STATE__' /tmp/m.html)"
+          python3 -I - <<'PY'
+          import re, json
+          h = open('/tmp/m.html', encoding='utf8').read()
+          for m in re.finditer(r'<script[^>]*>(.*?)</script>', h, re.S):
+              s = m.group(1)
+              if '__IPLAYER_REDUX_STATE__' in s:
+                  d = json.loads(s[s.index('{'):s.rindex('}') + 1])
+                  print('top keys', list(d)[:25])
+                  print('pagination', {k: (v if isinstance(v, (int, bool)) else type(v).__name__) for k, v in (d.get('pagination') or {}).items()})
+                  print('entities keys', list((d.get('entities') or {}))[:10] if isinstance(d.get('entities'), dict) else type(d.get('entities')).__name__)
+                  def find(o, out, depth=0):
+                      if isinstance(o, dict):
+                          if o.get('type') == 'episode' and o.get('id'): out.append(o)
+                          for v in o.values(): find(v, out, depth + 1)
+                      elif isinstance(o, list):
+                          for v in o: find(v, out, depth + 1)
+                  out = []; find(d, out); print('episode-type objects', len(out), 'distinct ids', len({x['id'] for x in out}))
+                  print('types seen', sorted({str(x.get('type')) for x in out}))
+          PY
