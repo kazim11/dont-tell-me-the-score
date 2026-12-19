@@ -1,4 +1,6 @@
-{"version":"1.16.0","date":"2026-12-19","releases":[
+{"version":"1.16.2","date":"2026-12-19","releases":[
+{"v":"1.16.2","date":"2026-12-19","notes":["Week headers now show the number of games, not a to watch count."]},
+{"v":"1.16.1","date":"2026-12-19","notes":["Tickets: the lower part is shorter. In dark mode tickets are brighter, with a light edge, so they stand out from the background."]},
 {"v":"1.16.0","date":"2026-12-19","notes":["New fonts: Space Grotesk for headings and names, Space Mono for labels, numbers and buttons."]},
 {"v":"1.15.5","date":"2026-12-19","notes":["Phones: removed the thin gold edge under the mute button. It was the edge of the unmute label hiding behind the video. The mute button still pulses while the video is muted."]},
 {"v":"1.15.4","date":"2026-12-19","notes":["Video pane: removed the thin moving gold line under the mute and close buttons."]},

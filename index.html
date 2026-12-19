@@ -569,7 +569,10 @@ body.menu nav.tabs a[aria-current=page],body.menu.nt nav.tabs a[aria-current=pag
 .tl-pb{border:0;background:linear-gradient(150deg,rgba(255,255,255,.3),rgba(255,255,255,.1));box-shadow:0 3px 6px rgba(0,0,0,.4),0 1px 2px rgba(0,0,0,.3),inset 0 1px 1px rgba(255,255,255,.5),inset 0 -2px 2px rgba(0,0,0,.15)}
 .tl-pb:hover,.tl-pb:focus-visible{background:linear-gradient(150deg,rgba(255,255,255,.4),rgba(255,255,255,.16))}
 .tl-pb:focus-visible{box-shadow:0 0 0 3px var(--focus),0 3px 6px rgba(0,0,0,.4)}
-.tl-stub{min-height:150px}
+.tl-stub{min-height:124px;padding:8px 12px 10px;gap:5px}
+.tl-rt{gap:0}.tl-sc b{font-size:26px}.tl-vd{font-size:13px;line-height:1.25}
+.tl-hl{margin-top:6px;gap:4px}.tl-hl i{max-width:11px}
+.tl-when{font-size:10px;line-height:1.3}
 @media(max-width:340px){.brand{gap:8px}.brand span{font-size:13.5px;white-space:nowrap}.bar .wrap{gap:6px}}
 .tl-hl{display:flex;gap:5px;margin-top:9px}.tl-hl i{flex:1;max-width:12px;aspect-ratio:1;border-radius:50%;display:block;background:rgba(120,100,70,.16);box-shadow:inset 0 1px 2px rgba(0,0,0,.35),0 1px 0 rgba(255,255,255,.12)}
 .tl-hl i.on{background:#2a2118;box-shadow:inset 0 2px 3px rgba(0,0,0,.7),0 1px 0 rgba(255,255,255,.18)}
@@ -577,6 +580,10 @@ body.menu nav.tabs a[aria-current=page],body.menu.nt nav.tabs a[aria-current=pag
 :root:not([data-theme=light]) .tl-hl i{background:rgba(255,255,255,.08)}
 :root:not([data-theme=light]) .tl-hl i.on{background:#000}
 :root:not([data-theme=light]) .tl-hl i.pt{background:linear-gradient(90deg,#000 50%,rgba(255,255,255,.08) 50%)}
+/* Dark mode: tickets stand out from the page */
+:root:not([data-theme=light]) .tl{background:#2a231d;box-shadow:0 0 0 1px rgba(255,255,255,.13),0 10px 22px rgba(0,0,0,.55)}
+:root:not([data-theme=light]) .tl-up{background:color-mix(in srgb,var(--h) 93%,#fff)}
+:root:not([data-theme=light]) .tl-perf{border-top-color:rgba(255,255,255,.18)}
 @media(prefers-reduced-transparency:reduce){.gh{-webkit-backdrop-filter:none;backdrop-filter:none;background:var(--bg)}}
 @media(max-width:640px){.gh.mdh{flex-direction:row;flex-wrap:nowrap;align-items:baseline;gap:8px}.gh.mdh>div{min-width:0;flex:none}.mdh h2{font-size:22px;gap:6px;white-space:nowrap}.gh.mdh small{font-size:10px;letter-spacing:.03em;white-space:nowrap;text-align:right;min-width:0;overflow:hidden;text-overflow:ellipsis}}
 @media(max-width:470px){.gh.mdh small .sp,.gh.mdh small .sp+i{display:none}}
@@ -612,7 +619,7 @@ body.menu nav.tabs a[aria-current=page],body.menu.nt nav.tabs a[aria-current=pag
 <main id="out"></main>
 </div>
 <footer>
-<details id="chg"><summary>Version <span id="ver">1.16.0</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.16.2</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
@@ -757,7 +764,7 @@ function leaguePage(k,rows){const nb=k==='nba',wkOf=f=>nb?nbaWk(ukDate(f)):(f.we
  const dh=d=>toDate(d).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'long'}).replace(',','');
  $('out').innerHTML=(nb?top3():'')+(ws.length>1?`<div class="chips" role="group" aria-label="Jump to a section">`+ws.map(w=>`<button data-md="${w}">${esc(lab(w))}</button>`).join('')+`</div>`:'')+ws.map(w=>{const g=mds[w],n=g.filter(ready).length,days={};g.forEach(f=>(days[ukDate(f)]??=[]).push(f));
   const dp=d=>days[d].some(played),dk=Object.keys(days).sort((a,b)=>dp(a)!==dp(b)?(dp(a)?-1:1):dp(a)?b.localeCompare(a):a.localeCompare(b)),wk=k+':w'+w;
-  return`<section class="grp" id="md-${w}"><div class="gh mdh"><div>${foldBtn(wk,'fb-'+k+'-w'+w,esc(lab(w)),'h2')}</div><small><span class="sp">${esc(span(w))}</span> <i>·</i> ${n?n+' to watch':g.length+' '+(g.length===1?'game':'games')+(past(w)?'':', coming up')}</small></div><div class="fb" id="fb-${k}-w${w}"${fold.has(wk)?' hidden':''}>`+dk.map(d=>{const x=days[d].sort((a,b)=>(dp(d)?-1:1)*((a.ko||a.date).localeCompare(b.ko||b.date))||a.home.localeCompare(b.home)),dk2=k+':d'+d;
+  return`<section class="grp" id="md-${w}"><div class="gh mdh"><div>${foldBtn(wk,'fb-'+k+'-w'+w,esc(lab(w)),'h2')}</div><small><span class="sp">${esc(span(w))}</span> <i>·</i> ${g.length+' '+(g.length===1?'game':'games')+(past(w)?'':', coming up')}</small></div><div class="fb" id="fb-${k}-w${w}"${fold.has(wk)?' hidden':''}>`+dk.map(d=>{const x=days[d].sort((a,b)=>(dp(d)?-1:1)*((a.ko||a.date).localeCompare(b.ko||b.date))||a.home.localeCompare(b.home)),dk2=k+':d'+d;
    return`<div class="dayh">${foldBtn(dk2,'fb-'+k+'-d'+d,esc(dh(d)),'h3')}<small>${x.length} ${x.length===1?'game':'games'}</small></div><div class="tl-grid" id="fb-${k}-d${d}"${fold.has(dk2)?' hidden':''}>${x.map(tile).join('')}</div>`}).join('')+`</div></section>`}).join('')}
 
 function sportPage(k){const s=sports.find(x=>x.key===k),q=$('q').value.trim().toLowerCase();
@@ -768,12 +775,12 @@ function sportPage(k){const s=sports.find(x=>x.key===k),q=$('q').value.trim().to
   const past=w=>mds[w].some(f=>played(f)),ws=Object.keys(mds).map(Number).sort((a,b)=>past(a)!==past(b)?(past(a)?-1:1):past(a)?b-a:a-b);
   const span=g=>{const ds=[...new Set(g.map(f=>f.date))].sort(),fm=d=>toDate(d).toLocaleDateString('en-GB',{day:'numeric',month:'short'});return fm(ds[0])+(ds.length>1?' to '+fm(ds[ds.length-1]):'')};
   $('out').innerHTML=(ws.length>1?`<div class="chips" role="group" aria-label="Jump to a matchday">`+ws.map(w=>`<button data-md="${w}">Matchday ${w}</button>`).join('')+`</div>`:'')+ws.map(w=>{const g=mds[w].sort((a,b)=>(a.num||99)-(b.num||99)||(a.ko||'').localeCompare(b.ko||'')),n=g.filter(ready).length;
-   return`<section class="grp" id="md-${w}"><div class="gh mdh"><div>${w<=8?'<span class="eb">League phase</span>':''}<h2>Matchday ${w}</h2></div><small><span class="sp">${esc(span(g))}</span> <i>·</i> ${n?n+' to watch':g.length+' '+(g.length===1?'game':'games')+(past(w)?'':', coming up')}</small></div><div class="list">${g.map(f=>row(f,s,false,true)).join('')}</div></section>`}).join('');return}
+   return`<section class="grp" id="md-${w}"><div class="gh mdh"><div>${w<=8?'<span class="eb">League phase</span>':''}<h2>Matchday ${w}</h2></div><small><span class="sp">${esc(span(g))}</span> <i>·</i> ${g.length+' '+(g.length===1?'game':'games')+(past(w)?'':', coming up')}</small></div><div class="list">${g.map(f=>row(f,s,false,true)).join('')}</div></section>`}).join('');return}
  if(k==='nba'){nbaPage(rows);return}
  const t=today(),days={};rows.forEach(f=>(days[f.date]??=[]).push(f));
  const keys=Object.keys(days).sort((a,b)=>{const pa=a<=t,pb=b<=t;return pa!==pb?(pa?-1:1):pa?b.localeCompare(a):a.localeCompare(b)});
  $('out').innerHTML=keys.map(d=>{const g=days[d],n=g.filter(ready).length;
-  return`<section class="grp"><div class="gh"><h2>${esc(fmtDay(d))}</h2><small>${n?n+' to watch':g.length+' '+(g.length===1?'game':'games')}</small></div><div class="list">${g.sort((a,b)=>(a.ko||'').localeCompare(b.ko||'')||a.home.localeCompare(b.home)).map(f=>row(f,s)).join('')}</div></section>`}).join('')}
+  return`<section class="grp"><div class="gh"><h2>${esc(fmtDay(d))}</h2><small>${g.length+' '+(g.length===1?'game':'games')}</small></div><div class="list">${g.sort((a,b)=>(a.ko||'').localeCompare(b.ko||'')||a.home.localeCompare(b.home)).map(f=>row(f,s)).join('')}</div></section>`}).join('')}
 
 function segs(){const k=route(),pk=$('tpick'),ch=$('tchips');if(!k||!pk)return;
  const all=[...new Set(fx.filter(f=>f.sport===k).flatMap(f=>[f.home,f.away]))].sort((a,b)=>a.localeCompare(b)),sel=(opts.teams[k]||[]).filter(t=>all.includes(t));
