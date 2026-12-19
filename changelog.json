@@ -1,8 +1,18 @@
-{"version":"1.5.0","date":"2026-12-19","releases":[
-{"v":"1.5.0","date":"2026-12-19","notes":["Version number and change notes added to the footer."]},
-{"v":"1.4.0","date":"2026-12-19","notes":["Videos start muted straight away, with a Tap for sound button.","One player is reused, and it warms up when you hover or touch a game."]},
-{"v":"1.3.0","date":"2026-12-19","notes":["Fix for videos stuck on Starting: falls back to a muted start after 2.5 seconds."]},
-{"v":"1.2.0","date":"2026-12-19","notes":["Faster page: smaller crests, cached data, lighter timers and a debounced search."]},
-{"v":"1.1.0","date":"2026-12-18","notes":["Fix for videos not loading: the player is built when it is visible.","Animations, faster video loading and a bigger play button."]},
-{"v":"1.0.0","date":"2026-12-18","notes":["First release: La Liga, Premier League, Champions League and NBA, with spoiler-free highlights and ratings."]}
+{"version":"1.8.1","date":"2026-12-19","releases":[
+{"v": "1.8.1", "date": "2026-12-19", "notes": ["Version number now shows subtly at the top of every page. Tap it to jump to the change notes."]},
+{"v": "1.8.0", "date": "2026-12-19", "notes": ["Player rebuilt to match the fast plain test page: plays through youtube.com, built when you press Watch, no preloading tricks and no sliding or fading on the video."]},
+{"v": "1.7.5", "date": "2026-12-19", "notes": ["Video pane no longer fades in, so the player is fully visible when it starts. Plus a bare player test page."]},
+{"v": "1.7.4", "date": "2026-12-19", "notes": ["Timings panel now shows whether a preloaded video was reused and which YouTube domain is used."]},
+{"v": "1.7.3", "date": "2026-12-19", "notes": ["If YouTube plays an advert before a highlight, you now see it with a note that your highlight starts next, instead of a black screen."]},
+{"v": "1.7.2", "date": "2026-12-19", "notes": ["Timings panel now logs the player state, to find out why videos start slowly."]},
+{"v": "1.7.1", "date": "2026-12-19", "notes": ["Videos are preloaded when you hover over or touch a game, so Watch can start from the buffer."]},
+{"v": "1.7.0", "date": "2026-12-19", "notes": ["Watch ratings reworked: big clubs and heavily covered games count for more, goals carry more weight, and games no longer tie at the top."]},
+{"v": "1.6.1", "date": "2026-12-19", "notes": ["Hidden Timings panel (add ?debug=1 to the address) to measure how long videos take to start."]},
+{"v": "1.6.0", "date": "2026-12-19", "notes": ["Video player is now set up in the background while you browse, so videos start much faster."]},
+{"v": "1.5.0", "date": "2026-12-19", "notes": ["Version number and change notes added to the footer."]},
+{"v": "1.4.0", "date": "2026-12-19", "notes": ["Videos start muted straight away, with a Tap for sound button.", "One player is reused, and it warms up when you hover or touch a game."]},
+{"v": "1.3.0", "date": "2026-12-19", "notes": ["Fix for videos stuck on Starting: falls back to a muted start after 2.5 seconds."]},
+{"v": "1.2.0", "date": "2026-12-19", "notes": ["Faster page: smaller crests, cached data, lighter timers and a debounced search."]},
+{"v": "1.1.0", "date": "2026-12-18", "notes": ["Fix for videos not loading: the player is built when it is visible.", "Animations, faster video loading and a bigger play button."]},
+{"v": "1.0.0", "date": "2026-12-18", "notes": ["First release: La Liga, Premier League, Champions League and NBA, with spoiler-free highlights and ratings."]}
 ]}
