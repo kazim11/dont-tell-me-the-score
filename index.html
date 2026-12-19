@@ -417,6 +417,11 @@ body.dock #pl.on::before{content:"";position:absolute;left:-1px;top:0;bottom:0;w
 .tl-vd{font:italic 400 14px Newsreader,serif;color:var(--mute)}
 .tl-when{font:500 11px/1.5 ui-monospace,"SF Mono",Menlo,monospace;color:var(--mute)}
 .tl.w{opacity:.5;filter:grayscale(1)}
+.m.up,.tl.up{opacity:.55;filter:grayscale(1)}
+.lvd{display:inline-flex;align-items:center;gap:7px;font:600 11px/1 Inter,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
+.lvd i{width:9px;height:9px;border-radius:50%;background:#e5252a;box-shadow:0 0 0 0 rgba(229,37,42,.6);animation:lvp 1.8s ease-out infinite}
+.when b .lvd{font-size:13px}
+@keyframes lvp{70%{box-shadow:0 0 0 8px rgba(229,37,42,0)}100%{box-shadow:0 0 0 0 rgba(229,37,42,0)}}
 .tl.now{outline:3px solid var(--gold);outline-offset:3px}
 @media(max-width:360px){.tl-grid{grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:14px}.tl-nm{padding-right:44px}.tl-pb{width:40px;height:40px;right:8px;bottom:8px}}
 #plT small{display:block;font:600 11px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}.tpick{width:100%;height:44px;padding:0 38px 0 14px;border:1px solid var(--line);border-radius:var(--r);background:var(--fill) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23a3957f' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 12px center/16px;color:var(--ink);font:500 14px Inter,sans-serif;appearance:none;-webkit-appearance:none;cursor:pointer;text-overflow:ellipsis}
@@ -483,7 +488,7 @@ body.dock #pl.on::before{content:"";position:absolute;left:-1px;top:0;bottom:0;w
 <main id="out"></main>
 </div>
 <footer>
-<details id="chg"><summary>Version <span id="ver">1.8.2</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.9.0</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
@@ -527,6 +532,11 @@ const fmtDay=d=>{const dt=toDate(d),t=new Date();t.setHours(0,0,0,0);const n=Mat
 const shortDay=d=>toDate(d).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'});
 const ukDay=iso=>new Date(iso).toLocaleDateString('en-GB',{weekday:'short',timeZone:'Europe/London'});
 const ukClock=iso=>new Date(iso).toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/London'});
+const liveNow=f=>f.state!=='done'&&f.state!=='postponed'&&f.ko&&(()=>{const d=Date.now()-Date.parse(f.ko);return d>=0&&d<2*36e5})();
+const notYet=f=>!f.vid&&f.state!=='done'&&f.state!=='postponed'&&f.ko&&Date.parse(f.ko)>Date.now();
+const LIVE='<span class="lvd" role="img" aria-label="Live now"><i></i>Live</span>';
+const whenRow=f=>liveNow(f)?`<b>${LIVE}</b>`:`<b>${esc(ukClock(f.ko))}</b>${esc(ukDay(f.ko))} UK`;
+const whenTile=f=>liveNow(f)?LIVE:f.ko?esc(ukClock(f.ko))+' UK':'Time TBC';
 const played=f=>f.state==='done'||(f.state!=='postponed'&&f.ko&&Date.now()-new Date(f.ko)>3*36e5);
 const ready=f=>f.vid&&!watched.has(f.id);
 const season=f=>{if(f.season)return f.season;const [y,m]=f.date.split('-').map(Number),a=m>=(f.sport==='nba'?10:8)?y:y-1;return a+'-'+String(a+1).slice(2)};
@@ -551,11 +561,11 @@ function row(f,s,showLeague,numbered){const w=watched.has(f.id),p=played(f);let 
  if(f.vid)act=`<button class="watch" data-play="${esc(f.id)}" aria-label="Watch ${esc(f.home)} v ${esc(f.away)}">${ICON.play}<span>${nowId===f.id?'Playing':w?'Again':'Watch'}</span></button>`+tickB(f.id,w);
  else if(f.state==='postponed')act=`<span class="state">Postponed</span>`;
  else if(p)act=`<span class="state">Highlights soon</span>`+tickB(f.id,w);
- else act=f.ko?`<div class="when"><b>${esc(ukClock(f.ko))}</b>${esc(ukDay(f.ko))} UK</div>`:`<span class="state">Time TBC</span>`;
+ else act=f.ko?`<div class="when">${whenRow(f)}</div>`:`<span class="state">Time TBC</span>`;
  const bits=numbered&&f.num?[shortDay(f.date)]:[f.week?({epl:'Matchweek ',laliga:'Matchday ',ucl:'Matchday '}[f.sport]||'Week ')+f.week:season(f),f.num?'Game '+f.num:'',shortDay(f.date)].filter(Boolean);
  const lead=showLeague&&s?`<span class="lgm">${s.logo?`<img src="${esc(s.logo)}" alt="">`:''}${esc(s.name)}</span>`:'';
  const meta=[rating(f),lead,`<span class="when2">${bits.map(esc).join(' <i>·</i> ')}</span>`].filter(Boolean).join('');
- return`<article data-id="${esc(f.id)}" class="m rv${w?' w':''}${nowId===f.id?' now':''}${numbered&&f.num?' num':''}" style="--c:${esc(s?.colour||'#151515')}">${numbered&&f.num?`<div class="gn" aria-label="Game ${f.num}"><small>Game</small><b>${f.num}</b></div>`:''}
+ return`<article data-id="${esc(f.id)}" class="m rv${w?' w':''}${notYet(f)?' up':''}${nowId===f.id?' now':''}${numbered&&f.num?' num':''}" style="--c:${esc(s?.colour||'#151515')}">${numbered&&f.num?`<div class="gn" aria-label="Game ${f.num}"><small>Game</small><b>${f.num}</b></div>`:''}
  <div class="t"><div>${crest(f.sport,f.home)}<b>${esc(f.home)}</b></div><div>${crest(f.sport,f.away)}<b>${esc(f.away)}</b></div></div>
  <div class="acts">${act}</div><div class="meta">${meta}</div>
  ${story(f)}</article>`}
@@ -602,7 +612,7 @@ function tile(f){const w=watched.has(f.id),p=played(f),sp=sports.find(x=>x.key==
  const rt=r?`<div class="tl-rt"><span class="tl-wl">Watch score</span><span class="tl-sc">${sc?`<b>${sc}</b>`:''}<i aria-hidden="true">${RE[r-1]}</i></span><span class="tl-vd">${RL[r-1]}</span></div>`:opts.showR?`<div class="tl-rt"><span class="tl-wl">Watch score</span><span class="tl-sc"><b class="tbc">TBC</b></span></div>`:'';
  const tick=(f.vid||p)?`<button class="tick tl-chk" data-t="${esc(f.id)}" aria-pressed="${w}" aria-label="${w?'Watched. Press to undo':'Mark as watched'}" title="${w?'Watched. Click to undo':'Mark as watched'}"><i class="box">${ICON.tick}</i></button>`:'';
  const play=f.vid?`<button class="tl-pb" data-play="${esc(f.id)}" aria-label="Watch ${esc(f.home)} v ${esc(f.away)}">${TLPLAY}</button>`:'';
- return`<article data-id="${esc(f.id)}" class="tl rv${w?' w':''}${nowId===f.id?' now':''}${lt?' lt':''}${nb?'':' fbl'}" data-hc="${nb?'':esc(f.home)}" style="--h:${c}"><div class="tl-up"><div class="tl-top"><span class="tl-cr">${tlCrest(f.sport,f.home)}${tlCrest(f.sport,f.away)}</span>${tick}</div><div class="tl-nm" aria-label="${esc(f.home)} v ${esc(f.away)}"><b>${esc(nb?nbaTeam(f.home):f.home)}</b><b>v ${esc(nb?nbaTeam(f.away):f.away)}</b></div>${play}</div><div class="tl-perf" aria-hidden="true"></div><div class="tl-stub">${rt}<div class="tl-when">${f.ko?esc(ukClock(f.ko))+' UK':'Time TBC'}</div></div></article>`}
+ return`<article data-id="${esc(f.id)}" class="tl rv${w?' w':''}${notYet(f)?' up':''}${nowId===f.id?' now':''}${lt?' lt':''}${nb?'':' fbl'}" data-hc="${nb?'':esc(f.home)}" style="--h:${c}"><div class="tl-up"><div class="tl-top"><span class="tl-cr">${tlCrest(f.sport,f.home)}${tlCrest(f.sport,f.away)}</span>${tick}</div><div class="tl-nm" aria-label="${esc(f.home)} v ${esc(f.away)}"><b>${esc(nb?nbaTeam(f.home):f.home)}</b><b>v ${esc(nb?nbaTeam(f.away):f.away)}</b></div>${play}</div><div class="tl-perf" aria-hidden="true"></div><div class="tl-stub">${rt}<div class="tl-when">${whenTile(f)}</div></div></article>`}
 const LBL={epl:'Matchweek',laliga:'Matchday',ucl:'Matchday'};
 function top3(){ /* three best-rated played games with a video from the last 30 days (NBA) */
  if(!opts.showR)return'';const d=new Date();d.setDate(d.getDate()-30);const from=d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
@@ -817,6 +827,7 @@ addEventListener('keydown',e=>{if(!$('pl').classList.contains('on')||e.ctrlKey||
 }
 document.getElementById('chg').addEventListener('toggle',function(e){const b=document.getElementById('chgB');if(!e.target.open||b.dataset.l)return;b.dataset.l=1;fetch('changelog.json').then(r=>r.json()).then(d=>{b.textContent='';d.releases.forEach(r=>{const h=document.createElement('h4');h.textContent='Version '+r.v+' ';const m=document.createElement('small');m.textContent=r.date;h.append(m);const u=document.createElement('ul');r.notes.forEach(n=>{const l=document.createElement('li');l.textContent=n;u.append(l)});b.append(h,u)})}).catch(()=>{b.textContent='Change notes are unavailable.'})});
 (function(){const t=document.getElementById('vtag');t.textContent='v'+document.getElementById('ver').textContent;t.addEventListener('click',e=>{e.preventDefault();const d=document.getElementById('chg');d.open=true;d.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'center'})})})();
+(function(){let sig='';const paint=()=>{if(!loaded)return;const m=new Map(fx.map(f=>[f.id,f]));document.querySelectorAll('#out article[data-id]').forEach(a=>{const f=m.get(a.dataset.id);if(!f||f.vid||played(f))return;const lv=liveNow(f),up=!!notYet(f);a.classList.toggle('up',up);const w=a.querySelector('.tl-when'),r=a.querySelector('.when');if(a.dataset.lv!==String(lv)){a.dataset.lv=lv;if(w)w.innerHTML=whenTile(f);else if(r)r.innerHTML=whenRow(f)}})};setInterval(()=>{if(!document.hidden)paint()},60e3);document.addEventListener('visibilitychange',()=>{if(!document.hidden)paint()})})();
 </script>
 </body>
 </html>
