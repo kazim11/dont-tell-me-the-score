@@ -561,6 +561,8 @@ body.menu nav.tabs a[aria-current=page],body.menu.nt nav.tabs a[aria-current=pag
 @media(max-width:1099px){body.pin #timec{right:56px}}
 @media(max-width:1099px){.gh{margin-inline:calc(50% - 50vw);padding-inline:calc(50vw - 50%);background:var(--glass);-webkit-backdrop-filter:blur(20px) saturate(1.7);backdrop-filter:blur(20px) saturate(1.7);box-shadow:0 1px 0 rgba(255,255,255,.06)}}
 @media(max-width:1099px){body.pin #pl .top::after{display:none}}
+.tl-pb{top:10px;bottom:auto;right:10px}.tl-nm{padding-right:0}
+@supports(width:1cqw){.tl-nm{font-size:clamp(10.5px,calc((100cqw - 28px)/7.5),16px)}}
 @media(prefers-reduced-transparency:reduce){.gh{-webkit-backdrop-filter:none;backdrop-filter:none;background:var(--bg)}}
 @media(max-width:640px){.gh.mdh{flex-direction:row;flex-wrap:nowrap;align-items:baseline;gap:8px}.gh.mdh>div{min-width:0;flex:none}.mdh h2{font-size:22px;gap:6px;white-space:nowrap}.gh.mdh small{font-size:10px;letter-spacing:.03em;white-space:nowrap;text-align:right;min-width:0;overflow:hidden;text-overflow:ellipsis}}
 @media(max-width:470px){.gh.mdh small .sp,.gh.mdh small .sp+i{display:none}}
@@ -596,7 +598,7 @@ body.menu nav.tabs a[aria-current=page],body.menu.nt nav.tabs a[aria-current=pag
 <main id="out"></main>
 </div>
 <footer>
-<details id="chg"><summary>Version <span id="ver">1.13.7</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.14.0</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
@@ -620,7 +622,7 @@ const $=i=>document.getElementById(i);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let sports=[],fx=[],teams={},updated=null,loaded=false,nowId=null;
 const LS=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem(k)||'null');localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}};
-const watched=new Set(LS('sfh-watched')||[]);
+const watched=new Set(); /* the watched feature was removed (Kazim, 19 Dec): nothing is ever marked */
 const o=LS('sfh-opts')||{};
 const opts={showR:o.r2??true,teams:(o.teams&&typeof o.teams==='object')?o.teams:{}};
 const saveOpts=()=>LS('sfh-opts',{r2:opts.showR,teams:opts.teams});
@@ -670,7 +672,7 @@ function fitNav(){const b=document.body,n=$('nav'),br=document.querySelector('.b
  const clash=()=>{if(getComputedStyle(n).display==='none')return false;const a=br.getBoundingClientRect(),c=n.getBoundingClientRect(),w=$('bar').querySelector('.wrap');return a.right+24>c.left||n.scrollWidth>n.clientWidth+1||w.scrollWidth>w.clientWidth+1};
  if(clash()){b.classList.add('ns');if(clash())b.classList.add('nt')}}
 addEventListener('resize',fitNav);document.fonts?.ready.then(fitNav);
-const tickB=(id,w)=>`<button class="tick" data-t="${esc(id)}" aria-pressed="${w}" title="${w?'Watched. Click to undo':'Mark as watched'}"><i class="box">${ICON.tick}</i><span>${w?'Watched':'Mark as watched'}</span></button>`;
+const tickB=(id,w)=>''&&`<button class="tick" data-t="${esc(id)}" aria-pressed="${w}" title="${w?'Watched. Click to undo':'Mark as watched'}"><i class="box">${ICON.tick}</i><span>${w?'Watched':'Mark as watched'}</span></button>`;
 function row(f,s,showLeague,numbered){const w=watched.has(f.id),p=played(f);let act;
  if(f.vid)act=`<button class="watch" data-play="${esc(f.id)}" aria-label="Watch ${esc(f.home)} v ${esc(f.away)}">${ICON.play}<span>${nowId===f.id?'Playing':w?'Again':'Watch'}</span></button>`+tickB(f.id,w);
  else if(f.state==='postponed')act=`<span class="state">Postponed</span>`;
@@ -724,7 +726,7 @@ async function paintTiles(){let dirty=false;for(const t of document.querySelecto
 function tile(f){const w=watched.has(f.id),p=played(f),sp=sports.find(x=>x.key===f.sport),nb=f.sport==='nba',c=muteC(nb?(NBAC[f.home]||'#1d428a'):(teamCol[f.home]||sp?.colour||'#4a4238')),lt=lumOf(c)>.5;
  const r=opts.showR&&f.rating?Math.max(1,Math.min(5,f.rating|0)):0,sc=r&&Number.isFinite(f.score)?Math.max(0,Math.min(10,f.score)).toFixed(1):'';
  const rt=r?`<div class="tl-rt"><span class="tl-wl">Watch score</span><span class="tl-sc">${sc?`<b>${sc}</b>`:''}<i aria-hidden="true">${RE[r-1]}</i></span><span class="tl-vd">${RL[r-1]}</span></div>`:opts.showR?`<div class="tl-rt"><span class="tl-wl">Watch score</span><span class="tl-sc"><b class="tbc">TBC</b></span></div>`:'';
- const tick=(f.vid||p)?`<button class="tick tl-chk" data-t="${esc(f.id)}" aria-pressed="${w}" aria-label="${w?'Watched. Press to undo':'Mark as watched'}" title="${w?'Watched. Click to undo':'Mark as watched'}"><i class="box">${ICON.tick}</i></button>`:'';
+ const tick=false?`<button class="tick tl-chk" data-t="${esc(f.id)}" aria-pressed="${w}" aria-label="${w?'Watched. Press to undo':'Mark as watched'}" title="${w?'Watched. Click to undo':'Mark as watched'}"><i class="box">${ICON.tick}</i></button>`:'';
  const play=f.vid?`<button class="tl-pb" data-play="${esc(f.id)}" aria-label="Watch ${esc(f.home)} v ${esc(f.away)}">${TLPLAY}</button>`:'';
  return`<article data-id="${esc(f.id)}" class="tl rv${w?' w':''}${notYet(f)?' up':''}${nowId===f.id?' now':''}${lt?' lt':''}${nb?'':' fbl'}" data-hc="${nb?'':esc(f.home)}" style="--h:${c}"><div class="tl-up"><div class="tl-top"><span class="tl-cr">${tlCrest(f.sport,f.home)}${tlCrest(f.sport,f.away)}</span>${tick}</div><div class="tl-nm" aria-label="${esc(f.home)} v ${esc(f.away)}"><b>${esc(nb?nbaTeam(f.home):f.home)}</b><b>v ${esc(nb?nbaTeam(f.away):f.away)}</b></div>${play}</div><div class="tl-perf" aria-hidden="true"></div><div class="tl-stub">${rt}<div class="tl-when">${whenTile(f)}</div></div></article>`}
 const LBL={epl:'Matchweek',laliga:'Matchday',ucl:'Matchday'};
@@ -791,7 +793,7 @@ function patchW(id,on){const k=route();if(!k||!loaded)return false;
  sm.forEach(([h,nn])=>{h.innerHTML=h.innerHTML.replace(/\d+( to watch)/i,nn+'$1')});
  const n=fx.filter(x=>x.sport===k&&ready(x)).length,b=$('sub').querySelector('b');if(b)b.textContent=n+' '+(n===1?'highlight':'highlights');
  if(nowId)drawInfo();return true}
-function setW(id,on,quiet){on?watched.add(id):watched.delete(id);LS('sfh-watched',[...watched]);if(!patchW(id,on))render();
+function setW(id,on,quiet){return;on?watched.add(id):watched.delete(id);LS('sfh-watched',[...watched]);if(!patchW(id,on))render();
  document.querySelector(`.tick[data-t="${CSS.escape(id)}"]`)?.classList.add('pop');
  if(!quiet)toast(on?'Marked as watched':'Moved back to unwatched',()=>setW(id,!on,true))}
 let lastRaw='';
@@ -932,7 +934,7 @@ function go(load){if(!pReady){want=true;cover(true,'Loading the player…');retu
  tried=true;cover(true,'Starting…');clearTimeout(kick);if(tm.on){const c=getComputedStyle($('pl')),b=$('box').getBoundingClientRect();tm.m('Frame at play: '+c.visibility+', opacity '+c.opacity+', '+Math.round(b.width)+'x'+Math.round(b.height))}setTimeout(()=>{if(!playing&&player.getPlayerState?.()===2&&$('pl').classList.contains('on'))player.playVideo()},700);tm.m(load||!hasVid?'Video requested':'Play requested');
  if(soundOn){if(muted){player.unMute();muted=false}}else if(!muted){player.mute();muted=true}
  $('snd').hidden=true;
- clearTimeout(rk);rk=setTimeout(()=>{if(playing||!$('pl').classList.contains('on')||!player?.getPlayerState)return;const st=player.getPlayerState();if(st===-1||st===5||st===2){tm.m('Not started: loading again');player.loadVideoById(curVid)}},2500);
+ clearTimeout(rk);rk=setTimeout(()=>{if(playing||!$('pl').classList.contains('on')||!player?.getPlayerState)return;const st=player.getPlayerState();if((st===-1||st===5)&&!(player.getCurrentTime?.()>0)){tm.m('Not started: loading again');player.loadVideoById(curVid)}},4000);
  if(load||!hasVid){hasVid=true;tm.m('Fresh load of video');player.loadVideoById(curVid)}else{tm.m('Play only');player.playVideo()}
  kick=setTimeout(()=>{if(playing)return;if(player.getPlayerState?.()===3){kick=setTimeout(()=>{if(!playing)muteStart()},6000);return}muteStart()},soundOn?2500:6000)}
 function muteStart(){clearTimeout(kick);if(playing)return;if(!muted){muted=true;player.mute();player.playVideo()}
