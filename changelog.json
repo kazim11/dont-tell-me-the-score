@@ -1,4 +1,5 @@
-{"version":"1.16.3","date":"2026-12-19","releases":[
+{"version":"1.16.4","date":"2026-12-19","releases":[
+{"v":"1.16.4","date":"2026-12-19","notes":["Video pane: the close cross is now a drawn icon, centred in its button."]},
 {"v":"1.16.3","date":"2026-12-19","notes":["Dark mode: more vivid ticket colours, a lighter ticket body and a brighter edge for more contrast."]},
 {"v":"1.16.2","date":"2026-12-19","notes":["Week headers now show the number of games, not a to watch count."]},
 {"v":"1.16.1","date":"2026-12-19","notes":["Tickets: the lower part is shorter. In dark mode tickets are brighter, with a light edge, so they stand out from the background."]},
