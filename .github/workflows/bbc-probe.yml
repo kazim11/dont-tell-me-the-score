@@ -46,3 +46,21 @@ jobs:
                       print('date-like fields:', {k: re.sub(r'\d', '9', str(v)) for k, v in eps[0].items() if isinstance(v, (str, int)) and re.search(r'date|time|avail|expire|release', k, re.I)})
                       print('id format:', re.sub(r'[a-z0-9]', 'x', str(eps[0].get('id'))))
           PY
+      - uses: actions/checkout@v4
+      - name: Matching shape (counts only)
+        run: |
+          python3 -I - <<'PY'
+          import sys, json, re
+          sys.path.insert(0, 'tools')
+          import bbc, find
+          find.learn_espn_names()
+          eps = bbc.fetch(); d = json.load(open('data.json'))
+          epl = [f for f in d['fixtures'] if f['sport'] == 'epl' and f['state'] == 'done']
+          print('episodes', len(eps), 'epl done games', len(epl))
+          shape = lambda t: re.sub(r'[A-Za-z]+', 'a', re.sub(r'\d', '9', t))
+          print('text shapes:', sorted({shape(e['text'])[:40] for e in eps}))
+          per = [sum(1 for f in epl if bbc.match(e, f)) for e in eps]
+          print('games matched per episode:', per)
+          print('games with a BBC link:', sum(1 for f in epl if any(bbc.match(e, f) for e in eps)))
+          print('release dates:', sorted(e['pub'][:10] for e in eps))
+          PY
