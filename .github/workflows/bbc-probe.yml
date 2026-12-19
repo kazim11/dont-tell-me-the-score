@@ -1,0 +1,23 @@
+# One-off probe (test branch only): can GitHub's servers read the BBC iPlayer Premier League page?
+# Prints status codes and counts only. It never prints page text, titles or results.
+name: BBC probe
+on:
+  push:
+    branches: [test]
+    paths: ['.github/workflows/bbc-probe.yml']
+  workflow_dispatch:
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Probe
+        run: |
+          UA="Mozilla/5.0 (compatible; personal-highlights-checker)"
+          echo "robots.txt lines about iplayer:"
+          curl -s -m 20 -A "$UA" https://www.bbc.co.uk/robots.txt | grep -i -E "iplayer|^User-agent" | head -12
+          code=$(curl -s -m 30 -A "$UA" -L -o /tmp/p.html -w "%{http_code} final=%{url_effective} bytes=%{size_download}" https://www.bbc.co.uk/iplayer/group/m002hrg6)
+          echo "group page: $code"
+          echo "episode links: $(grep -o '/iplayer/episode/[a-z0-9]\{8\}' /tmp/p.html | sort -u | wc -l)"
+          echo "embedded state JSON present: $(grep -c -E '__IPLAYER_REDUX_STATE__|__NEXT_DATA__|application/ld\+json' /tmp/p.html)"
+          echo "mentions UK-only or location block: $(grep -c -i -E 'only available in the UK|outside the UK' /tmp/p.html)"
