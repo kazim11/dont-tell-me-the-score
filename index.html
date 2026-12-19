@@ -484,7 +484,7 @@ body.dock #pl.on::before{content:"";position:absolute;left:-1px;top:0;bottom:0;w
 <main id="out"></main>
 </div>
 <footer>
-<details id="chg"><summary>Version <span id="ver">1.7.0</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.7.1</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
@@ -689,6 +689,7 @@ let refocus=false;setTimeout(()=>{try{api()}catch(e){}},300);let lastLoad=Date.n
 let player=null,apiReady=null,cur=null,playing=false,curVid=null;
 const vidsOf=f=>f.vids?.length?f.vids:[{id:f.vid,src:'',len:0}];
 const srcPref=LS('sfh-src')||{};
+const pickVid=f=>{const v=vidsOf(f);return(v.find(e=>e.src&&e.src===srcPref[f.sport])||v[0]).id};
 function drawSrc(){const v=vidsOf(cur),el=$('src');el.hidden=!v.length||!v[0].id;
  el.innerHTML='<div class="lab">Choose highlights</div>'+v.map(e=>{const m=e.len?Math.round(e.len/60)+' min':'';const meta=[m,e.lang==='es'?'Spanish':''].filter(Boolean).join(' · ');
   const url='https://www.youtube.com/watch?v='+encodeURIComponent(e.id);
@@ -707,9 +708,17 @@ document.addEventListener('pointerover',warm,{passive:true});document.addEventLi
 const tm={api:0,run:null,runs:[],t0:0,on:(()=>{try{const q=new URLSearchParams(location.search).get('debug');if(q==='1')localStorage.setItem('sfh-debug','1');if(q==='0')localStorage.removeItem('sfh-debug');return localStorage.getItem('sfh-debug')==='1'}catch(e){return false}})(),
  start(pre,rdy){this.t0=performance.now();this.run={n:this.runs.length+1,pre,rdy,st:[],done:false};this.runs.unshift(this.run);this.runs.length=Math.min(this.runs.length,4)},
  m(label){const r=this.run;if(!r||r.done)return;r.st.push([label,Math.round(performance.now()-this.t0)]);this.draw()},
- s(code){const r=this.run;if(!r||r.done)return;if(code===3&&!r.buf){r.buf=1;this.m('Buffering')}if(code===1){r.done=true;r.st.push(['Playing',Math.round(performance.now()-this.t0)]);r.muted=muted;this.draw()}},
+ s(code){const r=this.run;if(!r||r.done)return;if(code===3&&!r.buf){r.buf=1;this.m('Buffering')}if(code===1){r.done=true;r.st.push(['Playing',Math.round(performance.now()-this.t0)]);r.muted=muted;r.pre2=this.pre||'not preloaded';this.pre=null;this.draw()}},
  draw(){if(!this.on)return;let el=document.getElementById('tm');if(!el){el=document.createElement('div');el.id='tm';el.setAttribute('aria-hidden','true');document.body.appendChild(el)}
-  el.textContent=this.runs.map(r=>'Run '+r.n+(r.pre?' | player ready before click':' | player built on click')+(r.done?(r.muted?' | muted':' | sound'):' | waiting')+'\n'+(this.api&&this.api<this.t0?'script ready before click\n':'')+r.st.map(x=>x[0]+': '+x[1]+' ms').join('\n')).join('\n\n')}};
+  el.textContent=this.runs.map(r=>'Run '+r.n+(r.pre?' | player ready before click':' | player built on click')+(r.done?(r.muted?' | muted':' | sound')+' | '+r.pre2:' | waiting')+'\n'+(this.api&&this.api<this.t0?'script ready before click\n':'')+r.st.map(x=>x[0]+': '+x[1]+' ms').join('\n')).join('\n\n')}};
+// Preload: when a pointer or finger reaches a game, buffer its video (muted, paused, invisible) so pressing Watch can start from the buffer.
+const pre={id:null,ready:false,t:null};
+function prime(f){if(!f||!pReady||!player||$('pl').classList.contains('on')||tm.run&&!tm.run.done&&$('pl').classList.contains('on'))return;const v=pickVid(f);if(!v||pre.id===v)return;
+ pre.id=v;pre.ready=false;hasVid=true;if(!muted){muted=true}player.mute();player.loadVideoById(v)}
+{const hit=e=>{const c=e.target.closest?.('.tl,.m');const b=c&&c.querySelector('[data-play]');return b&&fx.find(f=>f.id===b.dataset.play)};
+ const go1=e=>{const f=hit(e);if(!f)return;clearTimeout(pre.t);pre.t=setTimeout(()=>prime(f),e.type==='touchstart'?0:120)};
+ document.addEventListener('pointerover',go1,{passive:true});document.addEventListener('touchstart',go1,{passive:true});document.addEventListener('focusin',go1);
+ document.addEventListener('pointerout',()=>clearTimeout(pre.t),{passive:true})}
 let pReady=false,want=false,kick=null,muted=false,tried=false,tick=null,soundOn=false,hasVid=false;
 const ERR={2:'the video link is broken',5:'this browser cannot play it',100:'it was removed or made private',101:'it is blocked here (owner setting or not available in your country)',150:'it is blocked here (owner setting or not available in your country)',152:'it is blocked here',153:'YouTube could not check which site is playing it'};
 // desktop: dock beside the list; phones and tablets keep the full-screen player
@@ -763,7 +772,7 @@ function watchTail(){clearInterval(tick);tick=setInterval(()=>{if(document.hidde
  const tail=d>30&&d-t<=12;$('box').classList.toggle('tail',tail&&playing)},400)}
 async function openPlayer(id){cur=fx.find(f=>f.id===id);if(!cur)return;tm.start(!!player,pReady);
  {const wl=cur.sport==='nba'?'Week '+nbaWk(ukDate(cur)):cur.week?({epl:'Matchweek ',laliga:'Matchday ',ucl:'Matchday '}[cur.sport]||'Week ')+cur.week:'';const pt=$('plT');pt.textContent='';const k=document.createElement('small');k.textContent=[wl,cur.sport==='nba'?tlWhen(cur):shortDay(cur.date)].filter(Boolean).join(' · ');pt.append(k,cur.home+' v '+cur.away)}{const sp=sports.find(x=>x.key===cur.sport);$('wm').hidden=!sp?.logo;if(sp?.logo)$('wm').src=sp.logo}
- {const v=vidsOf(cur);curVid=(v.find(e=>e.src&&e.src===srcPref[cur.sport])||v[0]).id}drawSrc();
+ curVid=pickVid(cur);drawSrc();
  $('pl').classList.add('on');nowId=cur.id;dockSet();markNow();segs();drawInfo();sizeBox();requestAnimationFrame(sizeBox);want=true;tried=false;blocked=false;$('box').classList.remove('tail');
  if(player){if(pReady)go(true);else{cover(true,'Loading the player…');watchBuild()}return}
  cover(true,'Loading the player…');
@@ -777,7 +786,8 @@ function mkPlayer(vid){if(player)return;muted=!soundOn;hasVid=!!vid;player=new Y
   events:{onReady:()=>{pReady=true;tm.m('Player ready');noCC();watchTail();if(want)go();else if(curVid)cover(true,'Tap to play')},
    onAutoplayBlocked:()=>{if(want||tried)muteStart()},
    onError:e=>failed(e.data),
-   onStateChange:e=>{const S=YT.PlayerState;playing=e.data===S.PLAYING;tm.s(e.data);
+   onStateChange:e=>{const S=YT.PlayerState;if(pre.id&&!$('pl').classList.contains('on')){if(e.data===S.PLAYING){player.pauseVideo();pre.ready=true}else if(e.data===S.ENDED)pre.id=null;return}
+   playing=e.data===S.PLAYING;tm.s(e.data);
    if(e.data===S.PLAYING){noCC();want=false;tried=true;clearTimeout(kick);cover(false);$('snd').hidden=!muted}
    else if(e.data===S.ENDED){cover(true,'Finished');setW(cur.id,true)}}}})}
 
@@ -788,7 +798,7 @@ function go(load){if(!pReady){want=true;cover(true,'Loading the player…');retu
  tried=true;cover(true,'Starting…');clearTimeout(kick);tm.m(load||!hasVid?'Video requested':'Play requested');
  if(soundOn){if(muted){player.unMute();muted=false}}else if(!muted){player.mute();muted=true}
  $('snd').hidden=true;
- if(load||!hasVid){hasVid=true;player.loadVideoById(curVid)}else player.playVideo();
+ if(pre.id===curVid){tm.pre=pre.ready?'preloaded and buffered':'preloading';if(pre.ready)player.seekTo(0,true);pre.id=null;player.playVideo()}else if(load||!hasVid){hasVid=true;pre.id=null;player.loadVideoById(curVid)}else player.playVideo();
  kick=setTimeout(()=>{if(playing)return;if(player.getPlayerState?.()===3){kick=setTimeout(()=>{if(!playing)muteStart()},6000);return}muteStart()},soundOn?2500:6000)}
 function muteStart(){clearTimeout(kick);if(playing)return;if(!muted){muted=true;player.mute();player.playVideo()}
  kick=setTimeout(()=>{if(!playing)cover(true,"It won't start. Tap to try again")},6000)}
@@ -796,7 +806,7 @@ function toggle(){if(!player||blocked)return;if(playing)player.pauseVideo();else
 $('cover').addEventListener('click',toggle);
 $('nxt').addEventListener('click',e=>{e.stopPropagation();const n=nextSrc();if(!n)return;blocked=false;curVid=n;drawSrc();if(pReady)go(true);else cover(true,'Tap to play')});
 $('snd').addEventListener('click',()=>{if(!player)return;player.unMute();player.setVolume(100);muted=false;soundOn=true;$('snd').hidden=true});
-function closeP(){try{player?.stopVideo()}catch(e){}$('pl').classList.remove('on');document.body.style.overflow='';document.body.classList.remove('dock');nowId=null;markNow();segs();cover(true,'Tap to play')}
+function closeP(){pre.id=null;try{player?.stopVideo()}catch(e){}$('pl').classList.remove('on');document.body.style.overflow='';document.body.classList.remove('dock');nowId=null;markNow();segs();cover(true,'Tap to play')}
 $('close').addEventListener('click',closeP);
 // Keyboard: works wherever focus is in the page. Focus is pulled back out of YouTube's frame after a click on it,
 // so the same keys behave the same either way.
