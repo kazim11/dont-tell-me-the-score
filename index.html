@@ -561,7 +561,7 @@ body.menu nav.tabs a[style]:hover,body.menu nav.tabs a[style][aria-current=page]
 #pl .top #snd.hint::after{content:"Tap to unmute";position:absolute;top:calc(100% + 8px);right:0;white-space:nowrap;padding:8px 12px;border-radius:12px;background:var(--gold);color:#14100d;font:600 13px "Space Mono",ui-monospace,Menlo,monospace;pointer-events:none;z-index:8;box-shadow:0 4px 14px rgba(0,0,0,.4)}
 @keyframes sndPulse{0%{transform:scale(1);opacity:.9}100%{transform:scale(1.55);opacity:0}}
 @media(prefers-reduced-motion:reduce){#pl .top #snd.hint::before{animation:none;opacity:.9}}
-@media(max-width:1099px){body.pin #timec{right:56px}}
+
 body:not(.dock) .gh{margin-inline:calc(50% - 50vw);padding-inline:calc(50vw - 50%)}
 @media(min-width:1100px){body.dock .gh{margin-inline:-32px -28px;padding-inline:32px 28px}}
 @media(max-width:1099px){.gh{background:var(--glass);-webkit-backdrop-filter:blur(20px) saturate(1.7);backdrop-filter:blur(20px) saturate(1.7);box-shadow:0 1px 0 rgba(255,255,255,.06)}}
@@ -625,8 +625,26 @@ nav.tabs a[style][aria-current=page]{color:var(--ink)}nav.tabs a[style][aria-cur
 #pl .top{justify-content:flex-start}
 #pl .top #plT{flex:1;min-width:0}
 #pl .top #snd{margin-right:0}
-/* Desktop: leave YouTube's own full screen icon uncovered, same as phones */
-@media(min-width:1100px){#timec{right:56px}}
+/* Desktop full screen: our own, on the whole picture box, so the title covers stay on. YouTube's own full screen is off on desktop (fs=0) because it shows the video title. Phones keep YouTube's own full screen, as before. */
+#fsb{display:none}
+@media(max-width:1099px){body.pin #timec{right:56px}}
+@media(min-width:1100px){body.fsok #box{position:relative}body.fsok #timec{right:56px}}
+@media(min-width:1100px){body.fsok #fsb{display:grid;position:absolute;right:14px;bottom:88px;z-index:6;place-items:center;width:36px;height:36px;border:0;background:none;color:#fff;cursor:pointer;opacity:.9}body.fsok #fsb:hover,body.fsok #fsb:focus-visible{opacity:1;outline:none;color:var(--gold)}}
+#stage:fullscreen,#stage:-webkit-full-screen,body.pfs #stage{--fw:min(100vw,calc(100vh*16/9));padding:0;background:#000;width:100vw;height:100vh;display:flex;align-items:center;justify-content:center}
+body.dock #stage:fullscreen,body.dock #stage:-webkit-full-screen,body.dock.pfs #stage{padding:0;display:flex}
+body.pfs #stage{position:fixed;inset:0;z-index:2147483000;height:100dvh}
+/* the picture box is exactly 16:9 and clips the video frame, which is taller, so YouTube's title strip and bottom bar fall outside it */
+#stage:fullscreen #box,#stage:-webkit-full-screen #box,body.pfs #stage #box{--band:0px;width:var(--fw);height:calc(var(--fw)*9/16);margin:0;border-radius:0;box-shadow:none;overflow:hidden}
+#stage:fullscreen #yt,#stage:fullscreen #yt iframe,#stage:-webkit-full-screen #yt,#stage:-webkit-full-screen #yt iframe,body.pfs #stage #yt,body.pfs #stage #yt iframe{top:-200px;bottom:auto;height:calc(100% + 400px)}
+#stage:fullscreen #shield,#stage:fullscreen #timec,#stage:fullscreen #botc,body.pfs #stage #shield,body.pfs #stage #timec,body.pfs #stage #botc{display:none}
+.fl{width:16px;height:10.7px;flex:none;border-radius:2px;outline:1px solid rgba(128,128,128,.55);outline-offset:0;margin-right:8px;vertical-align:-1px}
+h1 .fl{width:34px;height:22.7px;border-radius:3px;margin-right:12px;vertical-align:baseline;align-self:center}
+nav.top .fl{margin-right:6px}nav.top a{display:inline-flex;align-items:center}
+nav.tabs .ic .fl{width:18px;height:12px;margin:0}body.menu nav.tabs .ic .fl{width:18px;height:12px}
+.lcs .fl{margin-right:9px}
+#pl .top #sndPill{flex:none;min-width:0;min-height:36px;padding:0 14px;border:0;border-radius:99px;background:var(--gold);color:#14100d;font:700 12px/1 "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.02em;white-space:nowrap;cursor:pointer;box-shadow:0 0 0 3px rgba(196,160,82,.25)}#pl .top #sndPill[hidden]{display:none}
+@media(prefers-reduced-motion:no-preference){#pl .top #sndPill{animation:pillPulse 1.6s ease-in-out infinite}@keyframes pillPulse{50%{transform:scale(1.07)}}}
+@media(max-width:360px){#pl .top #sndPill{padding:0 10px;font-size:11px}}
 /* Light mode: more contrast */
 :root[data-theme=light] .tl{background:#fffefb;box-shadow:0 0 0 1px rgba(60,40,15,.28),0 10px 22px rgba(60,40,10,.26)}
 :root[data-theme=light] .tl-up{background:color-mix(in srgb,var(--h) 100%,#000 0%);background:oklch(from var(--h) calc(l - .02) calc(c * 1.25) h)}
@@ -666,7 +684,7 @@ nav.tabs a[style][aria-current=page]{color:var(--ink)}nav.tabs a[style][aria-cur
 <main id="out"></main>
 </div>
 <footer>
-<details id="chg"><summary>Version <span id="ver">1.21.5</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.22.0</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
@@ -674,7 +692,7 @@ nav.tabs a[style][aria-current=page]{color:var(--ink)}nav.tabs a[style][aria-cur
 
 <div id="pl" role="dialog" aria-modal="true" aria-label="Highlights player">
 <div class="top"><b id="plT"></b><button id="sndPill" type="button" hidden aria-label="Unmute, tap for sound"><span>Tap for sound</span></button><button id="snd" type="button" hidden aria-label="Unmute"></button><button id="close" type="button" aria-label="Close video"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
-<div id="stage"><div id="box"><div id="yt"></div><div id="shield" aria-hidden="true"><span>shh. title hidden</span></div><div id="timec" aria-hidden="true"></div><div id="botc" aria-hidden="true"></div><div id="tailc" aria-hidden="true">Last seconds hidden, so no other games show</div>
+<div id="stage"><div id="box"><button id="fsb" type="button" aria-label="Full screen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button><div id="yt"></div><div id="shield" aria-hidden="true"><span>shh. title hidden</span></div><div id="timec" aria-hidden="true"></div><div id="botc" aria-hidden="true"></div><div id="tailc" aria-hidden="true">Last seconds hidden, so no other games show</div>
 <div id="adnote" hidden>Advert, your highlight starts next</div><div id="cover"><img class="wm" id="wm" alt="" hidden><div class="pb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg></div><div class="ld" aria-hidden="true"><b></b></div><div id="coverMsg">Tap to play</div><button id="nxt" type="button" hidden>Try the next source</button></div></div></div>
 <div id="pc" aria-label="Video controls"><button id="pcBack" type="button" aria-label="Back 10 seconds">-10</button><button id="pcPlay" type="button" aria-label="Play or pause"><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg></button><button id="pcFwd" type="button" aria-label="Forward 10 seconds">+10</button><input id="pcSeek" type="range" min="0" max="1000" value="0" aria-label="Position in the video"><span id="pcT"></span></div>
 <div id="src" role="radiogroup" aria-label="Choose highlights" hidden></div>
@@ -1014,7 +1032,7 @@ async function openPlayer(id){cur=fx.find(f=>f.id===id);if(!cur)return;tm.start(
 function watchBuild(){setTimeout(()=>{if(pReady||!$('pl').classList.contains('on')||!player)return;try{player.destroy()}catch(e){}player=null;hasVid=false;if(!$('yt')){const d=document.createElement('div');d.id='yt';$('box').prepend(d)}mkPlayer()},6000)}
 const wantCtl=()=>1;let ctlMode=1;
 function mkPlayer(vid){if(player)return;ctlMode=wantCtl();muted=!soundOn;hasVid=!!vid;player=new YT.Player('yt',{host:ytHost(),...(vid?{videoId:vid}:{}),
-  playerVars:{autoplay:vid?1:0,mute:soundOn?0:1,controls:wantCtl(),fs:1,rel:0,iv_load_policy:3,modestbranding:1,playsinline:1,cc_load_policy:0,origin:location.origin,widget_referrer:location.href},
+  playerVars:{autoplay:vid?1:0,mute:soundOn?0:1,controls:wantCtl(),fs:innerWidth<1100?1:0,rel:0,iv_load_policy:3,modestbranding:1,playsinline:1,cc_load_policy:0,origin:location.origin,widget_referrer:location.href},
   events:{onReady:()=>{pReady=true;tm.m('Player ready');noCC();watchTail();if(want)go();else if(curVid)cover(true,'Tap to play')},
    onAutoplayBlocked:()=>{if(want||tried)muteStart()},
    onError:e=>failed(e.data),
@@ -1062,7 +1080,13 @@ $('pcBack').addEventListener('click',()=>skip(-10));$('pcFwd').addEventListener(
  $('pcSeek').addEventListener('input',e=>{const v=e.target.value,d=player?.getDuration?.()||0;if(d)$('pcT').textContent=mmss(d*v/1000)+' / '+mmss(d);if(busy)return;busy=true;seekTo(v,false);setTimeout(()=>{busy=false},120)});
  $('pcSeek').addEventListener('change',e=>seekTo(e.target.value,true))}
 const skip=d=>{if(player?.seekTo&&pReady)player.seekTo(Math.max(0,player.getCurrentTime()+d),true)};
-const fullscreen=()=>{const f=player&&player.getIframe&&player.getIframe();if(!f)return;const d=document,fe=d.fullscreenElement||d.webkitFullscreenElement;if(fe)(d.exitFullscreen||d.webkitExitFullscreen).call(d);else{const r=(f.requestFullscreen||f.webkitRequestFullscreen)?.call(f);r&&r.catch&&r.catch(()=>{})}};
+const fsOK=!!(document.fullscreenEnabled||document.webkitFullscreenEnabled);document.body.classList.toggle('fsok',fsOK);
+const fullscreen=()=>{if(!fsOK||innerWidth<1100)return;const el=$('stage'),d=document,fe=d.fullscreenElement||d.webkitFullscreenElement,b=d.body;
+ if(fe||b.classList.contains('pfs')){b.classList.remove('pfs');fe&&(d.exitFullscreen||d.webkitExitFullscreen).call(d);return}
+ const rq=el.requestFullscreen||el.webkitRequestFullscreen,fb=()=>b.classList.add('pfs');
+ if(!rq)return fb();let r;try{r=rq.call(el,{navigationUI:'hide'})}catch(e){return fb()}r&&r.catch&&r.catch(fb)};
+$('fsb').addEventListener('click',fullscreen);
+addEventListener('keydown',e=>{if(e.key==='Escape'&&document.body.classList.contains('pfs'))document.body.classList.remove('pfs')});
 addEventListener('blur',()=>setTimeout(()=>{const a=document.activeElement;if(a&&a.tagName==='IFRAME'&&$('pl').classList.contains('on')){refocus=true;a.blur();window.focus();setTimeout(()=>{refocus=false},400)}},60));
 addEventListener('keydown',e=>{if(!$('pl').classList.contains('on')||e.ctrlKey||e.metaKey||e.altKey)return;
  const t=e.target,tag=t&&t.tagName;if(tag==='INPUT'||tag==='TEXTAREA'||tag==='SELECT'||t?.isContentEditable||t?.getAttribute?.('role')==='separator')return;
