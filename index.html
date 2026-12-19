@@ -593,6 +593,40 @@ body[data-sport]:not([data-sport=""]) .head .eyebrow{color:rgba(255,255,255,.82)
 body[data-sport]:not([data-sport=""]) .head .sub{opacity:.92}
 body[data-sport]:not([data-sport=""]) .head .vtag{color:rgba(255,255,255,.7)}
 body[data-sport]:not([data-sport=""]) .tools{margin-top:18px}
+/* Home page: tag line, league menu in each league's header colour, coming soon */
+body:not([data-sport]) h1,body[data-sport=""] h1{font-size:clamp(30px,8.6vw,52px);line-height:1.06;text-wrap:balance;margin:12px 0 12px}
+.lm-h{display:flex;justify-content:space-between;margin:26px 0 10px;font:700 10px "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+.lmenu{margin-top:0}
+.lcard{border:0;border-left:0;background:var(--c);color:#fff;box-shadow:0 6px 14px rgba(0,0,0,.22)}
+.lcard:hover,.lcard:focus-visible{background:var(--c);filter:brightness(1.12);border-color:transparent}
+.lc-t b{font-size:22px}.lcard .lc-t small{color:rgba(255,255,255,.82)}.lcard .lc-go{color:rgba(255,255,255,.85)}
+@media(hover:hover){.lcard:hover .lc-go{color:#fff}}
+.lsoon{gap:10px}
+.lcs{display:flex;align-items:center;justify-content:space-between;gap:12px;min-width:0;padding:14px 18px;border:1.5px dashed var(--line);border-left:6px solid var(--c);border-radius:var(--r);color:var(--ink)}
+.lcs .lc-t b{font-size:18px}.lcs-tag{flex:none;font:700 9px "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--line);border-radius:99px;padding:5px 9px;color:var(--mute)}
+/* Top bar: the league colour leaks in on scroll; league links use their header colour on hover and when selected */
+#bk{position:absolute;inset:0;z-index:-1;background:var(--c);opacity:0;pointer-events:none;will-change:opacity}
+.bar.lk .brand span,.bar.lk .mini{color:#fff}.bar.lk .mode,.bar.lk #lgBtn{color:#fff;border-color:rgba(255,255,255,.4)}
+nav.top{gap:8px}nav.top a[style]{padding:6px 10px;border-radius:99px;transition:color .3s var(--ease),background .3s var(--ease)}
+nav.top a[style]::after{display:none}
+nav.top a[style]:not([aria-current]):hover,nav.top a[style]:focus-visible{background:var(--c);color:#fff;outline:none}
+nav.top a[style][aria-current=page]{background:var(--c);color:#fff}
+nav.tabs a[style][aria-current=page]{color:var(--ink)}nav.tabs a[style][aria-current=page] .mono{outline:2px solid var(--c);outline-offset:2px}
+/* Video pane: mute sits right next to close at every width */
+#pl .top{justify-content:flex-start}
+#pl .top #plT{flex:1;min-width:0}
+#pl .top #snd{margin-right:0}
+/* Desktop: our own full screen button, so the title covers stay on in full screen */
+#fsb{display:none}
+@media(min-width:1100px){#box{position:relative}#fsb{display:grid;position:absolute;right:14px;bottom:88px;z-index:6;place-items:center;width:36px;height:36px;border:0;background:none;color:#fff;cursor:pointer;opacity:.9}#fsb:hover,#fsb:focus-visible{opacity:1;outline:none;color:var(--gold)}#timec{right:56px}}
+#stage:fullscreen,#stage:-webkit-full-screen{padding:0;background:#000;height:100vh;display:flex;align-items:center;justify-content:center}
+#stage:fullscreen #box,#stage:-webkit-full-screen #box{width:min(100%,calc((100vh - 2*var(--band))*16/9));border-radius:0;box-shadow:none;margin:0}
+/* Light mode: more contrast */
+:root[data-theme=light] .tl{background:#fffefb;box-shadow:0 0 0 1px rgba(60,40,15,.28),0 10px 22px rgba(60,40,10,.26)}
+:root[data-theme=light] .tl-up{background:color-mix(in srgb,var(--h) 100%,#000 0%);background:oklch(from var(--h) calc(l - .02) calc(c * 1.25) h)}
+:root[data-theme=light] .tl-stub{--mute:#4f4538}
+:root[data-theme=light] .tl-perf{border-top-color:rgba(60,40,15,.35)}
+:root[data-theme=light]{--mute:#574c3d;--faint:#7d7161;--line:rgba(70,48,24,.24)}
 @media(prefers-reduced-transparency:reduce){.gh{-webkit-backdrop-filter:none;backdrop-filter:none;background:var(--bg)}}
 @media(max-width:640px){.gh.mdh{flex-direction:row;flex-wrap:nowrap;align-items:baseline;gap:8px}.gh.mdh>div{min-width:0;flex:none}.mdh h2{font-size:22px;gap:6px;white-space:nowrap}.gh.mdh small{font-size:10px;letter-spacing:.03em;white-space:nowrap;text-align:right;min-width:0;overflow:hidden;text-overflow:ellipsis}}
 @media(max-width:470px){.gh.mdh small .sp,.gh.mdh small .sp+i{display:none}}
@@ -602,7 +636,7 @@ body[data-sport]:not([data-sport=""]) .tools{margin-top:18px}
 </style>
 </head>
 <body>
-<header class="bar" id="bar"><div class="wrap">
+<header class="bar" id="bar"><i id="bk" aria-hidden="true"></i><div class="wrap">
 <button id="lgBtn" type="button" aria-label="Leagues" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg></button>
 <a class="brand" href="#" aria-label="Don't Tell Me the Score, home"><span class="appicon" aria-hidden="true"><svg class="mark" viewBox="22.123046875 44 165.75390625 100" aria-hidden="true"><g fill="currentColor" transform="translate(28.123046875 124)"><path transform="translate(0.00 0) scale(0.03516 -0.03516)" d="M572 -22Q370 -22 238.5 64.0Q107 150 78 306L357 354Q400 198 581 198Q667 198 716.5 230.5Q766 263 766 313Q766 398 622 428L429 468Q107 534 107 785Q107 946 236.0 1039.0Q365 1132 577 1132Q776 1132 894.0 1051.0Q1012 970 1043 834L777 787Q759 844 711.0 880.5Q663 917 581 917Q507 917 457.0 885.5Q407 854 407 804Q407 762 439.5 732.5Q472 703 551 687L752 647Q1072 582 1072 345Q1072 235 1008.0 152.5Q944 70 831.0 24.0Q718 -22 572 -22Z"/><path transform="translate(38.92 0) scale(0.03516 -0.03516)" d="M428 647V0H128V1490H422V904Q471 1013 555.0 1072.5Q639 1132 763 1132Q937 1132 1042.5 1020.0Q1148 908 1148 711V0H847V659Q847 763 793.5 822.0Q740 881 645 881Q549 881 488.5 819.5Q428 758 428 647Z"/><path transform="translate(82.34 0) scale(0.03516 -0.03516)" d="M428 647V0H128V1490H422V904Q471 1013 555.0 1072.5Q639 1132 763 1132Q937 1132 1042.5 1020.0Q1148 908 1148 711V0H847V659Q847 763 793.5 822.0Q740 881 645 881Q549 881 488.5 819.5Q428 758 428 647Z"/></g><circle cx="163.876953125" cy="117" r="8" fill="var(--gold)"/></svg></span><span>Don't Tell Me <em>the Score</em></span></a>
 <span class="mini" id="mini" aria-hidden="true"></span>
@@ -618,8 +652,6 @@ body[data-sport]:not([data-sport=""]) .tools{margin-top:18px}
 <p class="sub" id="sub">Loading fixtures…</p>
 </div>
 <div class="tools" id="tools" hidden>
-<div class="row1"><select id="tpick" class="tpick" aria-label="Filter by team"></select></div>
-<div class="tchips" id="tchips"></div>
 <div class="row1">
 <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" id="q" placeholder="Search teams" aria-label="Search teams"></label>
 <label class="sw"><input type="checkbox" id="showR" role="switch">Ratings</label>
@@ -628,7 +660,7 @@ body[data-sport]:not([data-sport=""]) .tools{margin-top:18px}
 <main id="out"></main>
 </div>
 <footer>
-<details id="chg"><summary>Version <span id="ver">1.17.1</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.19.2</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
@@ -636,7 +668,7 @@ body[data-sport]:not([data-sport=""]) .tools{margin-top:18px}
 
 <div id="pl" role="dialog" aria-modal="true" aria-label="Highlights player">
 <div class="top"><b id="plT"></b><button id="snd" type="button" hidden aria-label="Unmute"></button><button id="close" type="button" aria-label="Close video"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
-<div id="stage"><div id="box"><div id="yt"></div><div id="shield" aria-hidden="true"><span>shh. title hidden</span></div><div id="timec" aria-hidden="true"></div><div id="botc" aria-hidden="true"></div><div id="tailc" aria-hidden="true">Last seconds hidden, so no other games show</div>
+<div id="stage"><div id="box"><button id="fsb" type="button" aria-label="Full screen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button><div id="yt"></div><div id="shield" aria-hidden="true"><span>shh. title hidden</span></div><div id="timec" aria-hidden="true"></div><div id="botc" aria-hidden="true"></div><div id="tailc" aria-hidden="true">Last seconds hidden, so no other games show</div>
 <div id="adnote" hidden>Advert, your highlight starts next</div><div id="cover"><img class="wm" id="wm" alt="" hidden><div class="pb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg></div><div class="ld" aria-hidden="true"><b></b></div><div id="coverMsg">Tap to play</div><button id="nxt" type="button" hidden>Try the next source</button></div></div></div>
 <div id="pc" aria-label="Video controls"><button id="pcBack" type="button" aria-label="Back 10 seconds">-10</button><button id="pcPlay" type="button" aria-label="Play or pause"><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg></button><button id="pcFwd" type="button" aria-label="Forward 10 seconds">+10</button><input id="pcSeek" type="range" min="0" max="1000" value="0" aria-label="Position in the video"><span id="pcT"></span></div>
 <div id="src" role="radiogroup" aria-label="Choose highlights" hidden></div>
@@ -694,8 +726,8 @@ const rating=f=>{if(!opts.showR||!f.rating)return'';const r=Math.max(1,Math.min(
 const nextGame=k=>{const t=today();return fx.filter(x=>x.sport===k&&!played(x)&&x.state!=='postponed'&&x.date>=t&&x.ko).sort((a,b)=>a.ko.localeCompare(b.ko))[0]};
 
 function navs(){const r=route();
- $('nav').innerHTML=`<a href="#" ${r?'':'aria-current="page"'}>Leagues</a>`+sports.map(s=>`<a href="#${esc(s.key)}" ${r===s.key?'aria-current="page"':''}><span class="full">${esc(s.name)}</span><span class="sh">${esc(s.short||s.name)}</span></a>`).join('');
- $('tabs').innerHTML=`<a href="#" ${r?'':'aria-current="page"'}><span class="ic">${ICON.home}</span>Leagues</a>`+sports.map(s=>`<a href="#${esc(s.key)}" ${r===s.key?'aria-current="page"':''}><span class="ic">${s.logo?`<img src="${esc(s.logo)}" alt="">`:`<i class="mono" style="--c:${esc(s.colour)}">${esc(s.mono||(s.short||s.name).slice(0,4))}</i>`}</span>${esc(s.short||s.name)}</a>`).join('');fitNav()}
+ $('nav').innerHTML=`<a href="#" ${r?'':'aria-current="page"'}>Leagues</a>`+sports.map(s=>`<a href="#${esc(s.key)}" style="--c:${esc(brandC(s))}" ${r===s.key?'aria-current="page"':''}><span class="full">${esc(s.name)}</span><span class="sh">${esc(s.short||s.name)}</span></a>`).join('');
+ $('tabs').innerHTML=`<a href="#" ${r?'':'aria-current="page"'}><span class="ic">${ICON.home}</span>Leagues</a>`+sports.map(s=>`<a href="#${esc(s.key)}" style="--c:${esc(brandC(s))}" ${r===s.key?'aria-current="page"':''}><span class="ic">${s.logo?`<img src="${esc(s.logo)}" alt="">`:`<i class="mono" style="--c:${esc(s.colour)}">${esc(s.mono||(s.short||s.name).slice(0,4))}</i>`}</span>${esc(s.short||s.name)}</a>`).join('');fitNav()}
 
 // Header fit: full names, then short names, then the bottom tab bar, so the nav never touches the wordmark at any width or zoom
 function fitNav(){const b=document.body,n=$('nav'),br=document.querySelector('.brand');b.classList.remove('ns','nt');
@@ -731,10 +763,14 @@ const spotlight=()=>{ /* best-rated unwatched game with a video in the latest se
    <div class="sp-t"><span class="sp-tm">${crest(f.sport,f.home)}<b>${esc(f.home)}</b></span><em>v</em><span class="sp-tm">${crest(f.sport,f.away)}<b>${esc(f.away)}</b></span></div>
    <div class="sp-m">${rating(f)}<span>${s?esc(s.name):''} <i>·</i> ${esc(shortDay(f.date))}</span></div>
    <button class="watch sp-w" data-play="${esc(f.id)}" aria-label="Watch ${esc(f.home)} v ${esc(f.away)}">${ICON.play}<span>Watch</span></button></section>`};
+const DN={ucl:'UEFA Champions League'},dn=s=>DN[s.key]||s.name,brandC=s=>s.key==='ucl'?'#2f5bc4':s.colour;
+const REGION={epl:'England',laliga:'Spain',ucl:'Europe',nba:'United States'};
+const SOON=[{n:'NFL',d:'National Football League',c:'#013369'},{n:'FA Cup',d:'England',c:'#9b1b30'},{n:'UEFA Nations League',d:'International',c:'#0d6b8a'}];
 function home(){
- /* home: a simple menu of leagues. Counts only say how many highlights are waiting, never anything about a result */
- $('out').innerHTML=(opts.showR?spotlight():'')+`<nav class="lmenu" aria-label="Leagues">`+sports.map(s=>{const n=fx.filter(f=>f.sport===s.key&&ready(f)).length;
-  return`<a class="lcard" href="#${esc(s.key)}" style="--c:${esc(s.colour)}"><span class="lc-logo">${logo(s)}</span><span class="lc-t"><b>${esc(s.name)}</b><small>${n?n+' '+(n===1?'highlight':'highlights'):'No highlights yet'}</small></span><span class="lc-go" aria-hidden="true">${ICON.chev}</span></a>`}).join('')+`</nav>`}
+ /* home: a menu of leagues, available now and coming soon. Counts only say how many highlights are waiting, never anything about a result */
+ $('out').innerHTML=(opts.showR?spotlight():'')+`<h2 class="lm-h"><span>Available now</span><span>${sports.length} leagues</span></h2><nav class="lmenu" aria-label="Leagues">`+[...sports].sort((a,b)=>(['epl','laliga','ucl','nba'].indexOf(a.key)+1||9)-(['epl','laliga','ucl','nba'].indexOf(b.key)+1||9)).map(s=>{const n=fx.filter(f=>f.sport===s.key&&ready(f)).length;
+  return`<a class="lcard" href="#${esc(s.key)}" style="--c:${esc(brandC(s))}"><span class="lc-t"><b>${esc(dn(s))}</b><small>${esc(REGION[s.key]||'')}</small></span><span class="lc-go" aria-hidden="true">${ICON.chev}</span></a>`}).join('')+`</nav>`
+ +`<h2 class="lm-h"><span>Coming soon</span><span>${SOON.length} more</span></h2><div class="lmenu lsoon">`+SOON.map(x=>`<div class="lcs" style="--c:${x.c}"><span class="lc-t"><b>${esc(x.n)}</b><small>${esc(x.d)}</small></span><span class="lcs-tag">Soon</span></div>`).join('')+`</div>`}
 
 
 /* NBA page: weeks run Monday to Sunday, Week 1 = 19 Oct 2026 (US dates). Each game is a ticket in its home team's colour */
@@ -777,7 +813,7 @@ function leaguePage(k,rows){const nb=k==='nba',wkOf=f=>nb?nbaWk(ukDate(f)):(f.we
    return`<div class="dayh">${foldBtn(dk2,'fb-'+k+'-d'+d,esc(dh(d)),'h3')}<small>${x.length} ${x.length===1?'game':'games'}</small></div><div class="tl-grid" id="fb-${k}-d${d}"${fold.has(dk2)?' hidden':''}>${x.map(tile).join('')}</div>`}).join('')+`</div></section>`}).join('')}
 
 function sportPage(k){const s=sports.find(x=>x.key===k),q=$('q').value.trim().toLowerCase();
- const sel=opts.teams[k]||[],rows=fx.filter(f=>f.sport===k&&(!q||(f.home+' '+f.away).toLowerCase().includes(q))&&(!sel.length||sel.includes(f.home)||sel.includes(f.away)));
+ const sel=[],rows=fx.filter(f=>f.sport===k&&(!q||(f.home+' '+f.away).toLowerCase().includes(q))&&(!sel.length||sel.includes(f.home)||sel.includes(f.away)));
  if(!rows.length){$('out').innerHTML=`<div class="empty">${q||sel.length?'No games match those teams.':'No fixtures yet. The next update will add them.'}</div>`;return}
   {leaguePage(k,rows);return}
  if(false){const t=today(),mds={};rows.forEach(f=>(mds[f.week]??=[]).push(f));
@@ -801,17 +837,23 @@ function render(){const k=route(),s=sports.find(x=>x.key===k);navs();
  if(lastRoute!==null&&lastRoute!==k){const o=$('out');o.classList.remove('pg');void o.offsetWidth;o.classList.add('pg');setTimeout(()=>o.classList.remove('pg'),320)}lastRoute=k;
  document.documentElement.style.setProperty('--c',s?s.colour:'#c4a052');
  $('eyebrow').textContent=s?(fx.find(f=>f.sport===k)?season(fx.find(f=>f.sport===k))+' season':''):new Date().toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'});
- document.body.dataset.sport=s?s.key:'';$('h1').innerHTML=s?logo(s)+esc(s.name):'Choose a league';$('mini').textContent=s?s.name:'';
+ document.body.dataset.sport=s?s.key:'';$('h1').innerHTML=s?logo(s)+esc(dn(s)):'The cinema of sport,<br>spoiler free.';$('mini').textContent=s?s.name:'';
  $('tools').hidden=!s;
  const n=fx.filter(f=>(!s||f.sport===k)&&ready(f)).length;
- const upd=updated?'Updated '+new Date(updated).toLocaleString('en-GB',{weekday:'short',hour:'2-digit',minute:'2-digit'}):'';
- $('sub').innerHTML=!loaded?'Loading fixtures…':`<b>${n} ${n===1?'highlight':'highlights'}</b> ready${upd?' · '+esc(upd):''}`;
+ 
+ $('sub').textContent=!loaded?'Loading fixtures…':'';$('sub').hidden=loaded;
  if(!loaded)return;s?sportPage(k):home();segs();reveal();paintTiles();if(nowId)drawInfo()}
 
 /* one calm entrance per row, staggered; rows already seen stay put */
 const seen=new Set(),io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');seen.add(e.target.dataset.id);io.unobserve(e.target)}}),{rootMargin:'0px 0px -6% 0px'});
 function reveal(){let n=0;document.querySelectorAll('.rv').forEach(el=>{if(seen.has(el.dataset.id)){el.classList.add('in');return}el.style.setProperty('--d',Math.min(n++,10)*40+'ms');io.observe(el)})}
 addEventListener('scroll',()=>$('bar').classList.toggle('edge',scrollY>40),{passive:true});
+/* The league colour leaks into the top bar as the league header scrolls away. One opacity-only layer, updated once per frame; the distance is measured on load and resize, never while scrolling */
+{const bar=$('bar'),bk=$('bk');let end=0,last=-1,q=0;
+ const upd=()=>{q=0;const p=end>0?Math.min(1,Math.max(0,scrollY/end)):0,v=Math.round(p*100)/100;if(v===last)return;last=v;bk.style.opacity=v;bar.classList.toggle('lk',v>.55)};
+ const meas=()=>{const h=document.querySelector('.head');end=route()&&h?Math.max(0,h.getBoundingClientRect().bottom+scrollY-bar.offsetHeight):0;last=-1;upd()};
+ addEventListener('scroll',()=>{if(!q){q=1;requestAnimationFrame(upd)}},{passive:true});addEventListener('resize',meas);addEventListener('hashchange',()=>requestAnimationFrame(meas));document.fonts?.ready.then(meas);
+ window.__measBar=meas;new MutationObserver(()=>requestAnimationFrame(meas)).observe($('out'),{childList:true})}
 
 let tt,undoFn=null;const toast=(m,u)=>{$('tmsg').textContent=m;undoFn=u||null;$('undo').hidden=!u;$('toast').classList.add('on');clearTimeout(tt);tt=setTimeout(()=>$('toast').classList.remove('on'),u?5000:2200)};
 $('undo').addEventListener('click',()=>{const f=undoFn;undoFn=null;$('toast').classList.remove('on');f?.()});
@@ -843,8 +885,6 @@ $('mode').addEventListener('click',()=>setMode(document.documentElement.dataset.
 {let qt;$('q').addEventListener('input',()=>{clearTimeout(qt);qt=setTimeout(render,120)})}
 $('showR').addEventListener('change',()=>{opts.showR=$('showR').checked;saveOpts();render()});
 $('out').addEventListener('change',e=>{if(e.target.matches('[data-r]')){opts.showR=e.target.checked;$('showR').checked=opts.showR;saveOpts();render()}});
-$('tpick').addEventListener('change',e=>{const k=route(),v=e.target.value;if(!k||!v)return;(opts.teams[k]??=[]).push(v);saveOpts();render()});
-$('tchips').addEventListener('click',e=>{const b=e.target.closest('[data-x]'),k=route();if(!b||!k)return;opts.teams[k]=b.dataset.x?(opts.teams[k]||[]).filter(t=>t!==b.dataset.x):[];saveOpts();render()});
 $('out').addEventListener('click',e=>{const fb=e.target.closest('[data-fold]');if(fb){setFold(fb.dataset.fold,fb.getAttribute('aria-expanded')==='true');return}
  const c=e.target.closest('[data-md]');if(c){setFold(route()+':w'+c.dataset.md,false);document.getElementById('md-'+c.dataset.md)?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'});return}
  const p=e.target.closest('[data-play]');if(p){openPlayer(p.dataset.play);return}
@@ -996,7 +1036,8 @@ $('pcBack').addEventListener('click',()=>skip(-10));$('pcFwd').addEventListener(
  $('pcSeek').addEventListener('input',e=>{const v=e.target.value,d=player?.getDuration?.()||0;if(d)$('pcT').textContent=mmss(d*v/1000)+' / '+mmss(d);if(busy)return;busy=true;seekTo(v,false);setTimeout(()=>{busy=false},120)});
  $('pcSeek').addEventListener('change',e=>seekTo(e.target.value,true))}
 const skip=d=>{if(player?.seekTo&&pReady)player.seekTo(Math.max(0,player.getCurrentTime()+d),true)};
-const fullscreen=()=>{const el=$('box');(document.fullscreenElement?document.exitFullscreen():(el.requestFullscreen||el.webkitRequestFullscreen)?.call(el))?.catch?.(()=>{})};
+const fullscreen=()=>{const el=$('stage'),fe=document.fullscreenElement||document.webkitFullscreenElement;(fe?(document.exitFullscreen||document.webkitExitFullscreen).call(document):(el.requestFullscreen||el.webkitRequestFullscreen)?.call(el))?.catch?.(()=>{})};
+$('fsb').addEventListener('click',fullscreen);['fullscreenchange','webkitfullscreenchange'].forEach(ev=>document.addEventListener(ev,()=>requestAnimationFrame(sizeBox)));
 addEventListener('blur',()=>setTimeout(()=>{const a=document.activeElement;if(a&&a.tagName==='IFRAME'&&$('pl').classList.contains('on')){refocus=true;a.blur();window.focus();setTimeout(()=>{refocus=false},400)}},60));
 addEventListener('keydown',e=>{if(!$('pl').classList.contains('on')||e.ctrlKey||e.metaKey||e.altKey)return;
  const t=e.target,tag=t&&t.tagName;if(tag==='INPUT'||tag==='TEXTAREA'||tag==='SELECT'||t?.isContentEditable||t?.getAttribute?.('role')==='separator')return;

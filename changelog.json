@@ -1,4 +1,8 @@
-{"version":"1.17.1","date":"2026-12-19","releases":[
+{"version":"1.19.2","date":"2026-12-19","releases":[
+{"v":"1.19.2","date":"2026-12-19","notes":["Desktop video player now has a full screen button, with the title covers kept on in full screen. Light mode has more contrast: stronger ticket edges and shadows, richer ticket colours and darker secondary text."]},
+{"v":"1.19.1","date":"2026-12-19","notes":["Removed the All teams drop-down and team chips. The search box stays."]},
+{"v":"1.19.0","date":"2026-12-19","notes":["The league colour now fades into the top bar as you scroll down a league page. League links in the top menu use their league colour on hover and when selected. The mute button now always sits right next to close. Removed the highlights ready count and the last updated time."]},
+{"v":"1.18.0","date":"2026-12-19","notes":["Home page: new tag line, the leagues as cards in their header colours, and a Coming soon list (NFL, FA Cup, UEFA Nations League). The Champions League now uses its full name UEFA Champions League."]},
 {"v":"1.17.1","date":"2026-12-19","notes":["Removed every to watch count. Home page league cards now show the number of highlights."]},
 {"v":"1.17.0","date":"2026-12-19","notes":["League pages: the header is now a solid band in the league brand colour, and the initials badge is gone."]},
 {"v":"1.16.5","date":"2026-12-19","notes":["Video start: the first video after opening the site now starts the same way later videos do, and the player rebuilds itself once if a video still has not started."]},
