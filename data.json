@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T20:48:34Z",
+ "updated": "2026-12-19T22:03:51Z",
  "sports": [
   {
    "key": "laliga",
@@ -150,7 +150,7 @@
    "season": "2026-27",
    "rating": 4,
    "story": "Barcelona visit La Rosaleda as leaders. Table: Málaga are bottom on 5 points, while Barcelona top the league on 45. The biggest gap in the division, first against last. Head-to-head: Last 5 meetings, Málaga won 1, Barcelona won 3, 1 draw. Most recent, March 2018: Barcelona won.",
-   "score": 8.0,
+   "score": 8.9,
    "vid": "LOn1ExSlrKY",
    "vids": [
     {
@@ -242,7 +242,7 @@
    "season": "2026-27",
    "rating": 4,
    "story": "Valencia make the trip to the Metropolitano. Table: Atlético are 3rd on 34 points, chasing the top two, and Valencia are 15th on 16, keen to stay clear of the bottom three. Head-to-head: Last 5 meetings, Atlético Madrid won 5. Most recent, May 2026: Atlético Madrid won.",
-   "score": 8.9,
+   "score": 8.0,
    "vid": "q84l-AEDCBU",
    "vids": [
     {
@@ -275,7 +275,7 @@
    "away": "Athletic Club",
    "comp": "La Liga",
    "state": "done",
-   "vid": "",
+   "vid": "Y29cR5vm5Co",
    "id": "laliga-2026-12-13-deportivo",
    "week": 16,
    "num": 7,
@@ -283,7 +283,18 @@
    "rating": 2,
    "story": "Athletic Club travel to Riazor, Deportivo's home on the Atlantic seafront. Table: Deportivo are 12th on 18 points and Athletic 7th on 23, eyeing a European place. Head-to-head: Last 5 meetings, Deportivo La Coruña won 1, Athletic Club won 3, 1 draw. Most recent, April 2018: Deportivo La Coruña won.",
    "score": 5.3,
-   "vids": [],
+   "vids": [
+    {
+     "id": "Y29cR5vm5Co",
+     "src": "Premier Sports",
+     "len": 365
+    },
+    {
+     "id": "K3Mgvzhjaqg",
+     "src": "LALIGA EA SPORTS",
+     "len": 195
+    }
+   ],
    "ko": "2026-12-13T15:15:00Z"
   },
   {
@@ -300,7 +311,7 @@
    "season": "2026-27",
    "rating": 3,
    "story": "Osasuna visit the Bernabéu. Table: Real Madrid are 2nd on 37 points, chasing Barcelona at the top, and Osasuna are 12th on 19. Head-to-head: Last 5 meetings, Real Madrid won 3, Osasuna won 1, 1 draw. Most recent, February 2026: Osasuna won.",
-   "score": 7.3,
+   "score": 7.4,
    "vids": [
     {
      "id": "9UhySK5jOYA",
@@ -463,7 +474,7 @@
    ],
    "vid": "r8jZPhz2x6o",
    "rating": 3,
-   "score": 6.6
+   "score": 7.0
   },
   {
    "sport": "laliga",
@@ -471,13 +482,17 @@
    "home": "Barcelona",
    "away": "Real Sociedad",
    "comp": "La Liga",
-   "state": "pre",
+   "state": "done",
    "ko": "2026-12-19T20:00:00Z",
    "id": "laliga-2026-12-19-barcelona",
    "week": 17,
    "num": 4,
    "season": "2026-27",
-   "story": "Saturday night under the lights at Spotify Camp Nou. Lamine Yamal leads the hosts, while Real Sociedad bring Mikel Oyarzabal, who scored Spain's winner in the Euro 2024 final. Table: Barcelona lead on 48 points from 17 games, eight clear of Real Madrid, and have won their last five in all competitions. Real Sociedad are 6th on 25. Head-to-head: Last 5 meetings, Barcelona won 3, Real Sociedad won 2. Most recent, January 2026: Real Sociedad won."
+   "story": "Saturday night under the lights at Spotify Camp Nou. Lamine Yamal leads the hosts, while Real Sociedad bring Mikel Oyarzabal, who scored Spain's winner in the Euro 2024 final. Table: Barcelona lead on 48 points from 17 games, eight clear of Real Madrid, and have won their last five in all competitions. Real Sociedad are 6th on 25. Head-to-head: Last 5 meetings, Barcelona won 3, Real Sociedad won 2. Most recent, January 2026: Real Sociedad won.",
+   "vids": [],
+   "vid": "",
+   "rating": 3,
+   "score": 6.5
   },
   {
    "sport": "laliga",
@@ -1709,7 +1724,7 @@
    "away": "Chelsea",
    "comp": "Premier League",
    "state": "done",
-   "vid": "1VYo6iQW1wU",
+   "vid": "aEco9Gc8KA4",
    "season": "2026-27",
    "week": 15,
    "story": "Chelsea visit Etihad Stadium. Table: Manchester City are 2nd on 27 points and Chelsea are 7th on 22. Head-to-head: Last 5 meetings, Manchester City won 4, 1 draw. Most recent, May 2026: Manchester City won.",
@@ -1717,6 +1732,11 @@
    "rating": 5,
    "score": 10.0,
    "vids": [
+    {
+     "id": "aEco9Gc8KA4",
+     "src": "Sky Sports Football",
+     "len": 288
+    },
     {
      "id": "1VYo6iQW1wU",
      "src": "Sky Sports Premier League",
