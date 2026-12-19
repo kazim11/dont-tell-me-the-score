@@ -608,8 +608,8 @@ body:not([data-sport]) h1,body[data-sport=""] h1{font-size:clamp(30px,8.6vw,52px
 .lsoon{gap:10px}
 .lcs{display:flex;align-items:center;justify-content:space-between;gap:12px;min-width:0;padding:14px 18px;border:1.5px dashed var(--line);border-left:6px solid var(--c);border-radius:var(--r);color:var(--ink)}
 .lcs .lc-t b{font-size:18px}.lcs-tag{flex:none;font:700 9px "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--line);border-radius:99px;padding:5px 9px;color:var(--mute)}
-/* Week and day headers: frosted, tinted with the league colour */
-body[data-sport]:not([data-sport=""]) .gh{background:color-mix(in srgb,var(--c) 16%,var(--glass));-webkit-backdrop-filter:blur(20px) saturate(1.7);backdrop-filter:blur(20px) saturate(1.7);border-bottom-color:var(--c)}
+/* Week and day headers: frosted glass on desktop too, same as phones */
+.gh{background:var(--glass);-webkit-backdrop-filter:blur(20px) saturate(1.7);backdrop-filter:blur(20px) saturate(1.7)}
 /* Top bar: the league colour leaks in on scroll; league links use their header colour on hover and when selected */
 #bk{position:absolute;inset:0;z-index:-1;background:var(--c);opacity:0;pointer-events:none;will-change:opacity}
 .bar.cv .brand span,.bar.cv .mini{color:var(--bt)}.bar.cv .brand em{color:var(--be)}.bar.cv nav.top a:not([aria-current]):not(:hover):not(:focus-visible){color:var(--bt)}.bar.cv .mode,.bar.cv #lgBtn{color:var(--bt);border-color:color-mix(in srgb,var(--bt) 40%,transparent)}
@@ -629,7 +629,7 @@ nav.tabs a[style][aria-current=page]{color:var(--ink)}nav.tabs a[style][aria-cur
 :root[data-theme=light] .tl-stub{--mute:#4f4538}
 :root[data-theme=light] .tl-perf{border-top-color:rgba(60,40,15,.35)}
 :root[data-theme=light]{--mute:#574c3d;--faint:#7d7161;--line:rgba(70,48,24,.24)}
-@media(prefers-reduced-transparency:reduce){body[data-sport] .gh,.gh{-webkit-backdrop-filter:none;backdrop-filter:none;background:var(--bg)}}
+@media(prefers-reduced-transparency:reduce){.gh{-webkit-backdrop-filter:none;backdrop-filter:none;background:var(--bg)}}
 @media(max-width:640px){.gh.mdh{flex-direction:row;flex-wrap:nowrap;align-items:baseline;gap:8px}.gh.mdh>div{min-width:0;flex:none}.mdh h2{font-size:22px;gap:6px;white-space:nowrap}.gh.mdh small{font-size:10px;letter-spacing:.03em;white-space:nowrap;text-align:right;min-width:0;overflow:hidden;text-overflow:ellipsis}}
 @media(max-width:470px){.gh.mdh small .sp,.gh.mdh small .sp+i{display:none}}
 /* Video open on a phone: hide the app header, the video takes its place */
@@ -662,7 +662,7 @@ nav.tabs a[style][aria-current=page]{color:var(--ink)}nav.tabs a[style][aria-cur
 <main id="out"></main>
 </div>
 <footer>
-<details id="chg"><summary>Version <span id="ver">1.20.5</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.20.6</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
