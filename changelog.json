@@ -1,5 +1,6 @@
-{"version":"1.6.0","date":"2026-12-19","releases":[
-{"v":"1.6.0","date":"2026-12-19","notes":["Watch ratings reworked: big clubs and heavily covered games count for more, goals carry more weight, and games no longer tie at the top."]},
+{"version":"1.7.0","date":"2026-12-19","releases":[
+{"v":"1.7.0","date":"2026-12-19","notes":["Watch ratings reworked: big clubs and heavily covered games count for more, goals carry more weight, and games no longer tie at the top."]},
+{"v":"1.6.1","date":"2026-12-19","notes":["Hidden Timings panel (add ?debug=1 to the address) to measure how long videos take to start."]},
 {"v":"1.6.0","date":"2026-12-19","notes":["Video player is now set up in the background while you browse, so videos start much faster."]},
 {"v":"1.5.0","date":"2026-12-19","notes":["Version number and change notes added to the footer."]},
 {"v":"1.4.0","date":"2026-12-19","notes":["Videos start muted straight away, with a Tap for sound button.","One player is reused, and it warms up when you hover or touch a game."]},

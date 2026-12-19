@@ -336,6 +336,7 @@ body.dock #pl.on::before{content:"";position:absolute;left:-1px;top:0;bottom:0;w
 #cover.busy::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:35%;background:linear-gradient(90deg,transparent,var(--gold),transparent);animation:sweep 1.8s ease-in-out infinite}
 @keyframes sweep{from{transform:translateX(-100%)}to{transform:translateX(300%)}}
 @keyframes fadein{from{opacity:0}}
+#tm{position:fixed;left:8px;bottom:8px;z-index:60;max-width:min(92vw,340px);padding:10px 12px;border-radius:8px;background:rgba(0,0,0,.82);color:#e8d9b5;font:11px/1.45 ui-monospace,Menlo,monospace;white-space:pre-wrap;pointer-events:none}
 #pl .top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:16px 20px}
 #pl .top b{font-size:22px;font-weight:500}
 #stage{position:relative;flex:1;display:flex;align-items:center;justify-content:center;padding:0 12px}
@@ -483,7 +484,7 @@ body.dock #pl.on::before{content:"";position:absolute;left:-1px;top:0;bottom:0;w
 <main id="out"></main>
 </div>
 <footer>
-<details id="chg"><summary>Version <span id="ver">1.6.0</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.7.0</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
@@ -695,13 +696,20 @@ function drawSrc(){const v=vidsOf(cur),el=$('src');el.hidden=!v.length||!v[0].id
 $('src').addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(!b||b.dataset.v===curVid)return;curVid=b.dataset.v;
  blocked=false;const e2=vidsOf(cur).find(x=>x.id===curVid);if(e2?.src){srcPref[cur.sport]=e2.src;LS('sfh-src',srcPref)}
  drawSrc();if(pReady)go(true);else cover(true,'Tap to play')});
-const api=()=>apiReady??=new Promise(res=>{window.onYouTubeIframeAPIReady=res;const s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';document.head.appendChild(s)});
+const api=()=>apiReady??=new Promise(res=>{window.onYouTubeIframeAPIReady=()=>{tm.api=performance.now();res()};const s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';document.head.appendChild(s)});
 const cover=(on,msg)=>{$('cover').classList.toggle('off',!on);$('cover').classList.remove('err');if(msg){$('coverMsg').textContent=msg;$('nxt').hidden=true;$('cover').classList.toggle('busy',/^(Loading|Starting)/.test(msg))}};
 // Warm-up: once the page is idle, load the YouTube script and build the player ahead of time. The pane stays laid out at full size (just invisible), so the browser treats it normally.
 (window.requestIdleCallback||(f=>setTimeout(f,1500)))(()=>{api().then(()=>{if(!player){sizeBox();mkPlayer()}})},{timeout:4000});
 // Warm-up on hover or touch of a Watch button: connect to YouTube early. The player itself is only built when the pane is visible.
 {let warmed=false;const warm=e=>{if(warmed||!e.target.closest?.('[data-play]'))return;warmed=true;for(const h of['https://www.youtube-nocookie.com','https://i.ytimg.com','https://www.youtube.com']){const l=document.createElement('link');l.rel='preconnect';l.href=h;document.head.appendChild(l)}api()};
 document.addEventListener('pointerover',warm,{passive:true});document.addEventListener('touchstart',warm,{passive:true})}
+// Timings (only shown with ?debug=1; ?debug=0 turns it off). Records stages from pressing Watch to the video playing. No titles, scores or results.
+const tm={api:0,run:null,runs:[],t0:0,on:(()=>{try{const q=new URLSearchParams(location.search).get('debug');if(q==='1')localStorage.setItem('sfh-debug','1');if(q==='0')localStorage.removeItem('sfh-debug');return localStorage.getItem('sfh-debug')==='1'}catch(e){return false}})(),
+ start(pre,rdy){this.t0=performance.now();this.run={n:this.runs.length+1,pre,rdy,st:[],done:false};this.runs.unshift(this.run);this.runs.length=Math.min(this.runs.length,4)},
+ m(label){const r=this.run;if(!r||r.done)return;r.st.push([label,Math.round(performance.now()-this.t0)]);this.draw()},
+ s(code){const r=this.run;if(!r||r.done)return;if(code===3&&!r.buf){r.buf=1;this.m('Buffering')}if(code===1){r.done=true;r.st.push(['Playing',Math.round(performance.now()-this.t0)]);r.muted=muted;this.draw()}},
+ draw(){if(!this.on)return;let el=document.getElementById('tm');if(!el){el=document.createElement('div');el.id='tm';el.setAttribute('aria-hidden','true');document.body.appendChild(el)}
+  el.textContent=this.runs.map(r=>'Run '+r.n+(r.pre?' | player ready before click':' | player built on click')+(r.done?(r.muted?' | muted':' | sound'):' | waiting')+'\n'+(this.api&&this.api<this.t0?'script ready before click\n':'')+r.st.map(x=>x[0]+': '+x[1]+' ms').join('\n')).join('\n\n')}};
 let pReady=false,want=false,kick=null,muted=false,tried=false,tick=null,soundOn=false,hasVid=false;
 const ERR={2:'the video link is broken',5:'this browser cannot play it',100:'it was removed or made private',101:'it is blocked here (owner setting or not available in your country)',150:'it is blocked here (owner setting or not available in your country)',152:'it is blocked here',153:'YouTube could not check which site is playing it'};
 // desktop: dock beside the list; phones and tablets keep the full-screen player
@@ -753,7 +761,7 @@ const noCC=()=>{try{player.unloadModule('captions');player.unloadModule('cc');pl
 let lastT='';
 function watchTail(){clearInterval(tick);tick=setInterval(()=>{if(document.hidden||!player?.getDuration||!$('pl').classList.contains('on'))return;const d=player.getDuration(),t=player.getCurrentTime();{const h=d?mmss(t)+' <span>/ '+mmss(d)+'</span>':'';if(h!==lastT){lastT=h;$('timec').innerHTML=h}}
  const tail=d>30&&d-t<=12;$('box').classList.toggle('tail',tail&&playing)},400)}
-async function openPlayer(id){cur=fx.find(f=>f.id===id);if(!cur)return;
+async function openPlayer(id){cur=fx.find(f=>f.id===id);if(!cur)return;tm.start(!!player,pReady);
  {const wl=cur.sport==='nba'?'Week '+nbaWk(ukDate(cur)):cur.week?({epl:'Matchweek ',laliga:'Matchday ',ucl:'Matchday '}[cur.sport]||'Week ')+cur.week:'';const pt=$('plT');pt.textContent='';const k=document.createElement('small');k.textContent=[wl,cur.sport==='nba'?tlWhen(cur):shortDay(cur.date)].filter(Boolean).join(' · ');pt.append(k,cur.home+' v '+cur.away)}{const sp=sports.find(x=>x.key===cur.sport);$('wm').hidden=!sp?.logo;if(sp?.logo)$('wm').src=sp.logo}
  {const v=vidsOf(cur);curVid=(v.find(e=>e.src&&e.src===srcPref[cur.sport])||v[0]).id}drawSrc();
  $('pl').classList.add('on');nowId=cur.id;dockSet();markNow();segs();drawInfo();sizeBox();requestAnimationFrame(sizeBox);want=true;tried=false;blocked=false;$('box').classList.remove('tail');
@@ -766,10 +774,10 @@ async function openPlayer(id){cur=fx.find(f=>f.id===id);if(!cur)return;
 function watchBuild(){setTimeout(()=>{if(pReady||!$('pl').classList.contains('on')||!player)return;try{player.destroy()}catch(e){}player=null;hasVid=false;if(!$('yt')){const d=document.createElement('div');d.id='yt';$('box').prepend(d)}mkPlayer(curVid)},6000)}
 function mkPlayer(vid){if(player)return;muted=!soundOn;hasVid=!!vid;player=new YT.Player('yt',{host:'https://www.youtube-nocookie.com',...(vid?{videoId:vid}:{}),
   playerVars:{autoplay:vid?1:0,mute:soundOn?0:1,controls:1,fs:0,rel:0,iv_load_policy:3,modestbranding:1,playsinline:1,cc_load_policy:0,origin:location.origin,widget_referrer:location.href},
-  events:{onReady:()=>{pReady=true;noCC();watchTail();if(want)go();else if(curVid)cover(true,'Tap to play')},
+  events:{onReady:()=>{pReady=true;tm.m('Player ready');noCC();watchTail();if(want)go();else if(curVid)cover(true,'Tap to play')},
    onAutoplayBlocked:()=>{if(want||tried)muteStart()},
    onError:e=>failed(e.data),
-   onStateChange:e=>{const S=YT.PlayerState;playing=e.data===S.PLAYING;
+   onStateChange:e=>{const S=YT.PlayerState;playing=e.data===S.PLAYING;tm.s(e.data);
    if(e.data===S.PLAYING){noCC();want=false;tried=true;clearTimeout(kick);cover(false);$('snd').hidden=!muted}
    else if(e.data===S.ENDED){cover(true,'Finished');setW(cur.id,true)}}}})}
 
@@ -777,7 +785,7 @@ function mkPlayer(vid){if(player)return;muted=!soundOn;hasVid=!!vid;player=new Y
 // Start muted straight away (browsers always allow that) and offer "Tap for sound". Once you have tapped for sound, later videos start with sound,
 // and fall back to muted if the browser refuses. One player is reused: a new game only swaps the video.
 function go(load){if(!pReady){want=true;cover(true,'Loading the player…');return}
- tried=true;cover(true,'Starting…');clearTimeout(kick);
+ tried=true;cover(true,'Starting…');clearTimeout(kick);tm.m(load||!hasVid?'Video requested':'Play requested');
  if(soundOn){if(muted){player.unMute();muted=false}}else if(!muted){player.mute();muted=true}
  $('snd').hidden=true;
  if(load||!hasVid){hasVid=true;player.loadVideoById(curVid)}else player.playVideo();
