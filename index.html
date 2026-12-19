@@ -355,8 +355,9 @@ body.dock #pl.on::before{content:"";position:absolute;left:-1px;top:0;bottom:0;w
 #cover.off{opacity:0;visibility:hidden;pointer-events:none;transition:opacity .3s var(--ease),visibility 0s .3s}
 #cover.err .pb{display:none}#cover.err{cursor:default}
 #cover .wm{position:absolute;right:4%;bottom:6%;height:20%;opacity:.18;filter:grayscale(1)}
-#cover .pb{width:76px;height:76px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;transition:background .4s var(--ease)}
-#cover .pb svg{width:22px;height:22px;margin-left:4px;fill:var(--gold);transition:fill .4s}
+#cover .pb{width:112px;height:112px;border-radius:50%;border:2px solid var(--gold);display:grid;place-items:center;transition:background .4s var(--ease)}
+#cover .pb svg{width:38px;height:38px;margin-left:6px;fill:var(--gold);transition:fill .4s}
+@media(max-width:480px){#cover .pb{width:96px;height:96px}#cover .pb svg{width:34px;height:34px}}
 #cover:hover .pb{background:var(--gold)}#cover:hover .pb svg{fill:#14100d}
 #nxt{margin-top:4px;min-height:42px;padding:0 20px;border-radius:99px;border:1px solid var(--gold);background:none;color:var(--gold);font:600 13px Inter,system-ui,sans-serif;letter-spacing:.04em;cursor:pointer;position:relative;z-index:5}
 #nxt:hover{background:var(--gold);color:#14100d}
