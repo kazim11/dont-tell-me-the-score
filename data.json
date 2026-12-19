@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T20:30:12Z",
+ "updated": "2026-12-19T20:48:34Z",
  "sports": [
   {
    "key": "laliga",
@@ -1901,12 +1901,18 @@
    "away": "Coventry City",
    "comp": "Premier League",
    "state": "done",
-   "vid": "",
+   "vid": "CAI2JMliJHk",
    "season": "2026-27",
    "week": 16,
    "story": "Coventry City visit Vitality Stadium. Table: AFC Bournemouth are 11th on 22 points and Coventry City are 15th on 15. Head-to-head: Last 5 meetings, AFC Bournemouth won 3, Coventry City won 1, 1 draw. Most recent, April 2022: AFC Bournemouth won.",
    "num": 2,
-   "vids": [],
+   "vids": [
+    {
+     "id": "CAI2JMliJHk",
+     "src": "Sky Sports Premier League",
+     "len": 151
+    }
+   ],
    "rating": 2,
    "score": 4.2
   },
