@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:18:10Z",
+ "updated": "2026-12-19T20:30:12Z",
  "sports": [
   {
    "key": "laliga",
@@ -211,9 +211,9 @@
    "week": 16,
    "num": 3,
    "season": "2026-27",
-   "rating": 1,
+   "rating": 2,
    "story": "Villarreal welcome Rayo Vallecano to the Estadio de la Cerámica. Table: Villarreal are 8th on 21 points and Rayo 13th on 18, with only three points between them. Head-to-head: Last 5 meetings, Villarreal won 3, Rayo Vallecano won 1, 1 draw. Most recent, May 2026: Rayo Vallecano won.",
-   "score": 3.9,
+   "score": 4.0,
    "vid": "xsM-clkyf8c",
    "vids": [
     {
@@ -300,7 +300,7 @@
    "season": "2026-27",
    "rating": 3,
    "story": "Osasuna visit the Bernabéu. Table: Real Madrid are 2nd on 37 points, chasing Barcelona at the top, and Osasuna are 12th on 19. Head-to-head: Last 5 meetings, Real Madrid won 3, Osasuna won 1, 1 draw. Most recent, February 2026: Osasuna won.",
-   "score": 7.0,
+   "score": 7.3,
    "vids": [
     {
      "id": "9UhySK5jOYA",
@@ -337,9 +337,9 @@
    "week": 16,
    "num": 8,
    "season": "2026-27",
-   "rating": 2,
+   "rating": 1,
    "story": "Getafe head to San Sebastián. Table: Real Sociedad are 8th on 22 points, with Getafe 18th on 13 and in the relegation places. Head-to-head: Last 5 meetings, Real Sociedad won 1, Getafe won 2, 2 drawn. Most recent, April 2026: Getafe won.",
-   "score": 4.0,
+   "score": 3.9,
    "vids": [
     {
      "id": "G6bmjjHR6Uc",
@@ -393,12 +393,17 @@
    "story": "Racing Santander, one of the ten founding clubs of La Liga back in 1929, head south to the Ramón Sánchez-Pizjuán. A Saturday lunchtime start in Seville. Table: Sevilla sit 5th on 26 points, chasing a European place. Racing are 10th on 21. Head-to-head: Last 5 meetings, Sevilla won 2, Racing Santander won 2, 1 draw. Most recent, December 2013: Racing Santander won.",
    "vids": [
     {
+     "id": "jyed6Cke-VM",
+     "src": "Premier Sports",
+     "len": 399
+    },
+    {
      "id": "gyEHoBaiuxs",
      "src": "LALIGA EA SPORTS",
      "len": 193
     }
    ],
-   "vid": "gyEHoBaiuxs",
+   "vid": "jyed6Cke-VM",
    "rating": 2,
    "score": 5.9
   },
@@ -415,8 +420,19 @@
    "num": 2,
    "season": "2026-27",
    "story": "Two of Spain's oldest clubs meet at Mestalla, Valencia's home since 1923. Espanyol, founded in 1900, make the trip down the Mediterranean coast from Barcelona. Table: a scrap near the bottom half. Espanyol are 13th on 18 points and Valencia 15th on 17, so a win lifts either clear of trouble. Head-to-head: Last 5 meetings, Valencia won 1, 4 drawn. Most recent, January 2026: Valencia won.",
-   "vids": [],
-   "vid": "",
+   "vids": [
+    {
+     "id": "OkwpHfDi9Yw",
+     "src": "Premier Sports",
+     "len": 300
+    },
+    {
+     "id": "IpONJxvZPp4",
+     "src": "LALIGA EA SPORTS",
+     "len": 195
+    }
+   ],
+   "vid": "OkwpHfDi9Yw",
    "rating": 1,
    "score": 2.0
   },
@@ -426,13 +442,28 @@
    "home": "Osasuna",
    "away": "Villarreal",
    "comp": "La Liga",
-   "state": "pre",
+   "state": "done",
    "ko": "2026-12-19T17:30:00Z",
    "id": "laliga-2026-12-19-osasuna",
    "week": 17,
    "num": 3,
    "season": "2026-27",
-   "story": "El Sadar in Pamplona is one of the tightest, loudest grounds in Spain, with fans right on top of the pitch. Villarreal, the Yellow Submarine, come from a town of only around 50,000 people. Table: Villarreal are 8th on 24 points, level with 7th. Osasuna are 12th on 19. Head-to-head: Last 5 meetings, Villarreal won 2, 3 drawn. Most recent, January 2026: a draw."
+   "story": "El Sadar in Pamplona is one of the tightest, loudest grounds in Spain, with fans right on top of the pitch. Villarreal, the Yellow Submarine, come from a town of only around 50,000 people. Table: Villarreal are 8th on 24 points, level with 7th. Osasuna are 12th on 19. Head-to-head: Last 5 meetings, Villarreal won 2, 3 drawn. Most recent, January 2026: a draw.",
+   "vids": [
+    {
+     "id": "r8jZPhz2x6o",
+     "src": "Premier Sports",
+     "len": 441
+    },
+    {
+     "id": "1cfSjBqnm5o",
+     "src": "LALIGA EA SPORTS",
+     "len": 193
+    }
+   ],
+   "vid": "r8jZPhz2x6o",
+   "rating": 3,
+   "score": 6.6
   },
   {
    "sport": "laliga",
@@ -1708,7 +1739,7 @@
    "story": "AFC Bournemouth visit Emirates Stadium. Table: Arsenal are 1st on 31 points and AFC Bournemouth are 8th on 22. Head-to-head: Last 5 meetings, Arsenal won 2, AFC Bournemouth won 3. Most recent, April 2026: AFC Bournemouth won.",
    "num": 5,
    "rating": 5,
-   "score": 9.5,
+   "score": 9.0,
    "vids": [
     {
      "id": "33rDDQhGNB8",
@@ -1732,7 +1763,7 @@
    "story": "Everton visit American Express Stadium. Table: Brighton & Hove Albion are 5th on 24 points and Everton are 13th on 18. Head-to-head: Last 5 meetings, Brighton & Hove Albion won 1, Everton won 2, 2 drawn. Most recent, January 2026: a draw.",
    "num": 6,
    "rating": 2,
-   "score": 4.2,
+   "score": 4.4,
    "vids": [
     {
      "id": "JfIOeL7mJnc",
@@ -1755,8 +1786,8 @@
    "week": 15,
    "story": "Nottingham Forest visit Stadium of Light. Table: Sunderland are 17th on 12 points and Nottingham Forest are 15th on 14. Head-to-head: Last 5 meetings, Sunderland won 2, Nottingham Forest won 2, 1 draw. Most recent, April 2026: Nottingham Forest won.",
    "num": 7,
-   "rating": 2,
-   "score": 5.9,
+   "rating": 3,
+   "score": 6.0,
    "vids": [
     {
      "id": "cv8KIaaxmHk",
@@ -1804,7 +1835,7 @@
    "story": "Manchester United visit Selhurst Park. Table: Crystal Palace are 20th on 8 points and Manchester United are 19th on 11. Points matter at the wrong end of the table. Head-to-head: Last 5 meetings, Crystal Palace won 2, Manchester United won 2, 1 draw. Most recent, March 2026: Manchester United won.",
    "num": 9,
    "rating": 3,
-   "score": 7.3,
+   "score": 6.8,
    "vids": [
     {
      "id": "Vb5cnBk47A4",
@@ -1877,7 +1908,7 @@
    "num": 2,
    "vids": [],
    "rating": 2,
-   "score": 4.4
+   "score": 4.2
   },
   {
    "id": "epl-2026-12-19-leeds-united",
@@ -1888,12 +1919,18 @@
    "away": "Fulham",
    "comp": "Premier League",
    "state": "done",
-   "vid": "",
+   "vid": "Zd9LD0wdTfs",
    "season": "2026-27",
    "week": 16,
    "story": "Fulham visit Elland Road. Table: Leeds United are 7th on 24 points and Fulham are 16th on 13. Head-to-head: Last 5 meetings, Leeds United won 1, Fulham won 4. Most recent, January 2026: Leeds United won.",
    "num": 3,
-   "vids": [],
+   "vids": [
+    {
+     "id": "Zd9LD0wdTfs",
+     "src": "Sky Sports Premier League",
+     "len": 183
+    }
+   ],
    "rating": 2,
    "score": 5.7
   },
@@ -1906,12 +1943,18 @@
    "away": "Hull City",
    "comp": "Premier League",
    "state": "done",
-   "vid": "",
+   "vid": "If3JU0X_cL4",
    "season": "2026-27",
    "week": 16,
    "story": "Hull City visit Etihad Stadium. Table: Manchester City are 2nd on 28 points and Hull City are 6th on 24. Head-to-head: Last 5 meetings, Manchester City won 4, 1 draw. Most recent, April 2017: Manchester City won.",
    "num": 4,
-   "vids": [],
+   "vids": [
+    {
+     "id": "If3JU0X_cL4",
+     "src": "Sky Sports Premier League",
+     "len": 198
+    }
+   ],
    "rating": 3,
    "score": 6.2
   },
@@ -1923,12 +1966,21 @@
    "home": "Liverpool",
    "away": "Tottenham Hotspur",
    "comp": "Premier League",
-   "state": "pre",
-   "vid": "",
+   "state": "done",
+   "vid": "igv4Hx12bVk",
    "season": "2026-27",
    "week": 16,
    "story": "Tottenham Hotspur visit Anfield. Table: Liverpool are 4th on 26 points and Tottenham Hotspur are 12th on 20. Head-to-head: Last 5 meetings, Liverpool won 4, 1 draw. Most recent, September 2026: Liverpool won.",
-   "num": 5
+   "num": 5,
+   "vids": [
+    {
+     "id": "igv4Hx12bVk",
+     "src": "Sky Sports Premier League",
+     "len": 200
+    }
+   ],
+   "rating": 5,
+   "score": 9.5
   },
   {
    "id": "epl-2026-12-20-brighton-hove-albion",
@@ -2314,7 +2366,7 @@
    "story": "Crystal Palace visit Stamford Bridge. This is a London derby. Table: Chelsea are 11th on 16 points and Crystal Palace are 20th on 7. Head-to-head: Last 5 meetings, Chelsea won 2, 3 drawn. Most recent, January 2026: Chelsea won.",
    "num": 2,
    "rating": 4,
-   "score": 8.3,
+   "score": 8.0,
    "vids": [
     {
      "id": "JGD7spMUw7c",
@@ -2362,7 +2414,7 @@
    "story": "Sunderland visit Anfield. Table: Liverpool are 4th on 22 points and Sunderland are 18th on 9. Head-to-head: Last 5 meetings, Liverpool won 3, 2 drawn. Most recent, July 2026: Liverpool won.",
    "num": 4,
    "rating": 3,
-   "score": 7.7,
+   "score": 7.1,
    "vids": [
     {
      "id": "hRdVoQOVDlg",
@@ -2434,7 +2486,7 @@
    "story": "Everton visit Villa Park. Table: Aston Villa are 13th on 15 points and Everton are 10th on 17. Head-to-head: Last 5 meetings, Aston Villa won 2, Everton won 1, 2 drawn. Most recent, January 2026: Everton won.",
    "num": 7,
    "rating": 3,
-   "score": 6.8,
+   "score": 7.0,
    "vids": [
     {
      "id": "TyaZREYiOas",
@@ -2457,8 +2509,8 @@
    "week": 13,
    "story": "Arsenal visit Gtech Community Stadium. This is a London derby. Table: Brentford are 6th on 20 points and Arsenal are 1st on 29. Head-to-head: Last 5 meetings, Arsenal won 3, 2 drawn. Most recent, February 2026: a draw.",
    "num": 8,
-   "rating": 4,
-   "score": 8.9,
+   "rating": 3,
+   "score": 7.9,
    "vids": [
     {
      "id": "l1sh5Wbc97U",
@@ -2481,8 +2533,8 @@
    "week": 13,
    "story": "Manchester United visit St. James' Park. Table: Newcastle United are 12th on 16 points and Manchester United are 19th on 8. Head-to-head: Last 5 meetings, Newcastle United won 3, Manchester United won 2. Most recent, March 2026: Newcastle United won.",
    "num": 9,
-   "rating": 3,
-   "score": 6.0,
+   "rating": 2,
+   "score": 5.9,
    "vids": [
     {
      "id": "ByF7wk7r4pc",
@@ -2529,8 +2581,8 @@
    "week": 14,
    "story": "Liverpool visit Stamford Bridge. Table: Chelsea are 9th on 19 points and Liverpool are 3rd on 25. Head-to-head: Last 5 meetings, Chelsea won 2, Liverpool won 2, 1 draw. Most recent, October 2026: Liverpool won.",
    "num": 1,
-   "rating": 3,
-   "score": 7.1,
+   "rating": 4,
+   "score": 8.9,
    "vids": [
     {
      "id": "8iuPVFsovyw",
@@ -2577,8 +2629,8 @@
    "week": 14,
    "story": "Crystal Palace visit Villa Park. Table: Aston Villa are 12th on 18 points and Crystal Palace are 20th on 7. Head-to-head: Last 5 meetings, Crystal Palace won 3, 2 drawn. Most recent, January 2026: a draw.",
    "num": 3,
-   "rating": 4,
-   "score": 8.0,
+   "rating": 3,
+   "score": 7.7,
    "vids": [
     {
      "id": "91p4SgNZ1ZQ",
@@ -2673,8 +2725,8 @@
    "week": 14,
    "story": "Manchester City visit Gtech Community Stadium. Table: Brentford are 6th on 21 points and Manchester City are 2nd on 26. Head-to-head: Last 5 meetings, Manchester City won 4, 1 draw. Most recent, May 2026: Manchester City won.",
    "num": 7,
-   "rating": 5,
-   "score": 9.0,
+   "rating": 4,
+   "score": 8.6,
    "vids": [
     {
      "id": "yhukQhrH0Qc",
@@ -2698,7 +2750,7 @@
    "story": "Fulham visit Hill Dickinson Stadium. Table: Everton are 13th on 17 points and Fulham are 16th on 12. Head-to-head: Last 5 meetings, Everton won 3, 2 drawn. Most recent, February 2026: Everton won.",
    "num": 8,
    "rating": 4,
-   "score": 8.6,
+   "score": 8.3,
    "vids": [
     {
      "id": "PAmpOJ7VRMA",
@@ -2746,7 +2798,7 @@
    "story": "Arsenal visit Tottenham Hotspur Stadium. This is the North London derby. Table: Tottenham Hotspur are 8th on 19 points and Arsenal are 1st on 30. Head-to-head: Last 5 meetings, Tottenham Hotspur won 1, Arsenal won 4. Most recent, February 2026: Arsenal won.",
    "num": 10,
    "rating": 3,
-   "score": 7.9,
+   "score": 7.3,
    "vids": [
     {
      "id": "duFn_kbPavM",
