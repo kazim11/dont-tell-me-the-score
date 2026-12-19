@@ -1,4 +1,5 @@
-{"version":"1.8.2","date":"2026-12-19","releases":[
+{"version":"1.9.0","date":"2026-12-19","releases":[
+{"v":"1.9.0","date":"2026-12-19","notes":["Subtle scroll effects: tickets rise in, week headings stick and shrink, a thin progress line, faint drifting shapes and a gentle Spotlight zoom. Switched off if your device is set to reduce motion."]},
 {"v": "1.8.2", "date": "2026-12-19", "notes": ["Every page now only lists games that have finished or will have finished within the next 24 hours."]},
 {"v": "1.8.1", "date": "2026-12-19", "notes": ["Version number now shows subtly at the top of every page. Tap it to jump to the change notes."]},
 {"v": "1.8.0", "date": "2026-12-19", "notes": ["Player rebuilt to match the fast plain test page: plays through youtube.com, built when you press Watch, no preloading tricks and no sliding or fading on the video."]},

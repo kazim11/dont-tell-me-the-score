@@ -384,6 +384,34 @@ body.dock #pl.on::before{content:"";position:absolute;left:-1px;top:0;bottom:0;w
 @media(max-width:640px){#toast{bottom:96px}}
 #toast button{height:32px;padding:0 14px;border-radius:99px;border:0;background:var(--gold);color:#14100d;font-weight:600;cursor:pointer}
 #toast button[hidden]{display:none}
+/* Scroll effects: run on the compositor (transform and opacity only), only where the browser supports scroll-driven animation and the viewer has not asked for reduced motion */
+#prog,#shapes{display:none}
+@media (prefers-reduced-motion:no-preference){@supports (animation-timeline:view()){
+ /* 1. tickets and rows rise in, in a gentle stagger across each row */
+ .rv{opacity:1;transform:none;transition:none;animation:rvIn linear both;animation-timeline:view();animation-range:entry 0% entry 55%}
+ .tl-grid>.rv:nth-child(4n+2),.list>.rv:nth-child(4n+2){animation-range:entry 6% entry 61%}
+ .tl-grid>.rv:nth-child(4n+3){animation-range:entry 12% entry 67%}
+ .tl-grid>.rv:nth-child(4n+4){animation-range:entry 18% entry 73%}
+ @keyframes rvIn{from{opacity:0;transform:translateY(16px)}}
+ /* 2. week and day headings stick under the top bar and shrink a little as their section scrolls away */
+ .grp{view-timeline:--g block}
+ .gh{position:sticky;top:61px;z-index:3;background:var(--bg);padding-top:8px}
+ .gh>div:first-child{transform-origin:left center;animation:ghShrink linear both;animation-timeline:--g;animation-range:exit 0% exit 70%}
+ @keyframes ghShrink{to{transform:scale(.84)}}
+ /* 3. a thin line in the league colour grows across the top as you scroll */
+ #prog{display:block;position:fixed;top:0;left:0;right:0;height:2px;z-index:7;background:var(--c,var(--gold));transform-origin:left;transform:scaleX(0);pointer-events:none;animation:progGrow linear both;animation-timeline:scroll(root)}
+ @keyframes progGrow{to{transform:scaleX(1)}}
+ /* 4. faint Bauhaus shapes drift slower than the page */
+ #shapes{display:block;position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+ #shapes i{position:absolute;opacity:.07;will-change:transform;animation:drift linear both;animation-timeline:scroll(root)}
+ #shapes i:nth-child(1){width:min(46vw,380px);aspect-ratio:1;border:2px solid var(--gold);border-radius:50%;right:-8vw;top:18vh}
+ #shapes i:nth-child(2){width:0;height:0;border-left:min(14vw,110px) solid transparent;border-right:min(14vw,110px) solid transparent;border-bottom:min(24vw,190px) solid var(--gold);left:-4vw;top:62vh;animation-name:drift2}
+ @keyframes drift{to{transform:translateY(-22vh) rotate(25deg)}}
+ @keyframes drift2{to{transform:translateY(16vh) rotate(-18deg)}}
+ /* 5. the Spotlight eases up to full size as it reaches the middle of the screen */
+ .spot{animation:spotIn linear both;animation-timeline:view();animation-range:entry 10% cover 45%}
+ @keyframes spotIn{from{transform:scale(.96)}}
+}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 
 /* NBA tickets */
@@ -458,6 +486,7 @@ body.dock #pl.on::before{content:"";position:absolute;left:-1px;top:0;bottom:0;w
 </style>
 </head>
 <body>
+<div id="prog" aria-hidden="true"></div><div id="shapes" aria-hidden="true"><i></i><i></i></div>
 <header class="bar" id="bar"><div class="wrap">
 <a class="brand" href="#" aria-label="Don't Tell Me the Score, home"><span class="appicon" aria-hidden="true"><svg class="mark" viewBox="22.123046875 44 165.75390625 100" aria-hidden="true"><g fill="currentColor" transform="translate(28.123046875 124)"><path transform="translate(0.00 0) scale(0.03516 -0.03516)" d="M572 -22Q370 -22 238.5 64.0Q107 150 78 306L357 354Q400 198 581 198Q667 198 716.5 230.5Q766 263 766 313Q766 398 622 428L429 468Q107 534 107 785Q107 946 236.0 1039.0Q365 1132 577 1132Q776 1132 894.0 1051.0Q1012 970 1043 834L777 787Q759 844 711.0 880.5Q663 917 581 917Q507 917 457.0 885.5Q407 854 407 804Q407 762 439.5 732.5Q472 703 551 687L752 647Q1072 582 1072 345Q1072 235 1008.0 152.5Q944 70 831.0 24.0Q718 -22 572 -22Z"/><path transform="translate(38.92 0) scale(0.03516 -0.03516)" d="M428 647V0H128V1490H422V904Q471 1013 555.0 1072.5Q639 1132 763 1132Q937 1132 1042.5 1020.0Q1148 908 1148 711V0H847V659Q847 763 793.5 822.0Q740 881 645 881Q549 881 488.5 819.5Q428 758 428 647Z"/><path transform="translate(82.34 0) scale(0.03516 -0.03516)" d="M428 647V0H128V1490H422V904Q471 1013 555.0 1072.5Q639 1132 763 1132Q937 1132 1042.5 1020.0Q1148 908 1148 711V0H847V659Q847 763 793.5 822.0Q740 881 645 881Q549 881 488.5 819.5Q428 758 428 647Z"/></g><circle cx="163.876953125" cy="117" r="8" fill="var(--gold)"/></svg></span><span>Don't Tell Me <em>the Score</em></span></a>
 <span class="mini" id="mini" aria-hidden="true"></span>
@@ -483,7 +512,7 @@ body.dock #pl.on::before{content:"";position:absolute;left:-1px;top:0;bottom:0;w
 <main id="out"></main>
 </div>
 <footer>
-<details id="chg"><summary>Version <span id="ver">1.8.2</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.9.0</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
