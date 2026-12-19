@@ -1,4 +1,6 @@
-{"version":"1.16.5","date":"2026-12-19","releases":[
+{"version":"1.17.1","date":"2026-12-19","releases":[
+{"v":"1.17.1","date":"2026-12-19","notes":["Removed every to watch count. Home page league cards now show the number of highlights."]},
+{"v":"1.17.0","date":"2026-12-19","notes":["League pages: the header is now a solid band in the league brand colour, and the initials badge is gone."]},
 {"v":"1.16.5","date":"2026-12-19","notes":["Video start: the first video after opening the site now starts the same way later videos do, and the player rebuilds itself once if a video still has not started."]},
 {"v":"1.16.4","date":"2026-12-19","notes":["Video pane: the close cross is now a drawn icon, centred in its button."]},
 {"v":"1.16.3","date":"2026-12-19","notes":["Dark mode: more vivid ticket colours, a lighter ticket body and a brighter edge for more contrast."]},
