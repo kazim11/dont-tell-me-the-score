@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:30:32Z",
+ "updated": "2026-12-19T22:50:41Z",
  "sports": [
   {
    "key": "laliga",
@@ -5141,5 +5141,61 @@
    "Viking FK": "logos/teams/ucl-viking-fk.png",
    "Villarreal": "logos/teams/ucl-villarreal.png"
   }
- }
+ },
+ "motd": [
+  {
+   "url": "https://www.bbc.co.uk/iplayer/episode/m0035lq3",
+   "len": 4200,
+   "date": "2026-12-13",
+   "expires": "2027-01-12T23:43:40Z"
+  },
+  {
+   "url": "https://www.bbc.co.uk/iplayer/episode/m0035m4p",
+   "len": 3540,
+   "date": "2026-12-12",
+   "expires": "2027-01-11T23:26:21Z"
+  },
+  {
+   "url": "https://www.bbc.co.uk/iplayer/episode/m0035b1x",
+   "len": 3360,
+   "date": "2026-12-06",
+   "expires": "2027-01-05T23:28:45Z"
+  },
+  {
+   "url": "https://www.bbc.co.uk/iplayer/episode/m00359z6",
+   "len": 5160,
+   "date": "2026-12-05",
+   "expires": "2027-01-05T09:00:00Z"
+  },
+  {
+   "url": "https://www.bbc.co.uk/iplayer/episode/m00351sj",
+   "len": 5640,
+   "date": "2026-12-02",
+   "expires": "2027-01-02T00:16:58Z"
+  },
+  {
+   "url": "https://www.bbc.co.uk/iplayer/episode/m0035186",
+   "len": 5340,
+   "date": "2026-11-29",
+   "expires": "2026-12-30T00:03:00Z"
+  },
+  {
+   "url": "https://www.bbc.co.uk/iplayer/episode/m00351f4",
+   "len": 3660,
+   "date": "2026-11-28",
+   "expires": "2026-12-29T09:00:00Z"
+  },
+  {
+   "url": "https://www.bbc.co.uk/iplayer/episode/m0034qg1",
+   "len": 2940,
+   "date": "2026-11-22",
+   "expires": "2026-12-22T23:22:12Z"
+  },
+  {
+   "url": "https://www.bbc.co.uk/iplayer/episode/m0034qyj",
+   "len": 5220,
+   "date": "2026-11-21",
+   "expires": "2026-12-22T09:00:00Z"
+  }
+ ]
 }
