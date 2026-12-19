@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T20:48:34Z",
+ "updated": "2026-12-19T21:07:22Z",
  "sports": [
   {
    "key": "laliga",
@@ -275,7 +275,7 @@
    "away": "Athletic Club",
    "comp": "La Liga",
    "state": "done",
-   "vid": "",
+   "vid": "Y29cR5vm5Co",
    "id": "laliga-2026-12-13-deportivo",
    "week": 16,
    "num": 7,
@@ -283,7 +283,18 @@
    "rating": 2,
    "story": "Athletic Club travel to Riazor, Deportivo's home on the Atlantic seafront. Table: Deportivo are 12th on 18 points and Athletic 7th on 23, eyeing a European place. Head-to-head: Last 5 meetings, Deportivo La Coruña won 1, Athletic Club won 3, 1 draw. Most recent, April 2018: Deportivo La Coruña won.",
    "score": 5.3,
-   "vids": [],
+   "vids": [
+    {
+     "id": "Y29cR5vm5Co",
+     "src": "Premier Sports",
+     "len": 365
+    },
+    {
+     "id": "K3Mgvzhjaqg",
+     "src": "LALIGA EA SPORTS",
+     "len": 195
+    }
+   ],
    "ko": "2026-12-13T15:15:00Z"
   },
   {
@@ -1709,7 +1720,7 @@
    "away": "Chelsea",
    "comp": "Premier League",
    "state": "done",
-   "vid": "1VYo6iQW1wU",
+   "vid": "aEco9Gc8KA4",
    "season": "2026-27",
    "week": 15,
    "story": "Chelsea visit Etihad Stadium. Table: Manchester City are 2nd on 27 points and Chelsea are 7th on 22. Head-to-head: Last 5 meetings, Manchester City won 4, 1 draw. Most recent, May 2026: Manchester City won.",
@@ -1717,6 +1728,11 @@
    "rating": 5,
    "score": 10.0,
    "vids": [
+    {
+     "id": "aEco9Gc8KA4",
+     "src": "Sky Sports Football",
+     "len": 288
+    },
     {
      "id": "1VYo6iQW1wU",
      "src": "Sky Sports Premier League",
