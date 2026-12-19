@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:20:34Z",
+ "updated": "2026-12-19T22:22:26Z",
  "sports": [
   {
    "key": "laliga",
@@ -1647,6 +1647,12 @@
      "src": "Sky Sports Premier League",
      "len": 196
     }
+   ],
+   "ext": [
+    {
+     "src": "BBC iPlayer",
+     "url": "https://www.bbc.co.uk/iplayer/episode/m0035m4p"
+    }
    ]
   },
   {
@@ -1670,6 +1676,12 @@
      "id": "33rDDQhGNB8",
      "src": "Sky Sports Premier League",
      "len": 199
+    }
+   ],
+   "ext": [
+    {
+     "src": "BBC iPlayer",
+     "url": "https://www.bbc.co.uk/iplayer/episode/m0035lq3"
     }
    ]
   },
@@ -1695,6 +1707,12 @@
      "src": "Sky Sports Premier League",
      "len": 185
     }
+   ],
+   "ext": [
+    {
+     "src": "BBC iPlayer",
+     "url": "https://www.bbc.co.uk/iplayer/episode/m003629m"
+    }
    ]
   },
   {
@@ -1718,6 +1736,12 @@
      "id": "cv8KIaaxmHk",
      "src": "Sky Sports Premier League",
      "len": 187
+    }
+   ],
+   "ext": [
+    {
+     "src": "BBC iPlayer",
+     "url": "https://www.bbc.co.uk/iplayer/episode/m003629q"
     }
    ]
   },
@@ -1743,6 +1767,12 @@
      "src": "Sky Sports Premier League",
      "len": 205
     }
+   ],
+   "ext": [
+    {
+     "src": "BBC iPlayer",
+     "url": "https://www.bbc.co.uk/iplayer/episode/m003629w"
+    }
    ]
   },
   {
@@ -1766,6 +1796,12 @@
      "id": "Vb5cnBk47A4",
      "src": "Sky Sports Premier League",
      "len": 188
+    }
+   ],
+   "ext": [
+    {
+     "src": "BBC iPlayer",
+     "url": "https://www.bbc.co.uk/iplayer/episode/m00362b1"
     }
    ]
   },
@@ -1791,6 +1827,12 @@
      "src": "Sky Sports Premier League",
      "len": 182
     }
+   ],
+   "ext": [
+    {
+     "src": "BBC iPlayer",
+     "url": "https://www.bbc.co.uk/iplayer/episode/m00362b3"
+    }
    ]
   },
   {
@@ -1815,7 +1857,13 @@
     }
    ],
    "rating": 3,
-   "score": 6.6
+   "score": 6.6,
+   "ext": [
+    {
+     "src": "BBC iPlayer",
+     "url": "https://www.bbc.co.uk/iplayer/episode/m00362by"
+    }
+   ]
   },
   {
    "id": "epl-2026-12-19-afc-bournemouth",
@@ -1839,7 +1887,13 @@
     }
    ],
    "rating": 2,
-   "score": 4.2
+   "score": 4.2,
+   "ext": [
+    {
+     "src": "BBC iPlayer",
+     "url": "https://www.bbc.co.uk/iplayer/episode/m00362c1"
+    }
+   ]
   },
   {
    "id": "epl-2026-12-19-leeds-united",
@@ -1863,7 +1917,13 @@
     }
    ],
    "rating": 2,
-   "score": 5.7
+   "score": 5.7,
+   "ext": [
+    {
+     "src": "BBC iPlayer",
+     "url": "https://www.bbc.co.uk/iplayer/episode/m00362hd"
+    }
+   ]
   },
   {
    "id": "epl-2026-12-19-manchester-city",
@@ -1887,7 +1947,13 @@
     }
    ],
    "rating": 3,
-   "score": 6.2
+   "score": 6.2,
+   "ext": [
+    {
+     "src": "BBC iPlayer",
+     "url": "https://www.bbc.co.uk/iplayer/episode/m00362hy"
+    }
+   ]
   },
   {
    "id": "epl-2026-12-19-liverpool",
@@ -1911,7 +1977,13 @@
     }
    ],
    "rating": 5,
-   "score": 9.5
+   "score": 9.5,
+   "ext": [
+    {
+     "src": "BBC iPlayer",
+     "url": "https://www.bbc.co.uk/iplayer/episode/m00362jk"
+    }
+   ]
   },
   {
    "id": "epl-2026-12-20-brighton-hove-albion",
