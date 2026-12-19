@@ -1,5 +1,5 @@
 {"version":"1.22.3","date":"2026-12-19","releases":[
-{"v":"1.22.3","date":"2026-12-19","notes":["Week, matchweek, matchday and day headers get a Liquid Glass look as they stick under the top bar: the glass fades in, with a soft light edge and a gentle shadow, in dark and light mode."]},
+{"v":"1.22.3","date":"2026-12-19","notes":["Week, matchweek, matchday and day headers get a Liquid Glass look as they stick under the top bar: the glass fades in, with a soft light edge and a gentle shadow, in dark and light mode. Also fixed a script error in the highlight source list."]},
 {"v":"1.22.2","date":"2026-12-19","notes":["Premier League games can now show an extra Open on BBC iPlayer link where BBC has the highlights. It opens in a new tab and is not played in the app."]},
 {"v":"1.22.1","date":"2026-12-19","notes":["All league cards on the home page, including Coming soon, are now exactly the same size."]},
 {"v":"1.22.0","date":"2026-12-19","notes":["Full screen now keeps the title covers on. YouTube's own full screen is off, because it shows the video title. Our full screen fills the screen with the picture, hiding the title strip and control bar. Devices that cannot do this (such as iPhone) show no full screen button."]},
