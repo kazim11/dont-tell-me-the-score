@@ -144,7 +144,8 @@ h1 .lg{width:46px;height:46px;flex:none}
 .tick{height:38px;padding:0 14px 0 12px;border-radius:99px;border:1px solid var(--line);background:none;color:var(--mute);display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:600;letter-spacing:.04em;white-space:nowrap;cursor:pointer;transition:border-color .35s var(--ease),color .35s var(--ease),background .35s var(--ease)}
 .tick[aria-pressed=true]{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 18%,transparent);color:var(--ok)}
 .tick .box{width:18px;height:18px;border-radius:5px;border:1.5px solid currentColor;display:grid;place-items:center;flex:none}
-.tick .box svg{width:12px;height:12px;opacity:0;transition:opacity .25s}
+.tick .box svg{width:12px;height:12px;opacity:0;transition:opacity .25s;stroke-dasharray:24;stroke-dashoffset:24}
+.tick[aria-pressed=true] .box svg{stroke-dashoffset:0;transition:opacity .25s,stroke-dashoffset .35s var(--ease) .08s}
 .tick[aria-pressed=true] .box{background:var(--ok);border-color:var(--ok);color:var(--bg)}.tick[aria-pressed=true] .box svg{opacity:1}
 @media(max-width:560px){
  .m{grid-template-columns:minmax(0,1fr)}
@@ -312,23 +313,26 @@ body.dock .m.num .t{grid-row:1}body.dock .m.num .meta{grid-row:2}body.dock .m.nu
 @keyframes sheetIn{from{opacity:0;transform:translateY(5%)}to{opacity:1;transform:none}}
 @keyframes dockIn{from{opacity:0;transform:translateX(36px)}to{opacity:1;transform:none}}
 @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-@keyframes boxIn{from{opacity:0;transform:scale(.97)}to{opacity:1;transform:none}}
+@keyframes boxOpen{from{clip-path:inset(0 50% 0 50%)}to{clip-path:inset(0)}}
+@keyframes ruleIn{from{transform:scaleX(0);opacity:1}to{transform:scaleX(1);opacity:.35}}
 @keyframes drawLine{0%{transform:scaleY(0);opacity:1}55%{transform:scaleY(1);opacity:1}100%{transform:scaleY(1);opacity:0}}
 #pl.on .top{animation:rise .6s var(--ease) .12s both}
-#pl.on #box{animation:boxIn .7s var(--ease) .2s both}
+#pl.on #box{animation:boxOpen .8s var(--ease) .2s backwards}
+#pl .top{position:relative}
+#pl.on .top::after{content:"";position:absolute;left:20px;right:20px;bottom:0;height:2px;background:var(--gold);transform-origin:left;pointer-events:none;animation:ruleIn .9s var(--ease) .1s both}
+body.dock #pl.on .top::after{left:32px;right:32px}
 #pl.on #src{animation:rise .6s var(--ease) .34s both}
 #pl.on #keys{animation:rise .6s var(--ease) .42s both}
 #pl.on #pinfo{animation:rise .6s var(--ease) .5s both}
 body.dock #pl.on::before{content:"";position:absolute;left:-1px;top:0;bottom:0;width:2px;background:var(--gold);transform-origin:top;pointer-events:none;animation:drawLine 1s var(--ease) both}
-/* loading: three brass shapes (circle, square, triangle) hop in turn, with a thin light sweeping the bottom edge */
-#cover .ld{display:none;align-items:flex-end;justify-content:center;gap:12px;height:76px}
-#cover.busy .ld{display:flex}
+/* loading: one brass shape turns circle, square, triangle inside a turning ring */
+#cover .ld{display:none;position:relative;width:64px;height:64px;margin-bottom:8px}
+#cover.busy .ld{display:block}
 #cover.busy .pb{display:none}
-#cover .ld i{display:block;width:16px;height:16px;background:var(--gold);animation:hop 1.3s var(--ease) infinite both}
-#cover .ld i:nth-child(1){border-radius:50%}
-#cover .ld i:nth-child(2){border-radius:2px;animation-delay:.16s}
-#cover .ld i:nth-child(3){background:none;width:0;height:0;border-left:9px solid transparent;border-right:9px solid transparent;border-bottom:16px solid var(--gold);animation-delay:.32s}
-@keyframes hop{0%,100%{transform:translateY(0) scale(.8);opacity:.35}35%{transform:translateY(-14px) scale(1);opacity:1}60%{transform:translateY(0) scale(.95);opacity:.8}}
+#cover .ld::before{content:"";position:absolute;inset:0;border:2px solid rgba(196,160,82,.25);border-top-color:var(--gold);border-radius:50%;animation:spin 1.6s linear infinite}
+#cover .ld b{position:absolute;inset:20px;background:var(--gold);animation:shape 3.6s var(--ease) infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes shape{0%,100%{border-radius:50%;clip-path:none;transform:scale(1)}30%,33%{border-radius:2px;transform:scale(.9) rotate(90deg)}66%{border-radius:2px;clip-path:polygon(50% 0,100% 100%,0 100%);transform:scale(1.15) rotate(180deg)}90%{border-radius:50%;clip-path:none}}
 #cover.busy::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:35%;background:linear-gradient(90deg,transparent,var(--gold),transparent);animation:sweep 1.8s ease-in-out infinite}
 @keyframes sweep{from{transform:translateX(-100%)}to{transform:translateX(300%)}}
 @keyframes fadein{from{opacity:0}}
@@ -351,8 +355,9 @@ body.dock #pl.on::before{content:"";position:absolute;left:-1px;top:0;bottom:0;w
 #cover.off{opacity:0;visibility:hidden;pointer-events:none;transition:opacity .3s var(--ease),visibility 0s .3s}
 #cover.err .pb{display:none}#cover.err{cursor:default}
 #cover .wm{position:absolute;right:4%;bottom:6%;height:20%;opacity:.18;filter:grayscale(1)}
-#cover .pb{width:76px;height:76px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;transition:background .4s var(--ease)}
-#cover .pb svg{width:22px;height:22px;margin-left:4px;fill:var(--gold);transition:fill .4s}
+#cover .pb{width:112px;height:112px;border-radius:50%;border:2px solid var(--gold);display:grid;place-items:center;transition:background .4s var(--ease)}
+#cover .pb svg{width:38px;height:38px;margin-left:6px;fill:var(--gold);transition:fill .4s}
+@media(max-width:480px){#cover .pb{width:96px;height:96px}#cover .pb svg{width:34px;height:34px}}
 #cover:hover .pb{background:var(--gold)}#cover:hover .pb svg{fill:#14100d}
 #nxt{margin-top:4px;min-height:42px;padding:0 20px;border-radius:99px;border:1px solid var(--gold);background:none;color:var(--gold);font:600 13px Inter,system-ui,sans-serif;letter-spacing:.04em;cursor:pointer;position:relative;z-index:5}
 #nxt:hover{background:var(--gold);color:#14100d}
@@ -486,7 +491,7 @@ body.dock #pl.on::before{content:"";position:absolute;left:-1px;top:0;bottom:0;w
 <div id="pl" role="dialog" aria-modal="true" aria-label="Highlights player">
 <div class="top"><b id="plT"></b><button id="close">Done</button></div>
 <div id="stage"><div id="box"><div id="yt"></div><div id="shield" aria-hidden="true"><span>shh. title hidden</span></div><div id="timec" aria-hidden="true"></div><div id="botc" aria-hidden="true"></div><div id="tailc" aria-hidden="true">Last seconds hidden, so no other games show</div><button id="snd" hidden>Tap for sound</button>
-<div id="cover"><img class="wm" id="wm" alt="" hidden><div class="pb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg></div><div class="ld" aria-hidden="true"><i></i><i></i><i></i></div><div id="coverMsg">Tap to play</div><button id="nxt" type="button" hidden>Try the next source</button></div></div></div>
+<div id="cover"><img class="wm" id="wm" alt="" hidden><div class="pb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg></div><div class="ld" aria-hidden="true"><b></b></div><div id="coverMsg">Tap to play</div><button id="nxt" type="button" hidden>Try the next source</button></div></div></div>
 <div id="src" role="radiogroup" aria-label="Choose highlights" hidden></div>
 <div id="keys" aria-label="Keyboard shortcuts"><span><kbd>Space</kbd> pause</span><span><kbd>←</kbd> <kbd>→</kbd> or <kbd>J</kbd> <kbd>L</kbd> back and forward 10 seconds</span><span><kbd>F</kbd> full screen</span></div>
 <div id="pinfo"></div>
@@ -691,12 +696,21 @@ $('src').addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(!b
  drawSrc();if(pReady){player.cueVideoById(curVid);go()}else cover(true,'Tap to play')});
 const api=()=>apiReady??=new Promise(res=>{window.onYouTubeIframeAPIReady=res;const s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';document.head.appendChild(s)});
 const cover=(on,msg)=>{$('cover').classList.toggle('off',!on);$('cover').classList.remove('err');if(msg){$('coverMsg').textContent=msg;$('nxt').hidden=true;$('cover').classList.toggle('busy',/^(Loading|Starting)/.test(msg))}};
+// Warm-up: once the page is idle, load YouTube's player so the first Watch starts quickly
+for(const h of['https://www.youtube-nocookie.com','https://i.ytimg.com','https://www.youtube.com']){const l=document.createElement('link');l.rel='preconnect';l.href=h;document.head.appendChild(l)}
+(window.requestIdleCallback||(f=>setTimeout(f,1500)))(()=>api().then(()=>{if(!player)mkPlayer()}),{timeout:4000});
 let pReady=false,want=false,kick=null,muted=false,tried=false,tick=null;
 const ERR={2:'the video link is broken',5:'this browser cannot play it',100:'it was removed or made private',101:'it is blocked here (owner setting or not available in your country)',150:'it is blocked here (owner setting or not available in your country)',152:'it is blocked here',153:'YouTube could not check which site is playing it'};
 // desktop: dock beside the list; phones and tablets keep the full-screen player
 const dockMQ=matchMedia('(min-width:1100px)');
 function markNow(){document.querySelectorAll('#out article.m,#out article.tl').forEach(a=>{const on=a.dataset.id===nowId,sp=a.querySelector('.watch span');a.classList.toggle('now',on);const t=on?'Playing':watched.has(a.dataset.id)?'Again':'Watch';if(sp&&sp.textContent!==t)sp.textContent=t})}
-function dockSet(){const open=$('pl').classList.contains('on'),d=open&&dockMQ.matches;document.body.classList.toggle('dock',d);document.body.style.overflow=open&&!d?'hidden':''}
+function dockSet(){const open=$('pl').classList.contains('on'),d=open&&dockMQ.matches;
+ // the games slide to the left as the video pane comes up (and back when it closes)
+ const els=d!==document.body.classList.contains('dock')&&!matchMedia('(prefers-reduced-motion:reduce)').matches?[...document.querySelectorAll('body>.wrap,body>footer')]:[];
+ const before=els.map(e=>e.getBoundingClientRect().left);
+ document.body.classList.toggle('dock',d);
+ els.forEach((e,i)=>{const dx=before[i]-e.getBoundingClientRect().left;if(Math.abs(dx)>1)e.animate([{transform:`translateX(${dx}px)`},{transform:'none'}],{duration:600,easing:'cubic-bezier(.22,.7,.2,1)'})});
+ document.body.style.overflow=open&&!d?'hidden':''}
 dockMQ.addEventListener('change',dockSet);
 // draggable divider: the list never gets narrower than 400px, nor the video than 480px; the choice is remembered
 const sp=$('split'),LW=()=>{const w=innerWidth,lo=400/w*100,hi=100-480/w*100;return[Math.min(lo,hi),Math.max(lo,hi)]};
@@ -740,13 +754,14 @@ async function openPlayer(id){cur=fx.find(f=>f.id===id);if(!cur)return;
  {const wl=cur.sport==='nba'?'Week '+nbaWk(ukDate(cur)):cur.week?({epl:'Matchweek ',laliga:'Matchday ',ucl:'Matchday '}[cur.sport]||'Week ')+cur.week:'';const pt=$('plT');pt.textContent='';const k=document.createElement('small');k.textContent=[wl,cur.sport==='nba'?tlWhen(cur):shortDay(cur.date)].filter(Boolean).join(' · ');pt.append(k,cur.home+' v '+cur.away)}{const sp=sports.find(x=>x.key===cur.sport);$('wm').hidden=!sp?.logo;if(sp?.logo)$('wm').src=sp.logo}
  {const v=vidsOf(cur);curVid=(v.find(e=>e.src&&e.src===srcPref[cur.sport])||v[0]).id}drawSrc();
  $('pl').classList.add('on');nowId=cur.id;dockSet();markNow();segs();drawInfo();sizeBox();requestAnimationFrame(sizeBox);want=true;tried=false;blocked=false;$('box').classList.remove('tail');
- if(player){if(pReady){if(muted){player.unMute();muted=false;$('snd').hidden=true}player.cueVideoById(curVid);go()}return}
+ if(player){if(pReady){if(muted){player.unMute();muted=false;$('snd').hidden=true}player.cueVideoById(curVid);go()}else cover(true,'Loading the player…');return}
  cover(true,'Loading the player…');
  const ok=await Promise.race([api().then(()=>1),new Promise(r=>setTimeout(()=>r(0),8000))]);
  if(!ok){cover(true,location.protocol==='https:'&&!/claude/.test(location.host)?"YouTube didn't load. Check your connection or any content blocker, then reopen this game.":"Videos can't play in this preview. They will once the app is live.");return}
- player=new YT.Player('yt',{host:'https://www.youtube-nocookie.com',videoId:curVid,
+ mkPlayer()}
+function mkPlayer(){if(player)return;player=new YT.Player('yt',{host:'https://www.youtube-nocookie.com',...(curVid?{videoId:curVid}:{}),
   playerVars:{controls:1,fs:0,rel:0,iv_load_policy:3,modestbranding:1,playsinline:1,cc_load_policy:0,origin:location.origin,widget_referrer:location.href},
-  events:{onReady:()=>{pReady=true;noCC();watchTail();if(want)go();else cover(true,'Tap to play')},
+  events:{onReady:()=>{pReady=true;noCC();watchTail();if(curVid&&player.getVideoData&&!player.getVideoData()?.video_id)player.cueVideoById(curVid);if(want)go();else if(curVid)cover(true,'Tap to play')},
    onAutoplayBlocked:()=>{if(want||tried)muteStart()},
    onError:e=>failed(e.data),
    onStateChange:e=>{const S=YT.PlayerState;playing=e.data===S.PLAYING;
