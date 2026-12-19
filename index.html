@@ -313,11 +313,11 @@ body.dock .m.num .t{grid-row:1}body.dock .m.num .meta{grid-row:2}body.dock .m.nu
 @keyframes sheetIn{from{opacity:0;transform:translateY(5%)}to{opacity:1;transform:none}}
 @keyframes dockIn{from{opacity:0;transform:translateX(36px)}to{opacity:1;transform:none}}
 @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-@keyframes boxOpen{from{clip-path:inset(0 50% 0 50%)}to{clip-path:inset(0)}}
+@keyframes boxOpen{from{opacity:0;transform:scale(.97)}to{opacity:1;transform:none}}
 @keyframes ruleIn{from{transform:scaleX(0);opacity:1}to{transform:scaleX(1);opacity:.35}}
 @keyframes drawLine{0%{transform:scaleY(0);opacity:1}55%{transform:scaleY(1);opacity:1}100%{transform:scaleY(1);opacity:0}}
 #pl.on .top{animation:rise .6s var(--ease) .12s both}
-#pl.on #box{animation:boxOpen .8s var(--ease) .2s backwards}
+#pl.on #box{animation:boxOpen .7s var(--ease) .2s backwards}
 #pl .top{position:relative}
 #pl.on .top::after{content:"";position:absolute;left:20px;right:20px;bottom:0;height:2px;background:var(--gold);transform-origin:left;pointer-events:none;animation:ruleIn .9s var(--ease) .1s both}
 body.dock #pl.on .top::after{left:32px;right:32px}
@@ -697,7 +697,6 @@ $('src').addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(!b
 const api=()=>apiReady??=new Promise(res=>{window.onYouTubeIframeAPIReady=res;const s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';document.head.appendChild(s)});
 const cover=(on,msg)=>{$('cover').classList.toggle('off',!on);$('cover').classList.remove('err');if(msg){$('coverMsg').textContent=msg;$('nxt').hidden=true;$('cover').classList.toggle('busy',/^(Loading|Starting)/.test(msg))}};
 // Warm-up: once the page is idle, load YouTube's player script (not the player itself: it must be built while visible)
-for(const h of['https://www.youtube-nocookie.com','https://i.ytimg.com','https://www.youtube.com']){const l=document.createElement('link');l.rel='preconnect';l.href=h;document.head.appendChild(l)}
 (window.requestIdleCallback||(f=>setTimeout(f,1500)))(()=>{api()},{timeout:4000});
 let pReady=false,want=false,kick=null,muted=false,tried=false,tick=null;
 const ERR={2:'the video link is broken',5:'this browser cannot play it',100:'it was removed or made private',101:'it is blocked here (owner setting or not available in your country)',150:'it is blocked here (owner setting or not available in your country)',152:'it is blocked here',153:'YouTube could not check which site is playing it'};
@@ -758,10 +757,9 @@ async function openPlayer(id){cur=fx.find(f=>f.id===id);if(!cur)return;
  cover(true,'Loading the player…');
  const ok=await Promise.race([api().then(()=>1),new Promise(r=>setTimeout(()=>r(0),8000))]);
  if(!ok){cover(true,location.protocol==='https:'&&!/claude/.test(location.host)?"YouTube didn't load. Check your connection or any content blocker, then reopen this game.":"Videos can't play in this preview. They will once the app is live.");return}
- mkPlayer()}
-function mkPlayer(){if(player)return;player=new YT.Player('yt',{host:'https://www.youtube-nocookie.com',...(curVid?{videoId:curVid}:{}),
+ player=new YT.Player('yt',{host:'https://www.youtube-nocookie.com',videoId:curVid,
   playerVars:{controls:1,fs:0,rel:0,iv_load_policy:3,modestbranding:1,playsinline:1,cc_load_policy:0,origin:location.origin,widget_referrer:location.href},
-  events:{onReady:()=>{pReady=true;noCC();watchTail();if(curVid&&player.getVideoData&&!player.getVideoData()?.video_id)player.cueVideoById(curVid);if(want)go();else if(curVid)cover(true,'Tap to play')},
+  events:{onReady:()=>{pReady=true;noCC();watchTail();if(want)go();else cover(true,'Tap to play')},
    onAutoplayBlocked:()=>{if(want||tried)muteStart()},
    onError:e=>failed(e.data),
    onStateChange:e=>{const S=YT.PlayerState;playing=e.data===S.PLAYING;
@@ -770,8 +768,8 @@ function mkPlayer(){if(player)return;player=new YT.Player('yt',{host:'https://ww
 // Some phones refuse to start sound from outside YouTube's frame: if nothing starts, begin muted and offer a sound button
 function go(){if(!pReady){want=true;cover(true,'Loading the player…');return}
  tried=true;cover(true,'Starting…');player.playVideo();clearTimeout(kick);
- // Start with sound. Only if the browser reports the start was blocked (or nothing happens for a long while) fall back to muted.
- kick=setTimeout(()=>{if(playing)return;muteStart()},8000)}
+ // Start with sound. If nothing is playing after 2.5s (browser blocked sound; not just buffering) start muted and offer a sound button.
+ kick=setTimeout(()=>{if(playing)return;if(player.getPlayerState?.()===3){kick=setTimeout(()=>{if(!playing)muteStart()},6000);return}muteStart()},2500)}
 function muteStart(){clearTimeout(kick);if(playing||muted)return;muted=true;player.mute();player.playVideo();
  kick=setTimeout(()=>{if(!playing)cover(true,"It won't start. Tap to try again")},6000)}
 function toggle(){if(!player||blocked)return;if(playing)player.pauseVideo();else if(pReady&&player.getPlayerState?.()===2)player.playVideo();else go()}
