@@ -59,6 +59,13 @@ print(nba_out or 'NBA step skipped')
 # 3. highlights, 4. ratings (score.py prints drama figures, so its output is discarded)
 out = run(os.path.join(here, 'collect_api.py'), data, '--write', *(['--depth=50'] if FAST else []))
 flags = [l.split()[1] for l in out.splitlines() if re.match(r'^[a-z]+-\d{4}-\d\d-\d\d-', l)]
+try:  # BBC iPlayer links (Premier League). A change on the BBC page must never stop the YouTube update.
+    import bbc
+    dd = json.load(open(data)); a, k, x = bbc.link(dd['fixtures'])
+    json.dump(dd, open(data, 'w'), ensure_ascii=False, indent=1)
+    print('BBC links added', a, 'kept', k, 'dropped', x)
+except BaseException as e:
+    print('BBC step skipped:', type(e).__name__)
 print('videos checked', len(flags), 'without a video', flags.count('NONE'), 'short only', flags.count('SHORT'))
 if not FAST or flipped['done'] or 'new games 0' not in nba_out.replace('NBA step skipped', 'new games 0'):
     run(os.path.join(here, 'score.py'), data, '--write')
