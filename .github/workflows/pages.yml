@@ -1,0 +1,63 @@
+# Publishes the live site (main branch) at the root and a test copy
+# (the "test" branch, if it exists) at /test/.
+name: Deploy site
+
+on:
+  push:
+    branches: [main, test]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Get main (live site)
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: main
+
+      - name: Get test branch (if it exists)
+        id: t
+        run: |
+          if git ls-remote --exit-code --heads "https://github.com/${{ github.repository }}.git" test >/dev/null 2>&1; then
+            echo "has_test=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.t.outputs.has_test == 'true'
+        with:
+          ref: test
+          path: test
+
+      - name: Build site folder
+        run: |
+          mkdir -p _site
+          rsync -a --exclude '.git' --exclude '.github' main/ _site/
+          if [ -d test ]; then
+            mkdir -p _site/test
+            rsync -a --exclude '.git' --exclude '.github' test/ _site/test/
+            # keep the test copy's fixtures and notes fresh from main
+            cp main/data.json _site/test/data.json
+            # mark it as a test copy and keep it out of search engines
+            sed -i 's|<title>|<meta name="robots" content="noindex"><title>TEST · |' _site/test/index.html
+          fi
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4
