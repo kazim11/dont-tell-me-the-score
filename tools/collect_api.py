@@ -31,21 +31,41 @@ def date_ok(title, f):
     m = re.search(r'(' + '|'.join(MONTHS) + r') (\d{1,2}),? (20\d\d)', title.lower())
     return True if not m else f"{m.group(3)}-{MONTHS.index(m.group(1)) + 1:02d}-{int(m.group(2)):02d}" == f['date']
 
-def match(v, f):
+def match(v, f, names=True):
     t = v['title'].lower()
     if v['len'] < 45 or v['len'] > MAX_LEN or any(re.search(r'(?<![a-z0-9])' + re.escape(b), t) and not (b in ('live', 'mic') and re.search(b + r'[a-z]', t)) for b in BAD) or v['live'] != 'none': return False
     d0 = datetime.date.fromisoformat(f['date']); pub = datetime.date.fromisoformat(v['pub'][:10])
     if not (d0 <= pub <= d0 + datetime.timedelta(days=10)): return False
     if not date_ok(v['title'], f): return False
     F.d_sport = f['sport']
-    if not (F.has(v['title'], f['home']) and F.has(v['title'], f['away'])): return False
+    if names and not (F.has(v['title'], f['home']) and F.has(v['title'], f['away'])): return False
     if f['sport'] == 'nba' and 'full game' not in t: return False
     return True
+
+def one_team_fallback(f, pool, fixtures):
+    """No two-team match: accept a video from the same channels, posted 0-36h after kick-off, whose title names exactly one of the two
+    teams, when it fits no other game and neither team has another game within 3 days. Catches unusual spellings of the other club."""
+    if f['sport'] == 'nba' or not f.get('ko'): return []
+    ko = datetime.datetime.fromisoformat(f['ko'].replace('Z', '+00:00')); F.d_sport = f['sport']; out = []
+    for i, v in pool.items():
+        pub = datetime.datetime.fromisoformat(v['pub'].replace('Z', '+00:00'))
+        if not (datetime.timedelta(0) <= pub - ko <= datetime.timedelta(hours=36)) or v['len'] < 60: continue
+        if not match(v, f, names=False): continue
+        a, b = F.has(v['title'], f['home']), F.has(v['title'], f['away'])
+        if a == b: continue
+        team = f['home'] if a else f['away']
+        d0 = datetime.date.fromisoformat(f['date'])
+        others = [g for g in fixtures if g['id'] != f['id'] and g['sport'] == f['sport'] and team in (g['home'], g['away'])
+                  and abs((datetime.date.fromisoformat(g['date']) - d0).days) <= 3]
+        if others: continue
+        out.append((i, v))
+    return out
 
 if __name__ == '__main__':
     data = sys.argv[1]; args = [a for a in sys.argv[2:] if not a.startswith('--')]
     only = args[0].split(',') if args else list(SRC)
     depth = next((int(a.split('=')[1]) for a in sys.argv if a.startswith('--depth=')), 400)  # fast lane reads only the newest uploads
+    F.learn_espn_names()
     d = json.load(open(data)); pools = {s: load_pool(s, depth) for s in only}
     dropped = {}
     cutoff = (datetime.date.today() - datetime.timedelta(days=14)).isoformat()  # older games with a video are left alone
@@ -53,6 +73,7 @@ if __name__ == '__main__':
         if f['state'] != 'done' or f['sport'] not in only: continue
         if f.get('vid') and (f['date'] < cutoff or depth < 400) and '--all' not in sys.argv: continue  # shallow (fast) reads only fill games with no video
         hits = [(i, v) for i, v in pools[f['sport']].items() if match(v, f)]
+        if not hits: hits = one_team_fallback(f, pools[f['sport']], d['fixtures'])
         keep = []
         for i, v in hits:
             if uk_ok(v): keep.append({'id': i, 'src': NICE.get(v['ch'], v['ch']), 'len': v['len']})
