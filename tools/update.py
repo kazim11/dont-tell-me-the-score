@@ -66,6 +66,13 @@ late = [f['id'] for f in json.load(open(data))['fixtures'] if f['state'] == 'don
 print('games still without a video after 24 hours:', len(late))
 if os.environ.get('GITHUB_STEP_SUMMARY') and late:  # ids hold only the date and home club, never results
     open(os.environ['GITHUB_STEP_SUMMARY'], 'a').write('Still without a video after 24 hours: ' + ', '.join(late) + '\n')
+try:  # BBC iPlayer links (Premier League). A change on the BBC page must never stop the YouTube update.
+    import bbc
+    dd = json.load(open(data)); a, k, x = bbc.link(dd['fixtures'])
+    json.dump(dd, open(data, 'w'), ensure_ascii=False, indent=1)
+    print('BBC links added', a, 'kept', k, 'dropped', x)
+except BaseException as e:
+    print('BBC step skipped:', type(e).__name__)
 print('videos checked', len(flags), 'without a video', flags.count('NONE'), 'short only', flags.count('SHORT'))
 if not FAST or flipped['done'] or 'new games 0' not in nba_out.replace('NBA step skipped', 'new games 0'):
     run(os.path.join(here, 'score.py'), data, '--write')

@@ -3,12 +3,14 @@ import sys, json, re
 old, new = (json.load(open(p)) for p in sys.argv[1:3])
 bad = []
 if set(old) != set(new): bad.append('top-level keys changed')
-keys = set().union(*[set(f) for f in old['fixtures']])
+keys = set().union(*[set(f) for f in old['fixtures']]) | {'ext'}
 oldf = {f['id']: f for f in old['fixtures']}; newf = {f['id']: f for f in new['fixtures']}
 if not set(oldf) <= set(newf): bad.append('fixtures removed')
 if old.get('sports') != new.get('sports') or old.get('teams') != new.get('teams'): bad.append('sports or teams changed')
 WORDS = re.compile(r"\b(won|win|wins|winner|beat|beats|defeat|defeated|lost|loss|comeback|thriller|upset|final score|scored|goal)\b", re.I)
 for i, f in newf.items():
+    for x in f.get('ext', []):
+        if not str(x.get('url', '')).startswith('https://www.bbc.co.uk/iplayer/episode/') or set(x) != {'src', 'url'}: bad.append('bad external link')
     if set(f) - keys: bad.append('unknown field in a fixture')
     if f['state'] not in ('pre', 'done', 'postponed'): bad.append('bad state')
     o = oldf.get(i)

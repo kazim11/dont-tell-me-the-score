@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T20:48:34Z",
+ "updated": "2026-12-19T22:20:34Z",
  "sports": [
   {
    "key": "laliga",
@@ -38,7 +38,7 @@
    "away": "Real Betis",
    "comp": "La Liga",
    "state": "done",
-   "vid": "i7cXbrtmpp0",
+   "vid": "y-qkM_ETHTA",
    "id": "laliga-2026-12-06-atletico-madrid",
    "week": 15,
    "season": "2026-27",
@@ -47,24 +47,9 @@
    "score": 9.8,
    "vids": [
     {
-     "id": "i7cXbrtmpp0",
-     "src": "LALIGA EA SPORTS",
-     "len": 758
-    },
-    {
      "id": "y-qkM_ETHTA",
      "src": "Premier Sports",
      "len": 544
-    },
-    {
-     "id": "z1Uoo9P8qxE",
-     "src": "LALIGA EA SPORTS",
-     "len": 195
-    },
-    {
-     "id": "jsT06gNJhqE",
-     "src": "LALIGA EA SPORTS",
-     "len": 170
     },
     {
      "id": "WlcZM86k92M",
@@ -89,14 +74,8 @@
    "story": "Friday night at the Martínez Valero opens Matchday 16. Table: Elche are 19th on 11 points and need a lift, while Sevilla sit 5th on 25, pushing for Europe. Head-to-head: Last 5 meetings, Sevilla won 2, 3 drawn. Most recent, January 2026: a draw.",
    "score": 3.0,
    "ko": "2026-12-11T20:00:00Z",
-   "vids": [
-    {
-     "id": "YPHi_6Afj34",
-     "src": "LALIGA EA SPORTS",
-     "len": 193
-    }
-   ],
-   "vid": "YPHi_6Afj34"
+   "vids": [],
+   "vid": ""
   },
   {
    "sport": "laliga",
@@ -120,16 +99,6 @@
      "len": 424
     },
     {
-     "id": "9KgD1qUmIrs",
-     "src": "LALIGA EA SPORTS",
-     "len": 194
-    },
-    {
-     "id": "3sGftiFdnxk",
-     "src": "LALIGA EA SPORTS",
-     "len": 170
-    },
-    {
      "id": "sO3L26FBD4o",
      "src": "Sky Sports Football",
      "len": 123
@@ -150,28 +119,13 @@
    "season": "2026-27",
    "rating": 4,
    "story": "Barcelona visit La Rosaleda as leaders. Table: Málaga are bottom on 5 points, while Barcelona top the league on 45. The biggest gap in the division, first against last. Head-to-head: Last 5 meetings, Málaga won 1, Barcelona won 3, 1 draw. Most recent, March 2018: Barcelona won.",
-   "score": 8.0,
-   "vid": "LOn1ExSlrKY",
+   "score": 8.9,
+   "vid": "HsNS4223-gg",
    "vids": [
-    {
-     "id": "LOn1ExSlrKY",
-     "src": "LALIGA EA SPORTS",
-     "len": 737
-    },
     {
      "id": "HsNS4223-gg",
      "src": "Premier Sports",
      "len": 497
-    },
-    {
-     "id": "6kxiTQhYCzk",
-     "src": "LALIGA EA SPORTS",
-     "len": 195
-    },
-    {
-     "id": "PAf22VtHH9M",
-     "src": "LALIGA EA SPORTS",
-     "len": 170
     }
    ],
    "ko": "2026-12-12T17:30:00Z"
@@ -193,12 +147,17 @@
    "ko": "2026-12-12T20:00:00Z",
    "vids": [
     {
-     "id": "SoC323BTYkA",
-     "src": "LALIGA EA SPORTS",
-     "len": 195
+     "id": "EjZFsrjkHsE",
+     "src": "Premier Sports",
+     "len": 301
+    },
+    {
+     "id": "3dxNA_hJkZU",
+     "src": "Premier Sports",
+     "len": 74
     }
    ],
-   "vid": "SoC323BTYkA"
+   "vid": "EjZFsrjkHsE"
   },
   {
    "sport": "laliga",
@@ -220,11 +179,6 @@
      "id": "xsM-clkyf8c",
      "src": "Premier Sports",
      "len": 365
-    },
-    {
-     "id": "2uSy7GLnBSg",
-     "src": "LALIGA EA SPORTS",
-     "len": 195
     }
    ],
    "ko": "2026-12-12T15:15:00Z"
@@ -242,28 +196,13 @@
    "season": "2026-27",
    "rating": 4,
    "story": "Valencia make the trip to the Metropolitano. Table: Atlético are 3rd on 34 points, chasing the top two, and Valencia are 15th on 16, keen to stay clear of the bottom three. Head-to-head: Last 5 meetings, Atlético Madrid won 5. Most recent, May 2026: Atlético Madrid won.",
-   "score": 8.9,
-   "vid": "q84l-AEDCBU",
+   "score": 8.0,
+   "vid": "xp3-4_XX6Wg",
    "vids": [
-    {
-     "id": "q84l-AEDCBU",
-     "src": "LALIGA EA SPORTS",
-     "len": 602
-    },
     {
      "id": "xp3-4_XX6Wg",
      "src": "Premier Sports",
      "len": 329
-    },
-    {
-     "id": "_M0kCeGlO1w",
-     "src": "LALIGA EA SPORTS",
-     "len": 195
-    },
-    {
-     "id": "dDQkhQlK_Ug",
-     "src": "LALIGA EA SPORTS",
-     "len": 171
     }
    ],
    "ko": "2026-12-13T13:00:00Z"
@@ -275,7 +214,7 @@
    "away": "Athletic Club",
    "comp": "La Liga",
    "state": "done",
-   "vid": "",
+   "vid": "Y29cR5vm5Co",
    "id": "laliga-2026-12-13-deportivo",
    "week": 16,
    "num": 7,
@@ -283,7 +222,13 @@
    "rating": 2,
    "story": "Athletic Club travel to Riazor, Deportivo's home on the Atlantic seafront. Table: Deportivo are 12th on 18 points and Athletic 7th on 23, eyeing a European place. Head-to-head: Last 5 meetings, Deportivo La Coruña won 1, Athletic Club won 3, 1 draw. Most recent, April 2018: Deportivo La Coruña won.",
    "score": 5.3,
-   "vids": [],
+   "vids": [
+    {
+     "id": "Y29cR5vm5Co",
+     "src": "Premier Sports",
+     "len": 365
+    }
+   ],
    "ko": "2026-12-13T15:15:00Z"
   },
   {
@@ -293,34 +238,19 @@
    "away": "Osasuna",
    "comp": "La Liga",
    "state": "done",
-   "vid": "9UhySK5jOYA",
+   "vid": "eFlzdKct01o",
    "id": "laliga-2026-12-13-real-madrid",
    "week": 16,
    "num": 9,
    "season": "2026-27",
    "rating": 3,
    "story": "Osasuna visit the Bernabéu. Table: Real Madrid are 2nd on 37 points, chasing Barcelona at the top, and Osasuna are 12th on 19. Head-to-head: Last 5 meetings, Real Madrid won 3, Osasuna won 1, 1 draw. Most recent, February 2026: Osasuna won.",
-   "score": 7.3,
+   "score": 7.4,
    "vids": [
-    {
-     "id": "9UhySK5jOYA",
-     "src": "LALIGA EA SPORTS",
-     "len": 853
-    },
     {
      "id": "eFlzdKct01o",
      "src": "Premier Sports",
      "len": 484
-    },
-    {
-     "id": "TmGONcyqqrc",
-     "src": "LALIGA EA SPORTS",
-     "len": 194
-    },
-    {
-     "id": "3IX-3s6ZbK4",
-     "src": "LALIGA EA SPORTS",
-     "len": 171
     }
    ],
    "ko": "2026-12-13T20:00:00Z"
@@ -345,11 +275,6 @@
      "id": "G6bmjjHR6Uc",
      "src": "Premier Sports",
      "len": 338
-    },
-    {
-     "id": "2TgB0dOla1I",
-     "src": "LALIGA EA SPORTS",
-     "len": 195
     }
    ],
    "ko": "2026-12-13T17:30:00Z"
@@ -369,14 +294,8 @@
    "story": "Monday night closes Matchday 16 in Barcelona. Table: Espanyol are 14th on 17 points and Celta 16th on 13, so both want breathing space above the bottom three. Head-to-head: Last 5 meetings, Espanyol won 3, Celta Vigo won 1, 1 draw. Most recent, February 2026: a draw.",
    "score": 6.0,
    "ko": "2026-12-14T20:00:00Z",
-   "vids": [
-    {
-     "id": "juKx5iKW-Hg",
-     "src": "LALIGA EA SPORTS",
-     "len": 192
-    }
-   ],
-   "vid": "juKx5iKW-Hg"
+   "vids": [],
+   "vid": ""
   },
   {
    "sport": "laliga",
@@ -396,11 +315,6 @@
      "id": "jyed6Cke-VM",
      "src": "Premier Sports",
      "len": 399
-    },
-    {
-     "id": "gyEHoBaiuxs",
-     "src": "LALIGA EA SPORTS",
-     "len": 193
     }
    ],
    "vid": "jyed6Cke-VM",
@@ -425,11 +339,6 @@
      "id": "OkwpHfDi9Yw",
      "src": "Premier Sports",
      "len": 300
-    },
-    {
-     "id": "IpONJxvZPp4",
-     "src": "LALIGA EA SPORTS",
-     "len": 195
     }
    ],
    "vid": "OkwpHfDi9Yw",
@@ -454,16 +363,11 @@
      "id": "r8jZPhz2x6o",
      "src": "Premier Sports",
      "len": 441
-    },
-    {
-     "id": "1cfSjBqnm5o",
-     "src": "LALIGA EA SPORTS",
-     "len": 193
     }
    ],
    "vid": "r8jZPhz2x6o",
    "rating": 3,
-   "score": 6.6
+   "score": 7.0
   },
   {
    "sport": "laliga",
@@ -471,13 +375,17 @@
    "home": "Barcelona",
    "away": "Real Sociedad",
    "comp": "La Liga",
-   "state": "pre",
+   "state": "done",
    "ko": "2026-12-19T20:00:00Z",
    "id": "laliga-2026-12-19-barcelona",
    "week": 17,
    "num": 4,
    "season": "2026-27",
-   "story": "Saturday night under the lights at Spotify Camp Nou. Lamine Yamal leads the hosts, while Real Sociedad bring Mikel Oyarzabal, who scored Spain's winner in the Euro 2024 final. Table: Barcelona lead on 48 points from 17 games, eight clear of Real Madrid, and have won their last five in all competitions. Real Sociedad are 6th on 25. Head-to-head: Last 5 meetings, Barcelona won 3, Real Sociedad won 2. Most recent, January 2026: Real Sociedad won."
+   "story": "Saturday night under the lights at Spotify Camp Nou. Lamine Yamal leads the hosts, while Real Sociedad bring Mikel Oyarzabal, who scored Spain's winner in the Euro 2024 final. Table: Barcelona lead on 48 points from 17 games, eight clear of Real Madrid, and have won their last five in all competitions. Real Sociedad are 6th on 25. Head-to-head: Last 5 meetings, Barcelona won 3, Real Sociedad won 2. Most recent, January 2026: Real Sociedad won.",
+   "vids": [],
+   "vid": "",
+   "rating": 3,
+   "score": 6.5
   },
   {
    "sport": "laliga",
@@ -491,7 +399,9 @@
    "week": 17,
    "num": 5,
    "season": "2026-27",
-   "story": "Vallecas is a proper neighbourhood ground in working-class Madrid, famous for the wall behind one goal where a stand would normally be. Málaga visit from the Costa del Sol. Table: Rayo are 14th on 18 points. Málaga are in the bottom three, so this is a big one for both ends of the lower half. Head-to-head: Last 5 meetings, Rayo Vallecano won 1, Málaga won 1, 3 drawn. Most recent, February 2021: Málaga won."
+   "story": "Vallecas is a proper neighbourhood ground in working-class Madrid, famous for the wall behind one goal where a stand would normally be. Málaga visit from the Costa del Sol. Table: Rayo are 14th on 18 points. Málaga are in the bottom three, so this is a big one for both ends of the lower half. Head-to-head: Last 5 meetings, Rayo Vallecano won 1, Málaga won 1, 3 drawn. Most recent, February 2021: Málaga won.",
+   "vids": [],
+   "vid": ""
   },
   {
    "sport": "laliga",
@@ -505,7 +415,9 @@
    "week": 17,
    "num": 6,
    "season": "2026-27",
-   "story": "Atlético Madrid travel to Balaídos in Vigo, on Galicia's Atlantic coast, for a Sunday afternoon game at one of the league's more distant away days. Table: Atlético are 3rd on 35 points. Celta are 16th on 14, just above the relegation places. Head-to-head: Last 5 meetings, Celta Vigo won 1, Atlético Madrid won 2, 2 drawn. Most recent, May 2026: Celta Vigo won."
+   "story": "Atlético Madrid travel to Balaídos in Vigo, on Galicia's Atlantic coast, for a Sunday afternoon game at one of the league's more distant away days. Table: Atlético are 3rd on 35 points. Celta are 16th on 14, just above the relegation places. Head-to-head: Last 5 meetings, Celta Vigo won 1, Atlético Madrid won 2, 2 drawn. Most recent, May 2026: Celta Vigo won.",
+   "vids": [],
+   "vid": ""
   },
   {
    "sport": "laliga",
@@ -519,7 +431,9 @@
    "week": 17,
    "num": 7,
    "season": "2026-27",
-   "story": "Mendizorrotza in Vitoria-Gasteiz has hosted football since 1924, one of the oldest grounds in La Liga. Elche come up from the south-east. Table: Alavés are 9th on 21 points. Elche are in the bottom three and need points. Head-to-head: Last 5 meetings, Alavés won 3, Elche won 1, 1 draw. Most recent, May 2026: a draw."
+   "story": "Mendizorrotza in Vitoria-Gasteiz has hosted football since 1924, one of the oldest grounds in La Liga. Elche come up from the south-east. Table: Alavés are 9th on 21 points. Elche are in the bottom three and need points. Head-to-head: Last 5 meetings, Alavés won 3, Elche won 1, 1 draw. Most recent, May 2026: a draw.",
+   "vids": [],
+   "vid": ""
   },
   {
    "sport": "laliga",
@@ -533,7 +447,9 @@
    "week": 17,
    "num": 8,
    "season": "2026-27",
-   "story": "Getafe's Coliseum sits in the southern suburbs of Madrid. Levante, the other club in Valencia, make the trip inland. Table: a relegation six-pointer. Levante are 17th on 13 points, and Getafe are in the bottom three. Head-to-head: Last 5 meetings, Getafe won 1, Levante won 2, 2 drawn. Most recent, April 2026: Levante won."
+   "story": "Getafe's Coliseum sits in the southern suburbs of Madrid. Levante, the other club in Valencia, make the trip inland. Table: a relegation six-pointer. Levante are 17th on 13 points, and Getafe are in the bottom three. Head-to-head: Last 5 meetings, Getafe won 1, Levante won 2, 2 drawn. Most recent, April 2026: Levante won.",
+   "vids": [],
+   "vid": ""
   },
   {
    "sport": "laliga",
@@ -547,7 +463,9 @@
    "week": 17,
    "num": 9,
    "season": "2026-27",
-   "story": "Real Madrid visit Riazor. Depor fans still talk about the 2002 Copa del Rey final, played at the Bernabéu on Madrid's 100th birthday and remembered in A Coruña as the Centenariazo. Table: Real Madrid are 2nd on 40 points, eight behind Barcelona. Depor sit 11th on 19. Head-to-head: Last 5 meetings, Real Madrid won 5. Most recent, August 2026: Real Madrid won."
+   "story": "Real Madrid visit Riazor. Depor fans still talk about the 2002 Copa del Rey final, played at the Bernabéu on Madrid's 100th birthday and remembered in A Coruña as the Centenariazo. Table: Real Madrid are 2nd on 40 points, eight behind Barcelona. Depor sit 11th on 19. Head-to-head: Last 5 meetings, Real Madrid won 5. Most recent, August 2026: Real Madrid won.",
+   "vids": [],
+   "vid": ""
   },
   {
    "sport": "laliga",
@@ -561,7 +479,9 @@
    "week": 17,
    "num": 10,
    "season": "2026-27",
-   "story": "Monday night football at San Mamés. Athletic famously pick players only from the Basque Country, which makes every season a test of their homegrown model. Real Betis visit from Seville. Table: Betis are 4th on 31 points, holding the last Champions League place. Athletic are 7th on 24. Head-to-head: Last 5 meetings, Athletic Club won 2, Real Betis won 1, 2 drawn. Most recent, March 2026: Athletic Club won."
+   "story": "Monday night football at San Mamés. Athletic famously pick players only from the Basque Country, which makes every season a test of their homegrown model. Real Betis visit from Seville. Table: Betis are 4th on 31 points, holding the last Champions League place. Athletic are 7th on 24. Head-to-head: Last 5 meetings, Athletic Club won 2, Real Betis won 1, 2 drawn. Most recent, March 2026: Athletic Club won.",
+   "vids": [],
+   "vid": ""
   },
   {
    "sport": "nba",
@@ -1709,7 +1629,7 @@
    "away": "Chelsea",
    "comp": "Premier League",
    "state": "done",
-   "vid": "1VYo6iQW1wU",
+   "vid": "aEco9Gc8KA4",
    "season": "2026-27",
    "week": 15,
    "story": "Chelsea visit Etihad Stadium. Table: Manchester City are 2nd on 27 points and Chelsea are 7th on 22. Head-to-head: Last 5 meetings, Manchester City won 4, 1 draw. Most recent, May 2026: Manchester City won.",
@@ -1717,6 +1637,11 @@
    "rating": 5,
    "score": 10.0,
    "vids": [
+    {
+     "id": "aEco9Gc8KA4",
+     "src": "Sky Sports Football",
+     "len": 288
+    },
     {
      "id": "1VYo6iQW1wU",
      "src": "Sky Sports Premier League",
