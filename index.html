@@ -530,7 +530,7 @@ const played=f=>f.state==='done'||(f.state!=='postponed'&&f.ko&&Date.now()-new D
 const ready=f=>f.vid&&!watched.has(f.id);
 const season=f=>{if(f.season)return f.season;const [y,m]=f.date.split('-').map(Number),a=m>=(f.sport==='nba'?10:8)?y:y-1;return a+'-'+String(a+1).slice(2)};
 const initials=n=>{const w=String(n).replace(/[^\p{L}\p{N} ]/gu,'').split(/\s+/).filter(Boolean);return(w.length>1?w.slice(0,2).map(x=>x[0]).join(''):(w[0]||'?').slice(0,3)).toUpperCase()};
-const crest=(sp,t)=>{const u=teams[sp]?.[t];return u?`<i class="cr img"><img src="${esc(u)}" alt="" loading="lazy" onerror="const i=this.parentNode;i.className='cr';i.textContent='${esc(initials(t))}'"></i>`:`<i class="cr">${esc(initials(t))}</i>`};
+const crest=(sp,t)=>{const u=teams[sp]?.[t];return u?`<i class="cr img"><img src="${esc(u)}" alt="" width="24" height="24" loading="lazy" decoding="async" onerror="const i=this.parentNode;i.className='cr';i.textContent='${esc(initials(t))}'"></i>`:`<i class="cr">${esc(initials(t))}</i>`};
 const logo=s=>`<span class="lg" style="--c:${esc(s.colour)}">${s.logo?`<img src="${esc(s.logo)}" alt="">`:`<b>${esc(s.mono||s.name[0])}</b>`}</span>`;
 const RL=['Skip','Casual watch','Worth a watch','Must watch',"Don't miss"],RE=['😴','🙂','🍿','🔥','💎'];
 const rating=f=>{if(!opts.showR||!f.rating)return'';const r=Math.max(1,Math.min(5,f.rating|0));const sc=Number.isFinite(f.score)?`<b class="sc">${Math.max(0,Math.min(10,f.score)).toFixed(1)}</b>`:'';return`<span class="fire r${r}" title="${RL[r-1]}"><span aria-hidden="true">${RE[r-1]}</span>${sc}${RL[r-1]}</span>`};
@@ -659,7 +659,7 @@ function setW(id,on,quiet){on?watched.add(id):watched.delete(id);LS('sfh-watched
  document.querySelector(`.tick[data-t="${CSS.escape(id)}"]`)?.classList.add('pop');
  if(!quiet)toast(on?'Marked as watched':'Moved back to unwatched',()=>setW(id,!on,true))}
 let lastRaw='';
-async function load(){try{const r=await fetch('data.json?t='+Date.now(),{cache:'no-store'});const raw=await r.text();if(raw===lastRaw&&loaded)return;lastRaw=raw;const d=JSON.parse(raw);
+async function load(){try{const r=await fetch('data.json',{cache:'no-cache'});const raw=await r.text();if(raw===lastRaw&&loaded)return;lastRaw=raw;const d=JSON.parse(raw);
  sports=(d.sports||[]).filter(s=>s&&s.key&&s.name);fx=(d.fixtures||[]).filter(f=>f.sport&&f.home&&f.away&&f.date);updated=d.updated||null;teams=d.teams||{};loaded=true;render()}
  catch(e){$('sub').textContent='Could not load fixtures. Try reloading.'}}
 const pos={};let lastR=location.hash;addEventListener('scroll',()=>{pos[lastR]=scrollY},{passive:true});
@@ -671,7 +671,7 @@ const setMode=t=>{document.documentElement.dataset.theme=t;LS('sfh-theme',t);$('
  $('mode').setAttribute('aria-label',t==='light'?'Switch to dark mode':'Switch to light mode')};
 setMode(LS('sfh-theme')||'dark');
 $('mode').addEventListener('click',()=>setMode(document.documentElement.dataset.theme==='light'?'dark':'light'));
-$('q').addEventListener('input',render);
+{let qt;$('q').addEventListener('input',()=>{clearTimeout(qt);qt=setTimeout(render,120)})}
 $('showR').addEventListener('change',()=>{opts.showR=$('showR').checked;saveOpts();render()});
 $('out').addEventListener('change',e=>{if(e.target.matches('[data-r]')){opts.showR=e.target.checked;$('showR').checked=opts.showR;saveOpts();render()}});
 $('tpick').addEventListener('change',e=>{const k=route(),v=e.target.value;if(!k||!v)return;(opts.teams[k]??=[]).push(v);saveOpts();render()});
@@ -681,7 +681,7 @@ $('out').addEventListener('click',e=>{const fb=e.target.closest('[data-fold]');i
  const p=e.target.closest('[data-play]');if(p){openPlayer(p.dataset.play);return}
  const t=e.target.closest('.tick');if(t){const id=t.dataset.t;setW(id,!watched.has(id));return}
  const v=e.target.closest('[data-rv]');if(v){showT.add(v.dataset.rv);render()}});
-let refocus=false;setTimeout(()=>{try{api()}catch(e){}},300);addEventListener('focus',()=>{if(!refocus)load()});setInterval(load,15*60e3);render();load();
+let refocus=false;setTimeout(()=>{try{api()}catch(e){}},300);let lastLoad=Date.now();const reload=()=>{if(document.hidden||Date.now()-lastLoad<60e3)return;lastLoad=Date.now();load()};addEventListener('focus',()=>{if(!refocus)reload()});document.addEventListener('visibilitychange',reload);setInterval(reload,15*60e3);render();load();
 
 /* ---- player: YouTube's own controls, title and suggestions are always hidden ---- */
 let player=null,apiReady=null,cur=null,playing=false,curVid=null;
@@ -748,7 +748,7 @@ addEventListener('resize',sizeBox);
 // Captions off: YouTube may switch them on from the viewer's own settings
 const noCC=()=>{try{player.unloadModule('captions');player.unloadModule('cc');player.setOption('captions','track',{})}catch(e){}};
 let lastT='';
-function watchTail(){clearInterval(tick);tick=setInterval(()=>{if(!player?.getDuration)return;const d=player.getDuration(),t=player.getCurrentTime();{const h=d?mmss(t)+' <span>/ '+mmss(d)+'</span>':'';if(h!==lastT){lastT=h;$('timec').innerHTML=h}}
+function watchTail(){clearInterval(tick);tick=setInterval(()=>{if(document.hidden||!player?.getDuration||!$('pl').classList.contains('on'))return;const d=player.getDuration(),t=player.getCurrentTime();{const h=d?mmss(t)+' <span>/ '+mmss(d)+'</span>':'';if(h!==lastT){lastT=h;$('timec').innerHTML=h}}
  const tail=d>30&&d-t<=12;$('box').classList.toggle('tail',tail&&playing)},400)}
 async function openPlayer(id){cur=fx.find(f=>f.id===id);if(!cur)return;
  {const wl=cur.sport==='nba'?'Week '+nbaWk(ukDate(cur)):cur.week?({epl:'Matchweek ',laliga:'Matchday ',ucl:'Matchday '}[cur.sport]||'Week ')+cur.week:'';const pt=$('plT');pt.textContent='';const k=document.createElement('small');k.textContent=[wl,cur.sport==='nba'?tlWhen(cur):shortDay(cur.date)].filter(Boolean).join(' · ');pt.append(k,cur.home+' v '+cur.away)}{const sp=sports.find(x=>x.key===cur.sport);$('wm').hidden=!sp?.logo;if(sp?.logo)$('wm').src=sp.logo}
