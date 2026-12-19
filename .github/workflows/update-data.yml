@@ -1,7 +1,7 @@
 # Routine, no-AI data update: new fixtures, finished games, highlight links and ratings. Changes data.json only.
 # Full run 4 times a day (UK winter times 07:15, 15:45, 19:15, 23:45; in summer time an hour later by the UK clock),
 # plus a fast lane every 20 minutes that exits at once unless a game is waiting for its highlights.
-# On the test branch it does a dry run only: it checks everything works but commits nothing.
+# On the test branch it updates the test copy's own data.json (the test site), never main's.
 # The log prints counts only. Never add steps that print titles, teams or results.
 name: Update data
 
@@ -59,7 +59,7 @@ jobs:
         if: steps.mode.outputs.run == 'true'
         run: python3 -I tools/validate.py /tmp/old.json data.json
       - name: Commit and publish (main only)
-        if: github.ref == 'refs/heads/main' && steps.mode.outputs.run == 'true'
+        if: (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/test') && steps.mode.outputs.run == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -68,6 +68,6 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data.json
           git commit -m "Update data"
-          git pull --rebase origin main
-          git push origin HEAD:main
+          git pull --rebase origin ${{ github.ref_name }}
+          git push origin HEAD:${{ github.ref_name }}
           gh workflow run pages.yml --ref main
