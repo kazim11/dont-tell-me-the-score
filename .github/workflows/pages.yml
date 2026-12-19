@@ -47,6 +47,8 @@ jobs:
         run: |
           mkdir -p _site
           rsync -a --exclude '.git' --exclude '.github' main/ _site/
+          # debug helper page stays on the test copy only
+          rm -f _site/bare.html
           if [ -d test ]; then
             mkdir -p _site/test
             rsync -a --exclude '.git' --exclude '.github' test/ _site/test/
