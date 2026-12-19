@@ -501,7 +501,9 @@ body:not(.dock) #pl{--ink:#eee4d3;--mute:#a3957f;--faint:#6f6354;--line:rgba(214
 .lvd i{width:9px;height:9px;border-radius:50%;background:#e5252a;box-shadow:0 0 0 0 rgba(229,37,42,.6);animation:lvp 1.8s ease-out infinite}
 .when b .lvd{font-size:13px}
 @keyframes lvp{70%{box-shadow:0 0 0 8px rgba(229,37,42,0)}100%{box-shadow:0 0 0 0 rgba(229,37,42,0)}}
-.tl.now{outline:3px solid var(--gold);outline-offset:3px}
+.tl.now{outline:2px solid var(--gold);outline-offset:3px}
+.tl.now::after{content:"NOW PLAYING";position:absolute;left:50%;top:-3px;transform:translate(-50%,-50%);background:var(--gold);color:#14100d;font:700 10px/1 "Space Mono",ui-monospace,monospace;letter-spacing:.12em;padding:6px 10px;border-radius:99px;white-space:nowrap;z-index:3;pointer-events:none}
+:root[data-theme=light] .tl.now{outline-color:var(--em)}:root[data-theme=light] .tl.now::after{background:var(--em);color:#fff}
 @media(max-width:360px){.tl-grid{grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:14px}.tl-nm{padding-right:44px}.tl-pb{width:40px;height:40px;right:8px;bottom:8px}}
 #plT small{display:block;font:600 11px "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}.tpick{width:100%;height:44px;padding:0 38px 0 14px;border:1px solid var(--line);border-radius:var(--r);background:var(--fill) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23a3957f' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 12px center/16px;color:var(--ink);font:500 14px "Space Mono",ui-monospace,Menlo,monospace;appearance:none;-webkit-appearance:none;cursor:pointer;text-overflow:ellipsis}
 .tpick:focus-visible{outline:2px solid var(--focus);outline-offset:2px}.tpick option{background:var(--card);color:var(--ink)}
@@ -704,7 +706,7 @@ nav.tabs .ic .fl{width:18px;height:12px;margin:0}body.menu nav.tabs .ic .fl{widt
 <main id="out"></main>
 </div>
 <footer>
-<details id="chg"><summary>Version <span id="ver">1.22.19</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.22.20</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
