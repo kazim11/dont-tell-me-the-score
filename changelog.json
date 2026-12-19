@@ -1,5 +1,6 @@
 {"version":"1.11.0","date":"2026-12-19","releases":[
 {"v":"1.11.0","date":"2026-12-19","notes":["Small touches: the watched tick draws itself, buttons dip when pressed, tickets lift on hover, weeks and days ease open, rating emoji settle in, leagues fade in and the live dot breathes. The drifting background shapes were removed."]},
+{"v": "1.10.2", "date": "2026-12-19", "notes": ["Games finished over 24 hours ago with no highlights now say No highlights available.", "Games played over 48 hours ago no longer show the time they were played."]},
 {"v": "1.10.1", "date": "2026-12-19", "notes": ["Games that have finished but have no highlights yet show an amber Awaiting highlights marker."]},
 {"v": "1.10.0", "date": "2026-12-19", "notes": ["Subtle scroll effects: tickets rise in, week headings stick and shrink, a thin progress line, faint drifting shapes and a gentle Spotlight zoom. Switched off if your device is set to reduce motion."]},
 {"v": "1.9.0", "date": "2026-12-19", "notes": ["Games that are on now show a pulsing red Live dot in place of the kick-off time.", "Games that have not started yet are greyed out."]},
