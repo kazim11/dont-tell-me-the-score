@@ -23,9 +23,9 @@ def run(*cmd, quiet=False):
     return r.stdout
 
 # 1. finished / postponed
-d = json.load(open(data)); today = datetime.date.today().isoformat(); cache = {}; flipped = {'done': 0, 'postponed': 0}
+d = json.load(open(data)); today = datetime.date.today().isoformat(); cache = {}; kos = 0; flipped = {'done': 0, 'postponed': 0}
 for f in d['fixtures']:
-    if f['state'] != 'pre' or f['date'] > today: continue
+    if not ((f['state'] == 'pre' and f['date'] <= today) or not f.get('ko')): continue  # also fills in missing kick-off times
     key = (f['sport'], f['date'])
     if key not in cache:
         try: cache[key] = get(f"{API}{PATH[f['sport']]}/scoreboard?dates={f['date'].replace('-', '')}").get('events', [])
@@ -33,11 +33,19 @@ for f in d['fixtures']:
     for e in cache[key]:
         h = next((c for c in e['competitions'][0]['competitors'] if c['homeAway'] == 'home'), None)
         if not h or f"{f['sport']}-{f['date']}-{slug(h['team'])}" != f['id']: continue
+        if not f.get('ko'): f['ko'] = e['date'].replace('Z', ':00Z') if len(e['date']) == 17 else e['date']; kos += 1
+        if f['state'] != 'pre' or f['date'] > today: continue
         t = e['status']['type']
         if t.get('completed'): f['state'] = 'done'; flipped['done'] += 1
         elif t.get('name') == 'STATUS_POSTPONED': f['state'] = 'postponed'; flipped['postponed'] += 1
+# 1b. new football fixtures for the next 3 weeks
+sys.path.insert(0, here); import football
+added = {}
+for sp in ('epl', 'laliga', 'ucl'):
+    new = football.build(d['fixtures'], sp, datetime.date.today(), datetime.date.today() + datetime.timedelta(days=21))
+    d['fixtures'] += new; added[sp] = len(new)
 json.dump(d, open(data, 'w'), ensure_ascii=False, indent=1)
-print('finished', flipped['done'], 'postponed', flipped['postponed'])
+print('finished', flipped['done'], 'postponed', flipped['postponed'], 'kick-off times filled', kos, 'new football fixtures', added)
 
 # 2. new NBA games (US Eastern date is about today minus 5 hours)
 et = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=5)).date()
