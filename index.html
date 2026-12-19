@@ -548,26 +548,6 @@ body:not(.dock) #pl{--ink:#eee4d3;--mute:#a3957f;--faint:#6f6354;--line:rgba(214
 @media(max-width:1099px){body.pin nav.tabs,body.pin.nt nav.tabs{display:none}
 body.pin,body.pin.nt{padding-bottom:24px;padding-top:var(--plh,0px)}
 }
-/* Our own full screen: the whole player (with every cover) fills the screen. YouTube's own full screen stays off because it would drop the covers. */
-#fsb,#fsx,#fstap{display:none}
-@media(max-width:1099px){
- body.pin #fsb{display:grid;place-items:center}
- body.pin #pl .top #fsb{min-height:44px;min-width:44px;padding:0;border:1px solid var(--gold);color:var(--gold);margin-right:8px;flex:none}
- body.fs{overflow:hidden}
- body.fs #pl{position:fixed;top:0;left:var(--fl,0);right:auto;bottom:auto;width:var(--fw);height:var(--fh);background:#000;z-index:60;border:0;transform-origin:0 0;transform:var(--frot,none)}
- body.fs #pl .top,body.fs #src,body.fs #pinfo,body.fs #keys{display:none}
- body.fs #stage{height:var(--fsh);margin-top:var(--fmt,0)}
- body.fs #box{width:var(--fpw);margin:-124px auto 0}
- body.fs #fstap{display:block;position:absolute;inset:0;z-index:3;background:transparent}
- body.fs #pc{position:absolute;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:6;display:none;align-items:center;gap:10px;padding:4px 10px;border-radius:24px;background:rgba(20,16,13,.62);-webkit-backdrop-filter:blur(14px) saturate(1.6);backdrop-filter:blur(14px) saturate(1.6)}
- body.fs.ctl #pc{display:flex}
- body.fs #pc #pcPlay{display:grid}
- body.fs:not(.ctl) #fsx{opacity:.0;pointer-events:none}
- body.fs #fsx{display:grid;place-items:center;position:absolute;top:calc(var(--fmt,0px) + 12px);left:12px;z-index:7;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:rgba(0,0,0,.45);color:#fff;font-size:20px;line-height:1;cursor:pointer}
-}
-@media(max-width:640px){.gh.mdh{flex-direction:row;flex-wrap:nowrap;align-items:baseline;gap:8px}.gh.mdh>div{min-width:0;flex:none}.mdh h2{font-size:22px;gap:6px;white-space:nowrap}.gh.mdh small{font-size:10px;letter-spacing:.03em;white-space:nowrap;text-align:right;min-width:0;overflow:hidden;text-overflow:ellipsis}}
-@media(max-width:470px){.gh.mdh small .sp,.gh.mdh small .sp+i{display:none}}
-@media(max-width:1099px){.gh{margin-inline:calc(50% - 50vw);padding-inline:calc(50vw - 50%);background:var(--glass);-webkit-backdrop-filter:blur(20px) saturate(1.7);backdrop-filter:blur(20px) saturate(1.7);box-shadow:0 1px 0 rgba(255,255,255,.06)}}
 @media(max-width:1099px){body.pin #timec{right:56px}}
 @media(prefers-reduced-transparency:reduce){.gh{-webkit-backdrop-filter:none;backdrop-filter:none;background:var(--bg)}}
 @media(prefers-reduced-transparency:reduce){.bar,nav.tabs,body.nt nav.tabs{-webkit-backdrop-filter:none;backdrop-filter:none;background:var(--bg,#14100d)}}
@@ -599,16 +579,15 @@ body.pin,body.pin.nt{padding-bottom:24px;padding-top:var(--plh,0px)}
 <main id="out"></main>
 </div>
 <footer>
-<details id="chg"><summary>Version <span id="ver">1.12.14</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.12.15</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
 <nav class="tabs" id="tabs" aria-label="Sections"></nav>
 
 <div id="pl" role="dialog" aria-modal="true" aria-label="Highlights player">
-<div class="top"><b id="plT"></b><button id="fsb" type="button" aria-label="Full screen"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button><button id="close" type="button" aria-label="Close video">&#10005;</button></div>
-<button id="fsx" type="button" aria-label="Exit full screen">&#10005;</button>
-<div id="stage"><div id="box"><div id="yt"></div><div id="fstap" aria-hidden="true"></div><div id="shield" aria-hidden="true"><span>shh. title hidden</span></div><div id="timec" aria-hidden="true"></div><div id="botc" aria-hidden="true"></div><div id="tailc" aria-hidden="true">Last seconds hidden, so no other games show</div><button id="snd" hidden>Tap for sound</button>
+<div class="top"><b id="plT"></b><button id="close" type="button" aria-label="Close video">&#10005;</button></div>
+<div id="stage"><div id="box"><div id="yt"></div><div id="shield" aria-hidden="true"><span>shh. title hidden</span></div><div id="timec" aria-hidden="true"></div><div id="botc" aria-hidden="true"></div><div id="tailc" aria-hidden="true">Last seconds hidden, so no other games show</div><button id="snd" hidden>Tap for sound</button>
 <div id="adnote" hidden>Advert, your highlight starts next</div><div id="cover"><img class="wm" id="wm" alt="" hidden><div class="pb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg></div><div class="ld" aria-hidden="true"><b></b></div><div id="coverMsg">Tap to play</div><button id="nxt" type="button" hidden>Try the next source</button></div></div></div>
 <div id="pc" aria-label="Video controls"><button id="pcBack" type="button" aria-label="Back 10 seconds">-10</button><button id="pcPlay" type="button" aria-label="Play or pause"><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg></button><button id="pcFwd" type="button" aria-label="Forward 10 seconds">+10</button><input id="pcSeek" type="range" min="0" max="1000" value="0" aria-label="Position in the video"><span id="pcT"></span></div>
 <div id="src" role="radiogroup" aria-label="Choose highlights" hidden></div>
@@ -944,28 +923,15 @@ function toggle(){if(!player||blocked)return;if(playing)player.pauseVideo();else
 $('cover').addEventListener('click',toggle);
 $('nxt').addEventListener('click',e=>{e.stopPropagation();const n=nextSrc();if(!n)return;blocked=false;curVid=n;drawSrc();if(pReady)go(true);else cover(true,'Tap to play')});
 $('snd').addEventListener('click',()=>{if(!player)return;player.unMute();player.setVolume(100);muted=false;soundOn=true;$('snd').hidden=true});
-// Our own full screen. Fills the viewport (turned sideways on a portrait phone). The covers sit inside #pl, so they stay.
-let fsOn=false,fsLand=false,fsT=0,seekDrag=false;
-function fsLay(){if(!fsOn)return;const vw=innerWidth,vh=innerHeight;if(vw>vh)fsLand=true;else if(fsLand){fsExit();return}const rot=vw<vh,W=rot?vh:vw,H=rot?vw:vh,pic=Math.max(60,Math.min(W*9/16,H)),b=document.body.style;
- b.setProperty('--fw',W+'px');b.setProperty('--fh',H+'px');b.setProperty('--fpw',Math.round(pic*16/9)+'px');b.setProperty('--fsh',Math.round(pic)+'px');b.setProperty('--fmt',Math.max(0,Math.round((H-pic)/2))+'px');
- b.setProperty('--frot',rot?'rotate(90deg)':'none');b.setProperty('--fl',rot?vw+'px':'0px');sizeBox();requestAnimationFrame(sizeBox)}
-function fsCtl(on){clearTimeout(fsT);document.body.classList.toggle('ctl',on);if(on)fsT=setTimeout(()=>document.body.classList.remove('ctl'),3500)}
-function fsEnter(){if(fsOn)return;fsOn=true;fsLand=innerWidth>innerHeight;document.body.classList.add('fs');fsLay();fsCtl(true);
- try{const r=document.documentElement.requestFullscreen?.({navigationUI:'hide'});if(r&&r.then)r.then(()=>screen.orientation?.lock?.('landscape').catch(()=>{})).catch(()=>{})}catch(e){}}
-function fsExit(){if(!fsOn)return;fsOn=false;fsLand=false;clearTimeout(fsT);document.body.classList.remove('fs','ctl');['--fw','--fh','--fpw','--fsh','--fmt','--frot','--fl'].forEach(k=>document.body.style.removeProperty(k));
- try{screen.orientation?.unlock?.();if(document.fullscreenElement)document.exitFullscreen()}catch(e){}sizeBox();requestAnimationFrame(sizeBox)}
-$('fstap').addEventListener('click',()=>fsCtl(!document.body.classList.contains('ctl')));$('pc').addEventListener('click',()=>{if(fsOn)fsCtl(true)});$('fsb').addEventListener('click',fsEnter);$('fsx').addEventListener('click',fsExit);
-addEventListener('resize',fsLay);addEventListener('orientationchange',()=>setTimeout(fsLay,150));
-document.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement&&fsOn)fsExit()});
-addEventListener('keydown',e=>{if(e.key==='Escape'&&fsOn)fsExit()});
-function closeP(){fsExit();try{player?.stopVideo()}catch(e){}$('pl').classList.remove('on');document.body.style.overflow='';document.body.classList.remove('dock','pin');plh();nowId=null;markNow();segs();cover(true,'Tap to play')}
+let seekDrag=false;
+function closeP(){try{player?.stopVideo()}catch(e){}$('pl').classList.remove('on');document.body.style.overflow='';document.body.classList.remove('dock','pin');plh();nowId=null;markNow();segs();cover(true,'Tap to play')}
 $('close').addEventListener('click',closeP);
 // Keyboard: works wherever focus is in the page. Focus is pulled back out of YouTube's frame after a click on it,
 // so the same keys behave the same either way.
 $('pcBack').addEventListener('click',()=>skip(-10));$('pcFwd').addEventListener('click',()=>skip(10));$('pcPlay').addEventListener('click',()=>toggle());
 // The picture follows your finger while you drag the slider: a seek is sent about every 120 ms, and a final exact one when you let go
 {let busy=false;const seekTo=(v,exact)=>{if(!(player?.seekTo&&pReady))return;const d=player.getDuration()||0;if(d)player.seekTo(d*v/1000,exact)};
- const sd=on=>()=>{seekDrag=on;if(fsOn){on?clearTimeout(fsT):fsCtl(true)}};
+ const sd=on=>()=>{seekDrag=on};
  {const sk=$('pcSeek');sk.addEventListener('pointerdown',sd(true));sk.addEventListener('touchstart',sd(true),{passive:true});['pointerup','pointercancel','touchend','touchcancel','change'].forEach(n=>sk.addEventListener(n,sd(false)))}
  $('pcSeek').addEventListener('input',e=>{const v=e.target.value,d=player?.getDuration?.()||0;if(d)$('pcT').textContent=mmss(d*v/1000)+' / '+mmss(d);if(busy)return;busy=true;seekTo(v,false);setTimeout(()=>{busy=false},120)});
  $('pcSeek').addEventListener('change',e=>seekTo(e.target.value,true))}
