@@ -1,4 +1,7 @@
-{"version":"1.20.2","date":"2026-12-19","releases":[
+{"version":"1.20.5","date":"2026-12-19","releases":[
+{"v":"1.20.5","date":"2026-12-19","notes":["The row of league links is back in the desktop top bar, with league colours on hover and selection and readable text while the colour fades in. Phones keep the menu button. The player bar changes stay."]},
+{"v":"1.20.4","date":"2026-12-19","notes":["The gold \"the Score\" in the app title is darker in light mode so it is easier to read."]},
+{"v":"1.20.3","date":"2026-12-19","notes":["Top bar text keeps good contrast while the league colour fades in: it switches between cream or dark, white and black as needed, for every league in dark and light mode."]},
 {"v":"1.20.2","date":"2026-12-19","notes":["The Choose highlights buttons now size to their content and sit on the left instead of stretching across the full width."]},
 {"v":"1.20.1","date":"2026-12-19","notes":["Matchweek, matchday and day headers are frosted on desktop too and take a tint and underline in the league colour. The league menu icons are the right size on desktop."]},
 {"v":"1.20.0","date":"2026-12-19","notes":["Desktop and phone now share the same header: a menu button opens the league list, with the league colour on the selected one. The player bar on desktop matches the phone: one-line title, mute beside close, no extra date line, no unmute label. The docked player, divider and keyboard shortcuts stay on wide screens."]},
