@@ -1,4 +1,5 @@
-{"version":"1.15.3","date":"2026-12-19","releases":[
+{"version":"1.15.4","date":"2026-12-19","releases":[
+{"v":"1.15.4","date":"2026-12-19","notes":["Video pane: removed the thin moving gold line under the mute and close buttons."]},
 {"v":"1.15.3","date":"2026-12-19","notes":["Tickets: the play triangle is now centred in its button."]},
 {"v":"1.15.2","date":"2026-12-19","notes":["Tickets: club crests are back to the earlier soft inset ring."]},
 {"v":"1.15.1","date":"2026-12-19","notes":["Tickets: club crests now sit deeper in their inset wells."]},
