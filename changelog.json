@@ -1,4 +1,6 @@
-{"version":"1.21.3","date":"2026-12-19","releases":[
+{"version":"1.21.5","date":"2026-12-19","releases":[
+{"v":"1.21.5","date":"2026-12-19","notes":["Removed our own full screen icon on desktop. YouTube's own full screen icon is left uncovered, as on phones."]},
+{"v":"1.21.4","date":"2026-12-19","notes":["The Tap for sound button now sits in the player bar, just left of the mute button, instead of over the video."]},
 {"v":"1.21.3","date":"2026-12-19","notes":["With the video docked on desktop, week, matchday and day headers now fill the whole list pane instead of leaving gaps at the sides."]},
 {"v":"1.21.2","date":"2026-12-19","notes":["Home page tag line: italic serif first line over a bold gold second line."]},
 {"v":"1.21.1","date":"2026-12-19","notes":["A large Tap for sound button appears on the video while it is muted, and goes away once sound is on."]},

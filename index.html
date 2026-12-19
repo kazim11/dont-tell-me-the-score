@@ -625,16 +625,8 @@ nav.tabs a[style][aria-current=page]{color:var(--ink)}nav.tabs a[style][aria-cur
 #pl .top{justify-content:flex-start}
 #pl .top #plT{flex:1;min-width:0}
 #pl .top #snd{margin-right:0}
-#fsb{display:none}
-@media(min-width:1100px){#box{position:relative}#fsb{display:grid;position:absolute;right:14px;bottom:88px;z-index:6;place-items:center;width:36px;height:36px;border:0;background:none;color:#fff;cursor:pointer;opacity:.9}#fsb:hover,#fsb:focus-visible{opacity:1;outline:none;color:var(--gold)}#timec{right:56px}}
-.fl{width:20px;height:13.3px;flex:none;border-radius:2px;outline:1px solid rgba(128,128,128,.55);outline-offset:0;margin-right:8px;vertical-align:-1px}
-h1 .fl{width:44px;height:29px;border-radius:3px;margin-right:14px;vertical-align:baseline;align-self:center}
-nav.top .fl{margin-right:7px}nav.top a{display:inline-flex;align-items:center}
-nav.tabs .ic .fl{width:22px;height:14.7px;margin:0}body.menu nav.tabs .ic .fl{width:24px;height:16px}
-.lcs .fl{margin-right:9px}
-#sndPill{position:absolute;left:50%;top:50%;z-index:3;translate:-50% -50%;display:flex;align-items:center;gap:10px;padding:14px 22px;border:0;border-radius:99px;background:var(--gold);color:#14100d;font:700 17px/1 "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.02em;white-space:nowrap;cursor:pointer;box-shadow:0 8px 26px rgba(0,0,0,.55),0 0 0 3px rgba(255,255,255,.18)}#sndPill[hidden]{display:none}
-@media(prefers-reduced-motion:no-preference){#sndPill{animation:pillPulse 1.6s ease-in-out infinite}@keyframes pillPulse{50%{transform:scale(1.07)}}}
-@media(max-width:360px){#sndPill{font-size:15px;padding:12px 18px}}
+/* Desktop: leave YouTube's own full screen icon uncovered, same as phones */
+@media(min-width:1100px){#timec{right:56px}}
 /* Light mode: more contrast */
 :root[data-theme=light] .tl{background:#fffefb;box-shadow:0 0 0 1px rgba(60,40,15,.28),0 10px 22px rgba(60,40,10,.26)}
 :root[data-theme=light] .tl-up{background:color-mix(in srgb,var(--h) 100%,#000 0%);background:oklch(from var(--h) calc(l - .02) calc(c * 1.25) h)}
@@ -674,15 +666,15 @@ nav.tabs .ic .fl{width:22px;height:14.7px;margin:0}body.menu nav.tabs .ic .fl{wi
 <main id="out"></main>
 </div>
 <footer>
-<details id="chg"><summary>Version <span id="ver">1.21.3</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.21.5</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
 <nav class="tabs" id="tabs" aria-label="Sections"></nav>
 
 <div id="pl" role="dialog" aria-modal="true" aria-label="Highlights player">
-<div class="top"><b id="plT"></b><button id="snd" type="button" hidden aria-label="Unmute"></button><button id="close" type="button" aria-label="Close video"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
-<div id="stage"><div id="box"><button id="fsb" type="button" aria-label="Full screen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button><div id="yt"></div><div id="shield" aria-hidden="true"><span>shh. title hidden</span></div><div id="timec" aria-hidden="true"></div><div id="botc" aria-hidden="true"></div><div id="tailc" aria-hidden="true">Last seconds hidden, so no other games show</div><button id="sndPill" type="button" hidden aria-label="Unmute, tap for sound"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path d="M16 9l5 6M21 9l-5 6"/></svg><span>Tap for sound</span></button>
+<div class="top"><b id="plT"></b><button id="sndPill" type="button" hidden aria-label="Unmute, tap for sound"><span>Tap for sound</span></button><button id="snd" type="button" hidden aria-label="Unmute"></button><button id="close" type="button" aria-label="Close video"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+<div id="stage"><div id="box"><div id="yt"></div><div id="shield" aria-hidden="true"><span>shh. title hidden</span></div><div id="timec" aria-hidden="true"></div><div id="botc" aria-hidden="true"></div><div id="tailc" aria-hidden="true">Last seconds hidden, so no other games show</div>
 <div id="adnote" hidden>Advert, your highlight starts next</div><div id="cover"><img class="wm" id="wm" alt="" hidden><div class="pb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg></div><div class="ld" aria-hidden="true"><b></b></div><div id="coverMsg">Tap to play</div><button id="nxt" type="button" hidden>Try the next source</button></div></div></div>
 <div id="pc" aria-label="Video controls"><button id="pcBack" type="button" aria-label="Back 10 seconds">-10</button><button id="pcPlay" type="button" aria-label="Play or pause"><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg></button><button id="pcFwd" type="button" aria-label="Forward 10 seconds">+10</button><input id="pcSeek" type="range" min="0" max="1000" value="0" aria-label="Position in the video"><span id="pcT"></span></div>
 <div id="src" role="radiogroup" aria-label="Choose highlights" hidden></div>
@@ -1071,7 +1063,6 @@ $('pcBack').addEventListener('click',()=>skip(-10));$('pcFwd').addEventListener(
  $('pcSeek').addEventListener('change',e=>seekTo(e.target.value,true))}
 const skip=d=>{if(player?.seekTo&&pReady)player.seekTo(Math.max(0,player.getCurrentTime()+d),true)};
 const fullscreen=()=>{const f=player&&player.getIframe&&player.getIframe();if(!f)return;const d=document,fe=d.fullscreenElement||d.webkitFullscreenElement;if(fe)(d.exitFullscreen||d.webkitExitFullscreen).call(d);else{const r=(f.requestFullscreen||f.webkitRequestFullscreen)?.call(f);r&&r.catch&&r.catch(()=>{})}};
-$('fsb').addEventListener('click',fullscreen);
 addEventListener('blur',()=>setTimeout(()=>{const a=document.activeElement;if(a&&a.tagName==='IFRAME'&&$('pl').classList.contains('on')){refocus=true;a.blur();window.focus();setTimeout(()=>{refocus=false},400)}},60));
 addEventListener('keydown',e=>{if(!$('pl').classList.contains('on')||e.ctrlKey||e.metaKey||e.altKey)return;
  const t=e.target,tag=t&&t.tagName;if(tag==='INPUT'||tag==='TEXTAREA'||tag==='SELECT'||t?.isContentEditable||t?.getAttribute?.('role')==='separator')return;
