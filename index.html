@@ -450,7 +450,7 @@ body:not(.dock) #pl{--ink:#eee4d3;--mute:#a3957f;--faint:#6f6354;--line:rgba(214
  #pc button:active{transform:scale(.94)}
  #pcPlay{background:var(--gold)!important;border-color:var(--gold)!important;color:#14100d!important}
  #pcPlay svg{width:20px;height:20px;fill:currentColor}#pcPlay .i-pause{display:none}#pcPlay.pl .i-pause{display:block}#pcPlay.pl .i-play{display:none}
- #pcSeek{flex:1;min-width:0;height:44px;accent-color:var(--gold);background:none}
+ #pcSeek{flex:1;min-width:0;height:44px;accent-color:var(--gold);background:none;touch-action:none}
  #pcT{flex:none;font:500 12px Inter,system-ui,sans-serif;color:var(--mute);font-variant-numeric:tabular-nums;min-width:74px;text-align:right}
  body.pin #pc{display:none}
  body.pin #src{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;padding:6px 12px 10px;max-width:none;margin:0;scrollbar-width:none}
@@ -598,7 +598,7 @@ body.pin,body.pin.nt{padding-bottom:24px;padding-top:var(--plh,0px)}
 <main id="out"></main>
 </div>
 <footer>
-<details id="chg"><summary>Version <span id="ver">1.12.12</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.12.13</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
@@ -904,7 +904,7 @@ const noCC=()=>{try{player.unloadModule('captions');player.unloadModule('cc');pl
 let lastT='';
 function watchTail(){clearInterval(tick);tick=setInterval(()=>{if(document.hidden||!player?.getDuration||!$('pl').classList.contains('on'))return;const d=player.getDuration(),t=player.getCurrentTime();{const h=d?mmss(t)+' <span>/ '+mmss(d)+'</span>':'';if(h!==lastT){lastT=h;$('timec').innerHTML=h}}
  const tail=d>30&&d-t<=12;$('box').classList.toggle('tail',tail&&playing);
- if(document.body.classList.contains('pin')){const sk=$('pcSeek');if(!sk.matches(':active')&&d)sk.value=Math.round(t/d*1000);$('pcT').textContent=d?mmss(t)+' / '+mmss(d):'';$('pcPlay').classList.toggle('pl',playing)}},400)}
+ if(document.body.classList.contains('pin')){const sk=$('pcSeek');if(!sk.matches(':active')&&!seekDrag&&d)sk.value=Math.round(t/d*1000);$('pcT').textContent=d?mmss(t)+' / '+mmss(d):'';$('pcPlay').classList.toggle('pl',playing)}},400)}
 async function openPlayer(id){cur=fx.find(f=>f.id===id);if(!cur)return;tm.start(!!player,pReady);
  {const wl=cur.sport==='nba'?'Week '+nbaWk(ukDate(cur)):cur.week?({epl:'Matchweek ',laliga:'Matchday ',ucl:'Matchday '}[cur.sport]||'Week ')+cur.week:'';const pt=$('plT');pt.textContent='';const k=document.createElement('small');k.textContent=[wl,cur.sport==='nba'?tlWhen(cur):shortDay(cur.date)].filter(Boolean).join(' · ');pt.append(k,cur.home+' v '+cur.away)}{const sp=sports.find(x=>x.key===cur.sport);$('wm').hidden=!sp?.logo;if(sp?.logo)$('wm').src=sp.logo}
  curVid=pickVid(cur);drawSrc();
@@ -944,7 +944,7 @@ $('cover').addEventListener('click',toggle);
 $('nxt').addEventListener('click',e=>{e.stopPropagation();const n=nextSrc();if(!n)return;blocked=false;curVid=n;drawSrc();if(pReady)go(true);else cover(true,'Tap to play')});
 $('snd').addEventListener('click',()=>{if(!player)return;player.unMute();player.setVolume(100);muted=false;soundOn=true;$('snd').hidden=true});
 // Our own full screen. Fills the viewport (turned sideways on a portrait phone). The covers sit inside #pl, so they stay.
-let fsOn=false,fsLand=false,fsT=0;
+let fsOn=false,fsLand=false,fsT=0,seekDrag=false;
 function fsLay(){if(!fsOn)return;const vw=innerWidth,vh=innerHeight;if(vw>vh)fsLand=true;else if(fsLand){fsExit();return}const rot=vw<vh,W=rot?vh:vw,H=rot?vw:vh,pic=Math.max(60,Math.min(W*9/16,H)),b=document.body.style;
  b.setProperty('--fw',W+'px');b.setProperty('--fh',H+'px');b.setProperty('--fpw',Math.round(pic*16/9)+'px');b.setProperty('--fsh',Math.round(pic)+'px');b.setProperty('--fmt',Math.max(0,Math.round((H-pic)/2))+'px');
  b.setProperty('--frot',rot?'rotate(90deg)':'none');b.setProperty('--fl',rot?vw+'px':'0px');sizeBox();requestAnimationFrame(sizeBox)}
@@ -964,6 +964,8 @@ $('close').addEventListener('click',closeP);
 $('pcBack').addEventListener('click',()=>skip(-10));$('pcFwd').addEventListener('click',()=>skip(10));$('pcPlay').addEventListener('click',()=>toggle());
 // The picture follows your finger while you drag the slider: a seek is sent about every 120 ms, and a final exact one when you let go
 {let busy=false;const seekTo=(v,exact)=>{if(!(player?.seekTo&&pReady))return;const d=player.getDuration()||0;if(d)player.seekTo(d*v/1000,exact)};
+ const sd=on=>()=>{seekDrag=on;if(fsOn){on?clearTimeout(fsT):fsCtl(true)}};
+ {const sk=$('pcSeek');sk.addEventListener('pointerdown',sd(true));sk.addEventListener('touchstart',sd(true),{passive:true});['pointerup','pointercancel','touchend','touchcancel','change'].forEach(n=>sk.addEventListener(n,sd(false)))}
  $('pcSeek').addEventListener('input',e=>{const v=e.target.value,d=player?.getDuration?.()||0;if(d)$('pcT').textContent=mmss(d*v/1000)+' / '+mmss(d);if(busy)return;busy=true;seekTo(v,false);setTimeout(()=>{busy=false},120)});
  $('pcSeek').addEventListener('change',e=>seekTo(e.target.value,true))}
 const skip=d=>{if(player?.seekTo&&pReady)player.seekTo(Math.max(0,player.getCurrentTime()+d),true)};
