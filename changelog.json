@@ -1,4 +1,7 @@
-{"version":"1.19.6","date":"2026-12-19","releases":[
+{"version":"1.20.2","date":"2026-12-19","releases":[
+{"v":"1.20.2","date":"2026-12-19","notes":["The Choose highlights buttons now size to their content and sit on the left instead of stretching across the full width."]},
+{"v":"1.20.1","date":"2026-12-19","notes":["Matchweek, matchday and day headers are frosted on desktop too and take a tint and underline in the league colour. The league menu icons are the right size on desktop."]},
+{"v":"1.20.0","date":"2026-12-19","notes":["Desktop and phone now share the same header: a menu button opens the league list, with the league colour on the selected one. The player bar on desktop matches the phone: one-line title, mute beside close, no extra date line, no unmute label. The docked player, divider and keyboard shortcuts stay on wide screens."]},
 {"v":"1.19.6","date":"2026-12-19","notes":["Desktop now uses the YouTube player's own full screen button, the same as on phones. The custom full screen button is removed."]},
 {"v":"1.19.5","date":"2026-12-19","notes":["Desktop full screen is more reliable: it uses the browser full screen, and if the browser refuses it the player fills the whole window instead. Press Esc to leave. The title covers stay on."]},
 {"v":"1.19.4","date":"2026-12-19","notes":["Home page tag line is now two lines: The cinema of sport. Spoiler free."]},
