@@ -14,7 +14,7 @@ ALIAS = {'Manchester City': ['man city', 'manchester city'], 'Manchester United'
          'Paris Saint-Germain': ['psg', 'paris'], 'Internazionale': ['inter'], 'Bayern Munich': ['bayern'],
          'Atlético Madrid': ['atletico', 'atleti'], 'Barcelona': ['barcelona', 'barca'], 'Borussia Dortmund': ['dortmund', 'bvb'],
          'Bodo/Glimt': ['bodo', 'glimt'], 'Nottingham Forest': ['forest', 'nottingham'], 'Tottenham Hotspur': ['tottenham', 'spurs'],
-         'Brighton & Hove Albion': ['brighton'], 'AFC Bournemouth': ['bournemouth'], 'Real Madrid': ['real madrid'],
+         'Brighton & Hove Albion': ['brighton'], 'AFC Bournemouth': ['bournemouth', 'b mouth', 'bmouth'], 'Real Madrid': ['real madrid'],
          'Real Betis': ['betis'], 'Racing Santander': ['racing'], 'Rayo Vallecano': ['rayo'], 'Celta Vigo': ['celta'],
          'AS Roma': ['roma'], 'Sporting CP': ['sporting'], 'RB Leipzig': ['leipzig'], 'PSV Eindhoven': ['psv'],
          'VfB Stuttgart': ['stuttgart'], 'FC Porto': ['porto'], 'LASK Linz': ['lask'], 'Viking FK': ['viking'],
