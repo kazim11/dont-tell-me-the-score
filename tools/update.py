@@ -19,7 +19,9 @@ def slug(t):
 
 def run(*cmd, quiet=False):
     r = subprocess.run([sys.executable, '-I', *cmd], capture_output=True, text=True, cwd=here)
-    if r.returncode: sys.exit(f"step failed: {os.path.basename(cmd[0])} (exit {r.returncode})")  # output withheld on purpose
+    if r.returncode:  # only the last line of the error is shown (error type, never data)
+        last = (r.stderr.strip().splitlines() or [''])[-1][:160]
+        sys.exit(f"step failed: {os.path.basename(cmd[0])} (exit {r.returncode}) {last}")
     return r.stdout
 
 # 1. finished / postponed
