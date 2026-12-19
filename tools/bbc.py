@@ -66,3 +66,32 @@ def link(fixtures):
             if available(old[0]['url'].rsplit('/', 1)[-1]): kept += 1
             else: del f['ext']; dropped += 1
     return added, kept, dropped
+
+
+MOTD_URL = 'https://www.bbc.co.uk/iplayer/episodes/b007t9y1/match-of-the-day'
+
+def motd(old=None):
+    """Match of the Day episodes as [{url, len, date, expires}], newest first. Only finished (not live) episodes still available.
+    Read: id, length text, the broadcast date shown on the page and the availability end time. Titles and descriptions are never kept."""
+    h = urllib.request.urlopen(urllib.request.Request(MOTD_URL, headers={'User-Agent': UA}), timeout=30).read().decode('utf8', 'ignore')
+    for m in re.finditer(r'<script[^>]*>(.*?)</script>', h, re.S):
+        if '__IPLAYER_REDUX_STATE__' in m.group(1):
+            s = m.group(1); d = json.loads(s[s.index('{'):s.rindex('}') + 1]); break
+    else:
+        raise SystemExit('BBC page data not found')
+    now = datetime.datetime.now(datetime.timezone.utc); out = {}
+    for x in (old or []): out[x['url']] = x
+    for r in d['entities']['results']:
+        e = r['episode']
+        if e.get('live'): continue
+        v = (e.get('versions') or [{}])[0]
+        dm = re.fullmatch(r'(\d\d)/(\d\d)/(\d{4})', str((e.get('subtitle') or {}).get('default', '')).strip())
+        end = str((v.get('availability') or {}).get('end', ''))
+        if not dm or not end: continue
+        out['https://www.bbc.co.uk/iplayer/episode/' + e['id']] = {'url': 'https://www.bbc.co.uk/iplayer/episode/' + e['id'], 'len': dur(v),
+            'date': f"{dm.group(3)}-{dm.group(2)}-{dm.group(1)}", 'expires': end}
+    def alive(x):
+        t = datetime.datetime.fromisoformat(x['expires'].replace('Z', '+00:00'))
+        return (t if t.tzinfo else t.replace(tzinfo=datetime.timezone.utc)) > now
+    keep = [x for x in out.values() if alive(x)]
+    return sorted(keep, key=lambda x: x['date'], reverse=True)
