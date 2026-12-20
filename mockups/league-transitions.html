@@ -1,0 +1,108 @@
+<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>League page transitions: mock-ups</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=Newsreader:ital,wght@1,500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:#121214;color:#fff;font:14px "Space Grotesk",system-ui,sans-serif;padding:20px 16px 60px}
+.wrap{max-width:1040px;margin:0 auto}
+h1{font:500 26px/1.1 "Space Grotesk";margin:0 0 6px}p.lead{margin:0 0 18px;color:#d1d1d6;line-height:1.5;max-width:70ch}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 14px}
+.grp{display:flex;border:1px solid rgba(255,255,255,.25);border-radius:99px;padding:3px;gap:2px}
+.grp button,.rp{border:0;background:none;color:#d1d1d6;font:600 12px "Space Grotesk";letter-spacing:.04em;padding:8px 14px;border-radius:99px;cursor:pointer}
+.grp button[aria-pressed=true]{background:#e3bf6a;color:#17120e}
+.rp{background:#fff;color:#111;padding:9px 18px}
+.desc{margin:0 0 16px;padding:12px 14px;border-left:3px solid #e3bf6a;background:rgba(255,255,255,.06);border-radius:4px;line-height:1.5;color:#e5e5ea;max-width:78ch}
+.desc b{color:#fff}
+.hint{font:700 10px "Space Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:#aeaeb2;margin:0 0 8px}
+.frame{display:flex;justify-content:center}
+.dev{position:relative;overflow:hidden;border:1px solid rgba(255,255,255,.25);border-radius:14px;transform-origin:top center}
+.dev.phone{width:390px;height:720px}.dev.desk{width:980px;height:600px}
+/* theme tokens, same as the site */
+.stage{--bg:#1c1c1e;--card:#2c2c2e;--ink:#fff;--mute:#d1d1d6;--faint:#aeaeb2;--line:rgba(255,255,255,.22);--gold:#e3bf6a;--r:6px;--ease:cubic-bezier(.25,.6,.3,1);background:var(--bg);color:var(--ink)}
+.stage[data-theme=light]{--bg:#f4eee3;--card:#fbf7ef;--ink:#1d1712;--mute:#6b5f50;--faint:#968a78;--line:rgba(70,48,24,.14);--gold:#94702a}
+.scr{position:absolute;inset:0;overflow:hidden}
+.top{display:flex;align-items:center;justify-content:space-between;height:56px;padding:0 20px;border-bottom:1px solid var(--line);font:700 11px "Space Mono",monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+.top b{font:500 16px "Space Grotesk";letter-spacing:0;text-transform:none;color:var(--ink)}
+.pad{padding:22px 20px}
+.tg1{display:block;font:italic 500 28px/1 Newsreader,Georgia,serif}.tg2{display:block;font:700 26px/1.05 "Space Grotesk";letter-spacing:-.02em;color:var(--gold);margin-top:2px}
+.lmh{margin:24px 0 10px;font:700 10px "Space Mono",monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+.home,.page{position:absolute;inset:0;background:var(--bg)}
+.page{visibility:hidden}
+.lmenu{display:grid;grid-template-columns:1fr;gap:12px}.desk .lmenu{grid-template-columns:1fr 1fr}
+.lcard{display:flex;align-items:center;gap:16px;height:104px;padding:18px 18px 18px 20px;border-radius:var(--r);background:var(--c);color:#fff;box-shadow:0 6px 14px rgba(0,0,0,.22);border:0;text-align:left;font:inherit;cursor:pointer;width:100%}
+.lcard .t{flex:1;display:grid;gap:3px}.lcard b{font:500 22px/1.15 "Space Grotesk"}.lcard small{font:600 11px "Space Grotesk";letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.82)}
+.lcard svg{width:18px;height:18px;color:rgba(255,255,255,.85)}
+.hd{display:flex;align-items:center;gap:14px;height:104px;padding:0 20px;background:var(--c);color:#fff}
+.hd .back{font-size:22px;line-height:1;cursor:pointer;border:0;background:none;color:#fff;padding:6px}
+.hd .t{display:grid;gap:3px}.hd b{font:500 30px/1.1 "Space Grotesk";letter-spacing:-.015em}.hd small{font:600 11px "Space Grotesk";letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.82)}
+.gh{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--ink);padding-bottom:10px}.gh h2{margin:0;font:500 22px "Space Grotesk"}.gh small{font:600 11px "Space Grotesk";letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}.desk .tiles{grid-template-columns:repeat(4,1fr)}
+.tl{height:150px;border-radius:8px;background:var(--h);color:#fff;padding:12px;display:flex;flex-direction:column;justify-content:space-between}
+.tl .cr{display:flex}.tl .cr i{width:26px;height:26px;border-radius:50%;background:rgba(255,255,255,.9);color:#222;display:grid;place-items:center;font:700 9px "Space Mono",monospace;font-style:normal}.tl .cr i+i{margin-left:-6px}
+.tl b{display:block;font:500 17px/1.15 "Space Grotesk"}.tl span{font:600 10px "Space Grotesk";letter-spacing:.1em;text-transform:uppercase;opacity:.85}
+.fly,.wash{position:absolute;z-index:5;pointer-events:none}
+.wash{background:var(--c)}
+.fly{display:flex;align-items:center;gap:16px;background:var(--c);color:#fff;border-radius:var(--r);overflow:hidden}
+.fly .t{display:grid;gap:3px;padding-left:20px}.fly b{font:500 22px/1.15 "Space Grotesk"}.fly small{font:600 11px "Space Grotesk";letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.82)}
+.note{margin-top:14px;color:#aeaeb2;font-size:12px;line-height:1.5;max-width:78ch}
+</style></head><body><div class="wrap">
+<h1>League page transitions</h1>
+<p class="lead">Three quiet ways for a league page to open after you tap a league on the home screen. Tap a league card inside the frame, or press Replay. Everything is placeholder content, with no results or scores.</p>
+<div class="bar">
+ <div class="grp" id="go" role="group" aria-label="Option"><button data-v="a" aria-pressed="true">A Fade</button><button data-v="b" aria-pressed="false">B Colour grows</button><button data-v="c" aria-pressed="false">C Card becomes header</button></div>
+ <div class="grp" id="gd" role="group" aria-label="Device"><button data-v="phone" aria-pressed="true">Phone</button><button data-v="desk" aria-pressed="false">Desktop</button></div>
+ <div class="grp" id="gt" role="group" aria-label="Theme"><button data-v="dark" aria-pressed="true">Dark</button><button data-v="light" aria-pressed="false">Light</button></div>
+ <button class="rp" id="rp">Replay ↻</button>
+</div>
+<div class="desc" id="desc"></div>
+<p class="hint">Tap any league card in the frame</p>
+<div class="frame" id="frame"><div class="dev phone stage" id="dev" data-theme="dark"><div class="scr" id="scr"></div></div></div>
+<p class="note">If your device has "Reduce motion" switched on, the app would use a plain instant swap instead. This page follows that setting too, so you may see no movement if it is on.</p>
+</div>
+<script>
+const LG=[{k:'laliga',n:'La Liga',r:'Spain',c:'#c8102e',t:[['Barcelona','Sevilla','BA','SE','#7a2a46'],['Real Madrid','Valencia','RM','VA','#5a5560'],['Villarreal','Girona','VI','GI','#8a7a1e'],['Real Betis','Osasuna','RB','OS','#2e6b3a']]},
+{k:'epl',n:'Premier League',r:'England',c:'#3d195b',t:[['Arsenal','Everton','AR','EV','#8a2c2c'],['Liverpool','Fulham','LI','FU','#8a2c2c'],['Chelsea','Brentford','CH','BR','#2c4a8a'],['Newcastle','Leeds','NE','LE','#444a50']]},
+{k:'ucl',n:'Champions League',r:'Europe',c:'#2f5bc4',t:[['Bayern','Napoli','BA','NA','#8a2c2c'],['Inter','Porto','IN','PO','#2c4a8a'],['PSG','Lille','PS','LI','#2c3a6a'],['Dortmund','Lens','DO','LE','#8a7a1e']]},
+{k:'nba',n:'NBA',r:'United States',c:'#1d428a',t:[['Celtics','Knicks','BO','NY','#2e6b3a'],['Lakers','Suns','LA','PH','#6a4a8a'],['Heat','Bucks','MI','MI','#8a2c2c'],['Nuggets','Spurs','DE','SA','#2c4a8a']]}];
+const D={a:'<b>A. Fade through.</b> The league list fades out softly while the league page fades in with a tiny 8 px rise. One gentle movement, about 0.45 s. The calmest option and the cheapest to build.',
+b:'<b>B. Colour grows.</b> The card you tapped swells outward in its own colour until it fills the screen, then settles back to reveal the league page, which has the same colour in its header. About 0.55 s. The boldest of the three, with no bounce.',
+c:'<b>C. Card becomes header.</b> The tapped card itself glides up into the league page header while the other cards fade away and the page fades in beneath. About 0.55 s. The most connected feel; on the real site it would use the browser View Transitions feature.'};
+const st={o:'a',d:'phone',t:'dark',busy:false,cur:LG[0]};
+const $=s=>document.querySelector(s),scr=$('#scr'),dev=$('#dev'),frame=$('#frame');
+const reduce=()=>matchMedia('(prefers-reduced-motion:reduce)').matches;
+const chev='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg>';
+function build(){scr.innerHTML=`<div class="home" id="home"><div class="top"><b>Don't Tell Me the Score</b><span>Home</span></div><div class="pad"><span class="tg1">The drama of sport.</span><span class="tg2">No spoilers.</span><div class="lmh">Leagues</div><div class="lmenu" id="menu">${LG.map(l=>`<button class="lcard" data-k="${l.k}" style="--c:${l.c}"><span class="t"><b>${l.n}</b><small>${l.r}</small></span>${chev}</button>`).join('')}</div></div></div>
+<div class="page" id="page"><div class="top"><b>Don't Tell Me the Score</b><span>League</span></div><div class="hd" id="hd"><button class="back" id="bk" aria-label="Back">‹</button><span class="t"><b id="hn"></b><small id="hr"></small></span></div><div class="pad" id="body"><div class="gh"><h2>Matchday 18</h2><small>4 games</small></div><div class="tiles" id="tiles"></div></div></div>`;
+ scr.querySelectorAll('.lcard').forEach(b=>b.onclick=()=>go(LG.find(l=>l.k===b.dataset.k)));$('#bk').onclick=reset}
+function fill(l){$('#hn').textContent=l.n;$('#hr').textContent=l.r;$('#hd').style.setProperty('--c',l.c);$('#hd').style.background=l.c;$('#tiles').innerHTML=l.t.map(t=>`<div class="tl" style="--h:${t[4]}"><div class="cr"><i>${t[2]}</i><i>${t[3]}</i></div><div><b>${t[0]}</b><b>v ${t[1]}</b><span style="display:block;margin-top:6px">Sat 20:00</span></div></div>`).join('')}
+const sc=()=>dev.getBoundingClientRect().width/dev.offsetWidth||1;
+function rel(el){const a=el.getBoundingClientRect(),b=scr.getBoundingClientRect(),s=sc();return{x:(a.left-b.left)/s,y:(a.top-b.top)/s,w:a.width/s,h:a.height/s}}
+const T={e:'cubic-bezier(.25,.6,.3,1)',fill:'both'};
+const fin=a=>a.finished.catch(()=>{});
+async function go(l){if(st.busy)return;st.busy=true;st.cur=l;const home=$('#home'),page=$('#page'),card=scr.querySelector(`.lcard[data-k="${l.k}"]`);fill(l);
+ const R=reduce(),d=ms=>R?1:ms;
+ if(st.o==='a'){const o=home.animate([{opacity:1},{opacity:0}],{duration:d(220),easing:'ease-out',fill:'forwards'});await fin(o);page.style.visibility='visible';await fin(page.animate([{opacity:0,transform:'translateY(8px)'},{opacity:1,transform:'none'}],{duration:d(280),easing:T.e,fill:'forwards'}))}
+ if(st.o==='b'){const r=rel(card),W=scr.offsetWidth,H=scr.offsetHeight,w=document.createElement('div');w.className='wash';w.style.cssText=`left:0;top:0;width:${W}px;height:${H}px;--c:${l.c}`;scr.append(w);
+  page.style.visibility='visible';page.style.opacity=0;
+  const from=`inset(${r.y}px ${W-r.x-r.w}px ${H-r.y-r.h}px ${r.x}px round 6px)`;
+  await fin(w.animate([{clipPath:from},{clipPath:'inset(0 0 0 0 round 0px)'}],{duration:d(380),easing:'cubic-bezier(.4,0,.2,1)',fill:'forwards'}));
+  page.style.opacity=1;home.style.visibility='hidden';
+  await fin(w.animate([{opacity:1},{opacity:0}],{duration:d(260),easing:'ease-out',fill:'forwards'}));w.remove()}
+ if(st.o==='c'){const r=rel(card);page.style.visibility='visible';page.style.opacity=1;const hd=$('#hd'),body=$('#body');hd.style.opacity=0;body.style.opacity=0;const h=rel(hd);
+  const f=document.createElement('div');f.className='fly';f.style.cssText=`left:${r.x}px;top:${r.y}px;width:${r.w}px;height:${r.h}px;--c:${l.c}`;f.innerHTML=`<span class="t"><b>${l.n}</b><small>${l.r}</small></span>`;scr.append(f);card.style.visibility='hidden';
+  page.animate([{opacity:0},{opacity:1}],{duration:d(1),fill:'both'});
+  const others=[...scr.querySelectorAll('.lcard,.tg1,.tg2,.lmh')].filter(x=>x!==card);
+  others.forEach(x=>x.animate([{opacity:1},{opacity:0}],{duration:d(240),easing:'ease-out',fill:'forwards'}));
+  const fl=f.animate([{left:r.x+'px',top:r.y+'px',width:r.w+'px',height:r.h+'px',borderRadius:'6px'},{left:h.x+'px',top:h.y+'px',width:h.w+'px',height:h.h+'px',borderRadius:'0px'}],{duration:d(520),easing:'cubic-bezier(.4,0,.2,1)',fill:'forwards'});
+  setTimeout(()=>body.animate([{opacity:0,transform:'translateY(8px)'},{opacity:1,transform:'none'}],{duration:d(320),easing:T.e,fill:'forwards'}),d(240));
+  await fin(fl);hd.style.opacity=1;await new Promise(z=>setTimeout(z,d(60)));f.remove();home.style.visibility='hidden';await new Promise(z=>setTimeout(z,d(280)))}
+ st.busy=false}
+function reset(){st.busy=false;build()}
+function fit(){const av=Math.min(innerWidth-32,1000),w=st.d==='desk'?980:390,s=Math.min(1,av/w);dev.style.transform=s<1?`scale(${s})`:'';frame.style.height=(dev.offsetHeight*s)+'px'}
+function set(g,key,v){st[key]=v;document.querySelectorAll(`#${g} button`).forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v))}
+function apply(){dev.className='dev stage '+st.d;dev.dataset.theme=st.t;$('#desc').innerHTML=D[st.o];reset();fit()}
+$('#go').onclick=e=>{const b=e.target.closest('button');if(!b)return;set('go','o',b.dataset.v);apply()};
+$('#gd').onclick=e=>{const b=e.target.closest('button');if(!b)return;set('gd','d',b.dataset.v);apply()};
+$('#gt').onclick=e=>{const b=e.target.closest('button');if(!b)return;set('gt','t',b.dataset.v);apply()};
+$('#rp').onclick=async()=>{reset();await new Promise(z=>setTimeout(z,350));go(st.cur)};
+addEventListener('resize',fit);apply();
+</script></body></html>
