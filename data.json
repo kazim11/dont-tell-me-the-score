@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T09:00:39Z",
+ "updated": "2026-12-20T17:46:23Z",
  "sports": [
   {
    "key": "laliga",
@@ -126,7 +126,7 @@
    "season": "2026-27",
    "rating": 4,
    "story": "Barcelona visit La Rosaleda as leaders. Table: Málaga are bottom on 5 points, while Barcelona top the league on 45. The biggest gap in the division, first against last. Head-to-head: Last 5 meetings, Málaga won 1, Barcelona won 3, 1 draw. Most recent, March 2018: Barcelona won.",
-   "score": 8.9,
+   "score": 8.0,
    "vid": "HsNS4223-gg",
    "vids": [
     {
@@ -150,7 +150,7 @@
    "season": "2026-27",
    "rating": 2,
    "story": "Racing Santander, one of the ten founding clubs of La Liga, travel to the Benito Villamarín. Table: Betis are 4th on 30 points, holding a Champions League place, and Racing are 10th on 20. Head-to-head: Last 5 meetings, Real Betis won 4, 1 draw. Most recent, December 2018: Real Betis won.",
-   "score": 4.6,
+   "score": 4.8,
    "ko": "2026-12-12T20:00:00Z",
    "vids": [
     {
@@ -174,7 +174,7 @@
    "season": "2026-27",
    "rating": 2,
    "story": "Villarreal welcome Rayo Vallecano to the Estadio de la Cerámica. Table: Villarreal are 8th on 21 points and Rayo 13th on 18, with only three points between them. Head-to-head: Last 5 meetings, Villarreal won 3, Rayo Vallecano won 1, 1 draw. Most recent, May 2026: Rayo Vallecano won.",
-   "score": 4.0,
+   "score": 4.4,
    "vid": "xsM-clkyf8c",
    "vids": [
     {
@@ -198,7 +198,7 @@
    "season": "2026-27",
    "rating": 4,
    "story": "Valencia make the trip to the Metropolitano. Table: Atlético are 3rd on 34 points, chasing the top two, and Valencia are 15th on 16, keen to stay clear of the bottom three. Head-to-head: Last 5 meetings, Atlético Madrid won 5. Most recent, May 2026: Atlético Madrid won.",
-   "score": 8.0,
+   "score": 8.9,
    "vid": "xp3-4_XX6Wg",
    "vids": [
     {
@@ -228,7 +228,7 @@
    "season": "2026-27",
    "rating": 2,
    "story": "Athletic Club travel to Riazor, Deportivo's home on the Atlantic seafront. Table: Deportivo are 12th on 18 points and Athletic 7th on 23, eyeing a European place. Head-to-head: Last 5 meetings, Deportivo La Coruña won 1, Athletic Club won 3, 1 draw. Most recent, April 2018: Deportivo La Coruña won.",
-   "score": 5.3,
+   "score": 5.1,
    "vids": [
     {
      "id": "Y29cR5vm5Co",
@@ -297,9 +297,9 @@
    "week": 16,
    "num": 10,
    "season": "2026-27",
-   "rating": 3,
+   "rating": 2,
    "story": "Monday night closes Matchday 16 in Barcelona. Table: Espanyol are 14th on 17 points and Celta 16th on 13, so both want breathing space above the bottom three. Head-to-head: Last 5 meetings, Espanyol won 3, Celta Vigo won 1, 1 draw. Most recent, February 2026: a draw.",
-   "score": 6.0,
+   "score": 5.9,
    "ko": "2026-12-14T20:00:00Z",
    "vids": [],
    "vid": ""
@@ -326,7 +326,7 @@
    ],
    "vid": "jyed6Cke-VM",
    "rating": 2,
-   "score": 5.9
+   "score": 5.5
   },
   {
    "sport": "laliga",
@@ -374,7 +374,7 @@
    ],
    "vid": "r8jZPhz2x6o",
    "rating": 3,
-   "score": 7.0
+   "score": 6.5
   },
   {
    "sport": "laliga",
@@ -398,7 +398,7 @@
    ],
    "vid": "mW3jn8k9kRQ",
    "rating": 3,
-   "score": 6.5
+   "score": 6.0
   },
   {
    "sport": "laliga",
@@ -406,15 +406,23 @@
    "home": "Rayo Vallecano",
    "away": "Málaga",
    "comp": "La Liga",
-   "state": "pre",
+   "state": "done",
    "ko": "2026-12-20T13:00:00Z",
    "id": "laliga-2026-12-20-rayo-vallecano",
    "week": 17,
    "num": 5,
    "season": "2026-27",
    "story": "Vallecas is a proper neighbourhood ground in working-class Madrid, famous for the wall behind one goal where a stand would normally be. Málaga visit from the Costa del Sol. Table: Rayo are 14th on 18 points. Málaga are in the bottom three, so this is a big one for both ends of the lower half. Head-to-head: Last 5 meetings, Rayo Vallecano won 1, Málaga won 1, 3 drawn. Most recent, February 2021: Málaga won.",
-   "vids": [],
-   "vid": ""
+   "vids": [
+    {
+     "id": "OaVHwkWh0cM",
+     "src": "Premier Sports",
+     "len": 305
+    }
+   ],
+   "vid": "OaVHwkWh0cM",
+   "rating": 3,
+   "score": 7.0
   },
   {
    "sport": "laliga",
@@ -422,15 +430,23 @@
    "home": "Celta Vigo",
    "away": "Atlético Madrid",
    "comp": "La Liga",
-   "state": "pre",
+   "state": "done",
    "ko": "2026-12-20T15:15:00Z",
    "id": "laliga-2026-12-20-celta-vigo",
    "week": 17,
    "num": 6,
    "season": "2026-27",
    "story": "Atlético Madrid travel to Balaídos in Vigo, on Galicia's Atlantic coast, for a Sunday afternoon game at one of the league's more distant away days. Table: Atlético are 3rd on 35 points. Celta are 16th on 14, just above the relegation places. Head-to-head: Last 5 meetings, Celta Vigo won 1, Atlético Madrid won 2, 2 drawn. Most recent, May 2026: Celta Vigo won.",
-   "vids": [],
-   "vid": ""
+   "vids": [
+    {
+     "id": "5_aUFsZqpNk",
+     "src": "Premier Sports",
+     "len": 248
+    }
+   ],
+   "vid": "5_aUFsZqpNk",
+   "rating": 2,
+   "score": 4.0
   },
   {
    "sport": "laliga",
@@ -1564,7 +1580,7 @@
    "story": "Brentford visit Craven Cottage. This is a West London derby. Table: Fulham are 16th on 13 points and Brentford are 6th on 22. Head-to-head: Last 5 meetings, Fulham won 3, 2 drawn. Most recent, April 2026: a draw.",
    "num": 1,
    "rating": 2,
-   "score": 4.8,
+   "score": 4.6,
    "vids": [
     {
      "id": "VHh5iRImTiw",
@@ -1588,7 +1604,7 @@
    "story": "Newcastle United visit Portman Road. Table: Ipswich Town are 17th on 12 points and Newcastle United are 12th on 19. Head-to-head: Last 5 meetings, Ipswich Town won 1, Newcastle United won 3, 1 draw. Most recent, April 2025: Newcastle United won.",
    "num": 2,
    "rating": 1,
-   "score": 3.3,
+   "score": 3.4,
    "vids": [
     {
      "id": "0DGSrNt-w14",
@@ -1612,7 +1628,7 @@
    "story": "Leeds United visit Anfield. Table: Liverpool are 3rd on 25 points and Leeds United are 5th on 23. Head-to-head: Last 5 meetings, Liverpool won 1, Leeds United won 2, 2 drawn. Most recent, August 2026: Leeds United won.",
    "num": 3,
    "rating": 2,
-   "score": 5.1,
+   "score": 5.0,
    "vids": [
     {
      "id": "HPXkPNdYqPU",
@@ -1726,8 +1742,8 @@
    "week": 15,
    "story": "Nottingham Forest visit Stadium of Light. Table: Sunderland are 17th on 12 points and Nottingham Forest are 15th on 14. Head-to-head: Last 5 meetings, Sunderland won 2, Nottingham Forest won 2, 1 draw. Most recent, April 2026: Nottingham Forest won.",
    "num": 7,
-   "rating": 3,
-   "score": 6.0,
+   "rating": 2,
+   "score": 5.9,
    "vids": [
     {
      "id": "cv8KIaaxmHk",
@@ -1758,7 +1774,7 @@
    "story": "Aston Villa visit Coventry Building Society Arena. Table: Coventry City are 15th on 15 points and Aston Villa are 12th on 19. Head-to-head: One previous meeting, September 2026: Aston Villa won.",
    "num": 8,
    "rating": 3,
-   "score": 7.5,
+   "score": 6.2,
    "vids": [
     {
      "id": "ABDt8BrBzow",
@@ -1789,7 +1805,7 @@
    "story": "Manchester United visit Selhurst Park. Table: Crystal Palace are 20th on 8 points and Manchester United are 19th on 11. Points matter at the wrong end of the table. Head-to-head: Last 5 meetings, Crystal Palace won 2, Manchester United won 2, 1 draw. Most recent, March 2026: Manchester United won.",
    "num": 9,
    "rating": 3,
-   "score": 6.8,
+   "score": 7.1,
    "vids": [
     {
      "id": "Vb5cnBk47A4",
@@ -1858,7 +1874,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.6,
+   "score": 6.8,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -1951,7 +1967,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.2,
+   "score": 6.6,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -1999,12 +2015,21 @@
    "home": "Brighton & Hove Albion",
    "away": "Ipswich Town",
    "comp": "Premier League",
-   "state": "pre",
-   "vid": "",
+   "state": "done",
+   "vid": "SZcruJcU228",
    "season": "2026-27",
    "week": 16,
    "story": "Ipswich Town visit American Express Stadium. Table: Brighton & Hove Albion are 3rd on 27 points and Ipswich Town are 18th on 12. Points matter at the wrong end of the table. Head-to-head: Last 5 meetings, Brighton & Hove Albion won 1, Ipswich Town won 1, 3 drawn. Most recent, January 2025: Brighton & Hove Albion won.",
-   "num": 6
+   "num": 6,
+   "vids": [
+    {
+     "id": "SZcruJcU228",
+     "src": "Sky Sports Premier League",
+     "len": 183
+    }
+   ],
+   "rating": 2,
+   "score": 4.0
   },
   {
    "id": "epl-2026-12-20-nottingham-forest",
@@ -2014,12 +2039,21 @@
    "home": "Nottingham Forest",
    "away": "Everton",
    "comp": "Premier League",
-   "state": "pre",
-   "vid": "",
+   "state": "done",
+   "vid": "jMinCBLzeJk",
    "season": "2026-27",
    "week": 16,
    "story": "Everton visit The City Ground. Table: Nottingham Forest are 14th on 15 points and Everton are 13th on 18. Head-to-head: Last 5 meetings, Nottingham Forest won 1, Everton won 4. Most recent, December 2025: Everton won.",
-   "num": 7
+   "num": 7,
+   "vids": [
+    {
+     "id": "jMinCBLzeJk",
+     "src": "Sky Sports Premier League",
+     "len": 195
+    }
+   ],
+   "rating": 2,
+   "score": 5.3
   },
   {
    "id": "epl-2026-12-20-sunderland",
@@ -2029,12 +2063,21 @@
    "home": "Sunderland",
    "away": "Crystal Palace",
    "comp": "Premier League",
-   "state": "pre",
-   "vid": "",
+   "state": "done",
+   "vid": "HfqaMIGMCLA",
    "season": "2026-27",
    "week": 16,
    "story": "Crystal Palace visit Stadium of Light. Table: Sunderland are 17th on 13 points and Crystal Palace are 20th on 11. Points matter at the wrong end of the table. Head-to-head: Last 5 meetings, Sunderland won 2, Crystal Palace won 2, 1 draw. Most recent, December 2026: Crystal Palace won.",
-   "num": 8
+   "num": 8,
+   "vids": [
+    {
+     "id": "HfqaMIGMCLA",
+     "src": "Sky Sports Premier League",
+     "len": 197
+    }
+   ],
+   "rating": 4,
+   "score": 8.9
   },
   {
    "id": "epl-2026-12-20-arsenal",
@@ -2351,7 +2394,7 @@
    "story": "Ipswich Town visit Coventry Building Society Arena. Table: Coventry City are 16th on 12 points and Ipswich Town are 15th on 12. Head-to-head: Last 5 meetings, Ipswich Town won 5. Most recent, December 2025: Ipswich Town won.",
    "num": 1,
    "rating": 1,
-   "score": 2.6,
+   "score": 2.5,
    "vids": [
     {
      "id": "JkUqJbGTTfA",
@@ -2375,7 +2418,7 @@
    "story": "Crystal Palace visit Stamford Bridge. This is a London derby. Table: Chelsea are 11th on 16 points and Crystal Palace are 20th on 7. Head-to-head: Last 5 meetings, Chelsea won 2, 3 drawn. Most recent, January 2026: Chelsea won.",
    "num": 2,
    "rating": 4,
-   "score": 8.0,
+   "score": 8.2,
    "vids": [
     {
      "id": "KiKsF7pZyp0",
@@ -2403,8 +2446,8 @@
    "week": 13,
    "story": "Nottingham Forest visit The MKM Stadium. Table: Hull City are 9th on 17 points and Nottingham Forest are 14th on 12. Head-to-head: Last 5 meetings, Hull City won 1, Nottingham Forest won 3, 1 draw. Most recent, May 2022: a draw.",
    "num": 3,
-   "rating": 2,
-   "score": 4.0,
+   "rating": 1,
+   "score": 3.1,
    "vids": [
     {
      "id": "zyKFTdDde7o",
@@ -2433,7 +2476,7 @@
    "story": "Sunderland visit Anfield. Table: Liverpool are 4th on 22 points and Sunderland are 18th on 9. Head-to-head: Last 5 meetings, Liverpool won 3, 2 drawn. Most recent, July 2026: Liverpool won.",
    "num": 4,
    "rating": 3,
-   "score": 7.1,
+   "score": 7.5,
    "vids": [
     {
      "id": "hRdVoQOVDlg",
@@ -2528,8 +2571,8 @@
    "week": 13,
    "story": "Arsenal visit Gtech Community Stadium. This is a London derby. Table: Brentford are 6th on 20 points and Arsenal are 1st on 29. Head-to-head: Last 5 meetings, Arsenal won 3, 2 drawn. Most recent, February 2026: a draw.",
    "num": 8,
-   "rating": 3,
-   "score": 7.9,
+   "rating": 4,
+   "score": 8.0,
    "vids": [
     {
      "id": "l1sh5Wbc97U",
@@ -2552,8 +2595,8 @@
    "week": 13,
    "story": "Manchester United visit St. James' Park. Table: Newcastle United are 12th on 16 points and Manchester United are 19th on 8. Head-to-head: Last 5 meetings, Newcastle United won 3, Manchester United won 2. Most recent, March 2026: Newcastle United won.",
    "num": 9,
-   "rating": 2,
-   "score": 5.9,
+   "rating": 3,
+   "score": 6.0,
    "vids": [
     {
      "id": "ByF7wk7r4pc",
@@ -2600,8 +2643,8 @@
    "week": 14,
    "story": "Liverpool visit Stamford Bridge. Table: Chelsea are 9th on 19 points and Liverpool are 3rd on 25. Head-to-head: Last 5 meetings, Chelsea won 2, Liverpool won 2, 1 draw. Most recent, October 2026: Liverpool won.",
    "num": 1,
-   "rating": 4,
-   "score": 8.9,
+   "rating": 3,
+   "score": 7.3,
    "vids": [
     {
      "id": "8iuPVFsovyw",
@@ -2625,7 +2668,7 @@
    "story": "Hull City visit Vitality Stadium. Table: AFC Bournemouth are 5th on 22 points and Hull City are 11th on 18. Head-to-head: Last 5 meetings, AFC Bournemouth won 1, Hull City won 3, 1 draw. Most recent, January 2022: Hull City won.",
    "num": 2,
    "rating": 1,
-   "score": 3.0,
+   "score": 2.8,
    "vids": [
     {
      "id": "YapgMGlHXLc",
@@ -2702,7 +2745,7 @@
    "story": "Coventry City visit Old Trafford. Table: Manchester United are 19th on 8 points and Coventry City are 14th on 15. Head-to-head: Last 2 meetings, Manchester United won 1, Coventry City won 1. Most recent, April 2024: Manchester United won.",
    "num": 5,
    "rating": 2,
-   "score": 4.6,
+   "score": 4.8,
    "vids": [
     {
      "id": "1xmuhIapujI",
@@ -2755,7 +2798,7 @@
    "story": "Manchester City visit Gtech Community Stadium. Table: Brentford are 6th on 21 points and Manchester City are 2nd on 26. Head-to-head: Last 5 meetings, Manchester City won 4, 1 draw. Most recent, May 2026: Manchester City won.",
    "num": 7,
    "rating": 4,
-   "score": 8.6,
+   "score": 8.7,
    "vids": [
     {
      "id": "yhukQhrH0Qc",
@@ -2779,7 +2822,7 @@
    "story": "Fulham visit Hill Dickinson Stadium. Table: Everton are 13th on 17 points and Fulham are 16th on 12. Head-to-head: Last 5 meetings, Everton won 3, 2 drawn. Most recent, February 2026: Everton won.",
    "num": 8,
    "rating": 4,
-   "score": 8.3,
+   "score": 8.4,
    "vids": [
     {
      "id": "PAmpOJ7VRMA",
@@ -2803,7 +2846,7 @@
    "story": "Sunderland visit St. James' Park. This is the Tyne-Wear derby. Table: Newcastle United are 10th on 19 points and Sunderland are 18th on 9. Head-to-head: Last 5 meetings, Newcastle United won 1, Sunderland won 3, 1 draw. Most recent, March 2026: Sunderland won.",
    "num": 9,
    "rating": 2,
-   "score": 5.3,
+   "score": 5.1,
    "vids": [
     {
      "id": "yYOmHSv4Oog",
@@ -2827,7 +2870,7 @@
    "story": "Arsenal visit Tottenham Hotspur Stadium. This is the North London derby. Table: Tottenham Hotspur are 8th on 19 points and Arsenal are 1st on 30. Head-to-head: Last 5 meetings, Tottenham Hotspur won 1, Arsenal won 4. Most recent, February 2026: Arsenal won.",
    "num": 10,
    "rating": 3,
-   "score": 7.3,
+   "score": 7.9,
    "vids": [
     {
      "id": "duFn_kbPavM",
@@ -5067,14 +5110,7 @@
    "story": "Minnesota Vikings visit Gillette Stadium. Records before kick-off: New England Patriots 7-5 and Minnesota Vikings 9-3.",
    "vids": [],
    "rating": 4,
-   "score": 8.4,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=79_H9Smw_rM",
-     "len": 722
-    }
-   ]
+   "score": 8.4
   },
   {
    "id": "nfl-2026-12-13-cincinnati-bengals",
@@ -5091,14 +5127,7 @@
    "story": "Kansas City Chiefs visit Paycor Stadium. Records before kick-off: Cincinnati Bengals 8-4 and Kansas City Chiefs 9-3.",
    "vids": [],
    "rating": 3,
-   "score": 7.9,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=iV5xpvlL5TA",
-     "len": 932
-    }
-   ]
+   "score": 7.9
   },
   {
    "id": "nfl-2026-12-13-cleveland-browns",
@@ -5115,14 +5144,7 @@
    "story": "Atlanta Falcons visit Huntington Bank Field. Records before kick-off: Cleveland Browns 7-5 and Atlanta Falcons 3-9.",
    "vids": [],
    "rating": 1,
-   "score": 2.0,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=cQYWD4QweFY",
-     "len": 783
-    }
-   ]
+   "score": 2.0
   },
   {
    "id": "nfl-2026-12-13-detroit-lions",
@@ -5139,14 +5161,7 @@
    "story": "Tennessee Titans visit Ford Field. Records before kick-off: Detroit Lions 9-3 and Tennessee Titans 2-10.",
    "vids": [],
    "rating": 2,
-   "score": 5.9,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=RgB7X4e9k64",
-     "len": 845
-    }
-   ]
+   "score": 5.9
   },
   {
    "id": "nfl-2026-12-13-miami-dolphins",
@@ -5163,14 +5178,7 @@
    "story": "Chicago Bears visit Hard Rock Stadium. Records before kick-off: Miami Dolphins 1-11 and Chicago Bears 10-2.",
    "vids": [],
    "rating": 2,
-   "score": 5.4,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=zYtbvkhUhps",
-     "len": 919
-    }
-   ]
+   "score": 5.4
   },
   {
    "id": "nfl-2026-12-13-new-york-jets",
@@ -5187,14 +5195,7 @@
    "story": "Denver Broncos visit MetLife Stadium. Records before kick-off: New York Jets 4-8 and Denver Broncos 9-3.",
    "vids": [],
    "rating": 4,
-   "score": 8.0,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=jQQeI2wZGxA",
-     "len": 1087
-    }
-   ]
+   "score": 8.0
   },
   {
    "id": "nfl-2026-12-13-philadelphia-eagles",
@@ -5211,14 +5212,7 @@
    "story": "Indianapolis Colts visit Lincoln Financial Field. Records before kick-off: Philadelphia Eagles 4-8 and Indianapolis Colts 3-9.",
    "vids": [],
    "rating": 1,
-   "score": 2.6,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=G7zDEdu1aeo",
-     "len": 764
-    }
-   ]
+   "score": 2.6
   },
   {
    "id": "nfl-2026-12-13-washington-commanders",
@@ -5235,14 +5229,7 @@
    "story": "Houston Texans visit Northwest Stadium. Records before kick-off: Washington Commanders 5-6-1 and Houston Texans 5-7.",
    "vids": [],
    "rating": 3,
-   "score": 6.5,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=VXcRodg7YOE",
-     "len": 993
-    }
-   ]
+   "score": 6.5
   },
   {
    "id": "nfl-2026-12-13-carolina-panthers",
@@ -5259,14 +5246,7 @@
    "story": "New Orleans Saints visit Bank of America Stadium. Records before kick-off: Carolina Panthers 6-6 and New Orleans Saints 3-9.",
    "vids": [],
    "rating": 2,
-   "score": 4.0,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=VaFE-c6bhEA",
-     "len": 971
-    }
-   ]
+   "score": 4.0
   },
   {
    "id": "nfl-2026-12-13-baltimore-ravens",
@@ -5283,14 +5263,7 @@
    "story": "Tampa Bay Buccaneers visit M&T Bank Stadium. Records before kick-off: Baltimore Ravens 4-8 and Tampa Bay Buccaneers 4-8.",
    "vids": [],
    "rating": 3,
-   "score": 7.4,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=AMUhLubvI1o",
-     "len": 895
-    }
-   ]
+   "score": 7.4
   },
   {
    "id": "nfl-2026-12-13-las-vegas-raiders",
@@ -5307,14 +5280,7 @@
    "story": "Los Angeles Chargers visit Allegiant Stadium. Records before kick-off: Las Vegas Raiders 5-7 and Los Angeles Chargers 1-11.",
    "vids": [],
    "rating": 1,
-   "score": 3.9,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=nE0Zjrwqof4",
-     "len": 896
-    }
-   ]
+   "score": 3.9
   },
   {
    "id": "nfl-2026-12-13-san-francisco-49ers",
@@ -5331,14 +5297,7 @@
    "story": "Los Angeles Rams visit Levi's Stadium. Records before kick-off: San Francisco 49ers 11-1 and Los Angeles Rams 7-5.",
    "vids": [],
    "rating": 2,
-   "score": 5.0,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=zxG1F_ojnfU",
-     "len": 780
-    }
-   ]
+   "score": 5.0
   },
   {
    "id": "nfl-2026-12-13-seattle-seahawks",
@@ -5355,14 +5314,7 @@
    "story": "New York Giants visit Lumen Field. Records before kick-off: Seattle Seahawks 7-5 and New York Giants 7-4-1.",
    "vids": [],
    "rating": 1,
-   "score": 3.3,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=KFD5SqnV2Aw",
-     "len": 746
-    }
-   ]
+   "score": 3.3
   },
   {
    "id": "nfl-2026-12-13-green-bay-packers",
@@ -5379,14 +5331,7 @@
    "story": "Buffalo Bills visit Lambeau Field. Records before kick-off: Green Bay Packers 7-5 and Buffalo Bills 10-2.",
    "vids": [],
    "rating": 5,
-   "score": 9.8,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=sQO1lJJYIYc",
-     "len": 1202
-    }
-   ]
+   "score": 9.8
   },
   {
    "id": "nfl-2026-12-14-jacksonville-jaguars",
@@ -5403,14 +5348,7 @@
    "story": "Pittsburgh Steelers visit EverBank Stadium. Records before kick-off: Jacksonville Jaguars 8-4 and Pittsburgh Steelers 8-4.",
    "vids": [],
    "rating": 3,
-   "score": 7.0,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=6G8pZ_RmFJI",
-     "len": 694
-    }
-   ]
+   "score": 7.0
   },
   {
    "id": "nfl-2026-12-17-los-angeles-chargers",
@@ -5427,14 +5365,7 @@
    "story": "San Francisco 49ers visit SoFi Stadium. Records before kick-off: Los Angeles Chargers 2-11 and San Francisco 49ers 12-1.",
    "vids": [],
    "rating": 3,
-   "score": 6.0,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=I7XjR4jjWFE",
-     "len": 908
-    }
-   ]
+   "score": 6.0
   },
   {
    "id": "nfl-2026-12-19-philadelphia-eagles",
