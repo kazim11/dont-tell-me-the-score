@@ -726,7 +726,7 @@ dialog#ytw{max-width:min(420px,calc(100vw - 32px));padding:22px 22px 18px;border
 <main id="out"></main>
 </div>
 <footer>
-<details id="chg"><summary>Version <span id="ver">1.24.8</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.24.9</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
@@ -1104,7 +1104,7 @@ function watchBuild(ms){setTimeout(()=>{if(pReady||!$('pl').classList.contains('
 const wantCtl=()=>1;let ctlMode=1;
 function mkPlayer(vid){if(player)return;ctlMode=wantCtl();muted=!soundOn;hasVid=!!vid;cuedId=vid||null;cueFresh=!!vid;player=new YT.Player('yt',{host:ytHost(),...(vid?{videoId:vid}:{}),
   playerVars:{autoplay:OPT.embed&&vid?1:0,mute:soundOn?0:1,controls:wantCtl(),fs:innerWidth<1100?1:0,rel:0,iv_load_policy:3,modestbranding:1,playsinline:1,cc_load_policy:0,origin:location.origin,widget_referrer:location.href},
-  events:{onReady:()=>{pReady=true;tm.m('Player ready');noCC();watchTail();if(want)go();else if(curVid)cover(true,'Tap to play')},
+  events:{onReady:()=>{pReady=true;tm.m('Player ready');noCC();watchTail();if(want)go();else{if(OPT.embed&&hasVid){try{player.stopVideo()}catch(e){}hasVid=false;cuedId=null;cueFresh=false}if(curVid)cover(true,'Tap to play')}},
    onAutoplayBlocked:()=>{if(want||tried)muteStart()},
    onError:e=>failed(e.data),
    onStateChange:e=>{const S=YT.PlayerState;
@@ -1125,7 +1125,7 @@ function go(load){if(!pReady){want=true;cover(true,'Loading the player…');retu
    const st=player.getPlayerState(),now=performance.now(),idle=(st===-1||st===5)&&!(player.getCurrentTime?.()>0);
    if(idle&&n<(OPT.soft?1:4)&&now-Math.max(stateAt,ld)>=(OPT.soft?6000:2000)){n++;ld=now;tm.m('Not started: asking again #'+n);player.loadVideoById(curVid);return}
    if(idle&&!rebuilt&&now-t>(OPT.soft?25000:20000)){rebuilt=true;clearInterval(rkI);tm.m('Still not started: rebuilding the player');try{player.destroy()}catch(e){}player=null;pReady=false;hasVid=false;want=true;if(!$('yt')){const d=document.createElement('div');d.id='yt';$('box').prepend(d)}cover(true,'Loading the player…');mkPlayer()}},500)}
- if(load||!hasVid){hasVid=true;cueFresh=false;cuedId=curVid;tm.m('Fresh load of video');player.loadVideoById(curVid)}else{cueFresh=false;tm.m(cuedId===curVid?'Play only':'Play only (cued)');player.playVideo()}
+ if(load||!hasVid||cuedId!==curVid){hasVid=true;cueFresh=false;cuedId=curVid;tm.m('Fresh load of video');player.loadVideoById(curVid)}else{cueFresh=false;tm.m(cuedId===curVid?'Play only':'Play only (cued)');player.playVideo()}
  kick=setTimeout(()=>{if(playing)return;if(player.getPlayerState?.()===3){kick=setTimeout(()=>{if(!playing)muteStart()},6000);return}muteStart()},soundOn?2500:6000)}
 function muteStart(){clearTimeout(kick);if(playing)return;if(!muted){muted=true;player.mute();player.playVideo()}
  kick=setTimeout(()=>{if(!playing)cover(true,"It won't start. Tap to try again")},6000)}
