@@ -736,7 +736,9 @@ body.pin #crL{left:15px}body.pin #crR{left:55px;right:auto}
 /* sources: one segmented switch, like the app's other switches */
 body.pin #src{margin:12px 16px;width:calc(100% - 32px);box-sizing:border-box;padding:3px;gap:3px;border:1px solid var(--line);border-radius:var(--r);overflow-x:auto}
 body.pin #src .srow{flex:1 0 auto;border:0;border-radius:4px;background:none;color:var(--ink)}
-body.pin #src .srow.on{background:var(--raise);border:0;box-shadow:inset 0 0 0 1px rgba(196,160,82,.5)}
+body.pin #src .srow.on{background:var(--ink);border:0;box-shadow:0 1px 3px rgba(0,0,0,.2)}
+body.pin #src .srow.on button,body.pin #src .srow.on b,body.pin #src .srow.on span,body.pin #src .srow.on .xl{color:var(--bg)!important}
+body.pin #src .srow:not(.on) b{color:var(--mute)}
 body.pin #src button{min-height:40px;padding:4px 10px;color:var(--ink)}
 body.pin #src .srow b{font:700 12px "Space Mono",ui-monospace,Menlo,monospace}
 body.pin #src .srow span{color:var(--mute)}
@@ -777,7 +779,7 @@ body.pin #src .xl{width:34px;color:var(--mute)}
 <main id="out"></main>
 </div>
 <footer>
-<details id="chg"><summary>Version <span id="ver">1.27.0</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.27.1</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
