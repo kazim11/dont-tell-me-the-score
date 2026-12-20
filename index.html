@@ -840,6 +840,11 @@ body.dock .m .hlt{grid-row:5}
 .lb .sa-pb{width:50px;height:50px}
 }
 </style>
+<script>/* Animations: Auto follows the device's reduce motion setting; "on" plays them anyway (switch in the footer) */
+window.animOn=(()=>{try{return localStorage.getItem('sfh-anim')==='on'}catch(e){return false}})();
+window.reduceMotion=()=>!window.animOn&&matchMedia('(prefers-reduced-motion:reduce)').matches;
+if(window.animOn)document.querySelectorAll('style').forEach(t=>{t.textContent=t.textContent.split('(prefers-reduced-motion:no-preference)').join('(min-width:0px)').split('(prefers-reduced-motion:reduce)').join('(max-width:0px)')});
+</script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="f-en" viewBox="0 0 30 20"><rect width="30" height="20" fill="#fff"/><rect x="12.5" width="5" height="20" fill="#ce1124"/><rect y="7.5" width="30" height="5" fill="#ce1124"/></symbol><symbol id="f-es" viewBox="0 0 30 20"><rect width="30" height="20" fill="#aa151b"/><rect y="5" width="30" height="10" fill="#f1bf00"/></symbol><symbol id="f-us" viewBox="0 0 30 20"><rect width="30" height="20" fill="#fff"/><rect y="0.00" width="30" height="1.54" fill="#b22234"/><rect y="3.08" width="30" height="1.54" fill="#b22234"/><rect y="6.15" width="30" height="1.54" fill="#b22234"/><rect y="9.23" width="30" height="1.54" fill="#b22234"/><rect y="12.31" width="30" height="1.54" fill="#b22234"/><rect y="15.38" width="30" height="1.54" fill="#b22234"/><rect y="18.46" width="30" height="1.54" fill="#b22234"/><rect width="13" height="10.8" fill="#3c3b6e"/><circle cx="2.0" cy="1.2" r=".5" fill="#fff"/><circle cx="4.8" cy="1.2" r=".5" fill="#fff"/><circle cx="7.6" cy="1.2" r=".5" fill="#fff"/><circle cx="10.4" cy="1.2" r=".5" fill="#fff"/><circle cx="3.4" cy="2.8" r=".5" fill="#fff"/><circle cx="6.2" cy="2.8" r=".5" fill="#fff"/><circle cx="9.0" cy="2.8" r=".5" fill="#fff"/><circle cx="11.8" cy="2.8" r=".5" fill="#fff"/><circle cx="2.0" cy="4.4" r=".5" fill="#fff"/><circle cx="4.8" cy="4.4" r=".5" fill="#fff"/><circle cx="7.6" cy="4.4" r=".5" fill="#fff"/><circle cx="10.4" cy="4.4" r=".5" fill="#fff"/><circle cx="3.4" cy="6.0" r=".5" fill="#fff"/><circle cx="6.2" cy="6.0" r=".5" fill="#fff"/><circle cx="9.0" cy="6.0" r=".5" fill="#fff"/><circle cx="11.8" cy="6.0" r=".5" fill="#fff"/><circle cx="2.0" cy="7.6" r=".5" fill="#fff"/><circle cx="4.8" cy="7.6" r=".5" fill="#fff"/><circle cx="7.6" cy="7.6" r=".5" fill="#fff"/><circle cx="10.4" cy="7.6" r=".5" fill="#fff"/></symbol><symbol id="f-eu" viewBox="0 0 30 20"><rect width="30" height="20" fill="#039"/><circle cx="15.00" cy="4.00" r=".95" fill="#fc0"/><circle cx="18.00" cy="4.80" r=".95" fill="#fc0"/><circle cx="20.20" cy="7.00" r=".95" fill="#fc0"/><circle cx="21.00" cy="10.00" r=".95" fill="#fc0"/><circle cx="20.20" cy="13.00" r=".95" fill="#fc0"/><circle cx="18.00" cy="15.20" r=".95" fill="#fc0"/><circle cx="15.00" cy="16.00" r=".95" fill="#fc0"/><circle cx="12.00" cy="15.20" r=".95" fill="#fc0"/><circle cx="9.80" cy="13.00" r=".95" fill="#fc0"/><circle cx="9.00" cy="10.00" r=".95" fill="#fc0"/><circle cx="9.80" cy="7.00" r=".95" fill="#fc0"/><circle cx="12.00" cy="4.80" r=".95" fill="#fc0"/></symbol></defs></svg><header class="bar" id="bar"><i id="bk" aria-hidden="true"></i><div class="wrap">
@@ -865,7 +870,8 @@ body.dock .m .hlt{grid-row:5}
 <main id="out"></main>
 </div>
 <footer>
-<details id="chg"><summary>Version <span id="ver">1.32.1</span> · What's new</summary><div id="chgB"></div></details>
+<details><summary>Animations</summary><p><label class="sw"><input type="checkbox" id="animOn" role="switch">Always play animations</label></p><p id="animNote"></p></details>
+<details id="chg"><summary>Version <span id="ver">1.32.2</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
@@ -1117,7 +1123,7 @@ addEventListener('scroll',()=>{const b=$('bar'),hh=$('h1').getBoundingClientRect
  window.__measBar=meas;new MutationObserver(()=>requestAnimationFrame(meas)).observe($('out'),{childList:true})}
 
 // Week and day headers: once stuck under the top bar they shrink as their section scrolls away. Plain scroll + rAF so it works in every browser.
-if(!matchMedia('(prefers-reduced-motion:reduce)').matches){let q=0,prev=new Map();
+if(!reduceMotion()){let q=0,prev=new Map();
  const run=()=>{q=0;const gs=document.querySelectorAll('.grp>.gh');if(!gs.length)return;const top=parseFloat(getComputedStyle(gs[0]).top)||0,vh=innerHeight,rd=[];
   for(const g of gs){const r=g.getBoundingClientRect(),b=g.parentElement.getBoundingClientRect().bottom;if(b<top-40||r.top>vh)continue;const rem=b-(top+r.height);rd.push([g,r.top<=top+1?Math.min(1,Math.max(0,1-rem/110)):0,Math.min(1,Math.max(0,(top+10-r.top)/10))])}
   for(const [g,v,sv] of rd){const k=Math.round(v*50)/50,gv=Math.round(sv*10)/10,key=k+'|'+gv;if(prev.get(g)===key)continue;prev.set(g,key);const d=g.firstElementChild;d.style.transform=k?'scale('+(1-.16*k).toFixed(3)+')':'';g.classList.toggle('st',gv>0);g.style.setProperty('--gv',gv)}};
@@ -1155,10 +1161,11 @@ setMode(LS('sfh-theme')||(mq.matches?'light':'dark'),!LS('sfh-theme'));
 mq.addEventListener('change',e=>{if(!LS('sfh-theme'))setMode(e.matches?'light':'dark',true)});
 $('mode').addEventListener('click',()=>setMode(document.documentElement.dataset.theme==='light'?'dark':'light'));
 {let qt;$('q').addEventListener('input',()=>{clearTimeout(qt);qt=setTimeout(render,120)})}
+$('animOn').checked=animOn;$('animNote').textContent='Your device currently reports reduce motion as '+(matchMedia('(prefers-reduced-motion:reduce)').matches?'on':'off')+'. '+(animOn?'Animations are always on here.':'Auto follows that setting.');$('animOn').addEventListener('change',()=>{try{$('animOn').checked?localStorage.setItem('sfh-anim','on'):localStorage.removeItem('sfh-anim')}catch(e){}location.reload()});
 $('showR').addEventListener('change',()=>{opts.showR=$('showR').checked;saveOpts();render()});
 $('out').addEventListener('change',e=>{if(e.target.matches('[data-r]')){opts.showR=e.target.checked;$('showR').checked=opts.showR;saveOpts();render()}});
 $('out').addEventListener('click',e=>{const fb=e.target.closest('[data-fold]');if(fb){setFold(fb.dataset.fold,fb.getAttribute('aria-expanded')==='true');return}
- const c=e.target.closest('[data-md]');if(c){setFold(route()+':w'+c.dataset.md,false);document.getElementById('md-'+c.dataset.md)?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'});return}
+ const c=e.target.closest('[data-md]');if(c){setFold(route()+':w'+c.dataset.md,false);document.getElementById('md-'+c.dataset.md)?.scrollIntoView({behavior:reduceMotion()?'auto':'smooth',block:'start'});return}
  const p=e.target.closest('[data-play]');if(p){openPlayer(p.dataset.play);return}
  const t=e.target.closest('.tick');if(t){const id=t.dataset.t;setW(id,!watched.has(id));return}
  const v=e.target.closest('[data-rv]');if(v){showT.add(v.dataset.rv);render()}});
@@ -1208,7 +1215,7 @@ function markNow(){document.querySelectorAll('#out article.m,#out article.tl').f
 function dockSet(){const open=$('pl').classList.contains('on'),d=open&&dockMQ.matches,pin=open&&!d,B=document.body;
  // the games slide aside as the video pane comes up (and back when it closes): sideways beside the docked player, down under the pinned one. Same 600ms curve on both.
  const chg=d!==B.classList.contains('dock')||pin!==B.classList.contains('pin');
- const els=chg&&!matchMedia('(prefers-reduced-motion:reduce)').matches?[...document.querySelectorAll('body>.wrap,body>footer')]:[];
+ const els=chg&&!reduceMotion()?[...document.querySelectorAll('body>.wrap,body>footer')]:[];
  const before=els.map(e=>e.getBoundingClientRect());
  B.classList.toggle('dock',d);B.classList.toggle('pin',pin);B.style.overflow='';plh();
  els.forEach((e,i)=>{const r=e.getBoundingClientRect(),dx=before[i].left-r.left,dy=pin||B.classList.contains('pin')?before[i].top-r.top:0;if(Math.abs(dx)>1||Math.abs(dy)>1)e.animate([{transform:`translate(${dx}px,${dy}px)`},{transform:'none'}],{duration:600,easing:'cubic-bezier(.22,.7,.2,1)'})})}
@@ -1350,7 +1357,7 @@ addEventListener('keydown',e=>{if(!$('pl').classList.contains('on')||e.ctrlKey||
  else if(k==='f'||k==='F'){e.preventDefault();fullscreen()}});
 }
 document.getElementById('chg').addEventListener('toggle',function(e){const b=document.getElementById('chgB');if(!e.target.open||b.dataset.l)return;b.dataset.l=1;fetch('changelog.json').then(r=>r.json()).then(d=>{b.textContent='';d.releases.forEach(r=>{const h=document.createElement('h4');h.textContent='Version '+r.v+' ';const m=document.createElement('small');m.textContent=r.date;h.append(m);const u=document.createElement('ul');r.notes.forEach(n=>{const l=document.createElement('li');l.textContent=n;u.append(l)});b.append(h,u)})}).catch(()=>{b.textContent='Change notes are unavailable.'})});
-(function(){const t=document.getElementById('vtag');t.textContent='v'+document.getElementById('ver').textContent;if(/\/test(\/|$)/.test(location.pathname)){const b=document.createElement('span');b.className='tbadge';b.textContent='Test site';t.append(b);const f=document.getElementById('ver');f.after(' (test site)')}t.addEventListener('click',e=>{e.preventDefault();const d=document.getElementById('chg');d.open=true;d.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'center'})})})();
+(function(){const t=document.getElementById('vtag');t.textContent='v'+document.getElementById('ver').textContent;if(/\/test(\/|$)/.test(location.pathname)){const b=document.createElement('span');b.className='tbadge';b.textContent='Test site';t.append(b);const f=document.getElementById('ver');f.after(' (test site)')}t.addEventListener('click',e=>{e.preventDefault();const d=document.getElementById('chg');d.open=true;d.scrollIntoView({behavior:reduceMotion()?'auto':'smooth',block:'center'})})})();
 (function(){const paint=()=>{if(!loaded)return;const m=new Map(fx.map(f=>[f.id,f]));document.querySelectorAll('#out article[data-id]').forEach(a=>{const f=m.get(a.dataset.id);if(!f||f.vid)return;const lv=liveNow(f),aw=awaitHl(f),k=lv?'l':noHl(f)?'n':aw?'a':'p';a.classList.toggle('up',!!notYet(f));{const b=a.querySelector('.hlt'),n=hltBox(f);if(b&&!n)b.remove();else if(b){const fl=b.querySelector('.fill'),m=n.match(/class="fill" style="width:([\d.]+%)/);if(fl&&m)fl.style.width=m[1]}}if(a.dataset.lv===k)return;a.dataset.lv=k;const w=a.querySelector('.tl-when');if(w){w.innerHTML=whenTile(f);return}const r=a.querySelector('.when');if(r){r.innerHTML=whenRow(f);return}const st=a.querySelector('.state');if(st&&aw)st.innerHTML=noHl(f)?NOHL:AWAIT})};setInterval(()=>{if(!document.hidden)paint()},60e3);document.addEventListener('visibilitychange',()=>{if(!document.hidden)paint()})})();
 
 /* Warning before any external YouTube link: embedding was not allowed, and YouTube's page may show spoilers */
