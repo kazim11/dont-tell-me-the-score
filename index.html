@@ -694,6 +694,8 @@ nav.tabs .ic .fl{width:18px;height:12px;margin:0}body.menu nav.tabs .ic .fl{widt
 dialog#ytw{max-width:min(420px,calc(100vw - 32px));padding:22px 22px 18px;border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--ink);box-shadow:0 18px 50px rgba(0,0,0,.45)}dialog#ytw::backdrop{background:rgba(0,0,0,.6)}
 #ytw h2{margin:0 0 8px;font:500 22px/1.2 Newsreader,Georgia,serif}#ytw p{margin:0 0 16px;color:var(--mute);font-size:15px;line-height:1.5}#ytw .yb{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end}
 #ytw button{min-height:44px;padding:0 20px;border-radius:99px;border:1px solid var(--gold);background:none;color:var(--ink);font:600 14px Inter,system-ui,sans-serif;cursor:pointer}#ytw button.go{background:var(--gold);color:#14100d}#ytw button:focus-visible{outline:none;box-shadow:0 0 0 3px var(--focus)}
+.xcta{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin-top:14px;padding:0 22px;border-radius:99px;background:var(--gold);color:#14100d;font:600 14px Inter,system-ui,sans-serif;text-decoration:none}.xcta[hidden]{display:none}.xcta:focus-visible{outline:none;box-shadow:0 0 0 3px var(--focus)}
+#cover:has(#coverX:not([hidden])) #coverMsg{color:#eee4d3;font-style:normal;max-width:34ch;margin-inline:auto}.xt span{white-space:normal!important}
 </style>
 </head>
 <body>
@@ -720,7 +722,7 @@ dialog#ytw{max-width:min(420px,calc(100vw - 32px));padding:22px 22px 18px;border
 <main id="out"></main>
 </div>
 <footer>
-<details id="chg"><summary>Version <span id="ver">1.23.14</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.23.15</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
@@ -729,7 +731,7 @@ dialog#ytw{max-width:min(420px,calc(100vw - 32px));padding:22px 22px 18px;border
 <div id="pl" role="dialog" aria-modal="true" aria-label="Highlights player">
 <div class="top"><i class="eq" aria-hidden="true"><u></u><u></u><u></u></i><b id="plT"></b><button id="sndPill" type="button" hidden aria-label="Unmute, tap for sound"><span>Tap for sound</span></button><button id="snd" type="button" hidden aria-label="Unmute"></button><button id="close" type="button" aria-label="Close video"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
 <div id="stage"><div id="box"><button id="fsb" type="button" aria-label="Full screen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button><div id="yt"></div><div id="shield" aria-hidden="true"><span>shh. title hidden</span></div><div id="timec" aria-hidden="true"></div><div id="botc" aria-hidden="true"></div><div id="tailc" aria-hidden="true">Last seconds hidden, so no other games show</div>
-<div id="adnote" hidden>Advert, your highlight starts next</div><div id="cover"><img class="wm" id="wm" alt="" hidden><div class="pb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg></div><div class="ld" aria-hidden="true"><b></b></div><div id="coverMsg">Tap to play</div><button id="nxt" type="button" hidden>Try the next source</button></div></div></div>
+<div id="adnote" hidden>Advert, your highlight starts next</div><div id="cover"><img class="wm" id="wm" alt="" hidden><div class="pb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg></div><div class="ld" aria-hidden="true"><b></b></div><div id="coverMsg">Tap to play</div><a id="coverX" class="xcta" data-yt="1" target="_blank" rel="noopener" hidden>Open on YouTube</a><button id="nxt" type="button" hidden>Try the next source</button></div></div></div>
 <div id="pc" aria-label="Video controls"><button id="pcBack" type="button" aria-label="Back 10 seconds">-10</button><button id="pcPlay" type="button" aria-label="Play or pause"><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg></button><button id="pcFwd" type="button" aria-label="Forward 10 seconds">+10</button><input id="pcSeek" type="range" min="0" max="1000" value="0" aria-label="Position in the video"><span id="pcT"></span></div>
 <div id="src" role="radiogroup" aria-label="Choose highlights" hidden></div>
 <div id="keys" aria-label="Keyboard shortcuts"><span><kbd>Space</kbd> pause</span><span><kbd>←</kbd> <kbd>→</kbd> or <kbd>J</kbd> <kbd>L</kbd> back and forward 10 seconds</span><span><kbd>F</kbd> full screen</span></div>
@@ -776,7 +778,7 @@ const AWAIT='<span class="lvd aw" role="img" aria-label="Finished, awaiting high
 const LIVE='<span class="lvd" role="img" aria-label="Live now"><i></i>Live</span>';
 const whenRow=f=>liveNow(f)?`<b>${LIVE}</b>`:`<b>${esc(ukClock(f.ko))}</b>${esc(ukDay(f.ko))} UK`;
 const YTX='<span class="lvd aw" role="img" aria-label="Embedding is not allowed by the channel, so the link opens YouTube and may show spoilers"><i></i>Opens YouTube, may spoil</span>';
-const isYT=f=>!f.vid&&f.ext?.[0]?.src==='YouTube';
+const ytExt=f=>f.ext?.find(x=>x.src==='YouTube'),isYT=f=>!f.vid&&!!ytExt(f);
 const whenTile=f=>liveNow(f)?LIVE:isYT(f)?YTX:noHl(f)?NOHL:awaitHl(f)?AWAIT:f.ko?(ageMs(f)>48*36e5?'':esc(ukClock(f.ko))+' UK'):'Time TBC';
 const played=f=>f.state==='done'||(f.state!=='postponed'&&f.ko&&Date.now()-new Date(f.ko)>dur(f)+36e5);
 const ready=f=>f.vid&&!watched.has(f.id);
@@ -801,7 +803,8 @@ addEventListener('resize',fitNav);document.fonts?.ready.then(fitNav);
 const tickB=(id,w)=>''&&`<button class="tick" data-t="${esc(id)}" aria-pressed="${w}" title="${w?'Watched. Click to undo':'Mark as watched'}"><i class="box">${ICON.tick}</i><span>${w?'Watched':'Mark as watched'}</span></button>`;
 function row(f,s,showLeague,numbered){const w=watched.has(f.id),p=played(f);let act;
  if(f.vid)act=`<button class="watch" data-play="${esc(f.id)}" aria-label="Watch ${esc(f.home)} v ${esc(f.away)}">${ICON.play}<span>${nowId===f.id?'Playing':w?'Again':'Watch'}</span></button>`+tickB(f.id,w);
- else if(f.ext?.length)act=`<a class="watch"${isYT(f)?' data-yt="1"':''} href="${esc(f.ext[0].url)}" target="_blank" rel="noopener" aria-label="Open ${esc(f.home)} v ${esc(f.away)} on ${esc(f.ext[0].src)}"><span>${esc(f.ext[0].src)}${f.ext[0].len?' '+Math.round(f.ext[0].len/60)+' min':''}</span></a>`+(isYT(f)?`<small class="xn">Embedding not allowed by the channel. Opens YouTube, may show spoilers.</small>`:'')+tickB(f.id,w);
+ else if(isYT(f))act=`<button class="watch" data-play="${esc(f.id)}" aria-label="Open ${esc(f.home)} v ${esc(f.away)}">${ICON.play}<span>Watch</span></button>`+tickB(f.id,w);
+ else if(f.ext?.length)act=`<a class="watch" href="${esc(f.ext[0].url)}" target="_blank" rel="noopener" aria-label="Open ${esc(f.home)} v ${esc(f.away)} on ${esc(f.ext[0].src)}"><span>${esc(f.ext[0].src)}${f.ext[0].len?' '+Math.round(f.ext[0].len/60)+' min':''}</span></a>`+(isYT(f)?`<small class="xn">Embedding not allowed by the channel. Opens YouTube, may show spoilers.</small>`:'')+tickB(f.id,w);
  else if(f.state==='postponed')act=`<span class="state">Postponed</span>`;
  else if(awaitHl(f))act=`<span class="state">${noHl(f)?NOHL:AWAIT}</span>`+(p?tickB(f.id,w):'');
  else act=f.ko?`<div class="when">${whenRow(f)}</div>`:`<span class="state">Time TBC</span>`;
@@ -859,7 +862,7 @@ function tile(f){const w=watched.has(f.id),p=played(f),sp=sports.find(x=>x.key==
  const r=opts.showR&&f.rating?Math.max(1,Math.min(5,f.rating|0)):0,sc=r&&Number.isFinite(f.score)?Math.max(0,Math.min(10,f.score)).toFixed(1):'';
  const rt=r?`<div class="tl-rt"><span class="tl-wl">Watch score</span><span class="tl-sc">${sc?`<b>${sc}</b>`:''}<i aria-hidden="true">${RE[r-1]}</i></span><span class="tl-vd">${RL[r-1]}</span>${sc?holes(+sc):''}</div>`:opts.showR?`<div class="tl-rt"><span class="tl-wl">Watch score</span><span class="tl-sc"><b class="tbc">TBC</b></span></div>`:'';
  const tick=false?`<button class="tick tl-chk" data-t="${esc(f.id)}" aria-pressed="${w}" aria-label="${w?'Watched. Press to undo':'Mark as watched'}" title="${w?'Watched. Click to undo':'Mark as watched'}"><i class="box">${ICON.tick}</i></button>`:'';
- const play=f.vid?`<button class="tl-pb" data-play="${esc(f.id)}" aria-label="Watch ${esc(f.home)} v ${esc(f.away)}">${TLPLAY}</button>`:f.ext?.length?`<a class="tl-pb tl-ext" data-yt="1" href="${esc(f.ext[0].url)}" target="_blank" rel="noopener" aria-label="Open ${esc(f.home)} v ${esc(f.away)} on ${esc(f.ext[0].src)} (opens in a new tab)" title="Open on ${esc(f.ext[0].src)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>`:'';
+ const play=f.vid?`<button class="tl-pb" data-play="${esc(f.id)}" aria-label="Watch ${esc(f.home)} v ${esc(f.away)}">${TLPLAY}</button>`:isYT(f)?`<button class="tl-pb tl-ext" data-play="${esc(f.id)}" aria-label="Open ${esc(f.home)} v ${esc(f.away)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>`:f.ext?.length?`<a class="tl-pb tl-ext" data-yt="1" href="${esc(f.ext[0].url)}" target="_blank" rel="noopener" aria-label="Open ${esc(f.home)} v ${esc(f.away)} on ${esc(f.ext[0].src)} (opens in a new tab)" title="Open on ${esc(f.ext[0].src)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>`:'';
  return`<article data-id="${esc(f.id)}" class="tl rv${w?' w':''}${notYet(f)?' up':''}${nowId===f.id?' now':''}${lt?' lt':''}${nb?'':' fbl'}" data-hc="${nb?'':esc(f.home)}" style="--h:${c}"><div class="tl-up"><div class="tl-top"><span class="tl-cr">${tlCrest(f.sport,f.home)}${tlCrest(f.sport,f.away)}</span>${tick}</div><div class="tl-nm" aria-label="${esc(f.home)} v ${esc(f.away)}"><b>${esc(nb?nbaTeam(f.home):f.home)}</b><b>v ${esc(nb?nbaTeam(f.away):f.away)}</b></div>${play}</div><div class="tl-perf" aria-hidden="true"></div><div class="tl-stub">${rt}<div class="tl-when">${whenTile(f)}</div></div></article>`}
 const LBL={epl:'Matchweek',laliga:'Matchday',ucl:'Matchday',nfl:'Week'};
 function top3(){ /* three best-rated played games with a video from the last 30 days (NBA) */
@@ -988,7 +991,7 @@ let player=null,apiReady=null,cur=null,playing=false,curVid=null;
 const vidsOf=f=>f.vids?.length?[...f.vids].sort((a,b)=>(b.len||0)-(a.len||0)):[{id:f.vid,src:'',len:0}];
 const srcPref=LS('sfh-src')||{};
 const pickVid=f=>{const v=vidsOf(f);return(v.find(e=>e.src&&e.src===srcPref[f.sport])||v[0]).id};
-function drawSrc(){const v=vidsOf(cur),el=$('src'),ext=cur.ext||[];el.hidden=(!v.length||!v[0].id)&&!ext.length;el.classList.toggle('one',v.length<2);
+function drawSrc(){const v=vidsOf(cur).filter(e=>e.id),el=$('src'),ext=cur.ext||[];el.hidden=(!v.length||!v[0].id)&&!ext.length;el.classList.toggle('one',v.length<2);
  el.innerHTML='<div class="lab">Choose highlights</div>'+v.map(e=>{const m=e.len?Math.round(e.len/60)+' min':'';const meta=[m,e.lang==='es'?'Spanish':''].filter(Boolean).join(' · ');
   const url='https://www.youtube.com/watch?v='+encodeURIComponent(e.id);
   return `<div class="srow${e.id===curVid?' on':''}" role="presentation"><button role="radio" aria-checked="${e.id===curVid}" data-v="${esc(e.id)}"><b>${esc(e.src||'Highlights')}</b>${meta?`<span>${meta}</span>`:''}</button><a class="xl" data-yt="open" href="${url}" target="_blank" rel="noopener" aria-label="Open on YouTube" title="Open on YouTube. May show spoilers"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></svg></a></div>`}).join('')+ext.map(x=>`<div class="srow"><a class="xt"${x.src==='YouTube'?' data-yt="1"':''} href="${esc(x.url)}" target="_blank" rel="noopener"><b>${esc(x.src)}</b><span>${x.len?Math.round(x.len/60)+' min · ':''}${x.src==='YouTube'?'The channel does not allow embedding, so this opens YouTube in a new tab. It may show spoilers':'Opens in a new tab. Not played here'}</span></a></div>`).join('')}
@@ -996,7 +999,7 @@ $('src').addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(!b
  blocked=false;const e2=vidsOf(cur).find(x=>x.id===curVid);if(e2?.src){srcPref[cur.sport]=e2.src;LS('sfh-src',srcPref)}
  drawSrc();if(pReady)go(true);else cover(true,'Tap to play')});
 const api=()=>apiReady??=new Promise(res=>{window.onYouTubeIframeAPIReady=()=>{tm.api=performance.now();res()};const s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';document.head.appendChild(s)});
-const cover=(on,msg)=>{$('cover').classList.toggle('off',!on);$('cover').classList.remove('err');if(msg){$('coverMsg').textContent=msg;$('nxt').hidden=true;$('cover').classList.toggle('busy',/^(Loading|Starting)/.test(msg))}};
+const cover=(on,msg)=>{$('coverX').hidden=true;$('cover').classList.toggle('off',!on);$('cover').classList.remove('err');if(msg){$('coverMsg').textContent=msg;$('nxt').hidden=true;$('cover').classList.toggle('busy',/^(Loading|Starting)/.test(msg))}};
 // Once the page is idle, load YouTube's player script (as bare.html does). The player itself is built when Watch is pressed, with the pane already visible.
 (window.requestIdleCallback||(f=>setTimeout(f,1500)))(()=>{api()},{timeout:4000});
 // Timings (switched off on the live site). Records stages from pressing Watch to the video playing. No titles, scores or results.
@@ -1070,6 +1073,8 @@ async function openPlayer(id){cur=fx.find(f=>f.id===id);if(!cur)return;tm.start(
  {const wl=cur.sport==='nba'?'Week '+nbaWk(ukDate(cur)):cur.week?({epl:'Matchweek ',laliga:'Matchday ',ucl:'Matchday '}[cur.sport]||'Week ')+cur.week:'';const pt=$('plT');pt.textContent='';const k=document.createElement('small');k.textContent=[wl,cur.sport==='nba'?tlWhen(cur):shortDay(cur.date)].filter(Boolean).join(' · ');pt.append(k,cur.home+' v '+cur.away)}{const sp=sports.find(x=>x.key===cur.sport);$('wm').hidden=!sp?.logo;if(sp?.logo)$('wm').src=sp.logo}
  curVid=pickVid(cur);drawSrc();
  $('pl').classList.add('on');nowId=cur.id;dockSet();markNow();segs();drawInfo();sizeBox();requestAnimationFrame(sizeBox);want=true;tried=false;blocked=false;rebuilt=false;$('box').classList.remove('tail');
+ if(isYT(cur)){want=false;try{player?.pauseVideo()}catch(e){}  /* only source cannot be embedded: show the link here instead of a failing player */
+  cover(true,'The channel does not allow this video to play here. It opens on YouTube instead, which may show spoilers.');$('cover').classList.add('err');$('nxt').hidden=true;const x=$('coverX');x.href=ytExt(cur).url;x.hidden=false;return}
  if(player&&ctlMode!==wantCtl()){try{player.destroy()}catch(e){}player=null;pReady=false;hasVid=false;if(!$('yt')){const d=document.createElement('div');d.id='yt';$('box').prepend(d)}}
  if(player){if(pReady)requestAnimationFrame(()=>requestAnimationFrame(()=>go(true)));else{cover(true,'Loading the player…');watchBuild()}return}
  cover(true,'Loading the player…');
