@@ -14,6 +14,7 @@ for i, f in newf.items():
     for x in f.get('ext', []):
         if not re.fullmatch(r'https://www\.bbc\.co\.uk/iplayer/episode/\w+|https://www\.youtube\.com/watch\?v=[\w-]{11}', str(x.get('url', ''))) or not set(x) <= {'src', 'url', 'len'}: bad.append('bad external link')
     if set(f) - keys: bad.append('unknown field in a fixture')
+    if any(not set(x) <= {'id', 'src', 'len', 'pub'} or ('pub' in x and not re.fullmatch(r'\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ', str(x['pub']))) for x in f.get('vids', [])): bad.append('bad video entry')
     if f['state'] not in ('pre', 'done', 'postponed'): bad.append('bad state')
     o = oldf.get(i)
     if o is None or o.get('story') != f.get('story'):

@@ -369,7 +369,8 @@
     {
      "id": "r8jZPhz2x6o",
      "src": "Premier Sports",
-     "len": 441
+     "len": 441,
+     "pub": "2026-12-19T20:24:13Z"
     }
    ],
    "vid": "r8jZPhz2x6o",
@@ -393,7 +394,8 @@
     {
      "id": "mW3jn8k9kRQ",
      "src": "ESPN UK",
-     "len": 653
+     "len": 653,
+     "pub": "2026-12-19T22:10:33Z"
     }
    ],
    "vid": "mW3jn8k9kRQ",
@@ -417,7 +419,8 @@
     {
      "id": "OaVHwkWh0cM",
      "src": "Premier Sports",
-     "len": 305
+     "len": 305,
+     "pub": "2026-12-20T15:38:09Z"
     }
    ],
    "vid": "OaVHwkWh0cM",
@@ -441,7 +444,8 @@
     {
      "id": "5_aUFsZqpNk",
      "src": "Premier Sports",
-     "len": 248
+     "len": 248,
+     "pub": "2026-12-20T17:25:23Z"
     }
    ],
    "vid": "5_aUFsZqpNk",
@@ -885,7 +889,8 @@
     {
      "id": "S-bAAt7FE9g",
      "src": "Gametime Highlights",
-     "len": 593
+     "len": 593,
+     "pub": "2026-12-19T02:54:25Z"
     }
    ],
    "vid": "S-bAAt7FE9g",
@@ -907,7 +912,8 @@
     {
      "id": "eQi3s6WRvfQ",
      "src": "Gametime Highlights",
-     "len": 594
+     "len": 594,
+     "pub": "2026-12-19T03:20:04Z"
     }
    ],
    "vid": "eQi3s6WRvfQ",
@@ -929,7 +935,8 @@
     {
      "id": "DCHPn8s-uK8",
      "src": "Gametime Highlights",
-     "len": 591
+     "len": 591,
+     "pub": "2026-12-19T03:48:19Z"
     }
    ],
    "vid": "DCHPn8s-uK8",
@@ -951,7 +958,8 @@
     {
      "id": "02c6FGAsr1E",
      "src": "Gametime Highlights",
-     "len": 559
+     "len": 559,
+     "pub": "2026-12-19T04:04:01Z"
     }
    ],
    "vid": "02c6FGAsr1E",
@@ -973,7 +981,8 @@
     {
      "id": "1EvZTtmrXlQ",
      "src": "Gametime Highlights",
-     "len": 590
+     "len": 590,
+     "pub": "2026-12-19T03:42:18Z"
     }
    ],
    "vid": "1EvZTtmrXlQ",
@@ -995,7 +1004,8 @@
     {
      "id": "8LjhGisRBDU",
      "src": "Gametime Highlights",
-     "len": 591
+     "len": 591,
+     "pub": "2026-12-19T03:54:49Z"
     }
    ],
    "vid": "8LjhGisRBDU",
@@ -1017,7 +1027,8 @@
     {
      "id": "OhnmYXMV0vE",
      "src": "Gametime Highlights",
-     "len": 563
+     "len": 563,
+     "pub": "2026-12-19T04:19:27Z"
     }
    ],
    "vid": "OhnmYXMV0vE",
@@ -1039,7 +1050,8 @@
     {
      "id": "d4CnoPTCuuQ",
      "src": "Gametime Highlights",
-     "len": 593
+     "len": 593,
+     "pub": "2026-12-19T03:58:42Z"
     }
    ],
    "vid": "d4CnoPTCuuQ",
@@ -1061,7 +1073,8 @@
     {
      "id": "k_BdNV96iy0",
      "src": "Gametime Highlights",
-     "len": 571
+     "len": 571,
+     "pub": "2026-12-19T03:35:43Z"
     }
    ],
    "vid": "k_BdNV96iy0",
@@ -1083,7 +1096,8 @@
     {
      "id": "2uUbxGT-ZDE",
      "src": "Gametime Highlights",
-     "len": 592
+     "len": 592,
+     "pub": "2026-12-19T04:23:54Z"
     }
    ],
    "vid": "2uUbxGT-ZDE",
@@ -1105,7 +1119,8 @@
     {
      "id": "_FPzkUgGnHw",
      "src": "Gametime Highlights",
-     "len": 589
+     "len": 589,
+     "pub": "2026-12-19T04:14:40Z"
     }
    ],
    "vid": "_FPzkUgGnHw",
@@ -1127,7 +1142,8 @@
     {
      "id": "H4KvZtaFKVQ",
      "src": "Gametime Highlights",
-     "len": 592
+     "len": 592,
+     "pub": "2026-12-20T02:35:28Z"
     }
    ],
    "vid": "H4KvZtaFKVQ",
@@ -1932,7 +1948,8 @@
     {
      "id": "Zd9LD0wdTfs",
      "src": "Sky Sports Premier League",
-     "len": 183
+     "len": 183,
+     "pub": "2026-12-19T18:14:36Z"
     }
    ],
    "rating": 2,
@@ -1994,7 +2011,8 @@
     {
      "id": "igv4Hx12bVk",
      "src": "Sky Sports Premier League",
-     "len": 200
+     "len": 200,
+     "pub": "2026-12-19T19:48:02Z"
     }
    ],
    "rating": 5,
@@ -2025,7 +2043,8 @@
     {
      "id": "SZcruJcU228",
      "src": "Sky Sports Premier League",
-     "len": 183
+     "len": 183,
+     "pub": "2026-12-20T16:14:38Z"
     }
    ],
    "rating": 2,
@@ -2049,7 +2068,8 @@
     {
      "id": "jMinCBLzeJk",
      "src": "Sky Sports Premier League",
-     "len": 195
+     "len": 195,
+     "pub": "2026-12-20T16:32:45Z"
     }
    ],
    "rating": 2,
@@ -2073,7 +2093,8 @@
     {
      "id": "HfqaMIGMCLA",
      "src": "Sky Sports Premier League",
-     "len": 197
+     "len": 197,
+     "pub": "2026-12-20T16:31:06Z"
     }
    ],
    "rating": 4,
@@ -8045,7 +8066,8 @@
     {
      "id": "asnWxgJ2NTo",
      "src": "Gametime Highlights",
-     "len": 590
+     "len": 590,
+     "pub": "2026-12-20T04:20:49Z"
     }
    ],
    "rating": 1,
@@ -8067,7 +8089,8 @@
     {
      "id": "xAwoPpUt_-I",
      "src": "Gametime Highlights",
-     "len": 560
+     "len": 560,
+     "pub": "2026-12-20T04:41:42Z"
     }
    ],
    "rating": 4,
@@ -8876,7 +8899,8 @@
     {
      "id": "nmfjkK6CsjM",
      "src": "Gametime Highlights",
-     "len": 531
+     "len": 531,
+     "pub": "2026-12-20T03:21:00Z"
     }
    ],
    "rating": 3,
