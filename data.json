@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T19:37:19Z",
+ "updated": "2026-12-20T19:45:21Z",
  "sports": [
   {
    "key": "laliga",
@@ -518,8 +518,14 @@
    "num": 7,
    "season": "2026-27",
    "story": "Mendizorrotza in Vitoria-Gasteiz has hosted football since 1924, one of the oldest grounds in La Liga. Elche come up from the south-east. Table: Alavés are 9th on 21 points. Elche are in the bottom three and need points. Head-to-head: Last 5 meetings, Alavés won 3, Elche won 1, 1 draw. Most recent, May 2026: a draw.",
-   "vids": [],
-   "vid": "",
+   "vids": [
+    {
+     "id": "XgDUtDpLB3s",
+     "src": "Premier Sports",
+     "len": 301
+    }
+   ],
+   "vid": "XgDUtDpLB3s",
    "rating": 1,
    "score": 2.0
   },
