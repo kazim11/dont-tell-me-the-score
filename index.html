@@ -810,6 +810,7 @@ body.dock #cover:not(.err) #coverMsg{top:calc(50% + 70px)}
 /* inside a ticket tile the stub is only about 130px wide, so the labels shrink */
 .tl .hlt{margin-top:2px}.tl .hlt .lab{display:flex;justify-content:space-between;align-items:flex-start;gap:4px;font-size:7.5px;line-height:1.25;letter-spacing:.01em;white-space:nowrap}
 .tl .hlt .lab span,.tl .hlt .lab span:nth-child(n){text-align:left}.tl .hlt .lab span:nth-child(3){text-align:right}.tl .hlt .lab b{font-size:12px;line-height:1.3}
+.hlt .ln{display:none}.tl .hlt .ln{display:inline}.tl .hlt .lg{display:none}.hlt b i{font-style:normal}
 .hlt .es{font:500 7px "Space Mono",ui-monospace,Menlo,monospace;font-style:normal;letter-spacing:.02em;text-transform:uppercase;color:var(--faint);margin-left:3px}
 @container (max-width:165px){.hlt .es{display:none}.tl .hlt .lab{font-size:7px;letter-spacing:0}.tl .hlt .lab b{font-size:11.5px}}
 @container (max-width:150px){.tl .hlt .lab{font-size:6.5px;gap:2px}.tl .hlt .lab b{font-size:11px}}
@@ -874,7 +875,7 @@ if(window.animOn)document.querySelectorAll('style').forEach(t=>{t.textContent=t.
 </div>
 <footer>
 <details><summary>Animations</summary><p><label class="sw"><input type="checkbox" id="animOn" role="switch">Always play animations</label></p><p id="animNote"></p></details>
-<details id="chg"><summary>Version <span id="ver">1.32.3</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.32.4</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
@@ -936,14 +937,15 @@ const hlEst=f=>!hlStat[f.sport]||hlStat[f.sport].est||!(hlStat[f.sport].n>=HLN);
 const hlMin=f=>hlEst(f)?60:hlStat[f.sport].min; /* fewer than HLN measured games: a one hour holding estimate */
 const hlOk=f=>Number.isFinite(hlMin(f));
 const hlAt=f=>{const ko=Date.parse(f.ko),ft=r5(ko+(HLG[f.sport]||115)*6e4);return{ko,ft,hl:r5(ft+hlMin(f)*6e4)}};
-const showHlt=f=>!!f.ko&&hlOk(f)&&!f.vid&&!f.ext?.length&&f.state!=='done'&&f.state!=='postponed'&&Date.now()<hlAt(f).hl;
+/* every game that is coming up, live, or finished and still waiting for its highlights gets the timeline (not postponed, not already linked, not given up on) */
+const showHlt=f=>!!f.ko&&hlOk(f)&&!f.vid&&!f.ext?.length&&f.state!=='postponed'&&!noHl(f);
 const NEWMS=12*36e5;
 const newAt=f=>{let t=Infinity;for(const v of f.vids||[]){const x=v.pub&&Date.parse(v.pub);if(x&&x<t)t=x}return t};
 const isNew=f=>{const t=newAt(f);return!!f.vid&&t<=Date.now()&&Date.now()-t<NEWMS};
 const newPill=f=>isNew(f)?'<span class="nwp" title="Added in the last 12 hours">New</span>':'';
 const hlClock=ms=>ukClock(new Date(ms).toISOString());
-const hltBox=f=>{if(!showHlt(f))return'';const t=hlAt(f),sp=t.hl-t.ko,pc=Math.max(0,Math.min(1,(Date.now()-t.ko)/sp))*100,fp=(t.ft-t.ko)/sp*100;
- return`<div class="hlt" aria-label="Highlights usually appear around ${hlClock(t.hl)} UK${hlEst(f)?" (estimate)":""}"><div class="rail"><i class="fill" style="width:${pc.toFixed(1)}%"></i><i class="dot k"></i><i class="dot" style="left:${fp.toFixed(1)}%"></i><i class="dot h"></i></div><div class="lab"><span>Kick-off<b>${hlClock(t.ko)}</b></span><span>Full time<b>${hlClock(t.ft)}</b></span><span class="hl">Highlights<b>${hlClock(t.hl)}${hlEst(f)?'<i class="es">est</i>':''}</b></span></div></div>`};
+const hltBox=f=>{if(!showHlt(f))return'';const t=hlAt(f),sp=t.hl-t.ko,pc=Math.max(0,Math.min(1,(Date.now()-t.ko)/sp))*100,fp=(t.ft-t.ko)/sp*100,late=Date.now()>=t.hl; /* expected time passed: say so calmly instead of showing a past time */
+ return`<div class="hlt" aria-label="${late?'Highlights should be posted any minute now':'Highlights usually appear around '+hlClock(t.hl)+' UK'}${hlEst(f)?" (estimate)":""}"><div class="rail"><i class="fill" style="width:${pc.toFixed(1)}%"></i><i class="dot k"></i><i class="dot" style="left:${fp.toFixed(1)}%"></i><i class="dot h"></i></div><div class="lab"><span>Kick-off<b>${hlClock(t.ko)}</b></span><span>Full time<b>${hlClock(t.ft)}</b></span><span class="hl">Highlights<b>${late?'<i class="ln">Soon</i><i class="lg">Any minute now</i>':hlClock(t.hl)+(hlEst(f)?'<i class="es">est</i>':'')}</b></span></div></div>`};
 const whenRow=f=>liveNow(f)?`<b>${LIVE}</b>`:`<b>${esc(ukClock(f.ko))}</b>${esc(ukDay(f.ko))} UK`;
 const YTX='<span class="lvd aw" role="img" aria-label="Embedding is not allowed by the channel, so the link opens YouTube and may show spoilers"><i></i>Opens YouTube, may spoil</span>';
 /* US sports (NBA, NFL) name the visiting team first: 'Bills v Packers'. Data keeps home and away as ESPN has them. */
@@ -1362,7 +1364,7 @@ addEventListener('keydown',e=>{if(!$('pl').classList.contains('on')||e.ctrlKey||
  else if(k==='ArrowLeft'||k==='j'||k==='J'){e.preventDefault();skip(-10)}
  else if(k==='ArrowRight'||k==='l'||k==='L'){e.preventDefault();skip(10)}
  else if(k==='f'||k==='F'){e.preventDefault();fullscreen()}});
-(function(){const paint=()=>{if(!loaded)return;const m=new Map(fx.map(f=>[f.id,f]));document.querySelectorAll('#out article[data-id]').forEach(a=>{const f=m.get(a.dataset.id);if(!f)return;{const np=a.querySelector('.nwp');if(np&&!isNew(f))np.remove()}if(f.vid)return;const lv=liveNow(f),aw=awaitHl(f),k=lv?'l':noHl(f)?'n':aw?'a':'p';a.classList.toggle('up',!!notYet(f));{const b=a.querySelector('.hlt'),n=hltBox(f);if(b&&!n)b.remove();else if(b){const fl=b.querySelector('.fill'),m=n.match(/class="fill" style="width:([\d.]+%)/);if(fl&&m)fl.style.width=m[1]}}if(a.dataset.lv===k)return;a.dataset.lv=k;const w=a.querySelector('.tl-when');if(w){w.innerHTML=whenTile(f);return}const r=a.querySelector('.when');if(r){r.innerHTML=whenRow(f);return}const st=a.querySelector('.state');if(st&&aw)st.innerHTML=noHl(f)?NOHL:AWAIT})};setInterval(()=>{if(!document.hidden)paint()},60e3);document.addEventListener('visibilitychange',()=>{if(!document.hidden)paint()})})();
+(function(){const paint=()=>{if(!loaded)return;const m=new Map(fx.map(f=>[f.id,f]));document.querySelectorAll('#out article[data-id]').forEach(a=>{const f=m.get(a.dataset.id);if(!f)return;{const np=a.querySelector('.nwp');if(np&&!isNew(f))np.remove()}if(f.vid)return;const lv=liveNow(f),aw=awaitHl(f),k=lv?'l':noHl(f)?'n':aw?'a':'p';a.classList.toggle('up',!!notYet(f));{const b=a.querySelector('.hlt'),n=hltBox(f);if(b&&!n)b.remove();else if(b)b.outerHTML=n}if(a.dataset.lv===k)return;a.dataset.lv=k;const w=a.querySelector('.tl-when');if(w){w.innerHTML=whenTile(f);return}const r=a.querySelector('.when');if(r){r.innerHTML=whenRow(f);return}const st=a.querySelector('.state');if(st&&aw)st.innerHTML=noHl(f)?NOHL:AWAIT})};setInterval(()=>{if(!document.hidden)paint()},60e3);document.addEventListener('visibilitychange',()=>{if(!document.hidden)paint()})})();
 }
 document.getElementById('chg').addEventListener('toggle',function(e){const b=document.getElementById('chgB');if(!e.target.open||b.dataset.l)return;b.dataset.l=1;fetch('changelog.json').then(r=>r.json()).then(d=>{b.textContent='';d.releases.forEach(r=>{const h=document.createElement('h4');h.textContent='Version '+r.v+' ';const m=document.createElement('small');m.textContent=r.date;h.append(m);const u=document.createElement('ul');r.notes.forEach(n=>{const l=document.createElement('li');l.textContent=n;u.append(l)});b.append(h,u)})}).catch(()=>{b.textContent='Change notes are unavailable.'})});
 (function(){const t=document.getElementById('vtag');t.textContent='v'+document.getElementById('ver').textContent;if(/\/test(\/|$)/.test(location.pathname)){const b=document.createElement('span');b.className='tbadge';b.textContent='Test site';t.append(b);const f=document.getElementById('ver');f.after(' (test site)')}t.addEventListener('click',e=>{e.preventDefault();const d=document.getElementById('chg');d.open=true;d.scrollIntoView({behavior:reduceMotion()?'auto':'smooth',block:'center'})})})();
