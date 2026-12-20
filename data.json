@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T08:25:15Z",
+ "updated": "2026-12-20T08:29:20Z",
  "sports": [
   {
    "key": "laliga",
@@ -5438,11 +5438,17 @@
    "away": "Chicago Bears",
    "comp": "NFL",
    "state": "done",
-   "vid": "",
+   "vid": "V1hrKd8DQQU",
    "season": "2026",
    "week": 15,
    "story": "Chicago Bears visit Highmark Stadium. Records before kick-off: Buffalo Bills 11-2 and Chicago Bears 11-2.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "V1hrKd8DQQU",
+     "src": "NFL",
+     "len": 1242
+    }
+   ],
    "rating": 4,
    "score": 8.9
   },

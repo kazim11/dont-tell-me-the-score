@@ -10,7 +10,7 @@ try: BLOCKED = set(json.load(open(os.path.join(os.path.dirname(os.path.abspath(_
 except Exception: BLOCKED = set()  # IDs that failed (error 100/101/150) on Kazim's UK device, from uk-check.html
 import find as F
 
-MAX_LEN = 20 * 60  # Kazim 18 Dec: a highlight video is never longer than 20 minutes
+MAX_LEN = 30 * 60  # Kazim 20 Dec: raised from 20 minutes to 30; full games and longer shows stay out
 BAD = ['u19', 'u21', 'u18', 'academy', 'women', 'classic', 'full show', 'react', 'preview', 'analy', 'press conference',
        'interview', 'match cam', 'live', 'watchalong', 'tactical', 'breakdown', 'reaction', 'podcast', 'all goals', 'mic', 'presser', '#shorts']
 MONTHS = ['january','february','march','april','may','june','july','august','september','october','november','december']
