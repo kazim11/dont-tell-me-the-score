@@ -438,7 +438,7 @@ body.dock #pl.on::before{content:"";position:absolute;left:-1px;top:0;bottom:0;w
  @keyframes lvb{50%{opacity:.45;transform:scale(.82)}}
 }
 /* The video pane is always dark, whatever the page theme */
-body:not(.dock) #pl{--ink:#eee4d3;--mute:#a3957f;--faint:#6f6354;--line:rgba(214,190,150,.14);--gold:#c4a052;--fill:rgba(214,190,150,.07)}
+body:not(.dock):not(.pin) #pl{--ink:#eee4d3;--mute:#a3957f;--faint:#6f6354;--line:rgba(214,190,150,.14);--gold:#c4a052;--fill:rgba(214,190,150,.07)}
 /* Pinned video on phones and tablets: the video stays at the top (fixed, never moving) and the game list scrolls underneath */
 #pc{display:none}
 @media(max-width:1099px){
@@ -703,18 +703,44 @@ dialog#ytw{max-width:min(420px,calc(100vw - 32px));padding:22px 22px 18px;border
 .xcta{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin-top:14px;padding:0 22px;border-radius:99px;background:var(--gold);color:#14100d;font:600 14px Inter,system-ui,sans-serif;text-decoration:none}.xcta[hidden]{display:none}.xcta:focus-visible{outline:none;box-shadow:0 0 0 3px var(--focus)}
 #cover:has(#coverX:not([hidden])) #coverMsg{color:#eee4d3;font-style:normal;max-width:34ch;margin-inline:auto}.xt span{white-space:normal!important}
 
-/* Phone and tablet player, Liquid Glass "frosted panel" (Kazim chose option A, 20 Dec) */
-body.pin #pl{background:rgba(13,10,8,.88);-webkit-backdrop-filter:blur(30px) saturate(140%);backdrop-filter:blur(30px) saturate(140%)}
-body.pin #stage{margin:0 12px;width:calc(100% - 24px);box-sizing:border-box;border-radius:20px;height:calc((100vw - 24px)*9/16 + 74px);box-shadow:0 0 0 1px rgba(255,255,255,.08),0 10px 30px rgba(0,0,0,.45);isolation:isolate}
-/* seal: a hairline of video could show along the bottom edge on some phones */
-body.pin #stage::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 3px #0d0a08,inset 0 -4px 0 #0d0a08;z-index:9;pointer-events:none}
-body.pin #pl .top button,body.pin #src .srow,body.pin #cover .pb{background:linear-gradient(180deg,rgba(255,255,255,.16),rgba(255,255,255,.06));-webkit-backdrop-filter:blur(22px) saturate(180%);backdrop-filter:blur(22px) saturate(180%);border:1px solid rgba(255,255,255,.22);box-shadow:inset 0 1px 0 rgba(255,255,255,.45),inset 0 -1px 0 rgba(255,255,255,.08),0 8px 24px rgba(0,0,0,.35)}
-body.pin #pl .top button{color:#efe6d6}
-body.pin #src{padding:10px 12px 12px;gap:10px}
-body.pin #src .srow{border-radius:18px;color:#efe6d6}
-body.pin #src .srow.on{border-color:rgba(214,179,90,.9);box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 0 0 1px rgba(214,179,90,.6),0 8px 24px rgba(0,0,0,.35)}
-body.pin #cover .pb{width:92px;height:92px}
-body.pin #cover .pb svg{fill:#d6b35a}
+/* Phone and tablet player, option F (Kazim chose 20 Dec): editorial header with a league colour bar, video edge to edge, team colour cover, segmented sources */
+body.pin #pl{background:var(--bg);color:var(--ink);border-bottom:1px solid var(--line);box-shadow:0 10px 24px rgba(0,0,0,.16)}
+body.pin #pl .top{padding:12px 16px 10px;align-items:flex-start;gap:10px}
+body.pin #pl .top::after{display:block!important;content:"";position:absolute;left:16px;right:16px;bottom:0;height:1px;background:var(--ink);animation:none;transform:none}
+body.pin #pl .top #plT{border-left:4px solid var(--lc,var(--gold));padding-left:10px;white-space:normal;font:500 21px/1.12 "Space Grotesk",system-ui,sans-serif;letter-spacing:-.005em;overflow:visible;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+body.pin #pl .top #plT small{display:block;margin:0 0 4px;font:700 10.5px/1.3 "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.16em;color:var(--gold)}
+body.pin #pl .top #close{flex:none;min-width:36px;min-height:36px;width:36px;height:36px;border:1px solid var(--line);background:none;color:var(--mute);border-radius:50%}
+body.pin #pl .top #close svg{width:15px;height:15px}
+@media(hover:hover){body.pin #pl .top #close:hover{color:var(--gold);border-color:var(--gold)}}
+body.pin #pl .top #snd{border-color:var(--gold);color:var(--gold)}
+body.pin #stage{margin:12px 0 0;width:100%;border-radius:0;height:calc(100vw*9/16 + 74px);background:#000;isolation:isolate}
+body.pin #stage::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 2px #000;z-index:9;pointer-events:none}
+body.pin #cover{background:repeating-linear-gradient(135deg,rgba(255,255,255,.06) 0 2px,transparent 2px 14px),var(--h,#4a4a4e);color:#fff}
+/* the play button sits exactly on the centre of the video, where YouTube's own button is (Safari needs the tap there) */
+body.pin #cover:not(.err) #coverMsg{position:absolute;left:0;right:0;top:calc(50% + 52px);margin:0 auto}
+body.pin #stage:has(#cover:not(.off))::after{display:none}
+body.pin #cover.err{background:#1c1c1e}
+body.pin #cover .pb{width:76px;height:76px;border:1.5px solid #fff;background:rgba(255,255,255,.16)}
+body.pin #cover .pb svg{width:30px;height:30px;margin-left:4px;fill:#fff}
+body.pin #cover:hover .pb{background:rgba(255,255,255,.3)}
+body.pin #cover.ready .pb{border-color:#fff;animation-name:readyPulseW}
+@keyframes readyPulseW{0%{box-shadow:0 0 0 0 rgba(255,255,255,.5)}70%{box-shadow:0 0 0 16px rgba(255,255,255,0)}100%{box-shadow:0 0 0 0 rgba(255,255,255,0)}}
+body.pin #cover .ld::before{border-color:rgba(255,255,255,.3);border-top-color:#fff}body.pin #cover .ld b{background:#fff}
+body.pin #coverMsg,body.pin #cover.ready #coverMsg{color:#fff;font:700 11px/1.4 "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase}
+body.pin #cover.ready #coverMsg::after{letter-spacing:.06em;text-transform:none;font-weight:400;font-size:12px;opacity:.85}
+body.pin #cover.err #coverMsg{text-transform:none;letter-spacing:0;font:400 14px/1.45 "Space Mono",ui-monospace,Menlo,monospace}
+body.pin #cover .wm{display:none}
+/* the two crests sit in white discs at the top left of the picture, as on the tickets */
+body.pin #cover .crc{top:128px;width:34px;height:34px;padding:5px;border-radius:50%;background:#fff;transform:none;opacity:1;filter:none;box-shadow:0 1px 3px rgba(0,0,0,.25)}
+body.pin #crL{left:15px}body.pin #crR{left:55px;right:auto}
+/* sources: one segmented switch, like the app's other switches */
+body.pin #src{margin:12px 16px;width:calc(100% - 32px);box-sizing:border-box;padding:3px;gap:3px;border:1px solid var(--line);border-radius:var(--r);overflow-x:auto}
+body.pin #src .srow{flex:1 0 auto;border:0;border-radius:4px;background:none;color:var(--ink)}
+body.pin #src .srow.on{background:var(--raise);border:0;box-shadow:inset 0 0 0 1px rgba(196,160,82,.5)}
+body.pin #src button{min-height:40px;padding:4px 10px;color:var(--ink)}
+body.pin #src .srow b{font:700 12px "Space Mono",ui-monospace,Menlo,monospace}
+body.pin #src .srow span{color:var(--mute)}
+body.pin #src .xl{width:34px;color:var(--mute)}
 /* Faint club crests behind the glass while a game waits to play (only the two teams' crests: nothing about the result) */
 #cover .crc{position:absolute;top:50%;width:min(30%,130px);aspect-ratio:1;object-fit:contain;transform:translateY(-62%);opacity:.22;filter:blur(1.5px) grayscale(.2);pointer-events:none}
 #crL{left:5%}#crR{right:5%}
@@ -751,7 +777,7 @@ body.pin #cover .pb svg{fill:#d6b35a}
 <main id="out"></main>
 </div>
 <footer>
-<details id="chg"><summary>Version <span id="ver">1.26.1</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.27.0</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
@@ -1111,7 +1137,7 @@ function watchTail(){clearInterval(tick);tick=setInterval(()=>{if(document.hidde
  const tail=d>30&&d-t<=12;$('box').classList.toggle('tail',tail&&playing);
  if(document.body.classList.contains('pin')){const sk=$('pcSeek');if(!sk.matches(':active')&&!seekDrag&&d)sk.value=Math.round(t/d*1000);$('pcT').textContent=d?mmss(t)+' / '+mmss(d):'';$('pcPlay').classList.toggle('pl',playing)}},400)}
 async function openPlayer(id){cur=fx.find(f=>f.id===id);if(!cur)return;tm.start(!!player,pReady);
- {const wl=cur.sport==='nba'?'Week '+nbaWk(ukDate(cur)):cur.sport==='nfl'&&cur.week?NFLW(cur.week):cur.week?({epl:'Matchweek ',laliga:'Matchday ',ucl:'Matchday '}[cur.sport]||'Week ')+cur.week:'';const pt=$('plT');pt.textContent='';const k=document.createElement('small');k.textContent=[wl,cur.sport==='nba'?tlWhen(cur):shortDay(cur.date)].filter(Boolean).join(' · ');pt.append(k,vs(cur)[0]+' v '+vs(cur)[1])}{const sp=sports.find(x=>x.key===cur.sport);$('wm').hidden=!sp?.logo;if(sp?.logo)$('wm').src=sp.logo}
+ {const wl=cur.sport==='nba'?'Week '+nbaWk(ukDate(cur)):cur.sport==='nfl'&&cur.week?NFLW(cur.week):cur.week?({epl:'Matchweek ',laliga:'Matchday ',ucl:'Matchday '}[cur.sport]||'Week ')+cur.week:'';const pt=$('plT');pt.textContent='';const k=document.createElement('small');const spn=sports.find(x=>x.key===cur.sport);k.textContent=[spn?.short||spn?.name,wl,cur.sport==='nba'?tlWhen(cur):shortDay(cur.date)].filter(Boolean).join(' · ');pt.append(k,vs(cur)[0]+' v '+vs(cur)[1]);const pl=$('pl'),tk=document.querySelector(`.tl[data-id="${CSS.escape(cur.id)}"] .tl-up`);pl.style.setProperty('--h',tk?getComputedStyle(tk).backgroundColor:(spn?.colour||'#4a4a4e'));pl.style.setProperty('--lc',spn?brandC(spn):'var(--gold)')}{const sp=sports.find(x=>x.key===cur.sport);$('wm').hidden=!sp?.logo;if(sp?.logo)$('wm').src=sp.logo}
  {const [l,rt]=vs(cur);[['crL',l],['crR',rt]].forEach(([id,t])=>{const im=$(id),u=teams[cur.sport]?.[t];im.hidden=!u;if(u){im.onerror=()=>{im.hidden=true};im.src=u}else im.removeAttribute('src')})}
  curVid=pickVid(cur);drawSrc();
  $('pl').classList.add('on');nowId=cur.id;dockSet();markNow();segs();drawInfo();sizeBox();requestAnimationFrame(sizeBox);want=true;tried=false;blocked=false;rebuilt=false;$('box').classList.remove('tail');
