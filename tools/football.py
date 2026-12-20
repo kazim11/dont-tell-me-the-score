@@ -22,23 +22,26 @@ def season_of(dt):
     return f"{y}-{(y + 1) % 100:02d}"
 
 def events(code, start, end):
-    """Scoreboard for a date range, one call (falls back to one call a day)."""
+    """Scoreboard events for a date range. One call when ESPN answers it, otherwise one call a day (ESPN sometimes refuses ranges)."""
     try:
-        return get(f"{API}{code}/scoreboard?limit=300&dates={start:%Y%m%d}-{end:%Y%m%d}").get('events', [])
+        r = get(f"{API}{code}/scoreboard?limit=300&dates={start:%Y%m%d}-{end:%Y%m%d}")
+        if 'events' in r: return r['events']
     except Exception:
-        out, day = [], start
-        while day <= end:
-            try: out += get(f"{API}{code}/scoreboard?dates={day:%Y%m%d}").get('events', [])
-            except Exception: pass
-            day += datetime.timedelta(days=1)
-        return out
+        pass
+    out, day = [], start
+    while day <= end:
+        try: out += get(f"{API}{code}/scoreboard?dates={day:%Y%m%d}").get('events', [])
+        except Exception: pass
+        day += datetime.timedelta(days=1)
+    return out
 
 def build(fixtures, sport, start, end, skip_ucl_knockouts=True):
     code, comp, tz = LEAGUE[sport]
     have = {f['id'] for f in fixtures}
     known = [f for f in fixtures if f['sport'] == sport]
-    new = []
-    for e in sorted(events(code, start - datetime.timedelta(days=1), end + datetime.timedelta(days=1)), key=lambda e: e['date']):
+    new = []; seen = set()
+    evs = events(code, start - datetime.timedelta(days=1), end + datetime.timedelta(days=1))
+    for e in sorted(evs, key=lambda e: e['date']):
         if sport == 'ucl' and e.get('season', {}).get('slug') != 'league-phase': continue  # knockouts need their own labels
         if e['status']['type']['name'] in ('STATUS_CANCELED',): continue
         c = e['competitions'][0]
@@ -47,6 +50,7 @@ def build(fixtures, sport, start, end, skip_ucl_knockouts=True):
         if not h or not a: continue
         utc = datetime.datetime.fromisoformat(e['date'].replace('Z', '+00:00'))
         local = utc.astimezone(ZoneInfo(tz)).date()
+        seen.add((h['team']['displayName'], a['team']['displayName'], local.isoformat()))
         if not (start <= local <= end): continue
         fid = f"{sport}-{local.isoformat()}-{slug(h['team'])}"
         if fid in have: continue
@@ -67,4 +71,31 @@ def build(fixtures, sport, start, end, skip_ucl_knockouts=True):
              'home': h['team']['displayName'], 'away': a['team']['displayName'], 'comp': comp, 'state': 'pre', 'vid': '',
              'season': season_of(utc), 'week': week, 'num': num, 'story': story, 'vids': []}
         new.append(f); known.append(f); have.add(fid)
+    if evs:  # a game ESPN no longer lists on its date (moved or removed) is dropped so the list stays true
+        for f in [f for f in fixtures if f['sport'] == sport and f['state'] == 'pre' and start <= datetime.date.fromisoformat(f['date']) <= end]:
+            if (f['home'], f['away'], f['date']) not in seen: fixtures.remove(f)
+    return new
+
+
+def build_nba_upcoming(fixtures, days=3):
+    """Upcoming NBA games for the next few US Eastern days: teams, tip-off time and venue only. No records and no results."""
+    have = {f['id'] for f in fixtures}; new = []
+    et = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=5)).date()
+    for n in range(days + 1):
+        day = et + datetime.timedelta(days=n)
+        try: evs = get(f"https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates={day:%Y%m%d}").get('events', [])
+        except Exception: continue
+        for e in evs:
+            if e.get('season', {}).get('type') != 2 or e['status']['type']['name'] != 'STATUS_SCHEDULED': continue
+            c = e['competitions'][0]
+            h = next((x for x in c['competitors'] if x['homeAway'] == 'home'), None); a = next((x for x in c['competitors'] if x['homeAway'] == 'away'), None)
+            if not h or not a: continue
+            fid = f"nba-{day.isoformat()}-{slug(h['team'])}"
+            if fid in have: continue
+            venue = e.get('venue', {}).get('fullName') or c.get('venue', {}).get('fullName')
+            utc = datetime.datetime.fromisoformat(e['date'].replace('Z', '+00:00'))
+            new.append({'id': fid, 'sport': 'nba', 'date': day.isoformat(), 'ko': utc.strftime('%Y-%m-%dT%H:%M:%SZ'), 'home': h['team']['displayName'],
+                        'away': a['team']['displayName'], 'comp': 'NBA', 'state': 'pre', 'vid': '', 'season': '2026-27',
+                        'story': f"{a['team']['displayName']} visit {venue}." if venue else f"{a['team']['displayName']} visit {h['team']['displayName']}.", 'vids': []})
+            have.add(fid)
     return new
