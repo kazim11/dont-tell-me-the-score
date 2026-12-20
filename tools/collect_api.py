@@ -21,6 +21,7 @@ NOT = re.compile(r'press conf|presser|rueda de prensa|roda de premsa|bas[iı]n t
                  r'\binside\b|pitchside|warm[- ]?up|aftermovie|behind the scenes|celebraci|\btunnel\b|preview|previa|analysis|an[aá]lisis|'
                  r'all (the )?(\w+ )?goals|every goal|goals (from|of)|\btop \d+|best of|goal of the|player ratings|'
                  r'\b(debate|podcast|show|studio|talk|verdict|reacts?|live|stream|mic.?d|vlog|training|lineup|line-up|team news)\b')
+FLOOR = {'nba': 240, 'nfl': 240}  # shortest real highlight in seconds per league (football 2 minutes); single-goal clips are shorter
 def real_highlight(title):
     t = title.lower()
     return bool(YES.search(t)) and not NOT.search(t)
@@ -48,7 +49,7 @@ def date_ok(title, f):
 
 def match(v, f, names=True):
     t = v['title'].lower()
-    if not real_highlight(v['title']) or v['len'] < 90 or v['len'] > MAX_LEN or any(re.search(r'(?<![a-z0-9])' + re.escape(b), t) and not (b in ('live', 'mic') and re.search(b + r'[a-z]', t)) for b in BAD) or v['live'] != 'none': return False
+    if not real_highlight(v['title']) or v['len'] < FLOOR.get(f['sport'], 120) or v['len'] > MAX_LEN or any(re.search(r'(?<![a-z0-9])' + re.escape(b), t) and not (b in ('live', 'mic') and re.search(b + r'[a-z]', t)) for b in BAD) or v['live'] != 'none': return False
     d0 = datetime.date.fromisoformat(f['date']); pub = datetime.date.fromisoformat(v['pub'][:10])
     if not (d0 <= pub <= d0 + datetime.timedelta(days=10)): return False
     if not date_ok(v['title'], f): return False
@@ -87,7 +88,7 @@ def audit(d):
     info = details(ids); out = {}
     for f in d['fixtures']:
         vids = f.get('vids') or []
-        keep = [e for e in vids if e['id'] in info and real_highlight(info[e['id']]['title']) and info[e['id']]['len'] >= 90]
+        keep = [e for e in vids if e['id'] in info and real_highlight(info[e['id']]['title']) and info[e['id']]['len'] >= FLOOR.get(f['sport'], 120)]
         if len(keep) != len(vids):
             out[f['sport']] = out.get(f['sport'], 0) + len(vids) - len(keep)
             f['vids'] = keep; f['vid'] = keep[0]['id'] if keep else ''
