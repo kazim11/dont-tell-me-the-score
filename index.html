@@ -726,7 +726,7 @@ dialog#ytw{max-width:min(420px,calc(100vw - 32px));padding:22px 22px 18px;border
 <main id="out"></main>
 </div>
 <footer>
-<details id="chg"><summary>Version <span id="ver">1.24.7</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.24.8</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
@@ -994,6 +994,10 @@ $('out').addEventListener('click',e=>{const fb=e.target.closest('[data-fold]');i
 let refocus=false;try{api()}catch(e){}let lastLoad=Date.now();const reload=()=>{if(document.hidden||Date.now()-lastLoad<60e3)return;lastLoad=Date.now();load()};addEventListener('focus',()=>{if(!refocus)reload()});document.addEventListener('visibilitychange',reload);setInterval(reload,15*60e3);render();load();
 
 /* ---- player: YouTube's own controls, title and suggestions are always hidden ---- */
+/* Test switches for video start-up, set once with ?opt=embed,cue,soft,prog (or all). ?opt=0 clears them. Saved in this browser. */
+const OPT=(()=>{try{const q=new URLSearchParams(location.search).get('opt');if(q!==null){if(q==='0')localStorage.removeItem('sfh-opt');else localStorage.setItem('sfh-opt',q==='all'?'embed,cue,soft,prog':q)}const v=(localStorage.getItem('sfh-opt')||'').split(',');return{embed:v.includes('embed'),cue:v.includes('cue'),soft:v.includes('soft'),prog:v.includes('prog'),list:v.filter(Boolean).join(',')||'none'}}catch(e){return{list:'none'}}})();
+let cuedId=null,cueFresh=false;
+if(OPT.prog)setInterval(()=>{const c=$('cover'),m=$('coverMsg');if(!c||c.classList.contains('off')||!c.classList.contains('busy')||!m.dataset.b||!$('pl').classList.contains('on'))return;const sec=Math.round((performance.now()-tm.t0)/1000);if(sec>=2)m.textContent=m.dataset.b.replace(/…$/,'')+' … '+sec+' s'},1000);
 let player=null,apiReady=null,cur=null,playing=false,curVid=null;
 const vidsOf=f=>f.vids?.length?[...f.vids].sort((a,b)=>(b.len||0)-(a.len||0)):[{id:f.vid,src:'',len:0}];
 const srcPref=LS('sfh-src')||{};
@@ -1007,7 +1011,7 @@ $('src').addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(!b
  blocked=false;const e2=vidsOf(cur).find(x=>x.id===curVid);if(e2?.src){srcPref[cur.sport]=e2.src;LS('sfh-src',srcPref)}
  drawSrc();if(pReady)go(true);else cover(true,'Tap to play')});
 const api=()=>apiReady??=new Promise(res=>{window.onYouTubeIframeAPIReady=()=>{tm.api=performance.now();res()};const s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';document.head.appendChild(s)});
-const cover=(on,msg)=>{$('coverX').hidden=true;$('cover').classList.toggle('off',!on);$('cover').classList.remove('err');if(msg){$('coverMsg').textContent=msg;$('nxt').hidden=true;$('cover').classList.toggle('busy',/^(Loading|Starting)/.test(msg))}};
+const cover=(on,msg)=>{if(msg)$('coverMsg').dataset.b=msg;$('coverX').hidden=true;$('cover').classList.toggle('off',!on);$('cover').classList.remove('err');if(msg){$('coverMsg').textContent=msg;$('nxt').hidden=true;$('cover').classList.toggle('busy',/^(Loading|Starting)/.test(msg))}};
 // Once the page is idle, load YouTube's player script (as bare.html does). The player itself is built when Watch is pressed, with the pane already visible.
 (window.requestIdleCallback||(f=>setTimeout(f,1500)))(()=>{api()},{timeout:4000});
 // Timings (switched off on the live site). Records stages from pressing Watch to the video playing. No titles, scores or results.
@@ -1019,9 +1023,9 @@ const tm={lvl:(()=>{try{return +(localStorage.getItem('sfh-debug')||0)}catch(e){
  m(label){const r=this.run;if(!r||r.done)return;r.st.push([label,Math.round(performance.now()-this.t0)]);this.draw()},
  s(code){const r=this.run;if(!r||r.done)return;if(code===3&&!r.buf){r.buf=1;this.m('Buffering')}if(code===1){r.done=true;r.st.push(['Playing',Math.round(performance.now()-this.t0)]);r.muted=muted;r.pre2=this.pre||'not preloaded';this.pre=null;this.draw()}},
  draw(){if(!this.on)return;let el=document.getElementById('tm');if(!el){el=document.createElement('div');el.id='tm';el.setAttribute('aria-hidden','true');document.body.appendChild(el)}
-  el.textContent='Host: '+ytHost().replace('https://www.','')+' | change with &yth=1 or &yth=0 | debug level '+this.lvl+'\n\n'+this.runs.map(r=>'Run '+r.n+(r.pre?' | player ready before click':' | player built on click')+(r.done?(r.muted?' | muted':' | sound')+' | '+r.pre2:' | waiting')+'\n'+(this.api&&this.api<this.t0?'script ready before click\n':'')+r.st.map(x=>x[0]+': '+x[1]+' ms').join('\n')+(r.lg.length?'\n--\n'+r.lg.slice(-9).join('\n'):'')).join('\n\n')}};
+  el.textContent='Switches: '+OPT.list+' (set with ?opt=embed,cue,soft,prog or ?opt=0) | ?debug=0 turns this box off\n\n'+this.runs.map(r=>'Run '+r.n+(r.pre?' | player ready before click':' | player built on click')+(r.done?(r.muted?' | muted':' | sound')+' | '+r.pre2:' | waiting')+'\n'+(this.api&&this.api<this.t0?'script ready before click\n':'')+r.st.map(x=>x[0]+': '+x[1]+' ms').join('\n')+(r.lg.length?'\n--\n'+r.lg.slice(-9).join('\n'):'')).join('\n\n')}};
 // The player uses youtube.com.
-const ytHost=()=>new URLSearchParams(location.search).get('yth')==='0'?'https://www.youtube-nocookie.com':'https://www.youtube.com'; /* ?yth=0 plays through youtube-nocookie.com, for testing */
+const ytHost=()=>'https://www.youtube.com';
 let pReady=false,want=false,kick=null,rk=null,rk2=null,rkI=null,stateAt=0,rebuilt=false,muted=false,tried=false,tick=null,soundOn=false,hasVid=false;
 const ERR={2:'the video link is broken',5:'this browser cannot play it',100:'it was removed or made private',101:'it is blocked here (owner setting or not available in your country)',150:'it is blocked here (owner setting or not available in your country)',152:'it is blocked here',153:'YouTube could not check which site is playing it'};
 // desktop: dock beside the list; phones and tablets keep the full-screen player
@@ -1060,7 +1064,8 @@ $('pinfo').addEventListener('click',e=>{const p=e.target.closest('[data-play]');
  const v=e.target.closest('[data-rv]');if(v){showT.add(v.dataset.rv);render()}});
 function nextSrc(){const v=vidsOf(cur),i=v.findIndex(e=>e.id===curVid);return v[i+1]?.id||null}
 let blocked=false;
-function failed(code){clearTimeout(kick);want=false;blocked=true;const n=nextSrc(),why=ERR[code]||'YouTube refused it';console.warn('YouTube error',code,curVid);
+function failed(code){if(!cur||!$('pl').classList.contains('on')){cuedId=null;cueFresh=false;hasVid=false;return}  /* error from the hidden warm-up player: forget the cued video, load on tap instead */
+ clearTimeout(kick);want=false;blocked=true;const n=nextSrc(),why=ERR[code]||'YouTube refused it';console.warn('YouTube error',code,curVid);
  cover(true,`This video can't be played here: ${why} (error ${code}). ${code===150||code===101?'The channel does not allow embedding. Use the arrow icon beside the source below to open it on YouTube (it may show spoilers).':''}${vidsOf(cur).length>1?' You can also choose another source below'+(n?', or try the next one':'')+'.':''}`);
  $('cover').classList.add('err');$('nxt').hidden=!n}
 // The title is never shown: a full cover until the video plays and at the end, a strip over YouTube's title bar,
@@ -1085,20 +1090,20 @@ async function openPlayer(id){cur=fx.find(f=>f.id===id);if(!cur)return;tm.start(
   const e0=cur.ext[0],yt=e0.src==='YouTube';
   cover(true,yt?'The channel does not allow this video to play here. It opens on YouTube instead, which may show spoilers.':`This one is not played here. It opens on ${e0.src} in a new tab.`);$('cover').classList.add('err');$('nxt').hidden=true;const x=$('coverX');x.href=e0.url;x.textContent='Open on '+e0.src;if(yt)x.dataset.yt='1';else delete x.dataset.yt;x.hidden=false;return}
  if(player&&ctlMode!==wantCtl()){try{player.destroy()}catch(e){}player=null;pReady=false;hasVid=false;if(!$('yt')){const d=document.createElement('div');d.id='yt';$('box').prepend(d)}}
- if(player){if(pReady)requestAnimationFrame(()=>requestAnimationFrame(()=>go(true)));else{cover(true,'Loading the player…');watchBuild()}return}
+ if(player){if(pReady)requestAnimationFrame(()=>requestAnimationFrame(()=>go(!(cueFresh&&hasVid&&cuedId===curVid))));else{cover(true,'Loading the player…');watchBuild()}return}
  cover(true,'Loading the player…');
  const ok=await Promise.race([api().then(()=>1),new Promise(r=>setTimeout(()=>r(0),8000))]);
  if(!ok){cover(true,location.protocol==='https:'&&!/claude/.test(location.host)?"YouTube didn't load. Check your connection or any content blocker, then reopen this game.":"Videos can't play in this preview. They will once the app is live.");return}
- mkPlayer();watchBuild(20000)}
+ mkPlayer(OPT.embed?curVid:undefined);watchBuild(20000)}
 // If the player never gets ready (for example it was built early and the browser held it back), rebuild it once, visibly
 /* Warm start: build the empty player a few seconds after the page loads, while the player screen is still hidden, so the heavy YouTube player code is already running when Watch is tapped. Turn off with ?warm=0 */
-(function(){const q=new URLSearchParams(location.search).get('warm'),sv=navigator.connection&&navigator.connection.saveData;if(q==='0'||sv)return;
- const go=()=>{if(player||!document.getElementById('yt'))return;api().then(()=>{if(!player&&typeof YT!=='undefined'&&YT.Player)mkPlayer()}).catch(()=>{})};
+(function(){const q=new URLSearchParams(location.search).get('warm'),sv=navigator.connection&&navigator.connection.saveData;if(q==='0'||sv||OPT.embed)return;
+ const go=()=>{if(player||!document.getElementById('yt'))return;api().then(()=>{if(player||typeof YT==='undefined'||!YT.Player)return;let v;if(OPT.cue){try{const a=[...document.querySelectorAll('#out article[data-id]')].find(x=>x.querySelector('button.watch,button.tl-pb'));const f=a&&fx.find(x=>x.id===a.dataset.id);if(f&&!isExt(f)){const e=pickVid(f);if(e)v=e}}catch(e){}}mkPlayer(v)}).catch(()=>{})};
  addEventListener('load',()=>setTimeout(()=>(window.requestIdleCallback||(f=>f()))(go,{timeout:3000}),2500),{once:true})})();
 function watchBuild(ms){setTimeout(()=>{if(pReady||!$('pl').classList.contains('on')||!player)return;try{player.destroy()}catch(e){}player=null;hasVid=false;if(!$('yt')){const d=document.createElement('div');d.id='yt';$('box').prepend(d)}mkPlayer()},ms||6000)}
 const wantCtl=()=>1;let ctlMode=1;
-function mkPlayer(vid){if(player)return;ctlMode=wantCtl();muted=!soundOn;hasVid=!!vid;player=new YT.Player('yt',{host:ytHost(),...(vid?{videoId:vid}:{}),
-  playerVars:{autoplay:0,mute:soundOn?0:1,controls:wantCtl(),fs:innerWidth<1100?1:0,rel:0,iv_load_policy:3,modestbranding:1,playsinline:1,cc_load_policy:0,origin:location.origin,widget_referrer:location.href},
+function mkPlayer(vid){if(player)return;ctlMode=wantCtl();muted=!soundOn;hasVid=!!vid;cuedId=vid||null;cueFresh=!!vid;player=new YT.Player('yt',{host:ytHost(),...(vid?{videoId:vid}:{}),
+  playerVars:{autoplay:OPT.embed&&vid?1:0,mute:soundOn?0:1,controls:wantCtl(),fs:innerWidth<1100?1:0,rel:0,iv_load_policy:3,modestbranding:1,playsinline:1,cc_load_policy:0,origin:location.origin,widget_referrer:location.href},
   events:{onReady:()=>{pReady=true;tm.m('Player ready');noCC();watchTail();if(want)go();else if(curVid)cover(true,'Tap to play')},
    onAutoplayBlocked:()=>{if(want||tried)muteStart()},
    onError:e=>failed(e.data),
@@ -1118,9 +1123,9 @@ function go(load){if(!pReady){want=true;cover(true,'Loading the player…');retu
   /* Watchdog: if the player sits unstarted for 2s, ask for the video again (up to 4 times). Never rebuild while it is buffering; rebuild once after 20s of nothing. */
   rkI=setInterval(()=>{if(playing||!$('pl').classList.contains('on')||!player?.getPlayerState){clearInterval(rkI);return}
    const st=player.getPlayerState(),now=performance.now(),idle=(st===-1||st===5)&&!(player.getCurrentTime?.()>0);
-   if(idle&&n<4&&now-Math.max(stateAt,ld)>=2000){n++;ld=now;tm.m('Not started: asking again #'+n);player.loadVideoById(curVid);return}
-   if(idle&&!rebuilt&&now-t>20000){rebuilt=true;clearInterval(rkI);tm.m('Still not started: rebuilding the player');try{player.destroy()}catch(e){}player=null;pReady=false;hasVid=false;want=true;if(!$('yt')){const d=document.createElement('div');d.id='yt';$('box').prepend(d)}cover(true,'Loading the player…');mkPlayer()}},500)}
- if(load||!hasVid){hasVid=true;tm.m('Fresh load of video');player.loadVideoById(curVid)}else{tm.m('Play only');player.playVideo()}
+   if(idle&&n<(OPT.soft?1:4)&&now-Math.max(stateAt,ld)>=(OPT.soft?6000:2000)){n++;ld=now;tm.m('Not started: asking again #'+n);player.loadVideoById(curVid);return}
+   if(idle&&!rebuilt&&now-t>(OPT.soft?25000:20000)){rebuilt=true;clearInterval(rkI);tm.m('Still not started: rebuilding the player');try{player.destroy()}catch(e){}player=null;pReady=false;hasVid=false;want=true;if(!$('yt')){const d=document.createElement('div');d.id='yt';$('box').prepend(d)}cover(true,'Loading the player…');mkPlayer()}},500)}
+ if(load||!hasVid){hasVid=true;cueFresh=false;cuedId=curVid;tm.m('Fresh load of video');player.loadVideoById(curVid)}else{cueFresh=false;tm.m(cuedId===curVid?'Play only':'Play only (cued)');player.playVideo()}
  kick=setTimeout(()=>{if(playing)return;if(player.getPlayerState?.()===3){kick=setTimeout(()=>{if(!playing)muteStart()},6000);return}muteStart()},soundOn?2500:6000)}
 function muteStart(){clearTimeout(kick);if(playing)return;if(!muted){muted=true;player.mute();player.playVideo()}
  kick=setTimeout(()=>{if(!playing)cover(true,"It won't start. Tap to try again")},6000)}
