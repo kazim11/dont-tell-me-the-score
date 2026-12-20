@@ -791,6 +791,20 @@ body.dock #cover:not(.err) #coverMsg{top:calc(50% + 70px)}
 #cover.ready #coverMsg::after{content:attr(data-sub);display:block;font-weight:400;font-size:13px;opacity:.7;margin-top:2px}
 @keyframes readyPulse{0%{box-shadow:0 0 0 0 rgba(214,179,90,.55)}70%{box-shadow:0 0 0 16px rgba(214,179,90,0)}100%{box-shadow:0 0 0 0 rgba(214,179,90,0)}}
 @media(prefers-reduced-motion:reduce){#cover.ready .pb{animation:none}}
+/* expected highlights timeline (kick-off, full time, highlights); built from kick-off time only */
+.hlt{grid-column:1/-1;margin-top:12px}
+.hlt .rail{position:relative;height:3px;background:var(--fill);border-radius:3px;margin:6px 6px 10px}
+.hlt .fill{position:absolute;left:0;top:0;bottom:0;background:#e5252a;border-radius:3px}
+.hlt .dot{position:absolute;top:50%;width:9px;height:9px;margin:-4.5px 0 0 -4.5px;border-radius:50%;background:var(--bg);border:2px solid var(--faint)}
+.hlt .k{left:0}.hlt .h{left:100%;border-color:var(--gold);background:var(--gold)}
+.hlt .lab{display:grid;grid-template-columns:1fr 1fr 1fr;font:600 10px "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--faint)}
+.hlt .lab b{display:block;font:500 15px "Space Grotesk",system-ui,sans-serif;letter-spacing:0;color:var(--ink);margin-top:2px;font-variant-numeric:tabular-nums}
+.hlt .lab span:nth-child(2){text-align:center}.hlt .lab span:nth-child(3){text-align:right}.hlt .lab .hl b{color:var(--gold)}
+/* inside a ticket tile the stub is only about 130px wide, so the labels shrink */
+.tl .hlt{margin-top:2px}.tl .hlt .lab{display:flex;justify-content:space-between;align-items:flex-start;gap:3px;font-size:7.5px;letter-spacing:.01em;white-space:nowrap}.tl .hlt .lab b{font-size:13px}
+.tl .hlt .lab span:nth-child(2){text-align:center}
+@media(max-width:560px){.hlt{grid-row:5}}
+body.dock .m .hlt{grid-row:5}
 </style>
 </head>
 <body>
@@ -817,7 +831,7 @@ body.dock #cover:not(.err) #coverMsg{top:calc(50% + 70px)}
 <main id="out"></main>
 </div>
 <footer>
-<details id="chg"><summary>Version <span id="ver">1.28.4</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.29.0</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
@@ -871,6 +885,16 @@ const noHl=f=>awaitHl(f)&&ageMs(f)>24*36e5;
 const NOHL='<span class="lvd aw no" role="img" aria-label="No highlights available"><i></i>No highlights available</span>';
 const AWAIT='<span class="lvd aw" role="img" aria-label="Finished, awaiting highlights"><i></i>Awaiting highlights</span>';
 const LIVE='<span class="lvd" role="img" aria-label="Live now"><i></i>Live</span>';
+/* Expected highlights time: kick-off + game length + the league's measured median upload delay (data.json "hl", worked out by
+   tools/hl_delay.py from real upload times). A league with fewer than HLN measured games shows no timeline. */
+const HLG={epl:115,laliga:115,ucl:115,nba:155,nfl:200},HLN=8;let hlStat={};
+const r5=ms=>Math.round(ms/3e5)*3e5;
+const hlOk=f=>{const h=hlStat[f.sport];return!!h&&h.n>=HLN&&Number.isFinite(h.min)};
+const hlAt=f=>{const ko=Date.parse(f.ko),ft=r5(ko+(HLG[f.sport]||115)*6e4);return{ko,ft,hl:r5(ft+hlStat[f.sport].min*6e4)}};
+const showHlt=f=>!!f.ko&&hlOk(f)&&!f.vid&&!f.ext?.length&&f.state!=='done'&&f.state!=='postponed'&&Date.now()<hlAt(f).hl;
+const hlClock=ms=>ukClock(new Date(ms).toISOString());
+const hltBox=f=>{if(!showHlt(f))return'';const t=hlAt(f),sp=t.hl-t.ko,pc=Math.max(0,Math.min(1,(Date.now()-t.ko)/sp))*100,fp=(t.ft-t.ko)/sp*100;
+ return`<div class="hlt" aria-label="Highlights usually appear around ${hlClock(t.hl)} UK"><div class="rail"><i class="fill" style="width:${pc.toFixed(1)}%"></i><i class="dot k"></i><i class="dot" style="left:${fp.toFixed(1)}%"></i><i class="dot h"></i></div><div class="lab"><span>Kick-off<b>${hlClock(t.ko)}</b></span><span>Full time<b>${hlClock(t.ft)}</b></span><span class="hl">Highlights<b>${hlClock(t.hl)}</b></span></div></div>`};
 const whenRow=f=>liveNow(f)?`<b>${LIVE}</b>`:`<b>${esc(ukClock(f.ko))}</b>${esc(ukDay(f.ko))} UK`;
 const YTX='<span class="lvd aw" role="img" aria-label="Embedding is not allowed by the channel, so the link opens YouTube and may show spoilers"><i></i>Opens YouTube, may spoil</span>';
 /* US sports (NBA, NFL) name the visiting team first: 'Bills v Packers'. Data keeps home and away as ESPN has them. */
@@ -912,7 +936,7 @@ function row(f,s,showLeague,numbered){const w=watched.has(f.id),p=played(f);let 
  return`<article data-id="${esc(f.id)}" class="m rv${w?' w':''}${notYet(f)?' up':''}${nowId===f.id?' now':''}${numbered&&f.num?' num':''}" style="--c:${esc(s?.colour||'#151515')}">${numbered&&f.num?`<div class="gn" aria-label="Game ${f.num}"><small>Game</small><b>${f.num}</b></div>`:''}
  <div class="t"><div>${crest(f.sport,vs(f)[0])}<b>${esc(vs(f)[0])}</b></div><div>${crest(f.sport,vs(f)[1])}<b>${esc(vs(f)[1])}</b></div></div>
  <div class="acts">${act}</div><div class="meta">${meta}</div>
- ${story(f)}</article>`}
+ ${story(f)}${hltBox(f)}</article>`}
 /* pre-game story. The table line can give away an earlier result, so it stays hidden
    while either team has an earlier game here that you haven't watched yet */
 const showT=new Set();
@@ -961,7 +985,7 @@ function tile(f){const w=watched.has(f.id),p=played(f),sp=sports.find(x=>x.key==
  const rt=r?`<div class="tl-rt"><span class="tl-wl">Watch score</span><span class="tl-sc">${sc?`<b>${sc}</b>`:''}<i aria-hidden="true">${RE[r-1]}</i></span><span class="tl-vd">${RL[r-1]}</span>${sc?holes(+sc):''}</div>`:opts.showR?`<div class="tl-rt"><span class="tl-wl">Watch score</span><span class="tl-sc"><b class="tbc">TBC</b></span></div>`:'';
  const tick=false?`<button class="tick tl-chk" data-t="${esc(f.id)}" aria-pressed="${w}" aria-label="${w?'Watched. Press to undo':'Mark as watched'}" title="${w?'Watched. Click to undo':'Mark as watched'}"><i class="box">${ICON.tick}</i></button>`:'';
  const play=f.vid?`<button class="tl-pb" data-play="${esc(f.id)}" aria-label="Watch ${esc(vs(f)[0])} v ${esc(vs(f)[1])}">${TLPLAY}</button>`:isExt(f)?`<button class="tl-pb" data-play="${esc(f.id)}" aria-label="Watch ${esc(vs(f)[0])} v ${esc(vs(f)[1])}">${TLPLAY}</button>`:f.ext?.length?`<a class="tl-pb tl-ext" data-yt="1" href="${esc(f.ext[0].url)}" target="_blank" rel="noopener" aria-label="Open ${esc(vs(f)[0])} v ${esc(vs(f)[1])} on ${esc(f.ext[0].src)} (opens in a new tab)" title="Open on ${esc(f.ext[0].src)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>`:'';
- return`<article data-id="${esc(f.id)}" class="tl rv${w?' w':''}${notYet(f)?' up':''}${nowId===f.id?' now':''}${lt?' lt':''}${nb?'':' fbl'}" data-hc="${nb?'':esc(f.home)}" style="--h:${c}"><div class="tl-up"><div class="tl-top"><span class="tl-cr">${tlCrest(f.sport,vs(f)[0])}${tlCrest(f.sport,vs(f)[1])}</span>${tick}</div><div class="tl-nm" aria-label="${esc(vs(f)[0])} v ${esc(vs(f)[1])}"><b>${esc(nb?nbaTeam(vs(f)[0]):vs(f)[0])}</b><b>v ${esc(nb?nbaTeam(vs(f)[1]):vs(f)[1])}</b></div>${play}</div><div class="tl-perf" aria-hidden="true"></div><div class="tl-stub">${rt}<div class="tl-when">${whenTile(f)}</div></div></article>`}
+ return`<article data-id="${esc(f.id)}" class="tl rv${w?' w':''}${notYet(f)?' up':''}${nowId===f.id?' now':''}${lt?' lt':''}${nb?'':' fbl'}" data-hc="${nb?'':esc(f.home)}" style="--h:${c}"><div class="tl-up"><div class="tl-top"><span class="tl-cr">${tlCrest(f.sport,vs(f)[0])}${tlCrest(f.sport,vs(f)[1])}</span>${tick}</div><div class="tl-nm" aria-label="${esc(vs(f)[0])} v ${esc(vs(f)[1])}"><b>${esc(nb?nbaTeam(vs(f)[0]):vs(f)[0])}</b><b>v ${esc(nb?nbaTeam(vs(f)[1]):vs(f)[1])}</b></div>${play}</div><div class="tl-perf" aria-hidden="true"></div><div class="tl-stub">${rt}<div class="tl-when">${whenTile(f)}</div>${hltBox(f)}</div></article>`}
 const LBL={epl:'Matchweek',laliga:'Matchday',ucl:'Matchday',nfl:'Week'};
 function top3(){ /* three best-rated played games with a video from the last 30 days (NBA) */
  if(!opts.showR)return'';const d=new Date();d.setDate(d.getDate()-30);const from=d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
@@ -1060,7 +1084,7 @@ function setW(id,on,quiet){return;on?watched.add(id):watched.delete(id);LS('sfh-
  if(!quiet)toast(on?'Marked as watched':'Moved back to unwatched',()=>setW(id,!on,true))}
 let lastRaw='';
 async function load(){try{const r=await fetch('data.json',{cache:'no-cache'});const raw=await r.text();if(raw===lastRaw&&loaded)return;lastRaw=raw;const d=JSON.parse(raw);
- sports=(d.sports||[]).filter(s=>s&&s.key&&s.name);{const lim=Date.now()+22*36e5,dl=new Date(lim+2*36e5).toISOString().slice(0,10);fx=(d.fixtures||[]).filter(f=>f.sport&&f.home&&f.away&&f.date&&(f.state==='done'||(f.ko?Date.parse(f.ko)<=lim:f.date<=dl)));}updated=d.updated||null;motd=Array.isArray(d.motd)?d.motd.filter(m=>m&&/^https:\/\/www\.bbc\.co\.uk\//.test(m.url||'')&&m.date):[];teams=d.teams||{};loaded=true;render()}
+ sports=(d.sports||[]).filter(s=>s&&s.key&&s.name);{const lim=Date.now()+22*36e5,dl=new Date(lim+2*36e5).toISOString().slice(0,10);fx=(d.fixtures||[]).filter(f=>f.sport&&f.home&&f.away&&f.date&&(f.state==='done'||(f.ko?Date.parse(f.ko)<=lim:f.date<=dl)));}updated=d.updated||null;hlStat=d.hl||{};motd=Array.isArray(d.motd)?d.motd.filter(m=>m&&/^https:\/\/www\.bbc\.co\.uk\//.test(m.url||'')&&m.date):[];teams=d.teams||{};loaded=true;render()}
  catch(e){$('sub').textContent='Could not load fixtures. Try reloading.'}}
 const pos={};let lastR=location.hash;addEventListener('scroll',()=>{pos[lastR]=scrollY},{passive:true});
 /* each league is its own space: switching closes and stops the video pane, clears team filters and search, and starts at the top */
@@ -1271,7 +1295,7 @@ addEventListener('keydown',e=>{if(!$('pl').classList.contains('on')||e.ctrlKey||
 }
 document.getElementById('chg').addEventListener('toggle',function(e){const b=document.getElementById('chgB');if(!e.target.open||b.dataset.l)return;b.dataset.l=1;fetch('changelog.json').then(r=>r.json()).then(d=>{b.textContent='';d.releases.forEach(r=>{const h=document.createElement('h4');h.textContent='Version '+r.v+' ';const m=document.createElement('small');m.textContent=r.date;h.append(m);const u=document.createElement('ul');r.notes.forEach(n=>{const l=document.createElement('li');l.textContent=n;u.append(l)});b.append(h,u)})}).catch(()=>{b.textContent='Change notes are unavailable.'})});
 (function(){const t=document.getElementById('vtag');t.textContent='v'+document.getElementById('ver').textContent;if(/\/test(\/|$)/.test(location.pathname)){const b=document.createElement('span');b.className='tbadge';b.textContent='Test site';t.append(b);const f=document.getElementById('ver');f.after(' (test site)')}t.addEventListener('click',e=>{e.preventDefault();const d=document.getElementById('chg');d.open=true;d.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'center'})})})();
-(function(){const paint=()=>{if(!loaded)return;const m=new Map(fx.map(f=>[f.id,f]));document.querySelectorAll('#out article[data-id]').forEach(a=>{const f=m.get(a.dataset.id);if(!f||f.vid)return;const lv=liveNow(f),aw=awaitHl(f),k=lv?'l':noHl(f)?'n':aw?'a':'p';a.classList.toggle('up',!!notYet(f));if(a.dataset.lv===k)return;a.dataset.lv=k;const w=a.querySelector('.tl-when');if(w){w.innerHTML=whenTile(f);return}const r=a.querySelector('.when');if(r){r.innerHTML=whenRow(f);return}const st=a.querySelector('.state');if(st&&aw)st.innerHTML=noHl(f)?NOHL:AWAIT})};setInterval(()=>{if(!document.hidden)paint()},60e3);document.addEventListener('visibilitychange',()=>{if(!document.hidden)paint()})})();
+(function(){const paint=()=>{if(!loaded)return;const m=new Map(fx.map(f=>[f.id,f]));document.querySelectorAll('#out article[data-id]').forEach(a=>{const f=m.get(a.dataset.id);if(!f||f.vid)return;const lv=liveNow(f),aw=awaitHl(f),k=lv?'l':noHl(f)?'n':aw?'a':'p';a.classList.toggle('up',!!notYet(f));{const b=a.querySelector('.hlt'),n=hltBox(f);if(b&&!n)b.remove();else if(b){const fl=b.querySelector('.fill'),m=n.match(/class="fill" style="width:([\d.]+%)/);if(fl&&m)fl.style.width=m[1]}}if(a.dataset.lv===k)return;a.dataset.lv=k;const w=a.querySelector('.tl-when');if(w){w.innerHTML=whenTile(f);return}const r=a.querySelector('.when');if(r){r.innerHTML=whenRow(f);return}const st=a.querySelector('.state');if(st&&aw)st.innerHTML=noHl(f)?NOHL:AWAIT})};setInterval(()=>{if(!document.hidden)paint()},60e3);document.addEventListener('visibilitychange',()=>{if(!document.hidden)paint()})})();
 
 /* Warning before any external YouTube link: embedding was not allowed, and YouTube's page may show spoilers */
 addEventListener('DOMContentLoaded',()=>{let ytUrl='';const w=document.getElementById('ytw');

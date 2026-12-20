@@ -22,7 +22,7 @@ def slug(t):
 
 def run(*cmd, quiet=False):
     r = subprocess.run([sys.executable, '-I', *cmd], capture_output=True, text=True, cwd=here)
-    if r.returncode == 3 and 'collect_api' in cmd[0]:  # every YouTube key is out of quota: skip the video step, keep the rest
+    if r.returncode == 3 and ('collect_api' in cmd[0] or 'hl_delay' in cmd[0]):  # every YouTube key is out of quota: skip the video step, keep the rest
         print('YouTube quota used up: video step skipped until 08:00 UK'); return ''
     if r.returncode:  # only the last line of the error is shown (error type, never data)
         last = (r.stderr.strip().splitlines() or [''])[-1][:160]
@@ -73,6 +73,8 @@ if FAST and SPORTS == '': out = ''; print('no league due: YouTube not called')  
 else: out = run(os.path.join(here, 'collect_api.py'), data, *([SPORTS] if FAST and SPORTS else []), '--write', *cflags)
 for l in out.splitlines():
     if l.startswith(('YouTube units', 'units spent', 'second sources')): print(l)  # counts only
+if not (FAST or LITE):  # measured upload delay per league, for the app's expected highlights time (units only for newly finished games)
+    for l in run(os.path.join(here, 'hl_delay.py'), data, '--write').splitlines(): print(l)  # minutes and counts only
 flags = [l.split()[1] for l in out.splitlines() if re.match(r'^[a-z]+-\d{4}-\d\d-\d\d-', l)]
 now = datetime.datetime.now(datetime.timezone.utc)
 late = [f['id'] for f in json.load(open(data))['fixtures'] if f['state'] == 'done' and not f.get('vid') and f.get('ko')
