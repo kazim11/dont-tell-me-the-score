@@ -1232,7 +1232,10 @@ function setW(id,on,quiet){return;on?watched.add(id):watched.delete(id);LS('sfh-
  if(!quiet)toast(on?'Marked as watched':'Moved back to unwatched',()=>setW(id,!on,true))}
 let lastRaw='';
 async function load(){try{const r=await fetch('data.json',{cache:'no-cache'});const raw=await r.text();if(raw===lastRaw&&loaded)return;lastRaw=raw;const d=JSON.parse(raw);
- sports=(d.sports||[]).filter(s=>s&&s.key&&s.name);{const lim=Date.now()+22*36e5,dl=new Date(lim+2*36e5).toISOString().slice(0,10);fx=(d.fixtures||[]).filter(f=>f.sport&&f.home&&f.away&&f.date&&(f.state==='done'||(f.ko?Date.parse(f.ko)<=lim:f.date<=dl)));}updated=d.updated||null;hlStat=d.hl||{};motd=Array.isArray(d.motd)?d.motd.filter(m=>m&&/^https:\/\/www\.bbc\.co\.uk\//.test(m.url||'')&&m.date):[];teams=d.teams||{};loaded=true;render()}
+ sports=(d.sports||[]).filter(s=>s&&s.key&&s.name);{const lim=Date.now()+22*36e5,dl=new Date(lim+2*36e5).toISOString().slice(0,10);const all=(d.fixtures||[]).filter(f=>f.sport&&f.home&&f.away&&f.date),key=f=>f.week!=null?'w'+f.week:'d'+f.date,nx={};
+  // every league always shows its next matchday (or next day of games), however far away
+  for(const f of all){if(f.state==='done'||f.state==='postponed'||played(f))continue;const t=f.ko?Date.parse(f.ko):Date.parse(f.date);if(!nx[f.sport]||t<nx[f.sport].t)nx[f.sport]={t,k:key(f)}}
+  fx=all.filter(f=>f.state==='done'||(f.ko?Date.parse(f.ko)<=lim:f.date<=dl)||(nx[f.sport]&&nx[f.sport].k===key(f)));}updated=d.updated||null;hlStat=d.hl||{};motd=Array.isArray(d.motd)?d.motd.filter(m=>m&&/^https:\/\/www\.bbc\.co\.uk\//.test(m.url||'')&&m.date):[];teams=d.teams||{};loaded=true;render()}
  catch(e){$('sub').textContent='Could not load fixtures. Try reloading.'}}
 const pos={};let lastR=location.hash;addEventListener('scroll',()=>{pos[lastR]=scrollY},{passive:true});
 /* each league is its own space: switching closes and stops the video pane, clears team filters and search, and starts at the top */

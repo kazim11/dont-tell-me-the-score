@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:01:08Z",
+ "updated": "2026-12-20T19:45:21Z",
  "sports": [
   {
    "key": "laliga",
@@ -56,14 +56,7 @@
     {
      "id": "y-qkM_ETHTA",
      "src": "Premier Sports",
-     "len": 544,
-     "pub": "2026-12-06T22:21:01Z"
-    },
-    {
-     "id": "ytgVIVLoN9c",
-     "src": "Atlético de Madrid",
-     "len": 180,
-     "pub": "2026-12-06T22:23:56Z"
+     "len": 544
     }
    ],
    "ko": "2026-12-06T20:00:00Z"
@@ -83,8 +76,14 @@
    "story": "Friday night at the Martínez Valero opens Matchday 16. Table: Elche are 19th on 11 points and need a lift, while Sevilla sit 5th on 25, pushing for Europe. Head-to-head: Last 5 meetings, Sevilla won 2, 3 drawn. Most recent, January 2026: a draw.",
    "score": 3.3,
    "ko": "2026-12-11T20:00:00Z",
-   "vids": [],
-   "vid": ""
+   "vids": [
+    {
+     "id": "ouh7mESGu9Q",
+     "src": "Sevilla FC",
+     "len": 186
+    }
+   ],
+   "vid": "ouh7mESGu9Q"
   },
   {
    "sport": "laliga",
@@ -105,14 +104,12 @@
     {
      "id": "oqOG1vlsDHY",
      "src": "Premier Sports",
-     "len": 424,
-     "pub": "2026-12-12T17:39:37Z"
+     "len": 424
     },
     {
      "id": "sO3L26FBD4o",
      "src": "Sky Sports Football",
-     "len": 123,
-     "pub": "2026-12-12T18:39:28Z"
+     "len": 123
     }
    ],
    "ko": "2026-12-12T13:00:00Z"
@@ -136,8 +133,12 @@
     {
      "id": "HsNS4223-gg",
      "src": "Premier Sports",
-     "len": 497,
-     "pub": "2026-12-12T19:36:50Z"
+     "len": 497
+    },
+    {
+     "id": "VWg4BDO53Ss",
+     "src": "Málaga CF",
+     "len": 180
     }
    ],
    "ko": "2026-12-12T17:30:00Z"
@@ -161,8 +162,12 @@
     {
      "id": "EmHkSM6SlKk",
      "src": "ESPN UK",
-     "len": 511,
-     "pub": "2026-12-12T22:03:28Z"
+     "len": 511
+    },
+    {
+     "id": "Gtnic6q3s4E",
+     "src": "Real Betis Balompié",
+     "len": 189
     }
    ],
    "vid": "EmHkSM6SlKk"
@@ -186,8 +191,12 @@
     {
      "id": "xsM-clkyf8c",
      "src": "Premier Sports",
-     "len": 365,
-     "pub": "2026-12-12T21:49:53Z"
+     "len": 365
+    },
+    {
+     "id": "TCAFltcNWKM",
+     "src": "Villarreal CF",
+     "len": 120
     }
    ],
    "ko": "2026-12-12T15:15:00Z"
@@ -211,14 +220,12 @@
     {
      "id": "xp3-4_XX6Wg",
      "src": "Premier Sports",
-     "len": 329,
-     "pub": "2026-12-13T16:00:16Z"
+     "len": 329
     },
     {
      "id": "maSaUo9JiEc",
      "src": "Atlético de Madrid",
-     "len": 181,
-     "pub": "2026-12-13T22:05:02Z"
+     "len": 181
     }
    ],
    "ko": "2026-12-13T13:00:00Z"
@@ -242,8 +249,12 @@
     {
      "id": "Y29cR5vm5Co",
      "src": "Premier Sports",
-     "len": 365,
-     "pub": "2026-12-13T19:55:43Z"
+     "len": 365
+    },
+    {
+     "id": "SMFVsNt_24Q",
+     "src": "RC Deportivo",
+     "len": 179
     }
    ],
    "ko": "2026-12-13T15:15:00Z"
@@ -267,8 +278,12 @@
     {
      "id": "eFlzdKct01o",
      "src": "Premier Sports",
-     "len": 484,
-     "pub": "2026-12-13T22:12:58Z"
+     "len": 484
+    },
+    {
+     "id": "an9PI50Rtns",
+     "src": "Real Madrid",
+     "len": 187
     }
    ],
    "ko": "2026-12-13T20:00:00Z"
@@ -292,8 +307,12 @@
     {
      "id": "G6bmjjHR6Uc",
      "src": "Premier Sports",
-     "len": 338,
-     "pub": "2026-12-13T19:59:00Z"
+     "len": 338
+    },
+    {
+     "id": "2MguxYv3zc0",
+     "src": "Getafe C.F.",
+     "len": 180
     }
    ],
    "ko": "2026-12-13T17:30:00Z"
@@ -313,8 +332,19 @@
    "story": "Monday night closes Matchday 16 in Barcelona. Table: Espanyol are 14th on 17 points and Celta 16th on 13, so both want breathing space above the bottom three. Head-to-head: Last 5 meetings, Espanyol won 3, Celta Vigo won 1, 1 draw. Most recent, February 2026: a draw.",
    "score": 6.4,
    "ko": "2026-12-14T20:00:00Z",
-   "vids": [],
-   "vid": ""
+   "vids": [
+    {
+     "id": "n4eZg3Lkfag",
+     "src": "RC Celta",
+     "len": 191
+    },
+    {
+     "id": "u2_SUlAAYms",
+     "src": "RCD Espanyol de Barcelona",
+     "len": 180
+    }
+   ],
+   "vid": "n4eZg3Lkfag"
   },
   {
    "sport": "laliga",
@@ -333,8 +363,12 @@
     {
      "id": "jyed6Cke-VM",
      "src": "Premier Sports",
-     "len": 399,
-     "pub": "2026-12-19T17:30:42Z"
+     "len": 399
+    },
+    {
+     "id": "z9AILGKW3AU",
+     "src": "Sevilla FC",
+     "len": 186
     }
    ],
    "vid": "jyed6Cke-VM",
@@ -358,8 +392,12 @@
     {
      "id": "OkwpHfDi9Yw",
      "src": "Premier Sports",
-     "len": 300,
-     "pub": "2026-12-19T17:38:05Z"
+     "len": 300
+    },
+    {
+     "id": "mZGv-N_621g",
+     "src": "Valencia CF",
+     "len": 180
     }
    ],
    "vid": "OkwpHfDi9Yw",
@@ -383,8 +421,7 @@
     {
      "id": "r8jZPhz2x6o",
      "src": "Premier Sports",
-     "len": 441,
-     "pub": "2026-12-19T20:24:13Z"
+     "len": 441
     }
    ],
    "vid": "r8jZPhz2x6o",
@@ -408,8 +445,7 @@
     {
      "id": "mW3jn8k9kRQ",
      "src": "ESPN UK",
-     "len": 653,
-     "pub": "2026-12-19T22:10:33Z"
+     "len": 653
     }
    ],
    "vid": "mW3jn8k9kRQ",
@@ -433,8 +469,12 @@
     {
      "id": "OaVHwkWh0cM",
      "src": "Premier Sports",
-     "len": 305,
-     "pub": "2026-12-20T15:38:09Z"
+     "len": 305
+    },
+    {
+     "id": "9eb6kXRv3Ww",
+     "src": "Málaga CF",
+     "len": 179
     }
    ],
    "vid": "OaVHwkWh0cM",
@@ -458,8 +498,7 @@
     {
      "id": "5_aUFsZqpNk",
      "src": "Premier Sports",
-     "len": 248,
-     "pub": "2026-12-20T17:25:23Z"
+     "len": 248
     }
    ],
    "vid": "5_aUFsZqpNk",
@@ -483,8 +522,7 @@
     {
      "id": "XgDUtDpLB3s",
      "src": "Premier Sports",
-     "len": 301,
-     "pub": "2026-12-20T19:40:51Z"
+     "len": 301
     }
    ],
    "vid": "XgDUtDpLB3s",
@@ -542,8 +580,7 @@
     {
      "id": "TXNwIgaWXaI",
      "src": "Gametime Highlights",
-     "len": 596,
-     "pub": "2026-12-17T03:12:10Z"
+     "len": 596
     }
    ],
    "ko": "2026-12-17T00:00:00Z"
@@ -565,8 +602,7 @@
     {
      "id": "3XkpDlJQ1XM",
      "src": "Gametime Highlights",
-     "len": 577,
-     "pub": "2026-12-17T03:47:41Z"
+     "len": 577
     }
    ],
    "ko": "2026-12-17T00:30:00Z"
@@ -588,8 +624,7 @@
     {
      "id": "YOLmL-Qs5GQ",
      "src": "Gametime Highlights",
-     "len": 589,
-     "pub": "2026-12-17T03:16:13Z"
+     "len": 589
     }
    ],
    "ko": "2026-12-17T00:00:00Z"
@@ -611,8 +646,7 @@
     {
      "id": "TGowvIyzVUw",
      "src": "Gametime Highlights",
-     "len": 590,
-     "pub": "2026-12-17T03:54:58Z"
+     "len": 590
     }
    ],
    "ko": "2026-12-17T01:00:00Z"
@@ -634,8 +668,7 @@
     {
      "id": "nvci52pEHBE",
      "src": "Gametime Highlights",
-     "len": 585,
-     "pub": "2026-12-17T02:56:24Z"
+     "len": 585
     }
    ],
    "ko": "2026-12-17T00:00:00Z"
@@ -657,8 +690,7 @@
     {
      "id": "oGLu2CEqmVA",
      "src": "Gametime Highlights",
-     "len": 594,
-     "pub": "2026-12-17T04:39:06Z"
+     "len": 594
     }
    ],
    "ko": "2026-12-17T01:30:00Z"
@@ -680,8 +712,7 @@
     {
      "id": "ksCsv6ObS30",
      "src": "Gametime Highlights",
-     "len": 593,
-     "pub": "2026-12-17T02:26:49Z"
+     "len": 593
     }
    ],
    "ko": "2026-12-17T00:00:00Z"
@@ -703,8 +734,7 @@
     {
      "id": "Uyc3o1aEmxA",
      "src": "Gametime Highlights",
-     "len": 595,
-     "pub": "2026-12-17T04:03:08Z"
+     "len": 595
     }
    ],
    "ko": "2026-12-17T01:00:00Z"
@@ -726,8 +756,7 @@
     {
      "id": "rbAhT_o--jQ",
      "src": "Gametime Highlights",
-     "len": 553,
-     "pub": "2026-12-17T05:13:25Z"
+     "len": 553
     }
    ],
    "ko": "2026-12-17T02:47:00Z"
@@ -749,8 +778,7 @@
     {
      "id": "iPUSkpcsmYg",
      "src": "Gametime Highlights",
-     "len": 581,
-     "pub": "2026-12-17T04:17:33Z"
+     "len": 581
     }
    ],
    "ko": "2026-12-17T01:00:00Z"
@@ -772,8 +800,7 @@
     {
      "id": "rrfNw6L6WTs",
      "src": "Gametime Highlights",
-     "len": 594,
-     "pub": "2026-12-17T04:23:15Z"
+     "len": 594
     }
    ],
    "ko": "2026-12-17T01:00:00Z"
@@ -795,8 +822,7 @@
     {
      "id": "E2QwU8UG-gs",
      "src": "Gametime Highlights",
-     "len": 596,
-     "pub": "2026-12-17T02:51:26Z"
+     "len": 596
     }
    ],
    "ko": "2026-12-17T00:00:00Z"
@@ -818,8 +844,7 @@
     {
      "id": "JTYdvfEue0s",
      "src": "Gametime Highlights",
-     "len": 566,
-     "pub": "2026-12-17T03:40:52Z"
+     "len": 566
     }
    ],
    "ko": "2026-12-17T00:30:00Z"
@@ -839,8 +864,7 @@
     {
      "id": "Xij3gvPkkjE",
      "src": "Gametime Highlights",
-     "len": 594,
-     "pub": "2026-12-18T03:13:50Z"
+     "len": 594
     }
    ],
    "vid": "Xij3gvPkkjE",
@@ -862,8 +886,7 @@
     {
      "id": "pNxjVaIrA14",
      "src": "Gametime Highlights",
-     "len": 594,
-     "pub": "2026-12-18T02:31:22Z"
+     "len": 594
     }
    ],
    "vid": "pNxjVaIrA14",
@@ -885,8 +908,7 @@
     {
      "id": "JzvfqvC2iMs",
      "src": "Gametime Highlights",
-     "len": 590,
-     "pub": "2026-12-18T04:57:18Z"
+     "len": 590
     }
    ],
    "vid": "JzvfqvC2iMs",
@@ -908,8 +930,7 @@
     {
      "id": "7t5YwdWWtf8",
      "src": "Gametime Highlights",
-     "len": 559,
-     "pub": "2026-12-19T02:50:32Z"
+     "len": 559
     }
    ],
    "vid": "7t5YwdWWtf8",
@@ -931,8 +952,7 @@
     {
      "id": "S-bAAt7FE9g",
      "src": "Gametime Highlights",
-     "len": 593,
-     "pub": "2026-12-19T02:54:25Z"
+     "len": 593
     }
    ],
    "vid": "S-bAAt7FE9g",
@@ -954,8 +974,7 @@
     {
      "id": "eQi3s6WRvfQ",
      "src": "Gametime Highlights",
-     "len": 594,
-     "pub": "2026-12-19T03:20:04Z"
+     "len": 594
     }
    ],
    "vid": "eQi3s6WRvfQ",
@@ -977,8 +996,7 @@
     {
      "id": "DCHPn8s-uK8",
      "src": "Gametime Highlights",
-     "len": 591,
-     "pub": "2026-12-19T03:48:19Z"
+     "len": 591
     }
    ],
    "vid": "DCHPn8s-uK8",
@@ -1000,8 +1018,7 @@
     {
      "id": "02c6FGAsr1E",
      "src": "Gametime Highlights",
-     "len": 559,
-     "pub": "2026-12-19T04:04:01Z"
+     "len": 559
     }
    ],
    "vid": "02c6FGAsr1E",
@@ -1023,8 +1040,7 @@
     {
      "id": "1EvZTtmrXlQ",
      "src": "Gametime Highlights",
-     "len": 590,
-     "pub": "2026-12-19T03:42:18Z"
+     "len": 590
     }
    ],
    "vid": "1EvZTtmrXlQ",
@@ -1046,8 +1062,7 @@
     {
      "id": "8LjhGisRBDU",
      "src": "Gametime Highlights",
-     "len": 591,
-     "pub": "2026-12-19T03:54:49Z"
+     "len": 591
     }
    ],
    "vid": "8LjhGisRBDU",
@@ -1069,8 +1084,7 @@
     {
      "id": "OhnmYXMV0vE",
      "src": "Gametime Highlights",
-     "len": 563,
-     "pub": "2026-12-19T04:19:27Z"
+     "len": 563
     }
    ],
    "vid": "OhnmYXMV0vE",
@@ -1092,8 +1106,7 @@
     {
      "id": "d4CnoPTCuuQ",
      "src": "Gametime Highlights",
-     "len": 593,
-     "pub": "2026-12-19T03:58:42Z"
+     "len": 593
     }
    ],
    "vid": "d4CnoPTCuuQ",
@@ -1115,8 +1128,7 @@
     {
      "id": "k_BdNV96iy0",
      "src": "Gametime Highlights",
-     "len": 571,
-     "pub": "2026-12-19T03:35:43Z"
+     "len": 571
     }
    ],
    "vid": "k_BdNV96iy0",
@@ -1138,8 +1150,7 @@
     {
      "id": "2uUbxGT-ZDE",
      "src": "Gametime Highlights",
-     "len": 592,
-     "pub": "2026-12-19T04:23:54Z"
+     "len": 592
     }
    ],
    "vid": "2uUbxGT-ZDE",
@@ -1161,8 +1172,7 @@
     {
      "id": "_FPzkUgGnHw",
      "src": "Gametime Highlights",
-     "len": 589,
-     "pub": "2026-12-19T04:14:40Z"
+     "len": 589
     }
    ],
    "vid": "_FPzkUgGnHw",
@@ -1184,8 +1194,7 @@
     {
      "id": "H4KvZtaFKVQ",
      "src": "Gametime Highlights",
-     "len": 592,
-     "pub": "2026-12-20T02:35:28Z"
+     "len": 592
     }
    ],
    "vid": "H4KvZtaFKVQ",
@@ -1212,8 +1221,7 @@
     {
      "id": "4BwN-TznOzA",
      "src": "TNT Sports Football",
-     "len": 329,
-     "pub": "2026-12-08T19:58:12Z"
+     "len": 329
     }
    ]
   },
@@ -1237,8 +1245,7 @@
     {
      "id": "7yLpSD8DBpk",
      "src": "TNT Sports Football",
-     "len": 335,
-     "pub": "2026-12-08T20:12:40Z"
+     "len": 335
     }
    ]
   },
@@ -1262,8 +1269,7 @@
     {
      "id": "-x3Zbvk5f9k",
      "src": "TNT Sports Football",
-     "len": 310,
-     "pub": "2026-12-08T22:28:33Z"
+     "len": 310
     }
    ]
   },
@@ -1287,8 +1293,7 @@
     {
      "id": "ho_Sf6_9vlw",
      "src": "TNT Sports Football",
-     "len": 216,
-     "pub": "2026-12-08T22:17:02Z"
+     "len": 216
     }
    ]
   },
@@ -1312,8 +1317,7 @@
     {
      "id": "PEQM5FtBy1s",
      "src": "TNT Sports Football",
-     "len": 288,
-     "pub": "2026-12-08T22:23:57Z"
+     "len": 288
     }
    ]
   },
@@ -1337,8 +1341,7 @@
     {
      "id": "kByPhIpJ7jA",
      "src": "TNT Sports Football",
-     "len": 194,
-     "pub": "2026-12-08T22:03:39Z"
+     "len": 194
     }
    ]
   },
@@ -1362,8 +1365,7 @@
     {
      "id": "pVaN5GxS0c4",
      "src": "TNT Sports Football",
-     "len": 299,
-     "pub": "2026-12-08T22:25:29Z"
+     "len": 299
     }
    ]
   },
@@ -1387,8 +1389,7 @@
     {
      "id": "n-NTrN7hK6c",
      "src": "TNT Sports Football",
-     "len": 331,
-     "pub": "2026-12-08T22:10:08Z"
+     "len": 331
     }
    ]
   },
@@ -1412,8 +1413,7 @@
     {
      "id": "ggkEJsrw2AM",
      "src": "TNT Sports Football",
-     "len": 355,
-     "pub": "2026-12-08T22:15:53Z"
+     "len": 355
     }
    ]
   },
@@ -1437,8 +1437,12 @@
     {
      "id": "jgLh6rg-Tc0",
      "src": "TNT Sports Football",
-     "len": 228,
-     "pub": "2026-12-09T20:04:34Z"
+     "len": 228
+    },
+    {
+     "id": "bqxGxhXFkfo",
+     "src": "Real Betis Balompié",
+     "len": 181
     }
    ]
   },
@@ -1462,8 +1466,7 @@
     {
      "id": "k4nuNwmZSwY",
      "src": "TNT Sports Football",
-     "len": 348,
-     "pub": "2026-12-09T20:04:53Z"
+     "len": 348
     }
    ]
   },
@@ -1487,8 +1490,7 @@
     {
      "id": "GaA5It0Y-ZM",
      "src": "TNT Sports Football",
-     "len": 344,
-     "pub": "2026-12-09T22:12:42Z"
+     "len": 344
     }
    ]
   },
@@ -1530,8 +1532,7 @@
     {
      "id": "EqgsWhRSxZ0",
      "src": "TNT Sports Football",
-     "len": 245,
-     "pub": "2026-12-09T22:03:20Z"
+     "len": 245
     }
    ]
   },
@@ -1555,8 +1556,7 @@
     {
      "id": "ySiNT5XiSEQ",
      "src": "TNT Sports Football",
-     "len": 248,
-     "pub": "2026-12-09T22:12:39Z"
+     "len": 248
     }
    ]
   },
@@ -1580,8 +1580,7 @@
     {
      "id": "N5Lo6_1lw5A",
      "src": "TNT Sports Football",
-     "len": 365,
-     "pub": "2026-12-09T22:19:09Z"
+     "len": 365
     }
    ]
   },
@@ -1605,14 +1604,7 @@
     {
      "id": "HeAQamQba3E",
      "src": "TNT Sports Football",
-     "len": 265,
-     "pub": "2026-12-09T22:08:16Z"
-    },
-    {
-     "id": "ACuDIomeVXk",
-     "src": "Atlético de Madrid",
-     "len": 121,
-     "pub": "2026-12-10T20:00:31Z"
+     "len": 265
     }
    ]
   },
@@ -1636,8 +1628,7 @@
     {
      "id": "ifKfMmL1iPE",
      "src": "TNT Sports Football",
-     "len": 232,
-     "pub": "2026-12-09T22:10:39Z"
+     "len": 232
     }
    ]
   },
@@ -1661,8 +1652,12 @@
     {
      "id": "VHh5iRImTiw",
      "src": "Sky Sports Premier League",
-     "len": 191,
-     "pub": "2026-12-12T17:24:03Z"
+     "len": 191
+    },
+    {
+     "id": "y7L6g-urAhA",
+     "src": "Brentford Football Club",
+     "len": 127
     }
    ]
   },
@@ -1686,8 +1681,7 @@
     {
      "id": "0DGSrNt-w14",
      "src": "Sky Sports Premier League",
-     "len": 181,
-     "pub": "2026-12-12T17:22:25Z"
+     "len": 181
     }
    ]
   },
@@ -1711,8 +1705,12 @@
     {
      "id": "HPXkPNdYqPU",
      "src": "Sky Sports Premier League",
-     "len": 194,
-     "pub": "2026-12-12T17:35:03Z"
+     "len": 194
+    },
+    {
+     "id": "HIbQHWbTdYI",
+     "src": "Liverpool FC",
+     "len": 120
     }
    ]
   },
@@ -1750,7 +1748,7 @@
    "away": "AFC Bournemouth",
    "comp": "Premier League",
    "state": "done",
-   "vid": "33rDDQhGNB8",
+   "vid": "a6osL0MxhjE",
    "season": "2026-27",
    "week": 15,
    "story": "AFC Bournemouth visit Emirates Stadium. Table: Arsenal are 1st on 31 points and AFC Bournemouth are 8th on 22. Head-to-head: Last 5 meetings, Arsenal won 2, AFC Bournemouth won 3. Most recent, April 2026: AFC Bournemouth won.",
@@ -1759,10 +1757,14 @@
    "score": 8.9,
    "vids": [
     {
+     "id": "a6osL0MxhjE",
+     "src": "Arsenal",
+     "len": 600
+    },
+    {
      "id": "33rDDQhGNB8",
      "src": "Sky Sports Premier League",
-     "len": 199,
-     "pub": "2026-12-13T16:15:40Z"
+     "len": 199
     }
    ],
    "ext": [
@@ -1793,8 +1795,7 @@
     {
      "id": "JfIOeL7mJnc",
      "src": "Sky Sports Premier League",
-     "len": 185,
-     "pub": "2026-12-13T16:21:01Z"
+     "len": 185
     }
    ],
    "ext": [
@@ -1814,7 +1815,7 @@
    "away": "Nottingham Forest",
    "comp": "Premier League",
    "state": "done",
-   "vid": "cv8KIaaxmHk",
+   "vid": "S5YThjAXWDg",
    "season": "2026-27",
    "week": 15,
    "story": "Nottingham Forest visit Stadium of Light. Table: Sunderland are 17th on 12 points and Nottingham Forest are 15th on 14. Head-to-head: Last 5 meetings, Sunderland won 2, Nottingham Forest won 2, 1 draw. Most recent, April 2026: Nottingham Forest won.",
@@ -1823,10 +1824,14 @@
    "score": 6.0,
    "vids": [
     {
+     "id": "S5YThjAXWDg",
+     "src": "Sunderland AFC",
+     "len": 646
+    },
+    {
      "id": "cv8KIaaxmHk",
      "src": "Sky Sports Premier League",
-     "len": 187,
-     "pub": "2026-12-13T16:13:21Z"
+     "len": 187
     }
    ],
    "ext": [
@@ -1857,8 +1862,12 @@
     {
      "id": "ABDt8BrBzow",
      "src": "Sky Sports Premier League",
-     "len": 205,
-     "pub": "2026-12-13T18:55:37Z"
+     "len": 205
+    },
+    {
+     "id": "TwVZKb6l3XU",
+     "src": "Aston Villa Football Club",
+     "len": 169
     }
    ],
    "ext": [
@@ -1878,7 +1887,7 @@
    "away": "Manchester United",
    "comp": "Premier League",
    "state": "done",
-   "vid": "Vb5cnBk47A4",
+   "vid": "mGJKlDdIks8",
    "season": "2026-27",
    "week": 15,
    "story": "Manchester United visit Selhurst Park. Table: Crystal Palace are 20th on 8 points and Manchester United are 19th on 11. Points matter at the wrong end of the table. Head-to-head: Last 5 meetings, Crystal Palace won 2, Manchester United won 2, 1 draw. Most recent, March 2026: Manchester United won.",
@@ -1887,10 +1896,14 @@
    "score": 6.9,
    "vids": [
     {
+     "id": "mGJKlDdIks8",
+     "src": "Crystal Palace FC",
+     "len": 667
+    },
+    {
      "id": "Vb5cnBk47A4",
      "src": "Sky Sports Premier League",
-     "len": 188,
-     "pub": "2026-12-13T21:21:14Z"
+     "len": 188
     }
    ],
    "ext": [
@@ -1921,8 +1934,12 @@
     {
      "id": "tDR5SoVwB_U",
      "src": "Sky Sports Premier League",
-     "len": 182,
-     "pub": "2026-12-14T22:22:15Z"
+     "len": 182
+    },
+    {
+     "id": "T_Ge1iCc_9M",
+     "src": "Hull City",
+     "len": 124
     }
    ],
    "ext": [
@@ -1951,8 +1968,12 @@
     {
      "id": "2X-r8p1ilW0",
      "src": "Sky Sports Premier League",
-     "len": 190,
-     "pub": "2026-12-19T17:15:34Z"
+     "len": 190
+    },
+    {
+     "id": "qIMtUIACNE4",
+     "src": "Brentford Football Club",
+     "len": 123
     }
    ],
    "rating": 3,
@@ -1983,8 +2004,7 @@
     {
      "id": "CAI2JMliJHk",
      "src": "Sky Sports Premier League",
-     "len": 151,
-     "pub": "2026-12-19T17:21:38Z"
+     "len": 151
     }
    ],
    "rating": 2,
@@ -2015,8 +2035,12 @@
     {
      "id": "Zd9LD0wdTfs",
      "src": "Sky Sports Premier League",
-     "len": 183,
-     "pub": "2026-12-19T18:14:36Z"
+     "len": 183
+    },
+    {
+     "id": "11SEUgriauI",
+     "src": "Leeds United Official",
+     "len": 120
     }
    ],
    "rating": 2,
@@ -2047,8 +2071,12 @@
     {
      "id": "If3JU0X_cL4",
      "src": "Sky Sports Premier League",
-     "len": 198,
-     "pub": "2026-12-19T17:38:50Z"
+     "len": 198
+    },
+    {
+     "id": "woaWgq1axhE",
+     "src": "Hull City",
+     "len": 123
     }
    ],
    "rating": 3,
@@ -2079,8 +2107,12 @@
     {
      "id": "igv4Hx12bVk",
      "src": "Sky Sports Premier League",
-     "len": 200,
-     "pub": "2026-12-19T19:48:02Z"
+     "len": 200
+    },
+    {
+     "id": "A4GTbfMFN2w",
+     "src": "Liverpool FC",
+     "len": 120
     }
    ],
    "rating": 5,
@@ -2111,8 +2143,7 @@
     {
      "id": "SZcruJcU228",
      "src": "Sky Sports Premier League",
-     "len": 183,
-     "pub": "2026-12-20T16:14:38Z"
+     "len": 183
     }
    ],
    "rating": 2,
@@ -2136,8 +2167,7 @@
     {
      "id": "jMinCBLzeJk",
      "src": "Sky Sports Premier League",
-     "len": 195,
-     "pub": "2026-12-20T16:32:45Z"
+     "len": 195
     }
    ],
    "rating": 2,
@@ -2161,8 +2191,7 @@
     {
      "id": "HfqaMIGMCLA",
      "src": "Sky Sports Premier League",
-     "len": 197,
-     "pub": "2026-12-20T16:31:06Z"
+     "len": 197
     }
    ],
    "rating": 4,
@@ -2186,8 +2215,7 @@
     {
      "id": "IsrVuBPK8pY",
      "src": "Sky Sports Premier League",
-     "len": 179,
-     "pub": "2026-12-20T18:52:34Z"
+     "len": 179
     }
    ],
    "rating": 5,
@@ -2206,8 +2234,7 @@
    "season": "2026-27",
    "week": 16,
    "story": "Aston Villa visit Stamford Bridge. Table: Chelsea are 8th on 23 points and Aston Villa are 9th on 22. Head-to-head: Last 5 meetings, Chelsea won 2, Aston Villa won 2, 1 draw. Most recent, March 2026: Chelsea won.",
-   "num": 10,
-   "big": 1
+   "num": 10
   },
   {
    "id": "ucl-2027-01-19-bodoglimt",
@@ -2499,8 +2526,7 @@
     {
      "id": "JkUqJbGTTfA",
      "src": "Sky Sports Premier League",
-     "len": 184,
-     "pub": "2026-12-01T22:22:08Z"
+     "len": 184
     }
    ]
   },
@@ -2524,14 +2550,12 @@
     {
      "id": "KiKsF7pZyp0",
      "src": "Chelsea Football Club",
-     "len": 594,
-     "pub": "2026-12-04T00:01:35Z"
+     "len": 594
     },
     {
      "id": "JGD7spMUw7c",
      "src": "Sky Sports Premier League",
-     "len": 187,
-     "pub": "2026-12-02T22:00:19Z"
+     "len": 187
     }
    ]
   },
@@ -2555,14 +2579,12 @@
     {
      "id": "zyKFTdDde7o",
      "src": "Sky Sports Premier League",
-     "len": 189,
-     "pub": "2026-12-02T22:12:08Z"
+     "len": 189
     },
     {
      "id": "fnETTWkYjAY",
      "src": "Hull City",
-     "len": 121,
-     "pub": "2026-12-03T17:15:31Z"
+     "len": 121
     }
    ]
   },
@@ -2586,8 +2608,7 @@
     {
      "id": "hRdVoQOVDlg",
      "src": "Sky Sports Premier League",
-     "len": 178,
-     "pub": "2026-12-02T22:06:21Z"
+     "len": 178
     }
    ]
   },
@@ -2611,8 +2632,7 @@
     {
      "id": "_SU3kzPwNQc",
      "src": "Sky Sports Premier League",
-     "len": 150,
-     "pub": "2026-12-02T21:48:50Z"
+     "len": 150
     }
    ]
   },
@@ -2636,8 +2656,7 @@
     {
      "id": "ruOcN-EPq7A",
      "src": "Sky Sports Premier League",
-     "len": 185,
-     "pub": "2026-12-02T22:35:21Z"
+     "len": 185
     }
    ]
   },
@@ -2661,8 +2680,7 @@
     {
      "id": "TyaZREYiOas",
      "src": "Sky Sports Premier League",
-     "len": 186,
-     "pub": "2026-12-02T22:48:29Z"
+     "len": 186
     }
    ]
   },
@@ -2686,8 +2704,7 @@
     {
      "id": "l1sh5Wbc97U",
      "src": "Sky Sports Premier League",
-     "len": 191,
-     "pub": "2026-12-02T22:31:31Z"
+     "len": 191
     }
    ]
   },
@@ -2711,8 +2728,7 @@
     {
      "id": "ByF7wk7r4pc",
      "src": "Sky Sports Premier League",
-     "len": 197,
-     "pub": "2026-12-02T22:50:25Z"
+     "len": 197
     }
    ]
   },
@@ -2736,8 +2752,7 @@
     {
      "id": "DWj6G0JWc_k",
      "src": "Sky Sports Premier League",
-     "len": 183,
-     "pub": "2026-12-03T22:11:24Z"
+     "len": 183
     }
    ]
   },
@@ -2761,8 +2776,7 @@
     {
      "id": "8iuPVFsovyw",
      "src": "Sky Sports Premier League",
-     "len": 187,
-     "pub": "2026-12-05T17:15:04Z"
+     "len": 187
     }
    ]
   },
@@ -2786,8 +2800,7 @@
     {
      "id": "YapgMGlHXLc",
      "src": "Sky Sports Premier League",
-     "len": 193,
-     "pub": "2026-12-05T17:27:06Z"
+     "len": 193
     }
    ]
   },
@@ -2811,14 +2824,12 @@
     {
      "id": "91p4SgNZ1ZQ",
      "src": "Sky Sports Premier League",
-     "len": 189,
-     "pub": "2026-12-05T17:25:12Z"
+     "len": 189
     },
     {
      "id": "TcUFYtRaqjU",
      "src": "Aston Villa Football Club",
-     "len": 139,
-     "pub": "2026-12-05T22:00:05Z"
+     "len": 139
     }
    ]
   },
@@ -2842,8 +2853,7 @@
     {
      "id": "nx5jTxjOFgQ",
      "src": "Sky Sports Premier League",
-     "len": 184,
-     "pub": "2026-12-05T17:17:32Z"
+     "len": 184
     }
    ]
   },
@@ -2867,8 +2877,7 @@
     {
      "id": "1xmuhIapujI",
      "src": "Sky Sports Premier League",
-     "len": 203,
-     "pub": "2026-12-05T19:08:09Z"
+     "len": 203
     }
    ]
   },
@@ -2892,14 +2901,12 @@
     {
      "id": "QmpnwaXovC4",
      "src": "Nottingham Forest FC ",
-     "len": 452,
-     "pub": "2026-12-07T00:00:36Z"
+     "len": 452
     },
     {
      "id": "FRK8U7Puy4U",
      "src": "Sky Sports Premier League",
-     "len": 192,
-     "pub": "2026-12-05T19:44:01Z"
+     "len": 192
     }
    ]
   },
@@ -2923,8 +2930,7 @@
     {
      "id": "yhukQhrH0Qc",
      "src": "Sky Sports Premier League",
-     "len": 197,
-     "pub": "2026-12-05T22:19:45Z"
+     "len": 197
     }
    ]
   },
@@ -2948,8 +2954,7 @@
     {
      "id": "PAmpOJ7VRMA",
      "src": "Sky Sports Premier League",
-     "len": 178,
-     "pub": "2026-12-06T16:14:24Z"
+     "len": 178
     }
    ]
   },
@@ -2973,8 +2978,7 @@
     {
      "id": "yYOmHSv4Oog",
      "src": "Sky Sports Premier League",
-     "len": 184,
-     "pub": "2026-12-06T16:26:36Z"
+     "len": 184
     }
    ]
   },
@@ -2998,8 +3002,7 @@
     {
      "id": "duFn_kbPavM",
      "src": "Sky Sports Premier League",
-     "len": 191,
-     "pub": "2026-12-06T18:42:06Z"
+     "len": 191
     }
    ]
   },
@@ -3018,8 +3021,7 @@
     {
      "id": "uU071Q71f3w",
      "src": "Gametime Highlights",
-     "len": 596,
-     "pub": "2026-12-04T03:35:39Z"
+     "len": 596
     }
    ],
    "rating": 4,
@@ -3041,8 +3043,7 @@
     {
      "id": "yaKR6bsWW2U",
      "src": "Gametime Highlights",
-     "len": 595,
-     "pub": "2026-12-04T04:04:11Z"
+     "len": 595
     }
    ],
    "rating": 2,
@@ -3064,8 +3065,7 @@
     {
      "id": "f7ZH7i8x150",
      "src": "Gametime Highlights",
-     "len": 576,
-     "pub": "2026-12-04T06:00:35Z"
+     "len": 576
     }
    ],
    "rating": 2,
@@ -3087,8 +3087,7 @@
     {
      "id": "SCF76xCucnw",
      "src": "Gametime Highlights",
-     "len": 573,
-     "pub": "2026-12-05T02:40:30Z"
+     "len": 573
     }
    ],
    "rating": 5,
@@ -3110,8 +3109,7 @@
     {
      "id": "TYSfC6VP8pY",
      "src": "Gametime Highlights",
-     "len": 584,
-     "pub": "2026-12-05T05:53:47Z"
+     "len": 584
     }
    ],
    "rating": 5,
@@ -3133,8 +3131,7 @@
     {
      "id": "QL81vbAkgUE",
      "src": "Gametime Highlights",
-     "len": 556,
-     "pub": "2026-12-06T03:39:25Z"
+     "len": 556
     }
    ],
    "rating": 4,
@@ -3156,8 +3153,7 @@
     {
      "id": "AbyxD1IHsRs",
      "src": "Gametime Highlights",
-     "len": 572,
-     "pub": "2026-12-06T05:27:41Z"
+     "len": 572
     }
    ],
    "rating": 3,
@@ -3179,8 +3175,7 @@
     {
      "id": "WG3H5sw4ufc",
      "src": "Gametime Highlights",
-     "len": 595,
-     "pub": "2026-12-07T01:06:20Z"
+     "len": 595
     }
    ],
    "rating": 2,
@@ -3202,8 +3197,7 @@
     {
      "id": "fINksjQyuwU",
      "src": "Gametime Highlights",
-     "len": 592,
-     "pub": "2026-12-07T02:33:33Z"
+     "len": 592
     }
    ],
    "rating": 1,
@@ -3225,8 +3219,7 @@
     {
      "id": "wf1iZ6Uo-sw",
      "src": "Gametime Highlights",
-     "len": 592,
-     "pub": "2026-12-07T02:14:22Z"
+     "len": 592
     }
    ],
    "rating": 2,
@@ -3248,8 +3241,7 @@
     {
      "id": "n4ePVj11pFk",
      "src": "Gametime Highlights",
-     "len": 594,
-     "pub": "2026-12-07T02:24:14Z"
+     "len": 594
     }
    ],
    "rating": 3,
@@ -3271,8 +3263,7 @@
     {
      "id": "nbCW6fqPgO4",
      "src": "Gametime Highlights",
-     "len": 591,
-     "pub": "2026-12-07T03:07:54Z"
+     "len": 591
     }
    ],
    "rating": 3,
@@ -3294,8 +3285,7 @@
     {
      "id": "9fmFf8uWncQ",
      "src": "Gametime Highlights",
-     "len": 594,
-     "pub": "2026-12-07T02:27:20Z"
+     "len": 594
     }
    ],
    "rating": 3,
@@ -3317,8 +3307,7 @@
     {
      "id": "LJpbkY4sFyY",
      "src": "Gametime Highlights",
-     "len": 595,
-     "pub": "2026-12-07T04:54:56Z"
+     "len": 595
     }
    ],
    "rating": 1,
@@ -3340,8 +3329,7 @@
     {
      "id": "aujeUtBgEOM",
      "src": "Gametime Highlights",
-     "len": 565,
-     "pub": "2026-12-08T02:54:05Z"
+     "len": 565
     }
    ],
    "rating": 2,
@@ -3363,8 +3351,7 @@
     {
      "id": "C8qBCZ_SDSw",
      "src": "Gametime Highlights",
-     "len": 585,
-     "pub": "2026-12-08T03:38:19Z"
+     "len": 585
     }
    ],
    "rating": 3,
@@ -3386,8 +3373,7 @@
     {
      "id": "oG8i4mUIo0E",
      "src": "Gametime Highlights",
-     "len": 584,
-     "pub": "2026-12-08T04:01:09Z"
+     "len": 584
     }
    ],
    "rating": 1,
@@ -3409,8 +3395,7 @@
     {
      "id": "-eWCVPCchu4",
      "src": "Gametime Highlights",
-     "len": 592,
-     "pub": "2026-12-08T03:49:01Z"
+     "len": 592
     }
    ],
    "rating": 3,
@@ -3432,8 +3417,7 @@
     {
      "id": "LUpPp9SEkzw",
      "src": "Gametime Highlights",
-     "len": 554,
-     "pub": "2026-12-09T02:32:38Z"
+     "len": 554
     }
    ],
    "rating": 3,
@@ -3455,8 +3439,7 @@
     {
      "id": "HyHcHGxpnv0",
      "src": "Gametime Highlights",
-     "len": 559,
-     "pub": "2026-12-09T05:25:04Z"
+     "len": 559
     }
    ],
    "rating": 3,
@@ -3478,8 +3461,7 @@
     {
      "id": "vCaaOYT5Ens",
      "src": "Gametime Highlights",
-     "len": 570,
-     "pub": "2026-12-11T03:02:20Z"
+     "len": 570
     }
    ],
    "rating": 2,
@@ -3501,8 +3483,7 @@
     {
      "id": "_Doj7-ojwno",
      "src": "Gametime Highlights",
-     "len": 593,
-     "pub": "2026-12-11T03:28:53Z"
+     "len": 593
     }
    ],
    "rating": 3,
@@ -3524,8 +3505,7 @@
     {
      "id": "yrmXf4RrzUw",
      "src": "Gametime Highlights",
-     "len": 595,
-     "pub": "2026-12-11T02:56:44Z"
+     "len": 595
     }
    ],
    "rating": 3,
@@ -3547,8 +3527,7 @@
     {
      "id": "i_-T5_AfU3U",
      "src": "Gametime Highlights",
-     "len": 567,
-     "pub": "2026-12-11T02:42:57Z"
+     "len": 567
     }
    ],
    "rating": 3,
@@ -3570,8 +3549,7 @@
     {
      "id": "CiwVcF4_L8k",
      "src": "Gametime Highlights",
-     "len": 595,
-     "pub": "2026-12-11T04:26:18Z"
+     "len": 595
     }
    ],
    "rating": 4,
@@ -3593,8 +3571,7 @@
     {
      "id": "T521Kj0K_ww",
      "src": "Gametime Highlights",
-     "len": 596,
-     "pub": "2026-12-11T03:22:05Z"
+     "len": 596
     }
    ],
    "rating": 1,
@@ -3616,8 +3593,7 @@
     {
      "id": "7ElEx9szLL4",
      "src": "Gametime Highlights",
-     "len": 589,
-     "pub": "2026-12-11T04:10:33Z"
+     "len": 589
     }
    ],
    "rating": 1,
@@ -3639,8 +3615,7 @@
     {
      "id": "3hSeWoLDTsw",
      "src": "Gametime Highlights",
-     "len": 595,
-     "pub": "2026-12-11T04:17:36Z"
+     "len": 595
     }
    ],
    "rating": 1,
@@ -3662,8 +3637,7 @@
     {
      "id": "lHig3WTF0DQ",
      "src": "Gametime Highlights",
-     "len": 596,
-     "pub": "2026-12-11T05:17:13Z"
+     "len": 596
     }
    ],
    "rating": 2,
@@ -3685,8 +3659,7 @@
     {
      "id": "sNijGhYgbok",
      "src": "Gametime Highlights",
-     "len": 587,
-     "pub": "2026-12-11T05:34:29Z"
+     "len": 587
     }
    ],
    "rating": 1,
@@ -3708,8 +3681,7 @@
     {
      "id": "rwN_i_QiB3o",
      "src": "Gametime Highlights",
-     "len": 592,
-     "pub": "2026-12-11T05:48:26Z"
+     "len": 592
     }
    ],
    "rating": 4,
@@ -3731,8 +3703,7 @@
     {
      "id": "EB2mCxZVYLA",
      "src": "Gametime Highlights",
-     "len": 588,
-     "pub": "2026-12-11T06:00:43Z"
+     "len": 588
     }
    ],
    "rating": 4,
@@ -3770,8 +3741,7 @@
     {
      "id": "huMcoh-fY3s",
      "src": "Gametime Highlights",
-     "len": 583,
-     "pub": "2026-12-12T03:39:58Z"
+     "len": 583
     }
    ],
    "rating": 3,
@@ -3793,8 +3763,7 @@
     {
      "id": "2p44Oxd2Mfc",
      "src": "Gametime Highlights",
-     "len": 593,
-     "pub": "2026-12-13T00:43:15Z"
+     "len": 593
     }
    ],
    "rating": 1,
@@ -3816,8 +3785,7 @@
     {
      "id": "wtQSG9Y7Byc",
      "src": "Gametime Highlights",
-     "len": 593,
-     "pub": "2026-12-13T03:03:10Z"
+     "len": 593
     }
    ],
    "rating": 3,
@@ -3839,8 +3807,7 @@
     {
      "id": "We35av22Llw",
      "src": "Gametime Highlights",
-     "len": 567,
-     "pub": "2026-12-13T03:13:29Z"
+     "len": 567
     }
    ],
    "rating": 1,
@@ -3862,8 +3829,7 @@
     {
      "id": "FfiySkxwLUI",
      "src": "Gametime Highlights",
-     "len": 586,
-     "pub": "2026-12-13T03:31:26Z"
+     "len": 586
     }
    ],
    "rating": 3,
@@ -3885,8 +3851,7 @@
     {
      "id": "0HgNDiBmT0s",
      "src": "Gametime Highlights",
-     "len": 588,
-     "pub": "2026-12-13T04:31:09Z"
+     "len": 588
     }
    ],
    "rating": 5,
@@ -3908,8 +3873,7 @@
     {
      "id": "SZJ29vYqInY",
      "src": "Gametime Highlights",
-     "len": 575,
-     "pub": "2026-12-13T05:15:33Z"
+     "len": 575
     }
    ],
    "rating": 1,
@@ -3931,8 +3895,7 @@
     {
      "id": "oE8RK2UfTDI",
      "src": "Gametime Highlights",
-     "len": 591,
-     "pub": "2026-12-13T05:39:24Z"
+     "len": 591
     }
    ],
    "rating": 1,
@@ -3954,8 +3917,7 @@
     {
      "id": "hq38fsoS44M",
      "src": "Gametime Highlights",
-     "len": 592,
-     "pub": "2026-12-13T06:31:06Z"
+     "len": 592
     }
    ],
    "rating": 4,
@@ -3977,8 +3939,7 @@
     {
      "id": "5BPbvZyNBD4",
      "src": "Gametime Highlights",
-     "len": 595,
-     "pub": "2026-12-13T23:26:25Z"
+     "len": 595
     }
    ],
    "rating": 2,
@@ -4000,8 +3961,7 @@
     {
      "id": "8yn8rQ_Yf-I",
      "src": "Gametime Highlights",
-     "len": 595,
-     "pub": "2026-12-13T23:48:38Z"
+     "len": 595
     }
    ],
    "rating": 2,
@@ -4023,8 +3983,7 @@
     {
      "id": "AoSPmLmqtlA",
      "src": "Gametime Highlights",
-     "len": 595,
-     "pub": "2026-12-14T01:14:33Z"
+     "len": 595
     }
    ],
    "rating": 2,
@@ -4046,8 +4005,7 @@
     {
      "id": "MIrxpgtt1iQ",
      "src": "Gametime Highlights",
-     "len": 591,
-     "pub": "2026-12-14T02:00:02Z"
+     "len": 591
     }
    ],
    "rating": 2,
@@ -4069,8 +4027,7 @@
     {
      "id": "u-mTwezJZws",
      "src": "Gametime Highlights",
-     "len": 596,
-     "pub": "2026-12-14T03:16:16Z"
+     "len": 596
     }
    ],
    "rating": 4,
@@ -4092,8 +4049,7 @@
     {
      "id": "gbmERYpYluA",
      "src": "Gametime Highlights",
-     "len": 574,
-     "pub": "2026-12-14T05:33:09Z"
+     "len": 574
     }
    ],
    "rating": 2,
@@ -4115,8 +4071,7 @@
     {
      "id": "Y7hNUjGIGVw",
      "src": "Gametime Highlights",
-     "len": 595,
-     "pub": "2026-12-15T03:05:57Z"
+     "len": 595
     }
    ],
    "rating": 2,
@@ -4138,8 +4093,7 @@
     {
      "id": "n_zfIF03KL8",
      "src": "Gametime Highlights",
-     "len": 558,
-     "pub": "2026-12-15T03:32:53Z"
+     "len": 558
     }
    ],
    "rating": 4,
@@ -4161,8 +4115,7 @@
     {
      "id": "bVgoJ6q1XlY",
      "src": "Gametime Highlights",
-     "len": 568,
-     "pub": "2026-12-15T02:28:03Z"
+     "len": 568
     }
    ],
    "rating": 2,
@@ -4184,8 +4137,7 @@
     {
      "id": "XCiBkJnDc4o",
      "src": "Gametime Highlights",
-     "len": 594,
-     "pub": "2026-12-15T03:41:18Z"
+     "len": 594
     }
    ],
    "rating": 1,
@@ -4207,8 +4159,7 @@
     {
      "id": "iUA1alBAmbk",
      "src": "Gametime Highlights",
-     "len": 589,
-     "pub": "2026-12-15T04:37:21Z"
+     "len": 589
     }
    ],
    "rating": 3,
@@ -4230,8 +4181,7 @@
     {
      "id": "sCdHLA0Pkho",
      "src": "Gametime Highlights",
-     "len": 588,
-     "pub": "2026-12-15T03:59:58Z"
+     "len": 588
     }
    ],
    "rating": 2,
@@ -4253,8 +4203,7 @@
     {
      "id": "ydiAI9cs5XM",
      "src": "Gametime Highlights",
-     "len": 591,
-     "pub": "2026-12-15T03:44:27Z"
+     "len": 591
     }
    ],
    "rating": 5,
@@ -4276,8 +4225,7 @@
     {
      "id": "GvLlnxFEjvM",
      "src": "Gametime Highlights",
-     "len": 593,
-     "pub": "2026-12-15T04:30:27Z"
+     "len": 593
     }
    ],
    "rating": 3,
@@ -4299,8 +4247,7 @@
     {
      "id": "NgymGRpT_dU",
      "src": "Gametime Highlights",
-     "len": 588,
-     "pub": "2026-12-15T05:17:00Z"
+     "len": 588
     }
    ],
    "rating": 2,
@@ -4322,8 +4269,7 @@
     {
      "id": "ZghFwrZixAE",
      "src": "Gametime Highlights",
-     "len": 593,
-     "pub": "2026-12-15T05:07:10Z"
+     "len": 593
     }
    ],
    "rating": 2,
@@ -4345,8 +4291,7 @@
     {
      "id": "6bCY1t7PcQM",
      "src": "Gametime Highlights",
-     "len": 572,
-     "pub": "2026-12-15T05:32:21Z"
+     "len": 572
     }
    ],
    "rating": 3,
@@ -4368,8 +4313,7 @@
     {
      "id": "oVbh0ujW4sc",
      "src": "Gametime Highlights",
-     "len": 592,
-     "pub": "2026-12-16T04:26:18Z"
+     "len": 592
     }
    ],
    "rating": 4,
@@ -4391,8 +4335,7 @@
     {
      "id": "d3NzlbcMZKY",
      "src": "Gametime Highlights",
-     "len": 585,
-     "pub": "2026-12-16T07:26:55Z"
+     "len": 585
     }
    ],
    "rating": 3,
@@ -4509,8 +4452,7 @@
    "week": 17,
    "num": 7,
    "story": "Manchester City visit St. James' Park.",
-   "vids": [],
-   "big": 1
+   "vids": []
   },
   {
    "id": "epl-2026-12-27-coventry-city",
@@ -4862,8 +4804,7 @@
    "week": 19,
    "num": 9,
    "story": "Newcastle United visit Stamford Bridge.",
-   "vids": [],
-   "big": 1
+   "vids": []
   },
   {
    "id": "epl-2027-01-03-manchester-city",
@@ -4879,8 +4820,7 @@
    "week": 19,
    "num": 10,
    "story": "Tottenham Hotspur visit Etihad Stadium.",
-   "vids": [],
-   "big": 1
+   "vids": []
   },
   {
    "id": "epl-2027-01-05-arsenal",
@@ -5104,8 +5044,7 @@
    "week": 18,
    "num": 4,
    "story": "Barcelona visit RCDE Stadium.",
-   "vids": [],
-   "big": 1
+   "vids": []
   },
   {
    "id": "laliga-2027-01-03-villarreal",
@@ -5682,7 +5621,7 @@
    "story": "Seattle Seahawks visit Lincoln Financial Field. Records before kick-off: Philadelphia Eagles 4-9 and Seattle Seahawks 8-5.",
    "vids": [],
    "rating": 2,
-   "score": 5.0,
+   "score": 4.5,
    "ext": [
     {
      "src": "YouTube",
@@ -5705,8 +5644,8 @@
    "week": 15,
    "story": "Chicago Bears visit Highmark Stadium. Records before kick-off: Buffalo Bills 11-2 and Chicago Bears 11-2.",
    "vids": [],
-   "rating": 5,
-   "score": 9.0,
+   "rating": 4,
+   "score": 8.9,
    "ext": [
     {
      "src": "YouTube",
@@ -8342,8 +8281,7 @@
     {
      "id": "asnWxgJ2NTo",
      "src": "Gametime Highlights",
-     "len": 590,
-     "pub": "2026-12-20T04:20:49Z"
+     "len": 590
     }
    ],
    "rating": 1,
@@ -8365,8 +8303,7 @@
     {
      "id": "xAwoPpUt_-I",
      "src": "Gametime Highlights",
-     "len": 560,
-     "pub": "2026-12-20T04:41:42Z"
+     "len": 560
     }
    ],
    "rating": 4,
@@ -8692,8 +8629,7 @@
    "vid": "",
    "season": "2026-27",
    "story": "Dallas Mavericks visit Chase Center.",
-   "vids": [],
-   "big": 1
+   "vids": []
   },
   {
    "id": "laliga-2026-12-20-deportivo",
@@ -9005,8 +8941,7 @@
    "vid": "",
    "season": "2026-27",
    "story": "Portland Trail Blazers visit TD Garden.",
-   "vids": [],
-   "big": 1
+   "vids": []
   },
   {
    "id": "nba-2026-12-23-brooklyn-nets",
@@ -9062,8 +8997,7 @@
    "vid": "",
    "season": "2026-27",
    "story": "Houston Rockets visit Xfinity Mobile Arena.",
-   "vids": [],
-   "big": 1
+   "vids": []
   },
   {
    "id": "nba-2026-12-23-memphis-grizzlies",
@@ -9178,8 +9112,7 @@
     {
      "id": "nmfjkK6CsjM",
      "src": "Gametime Highlights",
-     "len": 531,
-     "pub": "2026-12-20T03:21:00Z"
+     "len": 531
     }
    ],
    "rating": 3,
