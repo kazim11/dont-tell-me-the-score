@@ -68,56 +68,25 @@ header.pg button:hover,.rp:hover{background:#fff;color:#2a241c}
 @keyframes thumb{from{transform:scaleX(.001)}to{transform:scaleX(1)}}
 @keyframes tick{0%{outline-offset:2px}50%{outline-offset:6px}100%{outline-offset:2px}}
 
-/* 1 Unfold */
-.a1.go .pw{animation:grow 1.43s var(--ease)}
-.a1.go .hd{animation:fadeUp 1.17s 0.39s var(--ease)}
-.a1.go .rule{animation:draw 1.3s 0.65s var(--ease)}
-.a1.go .vwrap{animation:fade 1.04s 0.78s var(--ease)}
-.a1.go .pb{animation:pop 1.17s 1.3s var(--spring)}
-.a1.go .seg{animation:fadeUp 1.04s 1.43s var(--ease)}
-.a1.go .tt.now{animation:tick 1.56s var(--ease)}
-
-/* 2 Curtain: team colour sweeps across, then stripes, crests and play button arrive */
-.a2.go .pw{animation:grow 0.91s var(--ease)}
-.a2.go .hd{animation:fade 0.78s 0.26s}
-.a2.go .vid{animation:sweep 1.43s 0.39s var(--ease)}
-.a2.go .vid::before{animation:fade 1.3s 1.43s}
-.a2.go .vid .crs{animation:fadeUp 0.91s 1.56s var(--ease)}
-.a2.go .vid .rdy{animation:fade 0.91s 1.95s}
-.a2.go .pb{animation:pop 1.17s 1.82s var(--spring)}
-.a2.go .seg{animation:fadeUp 0.91s 1.82s var(--ease)}
-
-/* 3 Rise in order */
-.a3.go .pw{animation:grow 1.04s var(--ease)}
-.a3.go .hd .eb{animation:fadeUp 1.17s 0.26s var(--ease)}
-.a3.go .hd h3{animation:fadeUp 1.17s 0.44s var(--ease)}
-.a3.go .rule{animation:draw 1.17s 0.62s var(--ease)}
-.a3.go .vwrap{animation:fadeUp 1.3s 0.81s var(--ease)}
-.a3.go .seg{animation:fadeUp 1.17s 1.09s var(--ease)}
-.a3.go .pb{animation:pop 1.04s 1.43s var(--spring)}
-
-/* 4 Aperture: the picture opens from the centre, play ring draws itself */
-.a4.go .pw{animation:grow 1.04s var(--ease)}
-.a4.go .hd .t{animation:wipe 1.3s 0.39s var(--ease)}
-.a4.go .vid{animation:iris 1.82s 0.52s var(--ease)}
-.a4.go .ring{animation:ringdraw 1.56s 1.56s var(--ease)}
-.a4.go .pb svg.p{animation:fade 0.78s 2.47s}
-.a4.go .seg{animation:fadeUp 1.04s 1.69s var(--ease)}
-
-/* 5 Ticket drop: the pinned ticket drops in with a little bounce, the source switch fills in */
-.a5.go .pw{animation:grow 1.3s var(--spring)}
-.a5.go .pin .in{animation:drop 1.43s var(--spring)}
-.a5.go .seg .on{animation:thumb 1.3s 1.3s var(--ease)}
-.a5.go .seg div:not(.on){animation:fade 1.04s 1.82s}
-.a5.go .pb{animation:pop 1.17s 1.17s var(--spring)}
-.a5.go .tt.now{animation:tick 1.82s var(--spring)}
+/* each option is one simple movement */
+@keyframes sink{from{opacity:0;transform:translateY(-10px)}to{opacity:1;transform:none}}
+@keyframes settle{from{opacity:0;transform:scale(.97)}to{opacity:1;transform:none}}
+.a1.go .pw{animation:grow .9s var(--ease)}
+.a2.go .pw{animation:grow .01s}
+.a2.go .pin .in{animation:fade 1s var(--ease)}
+.a3.go .pw{animation:grow .9s var(--ease)}
+.a3.go .pin .in{animation:sink .9s var(--ease)}
+.a4.go .pw{animation:grow .9s var(--ease)}
+.a4.go .pb{animation:fade 1.1s .5s var(--ease)}
+.a5.go .pw{animation:grow .9s var(--ease)}
+.a5.go .pin .in{animation:settle .9s var(--ease)}
 }
 .note{margin:0;padding:0 24px 30px;color:#f1ece3;font-size:12px}
 @media(max-width:860px){.row{flex-direction:column;align-items:center}}
 @media(max-width:440px){.row{padding:12px 0 30px}.opt{width:100%}.ph{width:100%;border-radius:0}.opt>h2,.opt>p,.bar{padding:0 16px}}
 </style></head><body>
 <header class="pg"><h1>Player opening animations</h1><button id="all">Replay all</button><button id="th">Light / dark</button></header>
-<p class="lead">Five gentle ways for the pinned player (style F) to appear. Tap a phone, or press Replay, to see it again. Each one pushes the games down rather than covering them. The video stays fully covered, with no title shown. If your phone is set to reduce motion, you will see only the finished state.</p>
+<p class="lead">Five simple ways for the pinned player (style F) to appear. Tap a phone, or press Replay, to see it again. Each one pushes the games down rather than covering them. The video stays fully covered, with no title shown. If your phone is set to reduce motion, you will see only the finished state.</p>
 <div class="row" id="row"></div>
 <p class="note">Mock-ups only. Nothing in the app has changed.</p>
 <script>
@@ -134,11 +103,11 @@ const PIN=`<div class="pw"><div class="pin"><div class="in">
 </div></div></div>`;
 const LIST=`<div class="lstw"><div class="gh"><b>Sat 19 December</b><span class="eb">4 games</span></div><div class="tg">${TK('#a50044','Barcelona','Real Sociedad','now','barcelona','real-sociedad')}${TK('#c63d2f','Osasuna','Villarreal','','osasuna','villarreal')}${TK('#b8860b','Rayo','Málaga','','rayo-vallecano','malaga')}${TK('#2a4b8d','Getafe','Celta','','getafe','celta-vigo')}</div></div>`;
 const O=[
-['1. Unfold','The player eases open under the header. The headline, rule, video and sources arrive one after another, and the play button pops last. The ticket you tapped gives a small pulse.'],
-['2. Curtain','The ticket colour sweeps across the video area from the left. Then the stripes, crests and play button arrive. Quick and bold.'],
-['3. Rise in order','Kicker, headline, rule, video and sources each rise into place a beat apart, like a magazine page being set. The most calm of the five.'],
-['4. Aperture','The picture opens from the centre like a camera iris, the headline is wiped in, and the play button draws its own ring.'],
-['5. Ticket drop','The ticket drops in with a gentle bounce and the games settle below. The selected source slides out to fill its place in the switch.']];
+['1. Ease open','The player opens downward, pushing the games down. One slow, smooth movement. Nothing else.'],
+['2. Fade in','The player appears in place and fades in. The games drop down at the same moment. The quietest option.'],
+['3. Soft slide','The player opens and slides down a few pixels as it appears. A little more life, still just one motion.'],
+['4. Play button last','The player opens, then only the play button fades in a moment later, which draws the eye to where you tap.'],
+['5. Settle','The player opens while softly settling from slightly smaller to full size, like a card being laid down.']];
 row.innerHTML=O.map(([h,p],i)=>`<section class="opt"><h2>${h}</h2><p>${p}</p><div class="bar"><button class="rp">Replay</button><small>or tap the phone</small></div><div class="ph a${i+1}">${PIN}${LIST}</div></section>`).join('');
 function play(ph){ph.classList.remove('go');void ph.offsetWidth;ph.classList.add('go')}
 const phs=[...document.querySelectorAll('.ph')];
