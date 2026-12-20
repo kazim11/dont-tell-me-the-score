@@ -779,7 +779,7 @@ body.pin #src .xl{width:34px;color:var(--mute)}
 <main id="out"></main>
 </div>
 <footer>
-<details id="chg"><summary>Version <span id="ver">1.27.2</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.27.3</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
@@ -1022,7 +1022,10 @@ function setW(id,on,quiet){return;on?watched.add(id):watched.delete(id);LS('sfh-
  if(!quiet)toast(on?'Marked as watched':'Moved back to unwatched',()=>setW(id,!on,true))}
 let lastRaw='';
 async function load(){try{const r=await fetch('data.json',{cache:'no-cache'});const raw=await r.text();if(raw===lastRaw&&loaded)return;lastRaw=raw;const d=JSON.parse(raw);
- sports=(d.sports||[]).filter(s=>s&&s.key&&s.name);{const lim=Date.now()+22*36e5,dl=new Date(lim+2*36e5).toISOString().slice(0,10);fx=(d.fixtures||[]).filter(f=>f.sport&&f.home&&f.away&&f.date&&(f.state==='done'||(f.ko?Date.parse(f.ko)<=lim:f.date<=dl)));}updated=d.updated||null;motd=Array.isArray(d.motd)?d.motd.filter(m=>m&&/^https:\/\/www\.bbc\.co\.uk\//.test(m.url||'')&&m.date):[];teams=d.teams||{};loaded=true;render()}
+ sports=(d.sports||[]).filter(s=>s&&s.key&&s.name);{const lim=Date.now()+22*36e5,dl=new Date(lim+2*36e5).toISOString().slice(0,10);const all=(d.fixtures||[]).filter(f=>f.sport&&f.home&&f.away&&f.date),key=f=>f.week!=null?'w'+f.week:'d'+f.date,nx={};
+  // every league always shows its next matchday (or next day of games), however far away
+  for(const f of all){if(f.state==='done'||f.state==='postponed'||played(f))continue;const t=f.ko?Date.parse(f.ko):Date.parse(f.date);if(!nx[f.sport]||t<nx[f.sport].t)nx[f.sport]={t,k:key(f)}}
+  fx=all.filter(f=>f.state==='done'||(f.ko?Date.parse(f.ko)<=lim:f.date<=dl)||(nx[f.sport]&&nx[f.sport].k===key(f)));}updated=d.updated||null;motd=Array.isArray(d.motd)?d.motd.filter(m=>m&&/^https:\/\/www\.bbc\.co\.uk\//.test(m.url||'')&&m.date):[];teams=d.teams||{};loaded=true;render()}
  catch(e){$('sub').textContent='Could not load fixtures. Try reloading.'}}
 const pos={};let lastR=location.hash;addEventListener('scroll',()=>{pos[lastR]=scrollY},{passive:true});
 /* each league is its own space: switching closes and stops the video pane, clears team filters and search, and starts at the top */
