@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T19:18:57Z",
+ "updated": "2026-12-20T19:37:19Z",
  "sports": [
   {
    "key": "laliga",
@@ -51,7 +51,7 @@
    "season": "2026-27",
    "rating": 5,
    "story": "Matchday 15 at the Metropolitano, with two of the top four meeting on a Saturday night in Madrid. Table: Atlético are 3rd on 34 points, Betis 4th on 27, so the gap to the Champions League places is on the line. Head-to-head: Last 5 meetings, Atlético Madrid won 3, Real Betis won 2. Most recent, February 2026: Real Betis won.",
-   "score": 9.8,
+   "score": 10.0,
    "vids": [
     {
      "id": "y-qkM_ETHTA",
@@ -74,7 +74,7 @@
    "season": "2026-27",
    "rating": 1,
    "story": "Friday night at the Martínez Valero opens Matchday 16. Table: Elche are 19th on 11 points and need a lift, while Sevilla sit 5th on 25, pushing for Europe. Head-to-head: Last 5 meetings, Sevilla won 2, 3 drawn. Most recent, January 2026: a draw.",
-   "score": 3.0,
+   "score": 3.3,
    "ko": "2026-12-11T20:00:00Z",
    "vids": [
     {
@@ -96,9 +96,9 @@
    "week": 16,
    "num": 2,
    "season": "2026-27",
-   "rating": 3,
+   "rating": 4,
    "story": "Levante host Alavés at the Ciutat de València. Table: Levante are 18th on 12 points, in the drop zone, and Alavés are 9th on 20 in mid-table. Head-to-head: Last 5 meetings, Levante won 1, Alavés won 2, 2 drawn. Most recent, February 2026: Levante won.",
-   "score": 7.9,
+   "score": 8.0,
    "vid": "oqOG1vlsDHY",
    "vids": [
     {
@@ -127,7 +127,7 @@
    "season": "2026-27",
    "rating": 4,
    "story": "Barcelona visit La Rosaleda as leaders. Table: Málaga are bottom on 5 points, while Barcelona top the league on 45. The biggest gap in the division, first against last. Head-to-head: Last 5 meetings, Málaga won 1, Barcelona won 3, 1 draw. Most recent, March 2018: Barcelona won.",
-   "score": 8.0,
+   "score": 8.9,
    "vid": "HsNS4223-gg",
    "vids": [
     {
@@ -156,7 +156,7 @@
    "season": "2026-27",
    "rating": 2,
    "story": "Racing Santander, one of the ten founding clubs of La Liga, travel to the Benito Villamarín. Table: Betis are 4th on 30 points, holding a Champions League place, and Racing are 10th on 20. Head-to-head: Last 5 meetings, Real Betis won 4, 1 draw. Most recent, December 2018: Real Betis won.",
-   "score": 4.8,
+   "score": 5.0,
    "ko": "2026-12-12T20:00:00Z",
    "vids": [
     {
@@ -185,7 +185,7 @@
    "season": "2026-27",
    "rating": 2,
    "story": "Villarreal welcome Rayo Vallecano to the Estadio de la Cerámica. Table: Villarreal are 8th on 21 points and Rayo 13th on 18, with only three points between them. Head-to-head: Last 5 meetings, Villarreal won 3, Rayo Vallecano won 1, 1 draw. Most recent, May 2026: Rayo Vallecano won.",
-   "score": 4.4,
+   "score": 4.5,
    "vid": "xsM-clkyf8c",
    "vids": [
     {
@@ -212,9 +212,9 @@
    "week": 16,
    "num": 6,
    "season": "2026-27",
-   "rating": 4,
+   "rating": 5,
    "story": "Valencia make the trip to the Metropolitano. Table: Atlético are 3rd on 34 points, chasing the top two, and Valencia are 15th on 16, keen to stay clear of the bottom three. Head-to-head: Last 5 meetings, Atlético Madrid won 5. Most recent, May 2026: Atlético Madrid won.",
-   "score": 8.9,
+   "score": 9.0,
    "vid": "xp3-4_XX6Wg",
    "vids": [
     {
@@ -244,7 +244,7 @@
    "season": "2026-27",
    "rating": 2,
    "story": "Athletic Club travel to Riazor, Deportivo's home on the Atlantic seafront. Table: Deportivo are 12th on 18 points and Athletic 7th on 23, eyeing a European place. Head-to-head: Last 5 meetings, Deportivo La Coruña won 1, Athletic Club won 3, 1 draw. Most recent, April 2018: Deportivo La Coruña won.",
-   "score": 5.1,
+   "score": 5.4,
    "vids": [
     {
      "id": "Y29cR5vm5Co",
@@ -273,7 +273,7 @@
    "season": "2026-27",
    "rating": 3,
    "story": "Osasuna visit the Bernabéu. Table: Real Madrid are 2nd on 37 points, chasing Barcelona at the top, and Osasuna are 12th on 19. Head-to-head: Last 5 meetings, Real Madrid won 3, Osasuna won 1, 1 draw. Most recent, February 2026: Osasuna won.",
-   "score": 7.4,
+   "score": 7.9,
    "vids": [
     {
      "id": "eFlzdKct01o",
@@ -328,9 +328,9 @@
    "week": 16,
    "num": 10,
    "season": "2026-27",
-   "rating": 2,
+   "rating": 3,
    "story": "Monday night closes Matchday 16 in Barcelona. Table: Espanyol are 14th on 17 points and Celta 16th on 13, so both want breathing space above the bottom three. Head-to-head: Last 5 meetings, Espanyol won 3, Celta Vigo won 1, 1 draw. Most recent, February 2026: a draw.",
-   "score": 5.9,
+   "score": 6.4,
    "ko": "2026-12-14T20:00:00Z",
    "vids": [
     {
@@ -373,7 +373,7 @@
    ],
    "vid": "jyed6Cke-VM",
    "rating": 2,
-   "score": 5.5
+   "score": 5.9
   },
   {
    "sport": "laliga",
@@ -402,7 +402,7 @@
    ],
    "vid": "OkwpHfDi9Yw",
    "rating": 1,
-   "score": 2.0
+   "score": 2.6
   },
   {
    "sport": "laliga",
@@ -426,7 +426,7 @@
    ],
    "vid": "r8jZPhz2x6o",
    "rating": 3,
-   "score": 6.5
+   "score": 7.1
   },
   {
    "sport": "laliga",
@@ -450,7 +450,7 @@
    ],
    "vid": "mW3jn8k9kRQ",
    "rating": 3,
-   "score": 6.0
+   "score": 6.8
   },
   {
    "sport": "laliga",
@@ -479,7 +479,7 @@
    ],
    "vid": "OaVHwkWh0cM",
    "rating": 3,
-   "score": 7.0
+   "score": 7.5
   },
   {
    "sport": "laliga",
@@ -511,7 +511,7 @@
    "home": "Alavés",
    "away": "Elche",
    "comp": "La Liga",
-   "state": "pre",
+   "state": "done",
    "ko": "2026-12-20T17:30:00Z",
    "id": "laliga-2026-12-20-alaves",
    "week": 17,
@@ -519,7 +519,9 @@
    "season": "2026-27",
    "story": "Mendizorrotza in Vitoria-Gasteiz has hosted football since 1924, one of the oldest grounds in La Liga. Elche come up from the south-east. Table: Alavés are 9th on 21 points. Elche are in the bottom three and need points. Head-to-head: Last 5 meetings, Alavés won 3, Elche won 1, 1 draw. Most recent, May 2026: a draw.",
    "vids": [],
-   "vid": ""
+   "vid": "",
+   "rating": 1,
+   "score": 2.0
   },
   {
    "sport": "laliga",
@@ -527,7 +529,7 @@
    "home": "Getafe",
    "away": "Levante",
    "comp": "La Liga",
-   "state": "pre",
+   "state": "done",
    "ko": "2026-12-20T17:30:00Z",
    "id": "laliga-2026-12-20-getafe",
    "week": 17,
@@ -535,7 +537,9 @@
    "season": "2026-27",
    "story": "Getafe's Coliseum sits in the southern suburbs of Madrid. Levante, the other club in Valencia, make the trip inland. Table: a relegation six-pointer. Levante are 17th on 13 points, and Getafe are in the bottom three. Head-to-head: Last 5 meetings, Getafe won 1, Levante won 2, 2 drawn. Most recent, April 2026: Levante won.",
    "vids": [],
-   "vid": ""
+   "vid": "",
+   "rating": 3,
+   "score": 6.0
   },
   {
    "sport": "laliga",
