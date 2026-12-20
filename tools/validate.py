@@ -7,7 +7,7 @@ for x in new.get('motd', []):
     if not ({'url', 'len', 'date', 'expires'} <= set(x) <= {'url', 'len', 'date', 'expires', 'live'}) or not x['url'].startswith('https://www.bbc.co.uk/iplayer/episode/'): bad.append('bad Match of the Day entry')
 keys = set().union(*[set(f) for f in old['fixtures']]) | {'ext'}
 oldf = {f['id']: f for f in old['fixtures']}; newf = {f['id']: f for f in new['fixtures']}
-if not set(oldf) <= set(newf): bad.append('fixtures removed')
+if any(oldf[i]['state'] != 'pre' for i in set(oldf) - set(newf)): bad.append('a played game was removed')  # moved or cancelled upcoming games may go
 if old.get('sports') != new.get('sports') or old.get('teams') != new.get('teams'): bad.append('sports or teams changed')
 WORDS = re.compile(r"\b(won|win|wins|winner|beat|beats|defeat|defeated|lost|loss|comeback|thriller|upset|final score|scored|goal)\b", re.I)
 for i, f in newf.items():
