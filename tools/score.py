@@ -207,7 +207,7 @@ NFL_DIV = [{"bills","dolphins","patriots","jets"}, {"ravens","bengals","browns",
 NFL_MARQUEE = {"cowboys", "chiefs", "packers", "patriots", "49ers", "steelers", "eagles"}  # pull with fans, known before kick-off
 NFL_PRIME = {"NBC", "ESPN", "ABC", "Prime Video", "Amazon Prime Video", "Netflix", "NFL Network", "ESPN2"}
 
-def nfl_score(ev, rec):
+def nfl_score(ev, rec, wk=None):
     comp = ev["competitions"][0]
     h, a = sorted(comp["competitors"], key=lambda c: c["homeAway"] != "home")
     hn, an = h["team"]["displayName"].split()[-1].lower(), a["team"]["displayName"].split()[-1].lower()
@@ -216,8 +216,9 @@ def nfl_score(ev, rec):
         if not r: return 0.5
         w, l = (int(x) for x in r.split("-")[:2]); return w / max(w + l, 1)
     ph, pa = pct(h), pct(a)
-    wk = ev.get("week", {}).get("number", 1)
+    wk = wk or ev.get("week", {}).get("number", 1)
     st = 0
+    if wk > 18: st += 50  # a playoff game: everything is at stake
     if ph >= .6 and pa >= .6: st += 50
     elif ph >= .6 or pa >= .6: st += 15
     if wk >= 12 and ph >= .5 and pa >= .5: st += 15  # both in the playoff race late on
@@ -317,7 +318,7 @@ def main():
             for ev in N.week_events(wk) or []:
                 h = next(c for c in ev["competitions"][0]["competitors"] if c["homeAway"] == "home")
                 fid = f"nfl-{datetime.datetime.fromisoformat(ev['date'].replace('Z', '+00:00')).astimezone(N.ET).date().isoformat()}-{team_slug(h['team'])}"
-                if any(f["id"] == fid for f in nfl): res[fid] = nfl_score(ev, rec)
+                if any(f["id"] == fid for f in nfl): res[fid] = nfl_score(ev, rec, wk)
     ratings = {}
     for sport in ("laliga", "epl", "ucl", "nba", "nfl"):
         lg = {fid: v for fid, v in res.items() if fid.startswith(sport)}

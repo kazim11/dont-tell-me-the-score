@@ -156,7 +156,7 @@ if __name__ == '__main__':
             else: dropped.setdefault(f['id'], []).append(i)
         for mid in MANUAL.get(f['id'], []):  # videos Kazim supplied for this game: public and viewable in the UK is enough
             v = man.get(mid)
-            if v and uk_ok(v) and not any(e['id'] == mid for e in keep): keep.append({'id': mid, 'src': NICE.get(v['ch'], v['ch']), 'len': v['len']})
+            if v and uk_ok(v) and not any(e['id'] == mid for e in keep) and (not SRC[f['sport']].get('check_embed') or embed_ok(mid)): keep.append({'id': mid, 'src': NICE.get(v['ch'], v['ch']), 'len': v['len']})
         # No video can be played in the app: link the longest official one that is public and viewable in the UK as an external YouTube link
         # (the channel does not allow embedding, so YouTube's own page opens in a new tab and may show spoilers). BBC links are kept.
         ext = [x for x in (f.get('ext') or []) if x.get('src') != 'YouTube']
