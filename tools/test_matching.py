@@ -11,7 +11,7 @@ bad = []; n = 0
 for f in fx:
     for e in f.get('vids', []):
         v = det.get(e['id'])
-        if not v: continue  # removed from YouTube since
+        if not v or e['id'] in C.MANUAL.get(f['id'], []): continue  # removed from YouTube since, or a video Kazim supplied by hand
         n += 1; C.F.d_sport = f['sport']
         if not C.match(v, f): bad.append(f['id'])
 print('checked', n, 'links;', 'not matching:', len(bad), sorted(set(bad))[:10])

@@ -88,3 +88,5 @@ if not FAST or flipped['done'] or 'new games 0' not in nba_out.replace('NBA step
     run(os.path.join(here, 'score.py'), data, '--write')
 left = {s: sum(1 for f in json.load(open(data))['fixtures'] if f['sport'] == s and f['state'] == 'pre' and f['date'] >= today) for s in PATH}
 print('upcoming fixtures in the app', left)
+try: print(run(os.path.join(here, 'audit.py'), data).strip())  # counts only: home/away order and games missing a video
+except BaseException as e: print('audit skipped:', type(e).__name__)

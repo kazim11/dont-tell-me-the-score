@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T08:16:48Z",
+ "updated": "2026-12-20T08:25:15Z",
  "sports": [
   {
    "key": "laliga",
@@ -5346,11 +5346,17 @@
    "away": "Buffalo Bills",
    "comp": "NFL",
    "state": "done",
-   "vid": "",
+   "vid": "sQO1lJJYIYc",
    "season": "2026",
    "week": 14,
    "story": "Buffalo Bills visit Lambeau Field. Records before kick-off: Green Bay Packers 7-5 and Buffalo Bills 10-2.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "sQO1lJJYIYc",
+     "src": "NFL",
+     "len": 1202
+    }
+   ],
    "rating": 5,
    "score": 9.8
   },
