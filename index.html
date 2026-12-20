@@ -32,8 +32,8 @@
 :root[data-theme=light] .seg .thumb{box-shadow:inset 0 0 0 1px rgba(148,112,42,.45),0 1px 2px rgba(70,48,24,.08)}
 :root[data-theme=light] .sw input::after{background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.2)}
 :root[data-theme=light] .sw input:checked::after{background:var(--gold)}
-:root[data-theme=light] .watch{color:#fbf7ef}
-:root[data-theme=light] .fire.r5{color:#1d6785;background:rgba(29,103,133,.09)}
+:root[data-theme=light] .watch{color:#fbf7ef;background:#7a5a1a;border-color:#7a5a1a}:root[data-theme=light] .watch:hover{color:#7a5a1a;background:transparent}
+:root[data-theme=light] .fire.r5{color:#14566e;background:rgba(29,103,133,.09)}
 :root[data-theme=light] .fire.r4{color:#a8402c;background:rgba(168,64,44,.08)}
 :root[data-theme=light] .fire.r3{color:#94702a}
 :root[data-theme=light] .fire.r2{color:#5d6d38}
@@ -479,7 +479,7 @@ body:not(.dock):not(.pin) #pl{--ink:#eee4d3;--mute:#a3957f;--faint:#6f6354;--lin
 .tl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px;margin-top:16px}
 .tl{position:relative;display:flex;flex-direction:column;border-radius:16px;background:var(--card);box-shadow:0 1px 0 var(--line),0 6px 16px rgba(0,0,0,.18);transition:opacity .3s var(--ease),filter .3s var(--ease)}
 .tl-up{position:relative;flex:none;height:176px;padding:10px 10px 10px;border-radius:16px 16px 0 0;background:var(--h);color:#fff;display:flex;flex-direction:column;justify-content:space-between;gap:12px}
-.tl.lt .tl-up{color:#1d1712}
+.tl.lt .tl-up{color:#000}
 .tl-top{display:flex;justify-content:space-between;align-items:flex-start;gap:6px}
 .tl-cr{display:flex;gap:4px}
 .tlc{width:30px;height:30px;border-radius:50%;background:#fffdf8;display:grid;place-items:center;font:700 10px "Space Mono",ui-monospace,Menlo,monospace;color:#1d1712;overflow:hidden;flex:none}
@@ -506,7 +506,9 @@ body:not(.dock):not(.pin) #pl{--ink:#eee4d3;--mute:#a3957f;--faint:#6f6354;--lin
 .tl-vd{font:italic 400 14px "Space Grotesk",system-ui,sans-serif;color:var(--mute)}
 .tl-when{font:500 11px/1.5 ui-monospace,"SF Mono",Menlo,monospace;color:var(--mute)}
 .tl.w{opacity:.5;filter:grayscale(1)}
-.m.up,.tl.up{opacity:.55;filter:grayscale(1)}
+.m.up{opacity:.55;filter:grayscale(1)}
+/* upcoming tickets keep full strength text and team colour, with a dashed edge and an Upcoming label instead of a fade */
+.tl.up{box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--ink) 45%,transparent),0 6px 16px rgba(0,0,0,.12)}.tl.up .tl-wl::after{content:' · Upcoming'}
 .lvd{display:inline-flex;align-items:center;gap:7px;font:600 11px/1 "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
 .lvd.aw{letter-spacing:.08em;color:var(--mute)}.lvd.aw.no{color:var(--faint)}.lvd.aw.no i{background:var(--faint)}
 .lvd.aw i{background:#d9a441;animation:none;box-shadow:none}
@@ -625,7 +627,7 @@ body:not([data-sport]) h1,body[data-sport=""] h1{font-size:clamp(22px,8.8vw,56px
 .lmenu{margin-top:0}
 .lcard{border:0;border-left:0;background:var(--c);color:#fff;box-shadow:0 6px 14px rgba(0,0,0,.22)}
 .lcard:hover,.lcard:focus-visible{background:var(--c);filter:brightness(1.12);border-color:transparent}
-.lc-t b{font-size:22px}.lcard .lc-t small{color:rgba(255,255,255,.82)}.lcard .lc-go{color:rgba(255,255,255,.85)}
+.lc-t b{font-size:22px}.lcard .lc-t small{color:#fff}.lcard .lc-go{color:rgba(255,255,255,.85)}
 @media(hover:hover){.lcard:hover .lc-go{color:#fff}}
 .lsoon{gap:12px}
 /* every league card is the same size, whatever the name */
@@ -843,6 +845,10 @@ body.dock .m .hlt{grid-row:5}
 .lb .sa .fire,.lb .fire{background:#fffdf8;white-space:nowrap;font-size:12px;padding:6px 10px}.lb .fire.r5{color:#1d6785}.lb .fire.r4{color:#a8402c}.lb .fire.r3{color:#94702a}.lb .fire.r2{color:#5d6d38}.lb .fire.r1{color:#7d7262}
 .lb .sa-pb{width:50px;height:50px}
 }
+:root[data-theme=light] .spot .eb{color:#7a5a1a}:root[data-theme=light] .spot .eb i,:root[data-theme=light] .sp-m i{color:var(--mute)}
+/* v1.32.1 watch score pills on coloured cards: solid pill with dark text so the contrast never depends on the card colour (all above 6:1) */
+html:root .sa .sa-row .fire,html:root .lb .sa-row .fire{background:#fffdf8;border-color:rgba(29,23,18,.22);box-shadow:none}
+html:root .sa .sa-row .fire.r5,html:root .lb .sa-row .fire.r5{color:#14566e}html:root .sa .sa-row .fire.r4,html:root .lb .sa-row .fire.r4{color:#8f3320}html:root .sa .sa-row .fire.r3,html:root .lb .sa-row .fire.r3{color:#7a5a14}html:root .sa .sa-row .fire.r2,html:root .lb .sa-row .fire.r2{color:#46562a}html:root .sa .sa-row .fire.r1,html:root .lb .sa-row .fire.r1{color:#5f5648}
 </style>
 <script>/* Animations: Auto follows the device's reduce motion setting; "on" plays them anyway (switch in the footer) */
 window.animOn=(()=>{try{return localStorage.getItem('sfh-anim')==='on'}catch(e){return false}})();
@@ -875,7 +881,7 @@ if(window.animOn)document.querySelectorAll('style').forEach(t=>{t.textContent=t.
 </div>
 <footer>
 <details><summary>Animations</summary><p><label class="sw"><input type="checkbox" id="animOn" role="switch">Always play animations</label></p><p id="animNote"></p></details>
-<details id="chg"><summary>Version <span id="ver">1.33.1</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.33.2</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
@@ -947,12 +953,11 @@ const hlClock=ms=>ukClock(new Date(ms).toISOString());
 const hltBox=f=>{if(!showHlt(f))return'';const t=hlAt(f),sp=t.hl-t.ko,pc=Math.max(0,Math.min(1,(Date.now()-t.ko)/sp))*100,fp=(t.ft-t.ko)/sp*100,late=Date.now()>=t.hl; /* expected time passed: say so calmly instead of showing a past time */
  return`<div class="hlt" aria-label="${late?'Highlights should be posted any minute now':'Highlights usually appear around '+hlClock(t.hl)+' UK'}${hlEst(f)?" (estimate)":""}"><div class="rail"><i class="fill" style="width:${pc.toFixed(1)}%"></i><i class="dot k"></i><i class="dot" style="left:${fp.toFixed(1)}%"></i><i class="dot h"></i></div><div class="lab"><span>Kick-off<b>${hlClock(t.ko)}</b></span><span>Full time<b>${hlClock(t.ft)}</b></span><span class="hl">Highlights<b>${late?'<i class="ln">Soon</i><i class="lg">Any minute now</i>':hlClock(t.hl)+(hlEst(f)?'<i class="es">est</i>':'')}</b></span></div></div>`};
 const whenRow=f=>liveNow(f)?`<b>${LIVE}</b>`:`<b>${esc(ukClock(f.ko))}</b>${esc(ukDay(f.ko))} UK`;
-const YTX='<span class="lvd aw" role="img" aria-label="Embedding is not allowed by the channel, so the link opens YouTube and may show spoilers"><i></i>Opens YouTube, may spoil</span>';
 /* US sports (NBA, NFL) name the visiting team first: 'Bills v Packers'. Data keeps home and away as ESPN has them. */
 const NFLW=w=>({19:'Wild Card round',20:'Divisional round',21:'Conference championships',22:'Super Bowl'})[w]||'Week '+w;
 const vs=f=>f.sport==='nba'||f.sport==='nfl'?[f.away,f.home]:[f.home,f.away];
 const ytExt=f=>f.ext?.find(x=>x.src==='YouTube'),isYT=f=>!f.vid&&!!ytExt(f),isExt=f=>!f.vid&&!!f.ext?.length;
-const whenTile=f=>liveNow(f)?LIVE:isYT(f)?YTX:noHl(f)?NOHL:awaitHl(f)?AWAIT:f.ko?(ageMs(f)>48*36e5?'':esc(ukClock(f.ko))+' UK'):'Time TBC';
+const whenTile=f=>liveNow(f)?LIVE:noHl(f)?NOHL:awaitHl(f)?AWAIT:f.ko?(ageMs(f)>48*36e5?'':esc(ukClock(f.ko))+' UK'):'Time TBC';
 const played=f=>f.state==='done'||(f.state!=='postponed'&&f.ko&&Date.now()-new Date(f.ko)>dur(f)+36e5);
 const ready=f=>f.vid&&!watched.has(f.id);
 const season=f=>{if(f.season)return f.season;const [y,m]=f.date.split('-').map(Number),a=m>=(f.sport==='nba'?10:8)?y:y-1;return a+'-'+String(a+1).slice(2)};
@@ -1049,9 +1054,14 @@ const tlCrest=(sp,t)=>{const u=teams[sp]?.[t],i=esc(initials(t));return u?`<span
 const TLPLAY='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6a1 1 0 0 0 1.5.86l11-6.8a1 1 0 0 0 0-1.72l-11-6.8A1 1 0 0 0 8 5.2z"/></svg>';
 const teamCol=LS('sfh-tc')||{};
 function domCol(src){return new Promise(res=>{const im=new Image();im.onload=()=>{try{const c=document.createElement('canvas');c.width=c.height=32;const x=c.getContext('2d');x.drawImage(im,0,0,32,32);const d=x.getImageData(0,0,32,32).data,bins={};for(let i=0;i<d.length;i+=4){if(d[i+3]<200)continue;const r=d[i],g=d[i+1],b=d[i+2],mx=Math.max(r,g,b),mn=Math.min(r,g,b),l=(mx+mn)/510,sat=mx?(mx-mn)/mx:0;if(sat<.3||l<.15||l>.88)continue;const k=(r>>5)+','+(g>>5)+','+(b>>5),o=bins[k]??=[0,0,0,0];o[0]+=r;o[1]+=g;o[2]+=b;o[3]++}let best=null;for(const k in bins)if(!best||bins[k][3]>best[3])best=bins[k];res(best&&best[3]>6?'#'+[0,1,2].map(i=>Math.round(best[i]/best[3]).toString(16).padStart(2,'0')).join(''):'')}catch(e){res('')}};im.onerror=()=>res('');im.src=src})}
-async function paintTiles(){let dirty=false;for(const t of document.querySelectorAll('.tl[data-hc]')){const n=t.dataset.hc;if(!n)continue;const sp=t.dataset.id.split('-')[0];if(teamCol[n]===undefined){const u=teams[sp]?.[n];teamCol[n]=u?await domCol(u):'';dirty=true}const c=teamCol[n];if(c){const m=muteC(c);t.style.setProperty('--h',m);t.classList.toggle('lt',lumOf(m)>.5)}}if(dirty)LS('sfh-tc',teamCol)}
+/* ticket ink: pick white or black from the colour the ticket really renders (theme tweaks included), so names always reach 4.5:1 */
+const inkCx=document.createElement('canvas').getContext('2d',{willReadFrequently:true});inkCx.canvas.width=inkCx.canvas.height=1;
+function inkFix(t){const u=t.querySelector('.tl-up');if(!u)return;try{inkCx.fillStyle='#000';inkCx.fillStyle=getComputedStyle(u).backgroundColor;inkCx.clearRect(0,0,1,1);inkCx.fillRect(0,0,1,1);const d=inkCx.getImageData(0,0,1,1).data,f=v=>{v/=255;return v<=.03928?v/12.92:Math.pow((v+.055)/1.055,2.4)};t.classList.toggle('lt',.2126*f(d[0])+.7152*f(d[1])+.0722*f(d[2])>.179)}catch(e){}}
+const inkAll=()=>document.querySelectorAll('.tl').forEach(inkFix);
+new MutationObserver(inkAll).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+async function paintTiles(){let dirty=false;for(const t of document.querySelectorAll('.tl[data-hc]')){const n=t.dataset.hc;if(!n)continue;const sp=t.dataset.id.split('-')[0];if(teamCol[n]===undefined){const u=teams[sp]?.[n];teamCol[n]=u?await domCol(u):'';dirty=true}const c=teamCol[n];if(c){const m=muteC(c);t.style.setProperty('--h',m);t.classList.toggle('lt',lumOf(m)>.18)}}if(dirty)LS('sfh-tc',teamCol);inkAll()}
 const holes=v=>{let h='';for(let k=0;k<10;k++){const p=Math.max(0,Math.min(1,v-k));h+=`<i${p>=1?' class="on"':p>0?' class="pt"':''}></i>`}return`<span class="tl-hl" aria-hidden="true">${h}</span>`};
-function tile(f){const w=watched.has(f.id),p=played(f),sp=sports.find(x=>x.key===f.sport),nb=f.sport==='nba'||f.sport==='nfl',c=muteC(nb?(NBAC[f.home]||'#1d428a'):(teamCol[f.home]||sp?.colour||'#4a4238')),lt=lumOf(c)>.5;
+function tile(f){const w=watched.has(f.id),p=played(f),sp=sports.find(x=>x.key===f.sport),nb=f.sport==='nba'||f.sport==='nfl',c=muteC(nb?(NBAC[f.home]||'#1d428a'):(teamCol[f.home]||sp?.colour||'#4a4238')),lt=lumOf(c)>.18;
  const r=opts.showR&&f.rating?Math.max(1,Math.min(5,f.rating|0)):0,sc=r&&Number.isFinite(f.score)?Math.max(0,Math.min(10,f.score)).toFixed(1):'';
  const rt=r?`<div class="tl-rt"><span class="tl-wl">Watch score</span><span class="tl-sc">${sc?`<b>${sc}</b>`:''}<i aria-hidden="true">${RE[r-1]}</i></span><span class="tl-vd">${RL[r-1]}</span>${sc?holes(+sc):''}</div>`:opts.showR?`<div class="tl-rt"><span class="tl-wl">Watch score</span><span class="tl-sc"><b class="tbc">TBC</b></span></div>`:'';
  const tick=false?`<button class="tick tl-chk" data-t="${esc(f.id)}" aria-pressed="${w}" aria-label="${w?'Watched. Press to undo':'Mark as watched'}" title="${w?'Watched. Click to undo':'Mark as watched'}"><i class="box">${ICON.tick}</i></button>`:'';
