@@ -797,12 +797,15 @@ body.dock #cover:not(.err) #coverMsg{top:calc(50% + 70px)}
 .hlt .fill{position:absolute;left:0;top:0;bottom:0;background:#e5252a;border-radius:3px}
 .hlt .dot{position:absolute;top:50%;width:9px;height:9px;margin:-4.5px 0 0 -4.5px;border-radius:50%;background:var(--bg);border:2px solid var(--faint)}
 .hlt .k{left:0}.hlt .h{left:100%;border-color:var(--gold);background:var(--gold)}
-.hlt .lab{display:grid;grid-template-columns:1fr 1fr 1fr;font:600 10px "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--faint)}
+.hlt .lab{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:8px;font:600 10px "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--faint)}
 .hlt .lab b{display:block;font:500 15px "Space Grotesk",system-ui,sans-serif;letter-spacing:0;color:var(--ink);margin-top:2px;font-variant-numeric:tabular-nums}
 .hlt .lab span:nth-child(2){text-align:center}.hlt .lab span:nth-child(3){text-align:right}.hlt .lab .hl b{color:var(--gold)}
 /* inside a ticket tile the stub is only about 130px wide, so the labels shrink */
-.tl .hlt{margin-top:2px}.tl .hlt .lab{display:flex;justify-content:space-between;align-items:flex-start;gap:3px;font-size:7.5px;letter-spacing:.01em;white-space:nowrap}.tl .hlt .lab b{font-size:13px}
-.tl .hlt .lab span:nth-child(2){text-align:center}
+.tl .hlt{margin-top:2px}.tl .hlt .lab{display:flex;justify-content:space-between;align-items:flex-start;gap:4px;font-size:7.5px;line-height:1.25;letter-spacing:.01em;white-space:nowrap}
+.tl .hlt .lab span,.tl .hlt .lab span:nth-child(n){text-align:left}.tl .hlt .lab span:nth-child(3){text-align:right}.tl .hlt .lab b{font-size:12px;line-height:1.3}
+.hlt .es{font:500 7px "Space Mono",ui-monospace,Menlo,monospace;font-style:normal;letter-spacing:.02em;text-transform:uppercase;color:var(--faint);margin-left:3px}
+@container (max-width:165px){.hlt .es{display:none}.tl .hlt .lab{font-size:7px;letter-spacing:0}.tl .hlt .lab b{font-size:11.5px}}
+@container (max-width:150px){.tl .hlt .lab{font-size:6.5px;gap:2px}.tl .hlt .lab b{font-size:11px}}
 @media(max-width:560px){.hlt{grid-row:5}}
 body.dock .m .hlt{grid-row:5}
 </style>
@@ -831,7 +834,7 @@ body.dock .m .hlt{grid-row:5}
 <main id="out"></main>
 </div>
 <footer>
-<details id="chg"><summary>Version <span id="ver">1.29.1</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.29.2</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
@@ -896,7 +899,7 @@ const hlAt=f=>{const ko=Date.parse(f.ko),ft=r5(ko+(HLG[f.sport]||115)*6e4);retur
 const showHlt=f=>!!f.ko&&hlOk(f)&&!f.vid&&!f.ext?.length&&f.state!=='done'&&f.state!=='postponed'&&Date.now()<hlAt(f).hl;
 const hlClock=ms=>ukClock(new Date(ms).toISOString());
 const hltBox=f=>{if(!showHlt(f))return'';const t=hlAt(f),sp=t.hl-t.ko,pc=Math.max(0,Math.min(1,(Date.now()-t.ko)/sp))*100,fp=(t.ft-t.ko)/sp*100;
- return`<div class="hlt" aria-label="Highlights usually appear around ${hlClock(t.hl)} UK${hlEst(f)?" (estimate)":""}"><div class="rail"><i class="fill" style="width:${pc.toFixed(1)}%"></i><i class="dot k"></i><i class="dot" style="left:${fp.toFixed(1)}%"></i><i class="dot h"></i></div><div class="lab"><span>Kick-off<b>${hlClock(t.ko)}</b></span><span>Full time<b>${hlClock(t.ft)}</b></span><span class="hl">Highlights${hlEst(f)?' (est.)':''}<b>${hlClock(t.hl)}</b></span></div></div>`};
+ return`<div class="hlt" aria-label="Highlights usually appear around ${hlClock(t.hl)} UK${hlEst(f)?" (estimate)":""}"><div class="rail"><i class="fill" style="width:${pc.toFixed(1)}%"></i><i class="dot k"></i><i class="dot" style="left:${fp.toFixed(1)}%"></i><i class="dot h"></i></div><div class="lab"><span>Kick-off<b>${hlClock(t.ko)}</b></span><span>Full time<b>${hlClock(t.ft)}</b></span><span class="hl">Highlights<b>${hlClock(t.hl)}${hlEst(f)?'<i class="es">est</i>':''}</b></span></div></div>`};
 const whenRow=f=>liveNow(f)?`<b>${LIVE}</b>`:`<b>${esc(ukClock(f.ko))}</b>${esc(ukDay(f.ko))} UK`;
 const YTX='<span class="lvd aw" role="img" aria-label="Embedding is not allowed by the channel, so the link opens YouTube and may show spoilers"><i></i>Opens YouTube, may spoil</span>';
 /* US sports (NBA, NFL) name the visiting team first: 'Bills v Packers'. Data keeps home and away as ESPN has them. */

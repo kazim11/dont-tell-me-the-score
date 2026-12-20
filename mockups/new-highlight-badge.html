@@ -1,0 +1,816 @@
+<!DOCTYPE html><html lang="en-GB" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>New highlight indicator</title><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=Newsreader:ital,wght@1,500&display=swap" rel="stylesheet"><style>
+:root{color-scheme:dark;
+--bg:#1c1c1e;--card:#2c2c2e;--raise:#3a3a3c;--ink:#ffffff;--mute:#d1d1d6;--faint:#aeaeb2;
+--line:rgba(255,255,255,.22);--fill:rgba(255,255,255,.12);--hover:rgba(255,255,255,.07);
+--glass:rgba(28,28,30,.86);--gold:#e3bf6a;--brass:#b08d47;--ox:#7a2a26;--ok:#7f9a6a;--focus:#c4a052;
+--r:6px;--ease:cubic-bezier(.25,.6,.3,1);--c:var(--gold)}
+:root[data-theme=light]{color-scheme:light;
+--bg:#f4eee3;--card:#fbf7ef;--raise:#fffdf8;--ink:#1d1712;--mute:#6b5f50;--faint:#968a78;
+--line:rgba(70,48,24,.14);--fill:rgba(70,48,24,.06);--hover:rgba(70,48,24,.035);
+--glass:rgba(244,238,227,.86);--gold:#94702a;--brass:#a8843e;--ok:#4f7a3c;--focus:#94702a}
+:root[data-theme=light] .seg .thumb{box-shadow:inset 0 0 0 1px rgba(148,112,42,.45),0 1px 2px rgba(70,48,24,.08)}
+:root[data-theme=light] .sw input::after{background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.2)}
+:root[data-theme=light] .sw input:checked::after{background:var(--gold)}
+:root[data-theme=light] .watch{color:#fbf7ef}
+:root[data-theme=light] .fire.r5{color:#1d6785;background:rgba(29,103,133,.09)}
+:root[data-theme=light] .fire.r4{color:#a8402c;background:rgba(168,64,44,.08)}
+:root[data-theme=light] .fire.r3{color:#94702a}
+:root[data-theme=light] .fire.r2{color:#5d6d38}
+:root[data-theme=light] .fire.r1{color:#7d7262}
+:root[data-theme=light] .lg{background:#fff}
+.mode{flex:none;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:none;color:var(--mute);display:grid;place-items:center;cursor:pointer;transition:color .3s var(--ease),border-color .3s var(--ease)}
+.mode svg{width:16px;height:16px}
+.mode .sun{display:none}:root[data-theme=light] .mode .sun{display:block}:root[data-theme=light] .mode .moon{display:none}
+@media(hover:hover){.mode:hover{color:var(--gold);border-color:var(--gold)}}
+.right{display:flex;align-items:center;gap:22px}
+body{transition:background-color .4s var(--ease),color .4s var(--ease)}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Space Mono",ui-monospace,Menlo,monospace;-webkit-font-smoothing:antialiased;overflow-x:clip;
+ background-image:radial-gradient(1200px 500px at 50% -200px,rgba(176,141,71,.10),transparent 70%)}
+h1,h2,.t b,.lr .tx b,#pl .top b{font-family:"Space Grotesk",system-ui,sans-serif}
+button,input{font:inherit;color:inherit}a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--focus);outline-offset:3px;border-radius:4px}
+::selection{background:var(--brass);color:#14100d}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px}
+
+/* masthead */
+.bar{position:sticky;top:0;z-index:5;background:var(--glass);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:60px}
+.brand{display:flex;align-items:center;gap:11px}
+.appicon{width:38px;height:38px;flex:none;border-radius:10px;background:var(--ink);display:grid;place-items:center;box-shadow:0 1px 2px rgba(0,0,0,.25),inset 0 0 0 .5px rgba(255,255,255,.08)}
+.appicon .mark{width:28px;height:auto;color:var(--bg)}
+.appicon .mark circle{fill:#c9a227}
+.brand span{white-space:nowrap}
+.brand span{font:500 18px/1 "Space Grotesk",system-ui,sans-serif;letter-spacing:.01em}.brand em{color:var(--em,var(--gold))}:root[data-theme=light]{--em:#7a5a1a}
+.mini{display:block;flex:0 1 auto;min-width:0;max-width:42vw;text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font:500 16px "Space Grotesk",system-ui,sans-serif;font-style:italic;color:var(--mute);opacity:0;transition:opacity .3s var(--ease)}
+.bar.lt .mini{opacity:1}
+@media(max-width:640px){.bar.lt .brand span:not(.appicon){display:none}.mini{font-size:15px;max-width:60vw}}
+nav.top{display:flex;gap:22px}
+.brand{flex:none}nav.top a{white-space:nowrap;flex:none}
+nav.top a{position:relative;padding:6px 0;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);transition:color .3s var(--ease)}
+nav.top a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--gold);transform:scaleX(0);transition:transform .35s var(--ease)}
+nav.top a[aria-current=page]{color:var(--ink)}nav.top a[aria-current=page]::after{transform:none}
+nav.top a:not([aria-current]):hover{color:var(--ink)}
+nav.tabs{display:none}
+@media(max-width:640px){
+ nav.top{display:none}
+ nav.tabs{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--glass);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-top:1px solid var(--line);padding:8px 8px calc(8px + env(safe-area-inset-bottom))}
+ nav.tabs a{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;font-size:10px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+ nav.tabs a[aria-current=page]{color:var(--gold)}
+ nav.tabs .ic{width:24px;height:24px;display:grid;place-items:center}
+ nav.tabs .ic img{width:20px;height:20px;object-fit:contain;filter:grayscale(1) brightness(1.6);opacity:.45}
+ nav.tabs a[aria-current=page] .ic img{filter:none;opacity:1}
+ nav.tabs .ic svg{width:21px;height:21px}
+ body{padding-bottom:84px}
+ .brand span{font-size:16px}
+ 
+}
+@media(max-width:360px){.brand span{font-size:14px}.wrap{padding:0 16px}}
+
+/* large title, editorial */
+.head{padding:40px 0 14px;border-bottom:1px solid var(--line)}
+.eyebrow{font-size:11px;font-weight:600;color:var(--gold);letter-spacing:.18em;text-transform:uppercase}
+h1{display:flex;align-items:center;gap:14px;font-size:clamp(38px,7vw,54px);line-height:1.02;font-weight:500;letter-spacing:-.015em;margin:10px 0 10px}
+h1 .lg{width:46px;height:46px;flex:none}
+.sub{color:var(--mute);font-size:15px;margin:0}
+.sub b{color:var(--ink);font-weight:600}
+
+/* toolbar */
+.tools{display:grid;gap:12px;margin:20px 0 0}
+.row1{display:flex;gap:12px;align-items:center}
+.seg{display:flex;flex:1;border:1px solid var(--line);border-radius:var(--r);padding:3px;position:relative}
+.seg button{flex:1;border:0;background:none;padding:7px 8px;border-radius:4px;font-size:13px;font-weight:600;letter-spacing:.02em;color:var(--mute);cursor:pointer;position:relative;z-index:1;transition:color .3s var(--ease)}
+.seg button[aria-pressed=true]{color:var(--ink)}
+.seg button:not([aria-pressed=true]):hover{color:var(--ink)}
+.seg .thumb{position:absolute;top:3px;bottom:3px;left:3px;border-radius:4px;background:var(--raise);box-shadow:inset 0 0 0 1px rgba(196,160,82,.35);transition:transform .4s var(--ease),width .4s var(--ease)}
+.search{position:relative;flex:1}
+.search input{width:100%;height:38px;border:1px solid var(--line);border-radius:var(--r);background:transparent;padding:0 12px 0 34px;font-size:15px;transition:border-color .3s}
+.search input:focus{border-color:rgba(196,160,82,.5);outline:none}
+.search input::placeholder{color:var(--faint)}
+.search svg{position:absolute;left:11px;top:50%;translate:0 -50%;width:15px;height:15px;color:var(--faint)}
+.sw{display:flex;align-items:center;gap:9px;font-size:13px;font-weight:600;color:var(--mute);cursor:pointer;white-space:nowrap;user-select:none}
+.sw input{appearance:none;margin:0;width:38px;height:22px;border-radius:99px;background:var(--fill);position:relative;cursor:pointer;transition:background .3s var(--ease);box-shadow:inset 0 0 0 1px var(--line)}
+.sw input::after{content:"";position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:var(--mute);transition:transform .3s var(--ease),background .3s}
+.sw input:checked{background:rgba(196,160,82,.25)}.sw input:checked::after{transform:translateX(16px);background:var(--gold)}
+.sw:has(:checked){color:var(--ink)}
+.sort{display:flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--faint)}
+.sort .seg{flex:none}.sort .seg button{padding:4px 14px;font-size:12px;text-transform:none;letter-spacing:.02em}
+.sort[hidden]{display:none}
+
+/* sections: newspaper-style kicker over a hairline */
+.grp{margin-top:34px}
+.gh{display:flex;justify-content:space-between;align-items:baseline;padding:0 0 10px;border-bottom:1px solid var(--ink);margin-bottom:0}
+.gh h2{font-size:22px;font-weight:500;margin:0;letter-spacing:-.005em}
+.gh small{font-size:11px;color:var(--mute);font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+.list{border-bottom:1px solid var(--line)}
+
+/* fixture row */
+.m{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;align-items:center;padding:18px 4px;transition:background .4s var(--ease)}
+.m+.m,.lr+.lr{border-top:1px solid var(--line)}
+.t{display:grid;gap:6px}
+.t div{display:flex;align-items:center;gap:11px}
+.t b{font-size:20px;font-weight:500;letter-spacing:-.005em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cr{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font:600 9px "Space Mono",ui-monospace,Menlo,monospace;font-style:normal;background:var(--fill);color:var(--mute);overflow:hidden;letter-spacing:.04em}
+.cr img{width:100%;height:100%;object-fit:contain}
+.cr.img{background:none}
+.meta{grid-column:1;display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);margin-top:6px}
+.meta .dot::before{content:"";display:inline-block;width:3px;height:3px;border-radius:50%;background:var(--faint);vertical-align:middle;margin:-2px 10px 0 0}
+.meta .lgm{display:inline-flex;align-items:center;gap:6px;color:var(--gold)}
+.meta .lgm img{width:13px;height:13px;object-fit:contain}
+.acts{grid-row:1/3;grid-column:2;display:flex;align-items:center;gap:10px}
+.m.w .t b{color:var(--faint)}
+.when{text-align:right;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);line-height:1.4}
+.when b{display:block;font:500 20px "Space Grotesk",system-ui,sans-serif;letter-spacing:0;color:var(--ink);font-variant-numeric:tabular-nums}
+.state{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);white-space:nowrap}
+
+.watch{display:inline-flex;align-items:center;gap:8px;height:38px;padding:0 18px 0 15px;border:1px solid var(--gold);border-radius:99px;background:var(--gold);color:#17120e;font-weight:600;font-size:13px;letter-spacing:.04em;cursor:pointer;transition:background .35s var(--ease),color .35s var(--ease),border-color .35s var(--ease)}
+.watch svg{width:10px;height:10px;fill:currentColor}
+.tick{height:38px;padding:0 14px 0 12px;border-radius:99px;border:1px solid var(--line);background:none;color:var(--mute);display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:600;letter-spacing:.04em;white-space:nowrap;cursor:pointer;transition:border-color .35s var(--ease),color .35s var(--ease),background .35s var(--ease)}
+.tick[aria-pressed=true]{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 18%,transparent);color:var(--ok)}
+.tick .box{width:18px;height:18px;border-radius:5px;border:1.5px solid currentColor;display:grid;place-items:center;flex:none}
+.tick .box svg{width:12px;height:12px;opacity:0;transition:opacity .25s;stroke-dasharray:24;stroke-dashoffset:24}
+.tick[aria-pressed=true] .box svg{stroke-dashoffset:0;transition:opacity .25s,stroke-dashoffset .35s var(--ease) .08s}
+.tick[aria-pressed=true] .box{background:var(--ok);border-color:var(--ok);color:var(--bg)}.tick[aria-pressed=true] .box svg{opacity:1}
+@media(max-width:560px){
+ .m{grid-template-columns:minmax(0,1fr)}
+ .t{grid-row:1}.meta{grid-row:2}.acts{grid-row:3;grid-column:1;margin-top:12px;flex-wrap:wrap}.story{grid-row:4}
+ .acts .watch{width:auto;padding:0 18px 0 15px}.acts .watch span{position:static;width:auto;height:auto;clip:auto}
+ .acts .watch,.acts .tick{flex:1;justify-content:center;height:42px}
+ .acts .state{flex:none}
+ .when{text-align:left}.when b{display:inline;margin-right:8px}
+}
+.m.w{opacity:.45;transition:opacity .4s var(--ease),background .4s var(--ease)}
+.m.w .cr{filter:grayscale(1)}
+.m.w .fire{filter:grayscale(1)}
+.m.w .tick{opacity:1}
+.m.w .watch{background:transparent;color:var(--mute);border-color:var(--line)}
+@media(max-width:480px){.watch{width:38px;padding:0;justify-content:center}.watch span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.t b{font-size:18px}}
+
+/* rating: quiet engraved tags */
+.fire{display:inline-flex;align-items:center;gap:5px;padding:2px 8px 2px 6px;border-radius:3px;border:1px solid;transition:background .35s var(--ease),color .35s var(--ease),border-color .35s var(--ease)}
+.fire.r1{color:#8f8576;border-color:rgba(143,133,118,.35)}
+.fire.r2{color:#a9b27d;border-color:rgba(169,178,125,.4)}
+.fire.r3{color:#c4a052;border-color:rgba(196,160,82,.4)}
+.fire.r4{color:#d2826c;border-color:rgba(210,130,108,.5);background:rgba(122,42,38,.25)}
+.fire.r5{color:#8fd0e6;border-color:rgba(143,208,230,.55);background:rgba(40,110,140,.28)}
+
+
+.fire .sc{font-weight:700;letter-spacing:.02em;font-variant-numeric:tabular-nums;padding-right:6px;margin-right:2px;border-right:1px solid currentColor;border-right-color:color-mix(in srgb,currentColor 35%,transparent)}
+.homesw{justify-content:flex-end;margin-top:16px}
+.ghl{display:inline-flex;align-items:center;gap:10px}.ghl img{width:24px;height:24px;object-fit:contain}
+.more{display:inline-flex;align-items:center;gap:8px;margin-top:12px;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.more .chev{width:6px;height:10px;color:var(--gold)}
+.none{margin:0;padding:22px 4px;color:var(--faint);font:italic 16px "Space Grotesk",system-ui,sans-serif}
+.cr.img{background:#f3ece0;padding:3px}
+@media(hover:hover){.more:hover .chev{transform:translateX(3px)}.ghl:hover{color:var(--gold)}}
+.story .h2h{font-size:10px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-right:4px}
+.meta .when2{line-height:1.6}.meta .when2 i{font-style:normal;margin:0 5px;color:var(--faint)}
+.lg b{font:700 12px "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.02em;color:var(--c);white-space:nowrap}
+.mono{display:inline-grid;place-items:center;min-width:24px;height:24px;padding:0 4px;border-radius:6px;background:var(--c);color:#fff;font:700 8.5px/1 "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.04em;font-style:normal}
+nav.tabs .mono{min-width:22px;height:20px;font-size:8px}
+nav.top .sh{display:none}
+body.ns nav.top .full{display:none}body.ns nav.top .sh{display:inline}body.ns nav.top{gap:18px}
+body.nt nav.top{display:none}body.nt{padding-bottom:84px}
+body.nt nav.tabs{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--glass);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-top:1px solid var(--line);padding:8px 8px calc(8px + env(safe-area-inset-bottom))}
+body.nt nav.tabs a{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;font-size:10px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+body.nt nav.tabs a[aria-current=page]{color:var(--gold)}body.nt nav.tabs .ic{width:24px;height:24px;display:grid;place-items:center}
+body.nt nav.tabs .ic img{width:20px;height:20px;object-fit:contain;filter:grayscale(1) brightness(1.6);opacity:.45}body.nt nav.tabs a[aria-current=page] .ic img{filter:none;opacity:1}body.nt nav.tabs .ic svg{width:21px;height:21px}
+/* story: an editorial standfirst under each fixture */
+.story{grid-column:1/-1;margin-top:10px;padding-left:14px;border-left:2px solid var(--brass);max-width:62ch}
+.story .kick{display:block;font-size:10px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:3px}
+.story p{margin:0;font:italic 400 16px/1.55 "Space Grotesk",system-ui,sans-serif;color:var(--mute)}
+.story .tb{font:500 13px/1.5 "Space Mono",ui-monospace,Menlo,monospace;color:var(--ink);margin-top:5px}
+.story .locked{color:var(--faint);font-weight:400}
+.reveal{border:0;background:none;padding:0;color:var(--gold);font-weight:600;cursor:pointer;text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(196,160,82,.4)}
+.m.w .story p{color:var(--faint)}
+
+/* league rows */
+.lr{position:relative;display:flex;align-items:center;gap:16px;padding:18px 4px;transition:background .4s var(--ease)}
+.lg{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:#efe6d6;padding:8px;flex:none;box-shadow:0 0 0 1px rgba(196,160,82,.4),0 0 0 4px var(--bg),0 0 0 5px rgba(196,160,82,.2)}
+.lg{overflow:hidden;display:flex;align-items:center;justify-content:center}
+.lg img{width:100%;height:100%;min-width:0;min-height:0;object-fit:contain;display:block}
+.lg b{font:600 18px "Space Grotesk",system-ui,sans-serif;color:var(--c)}
+.lr .tx{flex:1;display:grid;gap:3px}
+.lr .tx b{font-size:22px;font-weight:500}
+.lr .tx span{font-size:13px;color:var(--mute);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.badge{font:500 15px "Space Grotesk",system-ui,sans-serif;color:var(--gold);white-space:nowrap}
+.chev{width:8px;height:13px;color:var(--faint);transition:transform .4s var(--ease),color .4s}
+
+.empty{padding:48px 20px;text-align:center;color:var(--mute);font:italic 18px "Space Grotesk",system-ui,sans-serif;border-bottom:1px solid var(--line);margin-top:34px}
+.done{text-align:center;padding:44px 20px;border-top:1px solid var(--ink);border-bottom:1px solid var(--line);margin-top:34px}
+.done svg{width:44px;height:44px}.done h2{margin:12px 0 4px;font-size:28px;font-weight:500}.done p{margin:0;color:var(--mute)}
+
+footer{max-width:760px;margin:56px auto 0;padding:22px 22px 52px;font-size:13px;color:var(--faint);border-top:1px solid var(--line)}
+footer details{margin-bottom:10px}footer summary{cursor:pointer;font:italic 500 15px "Space Grotesk",system-ui,sans-serif;color:var(--mute)}
+footer p{margin:6px 0}.vtag{display:block;font:500 11px/1 "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.06em;color:var(--faint);opacity:.75;margin:0 0 8px;width:max-content;transition:opacity .2s}.tbadge{margin-left:8px;padding:2px 6px;border-radius:99px;background:#e0a21b;color:#17120e;font-weight:700;font-size:10px;letter-spacing:.1em;text-transform:uppercase}.vtag:hover{opacity:1;color:var(--mute)}#chgB h4{margin:12px 0 4px;font:600 13px "Space Grotesk",system-ui,sans-serif;color:var(--mute)}#chgB h4 small{font-weight:400;color:var(--faint)}#chgB ul{margin:0;padding-left:18px}
+
+/* motion: slow, quiet, no bounce */
+.rv{opacity:0;transform:translateY(8px);transition:opacity .7s var(--ease),transform .8s var(--ease);transition-delay:var(--d,0ms)}
+.rv.in{opacity:1;transform:none}
+.tick.pop{animation:pop .5s var(--ease)}
+@keyframes pop{50%{box-shadow:0 0 0 6px rgba(127,154,106,.18)}}
+
+@media(hover:hover){
+ .m:hover,.lr:hover{background:var(--hover)}
+ .lr:hover .chev{transform:translateX(3px);color:var(--gold)}
+ .watch:hover{background:transparent;color:var(--gold)}
+ .m.w:hover{opacity:.85}
+ .m.w .watch:hover{color:var(--ink);border-color:var(--mute)}
+ .tick:hover{border-color:rgba(127,154,106,.6);color:var(--ok)}
+ .tick[aria-pressed=true]:hover{border-color:var(--line);color:var(--faint)}
+ .fire.r1:hover{border-color:#8f8576}
+ .fire.r2:hover{background:rgba(169,178,125,.12)}
+ .fire.r3:hover{background:rgba(196,160,82,.12)}
+ .fire.r4:hover{background:rgba(122,42,38,.45)}
+ .fire.r5:hover{background:rgba(40,110,140,.45)}
+ .reveal:hover{text-decoration-color:var(--gold)}
+ footer summary:hover{color:var(--ink)}
+}
+
+
+.m.now{background:var(--fill);box-shadow:inset 3px 0 0 var(--gold)}
+.m.now .watch{background:transparent;color:var(--gold)}
+/* desktop: the player docks on the right (60%) beside the list (40%) */
+#pinfo{display:none}
+@media(min-width:1100px){
+ body.dock>.wrap,body.dock>footer{width:var(--lw,40%);max-width:none;margin-left:0;margin-right:0;padding-left:32px;padding-right:28px}
+ body.dock #pl.on{display:block;position:fixed;inset:61px 0 0 var(--lw,40%);overflow-y:auto;background:var(--bg);border-left:1px solid var(--line);z-index:4}
+ body.dock #pl .top{padding:8px 32px}
+ body.dock #pl .top b{font-size:16px;line-height:1.25;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+ body.dock #pl .top b small{display:none}
+ body.dock #pl .top button{min-height:44px;min-width:44px;padding:0;font-size:22px;line-height:1;border-color:var(--gold);color:var(--gold)}
+ body.dock #stage{display:block;padding:0 32px}
+ body.dock #box{width:100%}
+ body.dock #keys{padding:14px 32px;justify-content:flex-start}
+ body.dock #src{display:flex;max-width:none;padding:8px 32px 0}
+ body.dock #src[hidden]{display:none}
+ body.dock #src .lab{text-align:left;margin:6px 0 10px;color:var(--gold)}
+ body.dock #src .srow{border-radius:10px}
+ body.dock #src button{flex:none;flex-direction:row;align-items:center;padding:10px 6px 10px 16px;gap:16px}
+ body.dock #src button b,body.dock #src .xt b{font-size:14px}
+ body.dock #src button span{font:400 16px "Space Grotesk",system-ui,sans-serif;color:var(--ink);white-space:nowrap}
+ body.dock #src .xt{padding:10px 16px}body.dock #src .xtx{flex-direction:row;align-items:baseline;flex-wrap:wrap;gap:2px 16px}body.dock #src .xt span{font:400 16px "Space Grotesk",system-ui,sans-serif;color:var(--ink)}
+ body.dock #pinfo{display:block;padding:10px 32px 40px}
+ #split{display:none}
+ body.dock #split{display:block;position:fixed;top:61px;bottom:0;left:var(--lw,40%);width:16px;margin-left:-8px;z-index:5;cursor:col-resize;touch-action:none}
+ #split::after{content:"";position:absolute;left:50%;top:50%;width:4px;height:56px;margin:-28px 0 0 -2px;border-radius:4px;background:var(--faint);opacity:.55;transition:opacity .3s,background .3s}
+ #split:hover::after,#split:focus-visible::after,#split.drag::after{opacity:1;background:var(--gold)}
+ #split:focus-visible{outline:none}
+ body.dragging{user-select:none;cursor:col-resize}body.dragging iframe{pointer-events:none}
+ body.dock .m{grid-template-columns:minmax(0,1fr)}
+ body.dock .m .t{grid-row:1}body.dock .m .meta{grid-row:2}body.dock .m .acts{grid-row:3;grid-column:1;margin-top:12px;flex-wrap:wrap}body.dock .m .story{grid-row:4}
+ #pinfo .story{max-width:none;margin:14px 0 22px}
+ #pinfo .pfoot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding-top:18px}
+ #pinfo .upn{background:none;border:0;color:var(--mute);font:500 13px "Space Mono",ui-monospace,Menlo,monospace;cursor:pointer;padding:8px 0;text-align:right}
+ #pinfo .upn b{color:var(--ink);font-weight:600}#pinfo .upn:hover b{color:var(--gold)}
+}
+
+/* game number + matchday headings (Champions League) */
+.m.num{grid-template-columns:64px minmax(0,1fr) auto}
+.m.num .gn{grid-column:1;grid-row:1/3;align-self:center;display:flex;flex-direction:column;align-items:center;justify-content:center;width:52px;height:56px;border-right:1px solid var(--line);padding-right:12px}
+.gn small{font:600 9px "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--faint)}
+.gn b{font:500 34px/1 "Space Grotesk",system-ui,sans-serif;color:var(--gold);margin-top:2px}
+.m.num:hover .gn b{color:var(--brass)}.m.w .gn b{color:var(--faint)}
+.m.num .t,.m.num .meta{grid-column:2}.m.num .acts{grid-column:3}.m.num .story{grid-column:2/-1}
+.gh.mdh{align-items:flex-end}.mdh h2{display:flex;align-items:center;gap:12px;font-size:32px;line-height:1}
+.mdh h2::before{content:"";width:5px;height:28px;border-radius:2px;background:var(--c);flex:none}
+.mdh .eb{display:block;font:600 10px "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+.mdh small i{font-style:normal;margin:0 4px}
+body[data-sport=ucl] .gh.mdh{border-bottom-color:#2f5bc4}
+body[data-sport=ucl]{--c:#2f5bc4}
+body[data-sport=ucl] .head{position:relative;margin:0 -22px;padding:30px 22px 8px;border-bottom:1px solid var(--line);background:radial-gradient(120% 140% at 85% 0%,rgba(27,60,140,.5),transparent 60%),linear-gradient(180deg,rgba(27,60,140,.16),transparent)}
+[data-theme=light] body[data-sport=ucl] .head{background:radial-gradient(120% 140% at 85% 0%,rgba(27,60,140,.18),transparent 60%),linear-gradient(180deg,rgba(27,60,140,.06),transparent)}
+body[data-sport=ucl]::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:repeating-linear-gradient(115deg,transparent 0 46px,rgba(201,162,39,.035) 46px 47px)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0}
+.chips button{padding:8px 15px;border:1px solid var(--line);border-radius:99px;background:none;color:var(--mute);font:600 12px "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.06em;cursor:pointer;transition:border-color .3s,color .3s}
+.chips button:hover,.chips button:focus-visible{border-color:var(--gold);color:var(--gold);outline:none}
+@media(max-width:360px){body[data-sport=ucl] .head{margin:0 -16px;padding:30px 16px 8px}}
+@media(max-width:560px){
+ .m.num{grid-template-columns:48px minmax(0,1fr)}
+ .m.num .gn{width:40px;height:46px;padding-right:8px}.gn b{font-size:28px}
+ .m.num .t{grid-row:1}.m.num .meta{grid-row:2}.m.num .acts{grid-column:1/-1;grid-row:3}.m.num .story{grid-column:1/-1;grid-row:4}
+ .gh.mdh{flex-direction:column;align-items:flex-start;gap:8px}.mdh h2{font-size:30px}
+}
+body.dock .m.num{grid-template-columns:48px minmax(0,1fr)}
+body.dock .m.num .gn{width:40px;height:46px;padding-right:8px}body.dock .m.num .gn b{font-size:28px}
+body.dock .m.num .t{grid-row:1}body.dock .m.num .meta{grid-row:2}body.dock .m.num .acts{grid-column:2;grid-row:3}body.dock .m.num .story{grid-column:1/-1;grid-row:4}
+/* player */
+#pl{position:fixed;inset:0;background:#0d0a08;z-index:10;display:flex;visibility:hidden;pointer-events:none;flex-direction:column;color:var(--ink)}
+#pl.on{visibility:visible;pointer-events:auto}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes boxOpen{from{opacity:0;transform:scale(.97)}to{opacity:1;transform:none}}
+@keyframes ruleIn{from{transform:scaleX(0);opacity:1}to{transform:scaleX(1);opacity:.35}}
+@keyframes drawLineX{0%{transform:scaleX(0);opacity:1}55%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}
+@keyframes drawLine{0%{transform:scaleY(0);opacity:1}55%{transform:scaleY(1);opacity:1}100%{transform:scaleY(1);opacity:0}}
+#pl.on .top{animation:rise .6s var(--ease) .12s both}
+#pl .top{position:relative}
+#pl.on .top::after{content:"";position:absolute;left:20px;right:20px;bottom:0;height:2px;background:var(--gold);transform-origin:left;pointer-events:none;animation:ruleIn .9s var(--ease) .1s both}
+body.dock #pl.on .top::after{left:32px;right:32px}
+#pl.on #src{animation:rise .6s var(--ease) .34s both}
+#pl.on #keys{animation:rise .6s var(--ease) .42s both}
+#pl.on #pinfo{animation:rise .6s var(--ease) .5s both}
+body.dock #pl.on::before{content:"";position:absolute;left:-1px;top:0;bottom:0;width:2px;background:var(--gold);transform-origin:top;pointer-events:none;animation:drawLine 1s var(--ease) both}
+/* loading: one brass shape turns circle, square, triangle inside a turning ring */
+#cover .ld{display:none;position:relative;width:64px;height:64px;margin-bottom:8px}
+#cover.busy .ld{display:block}
+#cover.busy .pb{display:none}
+#cover .ld::before{content:"";position:absolute;inset:0;border:2px solid rgba(196,160,82,.25);border-top-color:var(--gold);border-radius:50%;animation:spin 1.6s linear infinite}
+#cover .ld b{position:absolute;inset:20px;background:var(--gold);animation:shape 3.6s var(--ease) infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes shape{0%,100%{border-radius:50%;clip-path:none;transform:scale(1)}30%,33%{border-radius:2px;transform:scale(.9) rotate(90deg)}66%{border-radius:2px;clip-path:polygon(50% 0,100% 100%,0 100%);transform:scale(1.15) rotate(180deg)}90%{border-radius:50%;clip-path:none}}
+@keyframes sweep{from{transform:translateX(-100%)}to{transform:translateX(300%)}}
+@keyframes fadein{from{opacity:0}}
+#tm{position:fixed;left:8px;bottom:8px;z-index:60;max-width:min(92vw,340px);padding:10px 12px;border-radius:8px;background:rgba(0,0,0,.82);color:#e8d9b5;font:11px/1.45 ui-monospace,Menlo,monospace;white-space:pre-wrap;pointer-events:none}
+#adnote{position:absolute;left:50%;bottom:10px;transform:translateX(-50%);z-index:5;background:rgba(0,0,0,.8);color:#e8d9b5;padding:6px 12px;border-radius:99px;font:600 12px "Space Mono",ui-monospace,Menlo,monospace;white-space:nowrap;pointer-events:none}
+#pl .top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:16px 20px}
+#pl .top b{font-size:22px;font-weight:500}
+#stage{position:relative;flex:1;display:flex;align-items:center;justify-content:center;padding:0 12px}
+#box{--band:124px;position:relative;width:min(100%,calc((100vh - 250px - 2*var(--band))*16/9));aspect-ratio:auto;height:calc(var(--bw,640px)*9/16 + 2*var(--band));border-radius:6px;overflow:hidden;background:#000;box-shadow:0 0 0 1px var(--line)}
+#yt,#yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+#shield{position:absolute;left:0;right:0;top:0;height:66px;background:#0d0a08;z-index:2;display:flex;align-items:center;padding:0 14px;cursor:default}
+#shield span{font:600 10px "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--faint);opacity:.7}
+#tailc{position:absolute;left:0;right:0;top:0;bottom:var(--band);z-index:2;background:#0d0a08;display:none;align-items:center;justify-content:center;text-align:center;padding:16px;font:italic 15px "Space Grotesk",system-ui,sans-serif;color:var(--mute)}
+#box.tail #tailc{display:flex}
+#botc,#timec{position:absolute;left:0;right:0;z-index:2;background:#000;pointer-events:auto}
+#botc{bottom:0;height:58px}
+#timec{bottom:88px;height:34px;display:flex;align-items:center;padding:0 22px;font:500 13px "Space Mono",ui-monospace,Menlo,monospace;color:#ddd;font-variant-numeric:tabular-nums}
+#timec span{color:#999}
+#snd{position:absolute;right:10px;top:8px;z-index:3;background:var(--gold);color:#14100d;border:0;border-radius:999px;padding:10px 18px;font:600 14px "Space Mono",ui-monospace,Menlo,monospace;cursor:pointer}
+#cover{position:absolute;inset:0;z-index:4;background:radial-gradient(circle at 50% 40%,#231c16,#0d0a08);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;cursor:pointer;text-align:center;padding:16px}
+#cover{transition:opacity .3s var(--ease),visibility 0s}
+#cover{inset:-3px} /* reach past the video's edges, so no anti-aliased edge pixels of the video can show at the rounded or clipped border */
+#cover.thru{pointer-events:none} /* Safari: the tap passes through the cover to YouTube's own play button, which starts at full speed */
+#cover.off{opacity:0;visibility:hidden;pointer-events:none;transition:opacity .3s var(--ease),visibility 0s .3s}
+#cover.err .pb{display:none}#cover.err{cursor:default}
+#cover .wm{position:absolute;right:4%;bottom:6%;height:20%;opacity:.18;filter:grayscale(1)}
+#cover .pb{width:112px;height:112px;border-radius:50%;border:2px solid var(--gold);display:grid;place-items:center;transition:background .4s var(--ease)}
+#cover .pb svg{width:38px;height:38px;margin-left:6px;fill:var(--gold);transition:fill .4s}
+@media(max-width:480px){#cover .pb{width:96px;height:96px}#cover .pb svg{width:34px;height:34px}}
+#cover:hover .pb{background:var(--gold)}#cover:hover .pb svg{fill:#14100d}
+#nxt{margin-top:4px;min-height:42px;padding:0 20px;border-radius:99px;border:1px solid var(--gold);background:none;color:var(--gold);font:600 13px "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.04em;cursor:pointer;position:relative;z-index:5}
+#nxt:hover{background:var(--gold);color:#14100d}
+#coverMsg{font:italic 17px "Space Grotesk",system-ui,sans-serif;color:var(--mute);max-width:min(90%,520px);overflow-wrap:anywhere}
+#keys{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 22px;padding:14px 16px calc(14px + env(safe-area-inset-bottom));font:500 12px/1.6 "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.03em;color:var(--faint)}
+#keys kbd{font:inherit;color:var(--mute);border:1px solid var(--line);border-radius:5px;padding:1px 7px;margin-right:2px}
+@media(hover:none){#keys{display:none}}
+#pl .top button{min-height:42px;min-width:56px;padding:0 16px;border-radius:99px;border:1px solid var(--line);background:none;color:var(--ink);cursor:pointer;font-size:13px;font-weight:600;letter-spacing:.04em;transition:border-color .3s,color .3s,background .3s}
+#pl .top button:hover{border-color:var(--gold);color:var(--gold)}
+#src{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:8px;padding:14px 16px 0;max-width:900px;margin:0 auto;width:100%}
+#src[hidden]{display:none}
+#src .lab{flex-basis:100%;text-align:left;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--faint)}
+#src .srow{display:flex;align-items:stretch;border-radius:12px;border:1px solid var(--line);transition:border-color .3s,background .3s}
+#src .srow:hover,#src .srow:focus-within{border-color:var(--gold)}
+#src .srow.on{border-color:var(--gold);background:var(--fill)}
+#src button{flex:1;min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:1px;min-height:44px;padding:6px 8px 6px 14px;border-radius:12px;border:0;background:none;color:var(--ink);cursor:pointer;text-align:left;transition:color .3s}
+#src .xt{flex:1;display:flex;flex-direction:column;gap:2px;padding:10px 14px;color:inherit;text-decoration:none;border-radius:12px}
+#src .xl{flex:none;display:grid;place-items:center;width:40px;color:var(--faint);border-radius:0 12px 12px 0;transition:color .3s}
+#src .xl svg,#src .xt>svg{width:15px;height:15px}#src .xt>svg{flex:none;align-self:center;color:var(--faint)}#src .xt{flex-direction:row;align-items:center;gap:10px}#src .xtx{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}#src .xt:hover>svg,#src .xt:focus-visible>svg{color:var(--gold)}
+#src .xl:hover,#src .xl:focus-visible{color:var(--gold)}
+#src button b,#src .xt b{font-size:13px;font-weight:600}
+#src button span,#src .xt span{font-size:11.5px;color:var(--mute)}
+#src button[aria-checked=true] b{color:var(--gold)}
+#toast{position:fixed;left:50%;bottom:24px;translate:-50% 12px;opacity:0;display:flex;align-items:center;gap:14px;background:var(--raise);color:var(--ink);border:1px solid var(--line);padding:6px 6px 6px 18px;border-radius:99px;font-size:14px;z-index:20;transition:opacity .35s var(--ease),translate .45s var(--ease);pointer-events:none;box-shadow:0 12px 30px rgba(0,0,0,.4)}
+#toast.on{opacity:1;translate:-50% 0;pointer-events:auto}
+@media(max-width:640px){#toast{bottom:96px}}
+#toast button{height:32px;padding:0 14px;border-radius:99px;border:0;background:var(--gold);color:#14100d;font-weight:600;cursor:pointer}
+#toast button[hidden]{display:none}
+/* Scroll effects: run on the compositor (transform and opacity only), only where the browser supports scroll-driven animation and the viewer has not asked for reduced motion */
+@media (prefers-reduced-motion:no-preference){@supports (animation-timeline:view()){
+ /* 1. tickets and rows rise in, in a gentle stagger across each row */
+ .rv{opacity:1;transform:none;transition:none;animation:rvIn linear both;animation-timeline:view();animation-range:entry 0% entry 55%}
+ .tl-grid>.rv:nth-child(4n+2),.list>.rv:nth-child(4n+2){animation-range:entry 6% entry 61%}
+ .tl-grid>.rv:nth-child(4n+3){animation-range:entry 12% entry 67%}
+ .tl-grid>.rv:nth-child(4n+4){animation-range:entry 18% entry 73%}
+ @keyframes rvIn{from{opacity:0;transform:translateY(16px)}}
+ /* 2. week and day headings stick under the top bar and shrink a little as their section scrolls away */
+ .grp{view-timeline:--g block}
+ .gh{position:sticky;top:61px;z-index:3;background:var(--bg);padding-top:8px}
+ .gh>div:first-child{transform-origin:left center}
+ /* 3. a thin line in the league colour grows across the top as you scroll */
+ /* 5. the Spotlight eases up to full size as it reaches the middle of the screen */
+ .spot{animation:spotIn linear both;animation-timeline:view();animation-range:entry 10% cover 45%}
+ @keyframes spotIn{from{transform:scale(.96)}}
+}}
+/* Small touches (transform and opacity only; the video player is never touched) */
+@media (prefers-reduced-motion:no-preference){
+ /* 1. the watched tick draws itself and pops */
+ @keyframes tkPop{0%{transform:scale(.7)}60%{transform:scale(1.14)}100%{transform:none}}
+ .tick.pop .box{animation:tkPop .42s var(--ease)}
+ /* 2. buttons dip when pressed */
+ .watch,.tick,.tl-pb,.lcard,.mode{transition-property:background,color,border-color,transform;transition-duration:.3s,.3s,.3s,.16s}
+ .watch:active,.tick:active,.tl-pb:active,.lcard:active,.mode:active{transform:scale(.94)}
+ /* 3. tickets lift on hover (mouse only) */
+ .tl{transition:opacity .3s var(--ease),transform .3s var(--ease),box-shadow .3s var(--ease)}
+ @media(hover:hover){.tl:hover{transform:translateY(-3px);box-shadow:0 1px 0 var(--line),0 12px 24px rgba(0,0,0,.28)}}
+ /* 4. folded weeks and days ease open */
+ @keyframes foldIn{from{opacity:0;transform:translateY(-8px)}}
+ .fo{animation:foldIn .35s var(--ease)}
+ /* 5. the rating emoji settles in */
+ @keyframes emIn{from{opacity:0;transform:scale(.55)}60%{transform:scale(1.16)}}
+ .fire>span[aria-hidden]{animation:emIn .5s var(--ease) backwards;animation-delay:calc(var(--d,0ms) + 120ms)}
+ /* 6. moving between leagues fades the new page in */
+ @keyframes pgIn{from{opacity:0}}
+ .pg{animation:pgIn .25s var(--ease)}
+ /* 7. the live dot breathes (opacity and size only) */
+ .lvd i{box-shadow:0 0 7px 1px rgba(229,37,42,.5);animation:lvb 2.6s ease-in-out infinite}
+ .lvd.aw i{animation:none;box-shadow:none}
+ @keyframes lvb{50%{opacity:.45;transform:scale(.82)}}
+}
+/* The video pane is always dark, whatever the page theme */
+body:not(.dock):not(.pin) #pl{--ink:#eee4d3;--mute:#a3957f;--faint:#6f6354;--line:rgba(214,190,150,.14);--gold:#c4a052;--fill:rgba(214,190,150,.07)}
+/* Pinned video on phones and tablets: the video stays at the top (fixed, never moving) and the game list scrolls underneath */
+#pc{display:none}
+@media(max-width:1099px){
+ body.pin{padding-top:var(--plh,0px)}
+ body.pin #pl{inset:0 0 auto 0;border-bottom:1px solid var(--line)}
+ body.pin .bar{top:var(--plh,0px)}
+ body.pin .gh{top:calc(var(--plh,0px) + 61px)}
+ body.pin #pl .top{padding:8px 12px}
+ body.pin #pl .top b{font-size:16px;line-height:1.25;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+ body.pin #pl .top b small{display:none}
+ body.pin #pl .top button{min-height:44px;min-width:44px;padding:0;font-size:22px;line-height:1;border-color:var(--gold);color:var(--gold)}
+ body.pin #stage{flex:none;padding:0;display:block;overflow:hidden;height:calc(100vw*9/16 + 74px)}
+ /* same frame as everywhere else (title strip, bottom covers, black bands); the top 58px of black band is cropped to save room, the title strip still covers the rest of the top band */
+ body.pin #box{width:100%;margin:-116px 0 0;border-radius:0}
+ body.pin #keys,body.pin #pinfo{display:none}
+ #pc button{min-width:44px;min-height:44px;border-radius:99px;border:1px solid var(--line);background:none;color:var(--ink);font:600 13px "Space Mono",ui-monospace,Menlo,monospace;cursor:pointer;display:grid;place-items:center;padding:0 10px;flex:none}
+ #pc button:active{transform:scale(.94)}
+ #pcPlay{background:var(--gold)!important;border-color:var(--gold)!important;color:#14100d!important}
+ #pcPlay svg{width:20px;height:20px;fill:currentColor}#pcPlay .i-pause{display:none}#pcPlay.pl .i-pause{display:block}#pcPlay.pl .i-play{display:none}
+ #pcSeek{flex:1;min-width:0;height:44px;accent-color:var(--gold);background:none;touch-action:none}
+ #pcT{flex:none;font:500 12px "Space Mono",ui-monospace,Menlo,monospace;color:var(--mute);font-variant-numeric:tabular-nums;min-width:74px;text-align:right}
+ body.pin #pc{display:none}
+ body.pin #src{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;padding:6px 12px 10px;max-width:none;margin:0;scrollbar-width:none}
+ body.pin #src::-webkit-scrollbar{display:none}
+ body.pin #src .lab{display:none}
+ body.pin #src .srow{flex:none}
+ body.pin #src .srow:has(.xt){max-width:min(78vw,300px)}
+ body.pin #src button{min-height:40px;padding:4px 14px}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+
+/* NBA tickets */
+.tl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px;margin-top:16px}
+.tl{position:relative;display:flex;flex-direction:column;border-radius:16px;background:var(--card);box-shadow:0 1px 0 var(--line),0 6px 16px rgba(0,0,0,.18);transition:opacity .3s var(--ease),filter .3s var(--ease)}
+.tl-up{position:relative;flex:none;height:176px;padding:10px 10px 10px;border-radius:16px 16px 0 0;background:var(--h);color:#fff;display:flex;flex-direction:column;justify-content:space-between;gap:12px}
+.tl.lt .tl-up{color:#1d1712}
+.tl-top{display:flex;justify-content:space-between;align-items:flex-start;gap:6px}
+.tl-cr{display:flex;gap:4px}
+.tlc{width:30px;height:30px;border-radius:50%;background:#fffdf8;display:grid;place-items:center;font:700 10px "Space Mono",ui-monospace,Menlo,monospace;color:#1d1712;overflow:hidden;flex:none}
+.tlc img{width:24px;height:24px;object-fit:contain}
+.tl .tl-chk{height:22px;width:22px;padding:0;gap:0;justify-content:center;border:1.5px solid currentColor;border-radius:5px;background:transparent;color:inherit}
+.tl .tl-chk .box{width:100%;height:100%;border:0;border-radius:3px}
+.tl .tl-chk[aria-pressed=true]{background:#fffdf8;border-color:#fffdf8;color:var(--ok)}
+.tl .tl-chk[aria-pressed=true] .box{background:transparent;color:#2f5a22}
+.tl .tl-chk[aria-pressed=true] .box svg{opacity:1}
+.tl{container-type:inline-size}
+.tl-nm{display:grid;gap:1px;padding-right:58px;font:600 16px/1.15 "Space Grotesk",system-ui,sans-serif;white-space:nowrap}
+@supports(width:1cqw){.tl-nm{font-size:clamp(10.5px,calc((100cqw - 76px)/7.5),16px)}}
+.tl-nm b{font-weight:600}
+.tl-pb{position:absolute;right:10px;bottom:10px;width:50px;height:50px;border-radius:50%;border:1.5px solid currentColor;background:rgba(255,255,255,.14);color:inherit;display:grid;place-items:center;padding:0;cursor:pointer;transition:background .3s var(--ease)}
+.tl-ext{text-decoration:none}.xn{display:block;font-size:11px;line-height:1.35;color:var(--faint);margin-top:6px}.tl-pb svg{width:55%;height:55%;fill:currentColor;display:block;transform:translateX(-.5px)}
+.tl-pb:hover,.tl-pb:focus-visible{background:rgba(255,255,255,.28);outline:none}.tl-pb:focus-visible{box-shadow:0 0 0 3px var(--focus)}
+.tl-perf{position:relative;border-top:2px dashed var(--line);margin:0 14px}
+.tl-perf::before,.tl-perf::after{content:"";position:absolute;top:-9px;width:16px;height:16px;border-radius:50%;background:var(--bg)}
+.tl-perf::before{left:-22px}.tl-perf::after{right:-22px}
+.tl-stub{padding:10px 12px 12px;display:grid;gap:10px;align-content:start;min-height:120px;color:var(--ink)}
+.tl-rt{display:grid;gap:2px}
+.tl-wl{font:600 10px "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+.tl-sc{display:flex;align-items:center;gap:8px}.tl-sc b{font:500 30px/1 "Space Grotesk",system-ui,sans-serif;letter-spacing:-.01em}.tl-sc i{font-style:normal;font-size:18px}
+.tl-vd{font:italic 400 14px "Space Grotesk",system-ui,sans-serif;color:var(--mute)}
+.tl-when{font:500 11px/1.5 ui-monospace,"SF Mono",Menlo,monospace;color:var(--mute)}
+.tl.w{opacity:.5;filter:grayscale(1)}
+.m.up,.tl.up{opacity:.55;filter:grayscale(1)}
+.lvd{display:inline-flex;align-items:center;gap:7px;font:600 11px/1 "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
+.lvd.aw{letter-spacing:.08em;color:var(--mute)}.lvd.aw.no{color:var(--faint)}.lvd.aw.no i{background:var(--faint)}
+.lvd.aw i{background:#d9a441;animation:none;box-shadow:none}
+.lvd i{width:9px;height:9px;border-radius:50%;background:#e5252a;box-shadow:0 0 0 0 rgba(229,37,42,.6);animation:lvp 1.8s ease-out infinite}
+.when b .lvd{font-size:13px}
+@keyframes lvp{70%{box-shadow:0 0 0 8px rgba(229,37,42,0)}100%{box-shadow:0 0 0 0 rgba(229,37,42,0)}}
+.tl.now{outline:2px solid var(--gold);outline-offset:0}
+.tl.now .tl-perf::before,.tl.now .tl-perf::after{box-sizing:border-box;border:2px solid var(--gold)}.tl.now .tl-perf::before{clip-path:inset(0 0 0 50%)}.tl.now .tl-perf::after{clip-path:inset(0 50% 0 0)}
+:root[data-theme=light] .tl.now .tl-perf::before,:root[data-theme=light] .tl.now .tl-perf::after{border-color:var(--em)}
+.tl.now::after{content:"NOW PLAYING";position:absolute;left:50%;top:-3px;transform:translate(-50%,-50%);background:var(--gold);color:#14100d;font:700 10px/1 "Space Mono",ui-monospace,monospace;letter-spacing:.12em;padding:6px 10px;border-radius:99px;white-space:nowrap;z-index:3;pointer-events:none}
+:root[data-theme=light] .tl.now{outline-color:var(--em)}:root[data-theme=light] .tl.now::after{background:var(--em);color:#fff}
+@media(max-width:360px){.tl-grid{grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:14px}.tl-nm{padding-right:44px}.tl-pb{width:40px;height:40px;right:8px;bottom:8px}}
+#plT small{display:block;font:600 11px "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}.tpick{width:100%;height:44px;padding:0 38px 0 14px;border:1px solid var(--line);border-radius:var(--r);background:var(--fill) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23a3957f' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 12px center/16px;color:var(--ink);font:500 14px "Space Mono",ui-monospace,Menlo,monospace;appearance:none;-webkit-appearance:none;cursor:pointer;text-overflow:ellipsis}
+.tpick:focus-visible{outline:2px solid var(--focus);outline-offset:2px}.tpick option{background:var(--card);color:var(--ink)}
+.tchips{display:flex;flex-wrap:wrap;gap:8px}.tchips:empty{display:none}
+.tchip{display:inline-flex;align-items:center;gap:8px;max-width:100%;padding:7px 8px 7px 14px;border:1px solid var(--gold);border-radius:99px;background:color-mix(in srgb,var(--gold) 14%,transparent);color:var(--ink);font:600 12px "Space Mono",ui-monospace,Menlo,monospace;cursor:pointer}
+.tchip i{font-style:normal;font-size:16px;line-height:1;color:var(--gold);width:16px;text-align:center}.tchip.clr{border-color:var(--line);background:none;color:var(--mute);padding-right:14px}
+.tchip:hover,.tchip:focus-visible{background:color-mix(in srgb,var(--gold) 24%,transparent);outline:none}
+.tl-sc b.tbc{font:500 22px/1.4 "Space Grotesk",system-ui,sans-serif;color:var(--mute);letter-spacing:.04em}.dayh{display:flex;justify-content:space-between;align-items:baseline;margin:28px 0 0;padding-bottom:8px;border-bottom:1px solid var(--line)}.dayh h3{font:500 22px "Space Grotesk",system-ui,sans-serif;margin:0}.dayh small{font-size:11px;color:var(--mute);font-weight:600;letter-spacing:.14em;text-transform:uppercase}.dayh+.tl-grid{margin-top:14px}
+.tl-up{box-shadow:inset 0 0 0 100vmax rgba(20,16,13,.0)}.lmenu{display:grid;grid-template-columns:1fr;gap:12px;margin-top:26px}
+@media(min-width:640px){.lmenu{grid-template-columns:1fr 1fr}}
+.lcard{display:flex;align-items:center;gap:16px;min-width:0;padding:18px 18px 18px 20px;border:1px solid var(--line);border-left:4px solid var(--c);border-radius:var(--r);background:var(--fill);color:var(--ink);text-decoration:none;transition:background .3s var(--ease),border-color .3s var(--ease)}
+.lcard:hover,.lcard:focus-visible{background:var(--hover);border-color:var(--c);outline:none}.lcard:focus-visible{box-shadow:0 0 0 2px var(--focus)}
+.lc-logo{flex:none;display:grid;place-items:center}.lc-logo .lg{width:48px;height:48px}
+.lc-t{display:grid;gap:3px;min-width:0;flex:1}.lc-t b{font:500 24px/1.15 "Space Grotesk",system-ui,sans-serif;overflow-wrap:break-word}.lc-t small{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.lc-go{flex:none;color:var(--mute);display:grid;place-items:center}.lc-go svg{width:18px;height:18px}
+@media(hover:hover){.lcard:hover .lc-go{color:var(--gold);transform:translateX(3px)}.lc-go{transition:transform .3s var(--ease),color .3s}}
+.spot{margin-top:26px;padding:20px 20px 22px;border:1px solid var(--line);border-top:3px solid var(--c);border-radius:var(--r);background:var(--fill);display:grid;gap:14px}
+.spot .eb{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}.spot .eb i{font-style:normal;color:var(--faint)}
+.sp-t{display:grid;gap:4px;justify-items:start;font:500 26px/1.15 "Space Grotesk",system-ui,sans-serif}.sp-t em{font:italic 400 18px "Space Grotesk",system-ui,sans-serif;color:var(--mute)}.sp-t b{font-weight:500;min-width:0;overflow-wrap:break-word}
+.sp-m{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;font-size:12px;color:var(--mute);letter-spacing:.04em}.sp-m i{font-style:normal;color:var(--faint)}
+.sp-w{justify-self:start;min-width:160px;justify-content:center}
+.sp-tm{display:flex;align-items:center;gap:12px;min-width:0}.sp-tm .cr{width:30px;height:30px}.sp-tm b{min-width:0}.sp-t em{margin-left:42px}.sp-w{width:auto!important;padding:0 22px 0 18px!important}.sp-w span{position:static!important;width:auto!important;height:auto!important;clip:auto!important;overflow:visible!important}
+.fh{display:inline-flex;align-items:center;gap:10px;max-width:100%;padding:4px 6px 4px 0;margin:-4px 0;border:0;background:none;color:inherit;font:inherit;letter-spacing:inherit;text-align:left;cursor:pointer;border-radius:4px}
+.fh:focus-visible{outline:2px solid var(--focus);outline-offset:3px}
+.fc{display:inline-grid;place-items:center;width:20px;height:20px;flex:none;color:var(--mute);transition:transform .3s var(--ease),color .3s}.fc svg{width:16px;height:16px}
+.fh[aria-expanded=true] .fc{transform:rotate(90deg)}@media(hover:hover){.fh:hover .fc{color:var(--gold)}}
+.fb[hidden],.tl-grid[hidden]{display:none}
+.dayh h3{margin:0}.dayh h3 .fh{font:500 22px "Space Grotesk",system-ui,sans-serif}.mdh h2 .fh{font:inherit}
+.tl.fbl .tl-nm{white-space:normal;overflow-wrap:break-word;hyphens:auto;-webkit-hyphens:auto}.tl.fbl .tl-nm b{font-weight:600}
+@supports(width:1cqw){.tl.fbl .tl-nm{font-size:clamp(11px,calc((100cqw - 76px)/7.2),15px)}}
+.top3{margin-top:22px;border:1px solid var(--line);border-radius:var(--r);background:var(--fill)}
+.top3 summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:13px 16px;font:600 12px "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.top3 summary::-webkit-details-marker{display:none}.top3 summary::after{content:"";width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin-top:-3px;transition:transform .3s var(--ease)}
+.top3[open] summary::after{transform:rotate(-135deg);margin-top:3px}.top3 summary:focus-visible{outline:2px solid var(--focus);outline-offset:-2px}
+.top3 ol{list-style:none;margin:0;padding:0 16px 8px}.top3 li{display:flex;align-items:center;gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.t3n{font:500 26px "Space Grotesk",system-ui,sans-serif;color:var(--faint);width:22px;flex:none}.t3t{display:grid;gap:6px;min-width:0;flex:1;justify-items:start}.t3t b{font:500 18px/1.2 "Space Grotesk",system-ui,sans-serif;overflow-wrap:break-word}.t3t em{font-style:italic;color:var(--mute);font-size:15px}
+.top3 .watch{flex:none}
+/* Liquid Glass (iOS style): small fixed surfaces only (top bar, tab bar). Never on tickets or the video frame. */
+.bar{-webkit-backdrop-filter:blur(20px) saturate(1.7);backdrop-filter:blur(20px) saturate(1.7);box-shadow:inset 0 -1px 0 rgba(255,255,255,.06)}
+/* League menu: no bottom bar. A button in the top bar opens a frosted menu, so nothing takes vertical space. */
+#lgBtn{display:none;margin-right:10px;place-items:center;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:none;color:var(--ink);cursor:pointer;flex:none}
+#lgBtn svg{width:18px;height:18px}
+@media(max-width:640px){#lgBtn{display:grid}body{padding-bottom:24px}}
+@media(max-width:360px){#lgBtn{width:34px;height:34px}.bar .right{gap:6px}.bar .mode{width:34px;height:34px}#lgBtn{margin-right:6px}}
+@media(max-width:640px){.bar .wrap{justify-content:flex-start}.bar .wrap .right{margin-left:auto}}
+body.nt .bar .wrap{justify-content:flex-start}body.nt .bar .wrap .right{margin-left:auto}
+body.nt #lgBtn{display:grid}body.nt{padding-bottom:24px}
+nav.tabs,body.nt nav.tabs{display:none}
+body.menu nav.tabs,body.menu.nt nav.tabs{display:flex;flex-direction:column;position:fixed;top:calc(var(--plh,0px) + 60px);bottom:auto;left:12px;right:auto;width:min(250px,calc(100vw - 24px));padding:6px;gap:2px;border:1px solid rgba(255,255,255,.16);border-radius:22px;-webkit-backdrop-filter:blur(22px) saturate(1.8);backdrop-filter:blur(22px) saturate(1.8);box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 12px 32px rgba(0,0,0,.32);z-index:9}
+body.menu nav.tabs a,body.menu.nt nav.tabs a{flex:none;flex-direction:row;justify-content:flex-start;gap:12px;padding:8px 12px;border-radius:16px;font-size:12px;transition:background .25s var(--ease)}
+body.menu nav.tabs a[aria-current=page],body.menu.nt nav.tabs a[aria-current=page]{background:rgba(196,160,82,.18)}
+body.menu nav.tabs .ic{width:24px;height:24px;display:grid;place-items:center;flex:none}body.menu nav.tabs .ic svg{width:21px;height:21px}body.menu nav.tabs .ic img{width:20px;height:20px;object-fit:contain}
+body.menu nav.tabs a[style]:hover,body.menu nav.tabs a[style][aria-current=page]{background:var(--c);color:#fff}body.menu nav.tabs a[style]:hover .mono,body.menu nav.tabs a[style][aria-current=page] .mono{outline:0}
+#pl .top #snd{position:static;flex:none;display:grid;place-items:center;min-width:44px;min-height:44px;padding:0;margin-right:8px;border-radius:99px;background:none;border:1px solid var(--gold);color:var(--gold);box-shadow:none}
+#pl .top #snd[hidden]{display:none}
+#pl .top #snd{position:relative;top:auto;right:auto;inset:auto}
+#pl .top #close{display:grid;place-items:center}
+#pl .top #snd.hint::before{content:"";position:absolute;inset:-1px;border-radius:50%;border:2px solid var(--gold);opacity:0;animation:sndPulse 1.4s ease-out infinite;pointer-events:none}
+#pl .top #snd.hint::after{content:"Tap to unmute";position:absolute;top:calc(100% + 8px);right:0;white-space:nowrap;padding:8px 12px;border-radius:12px;background:var(--gold);color:#14100d;font:600 13px "Space Mono",ui-monospace,Menlo,monospace;pointer-events:none;z-index:8;box-shadow:0 4px 14px rgba(0,0,0,.4)}
+@keyframes sndPulse{0%{transform:scale(1);opacity:.9}100%{transform:scale(1.55);opacity:0}}
+@media(prefers-reduced-motion:reduce){#pl .top #snd.hint::before{animation:none;opacity:.9}}
+
+body:not(.dock) .gh{margin-inline:calc(50% - 50vw);padding-inline:calc(50vw - 50%)}
+@media(min-width:1100px){body.dock .gh{margin-inline:-32px -28px;padding-inline:32px 28px}}
+@media(max-width:1099px){.gh{background:var(--glass);-webkit-backdrop-filter:blur(20px) saturate(1.7);backdrop-filter:blur(20px) saturate(1.7);box-shadow:0 1px 0 rgba(255,255,255,.06)}}
+body.pin #pl .top::after,body.dock #pl .top::after,#pl .top #snd.hint::after{display:none}
+.tl-pb{top:10px;bottom:auto;right:10px}.tl-nm{padding-right:0}
+@supports(width:1cqw){.tl-nm{font-size:clamp(10.5px,calc((100cqw - 28px)/7.5),16px)}}
+
+/* v1.15 soft inset crests, raised play button, score holes */
+.tl-cr{gap:8px;padding:3px 0 0 3px}
+.tlc{box-shadow:0 0 0 3px rgba(0,0,0,.16),0 -1px 0 3px rgba(0,0,0,.2),0 1px 0 3px rgba(255,255,255,.2)}
+.tl-pb{border:0;background:linear-gradient(150deg,rgba(255,255,255,.3),rgba(255,255,255,.1));box-shadow:0 3px 6px rgba(0,0,0,.4),0 1px 2px rgba(0,0,0,.3),inset 0 1px 1px rgba(255,255,255,.5),inset 0 -2px 2px rgba(0,0,0,.15)}
+.tl-pb:hover,.tl-pb:focus-visible{background:linear-gradient(150deg,rgba(255,255,255,.4),rgba(255,255,255,.16))}
+.tl-pb:focus-visible{box-shadow:0 0 0 3px var(--focus),0 3px 6px rgba(0,0,0,.4)}
+.tl-stub{min-height:124px;padding:8px 12px 10px;gap:5px}
+.tl-rt{gap:0}.tl-sc b{font-size:26px}.tl-vd{font-size:13px;line-height:1.25}
+.tl-hl{margin-top:6px;gap:4px}.tl-hl i{max-width:11px}
+.tl-when{font-size:10px;line-height:1.3}
+@media(max-width:340px){.brand{gap:8px}.brand span{font-size:13.5px;white-space:nowrap}.bar .wrap{gap:6px}}
+.tl-hl{display:flex;gap:5px;margin-top:9px}.tl-hl i{flex:1;max-width:12px;aspect-ratio:1;border-radius:50%;display:block;background:rgba(120,100,70,.16);box-shadow:inset 0 1px 2px rgba(0,0,0,.35),0 1px 0 rgba(255,255,255,.12)}
+.tl-hl i.on{background:#2a2118;box-shadow:inset 0 2px 3px rgba(0,0,0,.7),0 1px 0 rgba(255,255,255,.18)}
+.tl-hl i.pt{background:linear-gradient(90deg,#2a2118 50%,rgba(120,100,70,.16) 50%)}
+:root:not([data-theme=light]) .tl-hl i{background:rgba(255,255,255,.08)}
+:root:not([data-theme=light]) .tl-hl i.on{background:#000}
+:root:not([data-theme=light]) .tl-hl i.pt{background:linear-gradient(90deg,#000 50%,rgba(255,255,255,.08) 50%)}
+/* Dark mode: tickets stand out from the page */
+:root:not([data-theme=light]) .tl{background:#4a4a4e;--mute:#e4e4e8;--faint:#c4c4ca;box-shadow:0 0 0 1px rgba(255,255,255,.24),0 12px 26px rgba(0,0,0,.7)}
+:root:not([data-theme=light]) .tl-up{background:color-mix(in srgb,var(--h) 90%,#fff);background:oklch(from var(--h) calc(l + .04) calc(c * 1.2) h)}
+:root:not([data-theme=light]) .tl-perf{border-top-color:rgba(255,255,255,.4)}
+:root:not([data-theme=light]) .tl .tl-hl i{background:rgba(255,255,255,.18)}
+:root:not([data-theme=light]) .tl .tl-hl i.on{background:#000}
+/* League pages: the header is a solid band in the league's brand colour, no initials badge */
+body[data-sport]:not([data-sport=""]) .head{margin:0;padding:30px 0 18px;border-bottom:0;background:var(--c);box-shadow:0 0 0 100vmax var(--c);clip-path:inset(0 -100vmax)}
+body[data-sport]:not([data-sport=""]) h1 .lg{display:none}
+body[data-sport]:not([data-sport=""]) .head h1,body[data-sport]:not([data-sport=""]) .head .sub,body[data-sport]:not([data-sport=""]) .head .sub b{color:#fff}
+body[data-sport]:not([data-sport=""]) .head .eyebrow{color:rgba(255,255,255,.82)}
+body[data-sport]:not([data-sport=""]) .head .sub{opacity:.92}
+body[data-sport]:not([data-sport=""]) .head .vtag{color:rgba(255,255,255,.7)}
+body[data-sport]:not([data-sport=""]) .tools{margin-top:18px}
+/* Home page: tag line, league menu in each league's header colour, coming soon */
+body:not([data-sport]) h1,body[data-sport=""] h1{font-size:clamp(22px,8.8vw,56px);line-height:1.04;margin:12px 0 12px}
+.tg{display:block;flex:1;min-width:0}.tg1,.tg2{display:block}.tg1{font:italic 500 1.1em/1 "Newsreader",Georgia,serif;letter-spacing:0}.tg2{margin-top:.04em;font:700 .94em/1.02 "Space Grotesk",system-ui,sans-serif;letter-spacing:-.02em;color:var(--em,var(--gold))}
+.lm-h{display:flex;justify-content:space-between;margin:26px 0 10px;font:700 10px "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+.lmenu{margin-top:0}
+.lcard{border:0;border-left:0;background:var(--c);color:#fff;box-shadow:0 6px 14px rgba(0,0,0,.22)}
+.lcard:hover,.lcard:focus-visible{background:var(--c);filter:brightness(1.12);border-color:transparent}
+.lc-t b{font-size:22px}.lcard .lc-t small{color:rgba(255,255,255,.82)}.lcard .lc-go{color:rgba(255,255,255,.85)}
+@media(hover:hover){.lcard:hover .lc-go{color:#fff}}
+.lsoon{gap:12px}
+/* every league card is the same size, whatever the name */
+.lcard,.lcs{box-sizing:border-box;height:104px;min-width:0}.lcard .lc-t b,.lcs .lc-t b{font-size:22px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.lcs{display:flex;align-items:center;justify-content:space-between;gap:12px;min-width:0;padding:14px 18px;border:1.5px dashed var(--line);border-left:6px solid var(--c);border-radius:var(--r);color:var(--ink)}
+.lcs-tag{flex:none;font:700 9px "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--line);border-radius:99px;padding:5px 9px;color:var(--mute)}
+/* Week and matchday headers: sticky milky frosted glass, square corners, full width. Mostly opaque so the tickets underneath only show as soft colour. Blur is on the header strip only. */
+.gh{position:sticky;top:61px;z-index:3;padding-top:8px;--gv:1;background:rgba(58,58,60,.93);-webkit-backdrop-filter:blur(40px) saturate(1.6);backdrop-filter:blur(40px) saturate(1.6);border-bottom:0;box-shadow:inset 0 1px 0 rgba(255,255,255,.3)}
+:root[data-theme=light] .gh{background:rgba(255,252,246,.94);box-shadow:inset 0 1px 0 #fff}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.gh{background:var(--bg)}}
+@media(prefers-reduced-transparency:reduce){.gh{-webkit-backdrop-filter:none;backdrop-filter:none;background:var(--bg)}}
+/* Top bar: the league colour leaks in on scroll; league links use their header colour on hover and when selected */
+#bk{position:absolute;inset:0;z-index:-1;background:var(--c);opacity:0;pointer-events:none;will-change:opacity}
+.bar.cv .brand span,.bar.cv .mini{color:var(--bt)}.bar.cv .brand em{color:var(--be)}.bar.cv nav.top a:not([aria-current]):not(:hover):not(:focus-visible){color:var(--bt)}.bar.cv .mode,.bar.cv #lgBtn{color:var(--bt);border-color:color-mix(in srgb,var(--bt) 40%,transparent)}
+nav.top{gap:8px}nav.top a[style]{padding:6px 10px;border-radius:99px;transition:color .3s var(--ease),background .3s var(--ease)}
+nav.top a[style]::after{display:none}
+nav.top a[style]:not([aria-current]):hover,nav.top a[style]:focus-visible{background:var(--c);color:#fff;outline:none}
+nav.top a[style][aria-current=page]{background:var(--c);color:#fff}
+.bar.lk nav.top a[style][aria-current=page],.bar.lk nav.top a[style]:not([aria-current]):hover{background:#fff;color:var(--c)}
+nav.tabs a[style][aria-current=page]{color:var(--ink)}nav.tabs a[style][aria-current=page] .mono{outline:2px solid var(--c);outline-offset:2px}
+/* Video pane: mute sits right next to close at every width */
+#pl .top{justify-content:flex-start}
+#pl .top #plT{flex:1;min-width:0}
+#pl .top #snd{margin-right:0}
+/* Desktop full screen: our own, on the whole picture box, so the title covers stay on. YouTube's own full screen is off on desktop (fs=0) because it shows the video title. Phones keep YouTube's own full screen, as before. */
+#fsb{display:none}
+@media(max-width:1099px){body.pin #timec{right:56px}}
+@media(min-width:1100px){body.fsok #box{position:relative}body.fsok #timec{right:56px}}
+@media(min-width:1100px){body.fsok #fsb{display:grid;position:absolute;right:14px;bottom:88px;z-index:6;place-items:center;width:36px;height:36px;border:0;background:none;color:#fff;cursor:pointer;opacity:.9}body.fsok #fsb:hover,body.fsok #fsb:focus-visible{opacity:1;outline:none;color:var(--gold)}}
+#stage:fullscreen,#stage:-webkit-full-screen,body.pfs #stage{--fw:min(100vw,calc(100vh*16/9));padding:0;background:#000;width:100vw;height:100vh;display:flex;align-items:center;justify-content:center}
+body.dock #stage:fullscreen,body.dock #stage:-webkit-full-screen,body.dock.pfs #stage{padding:0;display:flex}
+body.pfs #stage{position:fixed;inset:0;z-index:2147483000;height:100dvh}
+/* the picture box is exactly 16:9 and clips the video frame, which is taller, so YouTube's title strip and bottom bar fall outside it */
+#stage:fullscreen #box,#stage:-webkit-full-screen #box,body.pfs #stage #box{--band:0px;width:var(--fw);height:calc(var(--fw)*9/16);margin:0;border-radius:0;box-shadow:none;overflow:hidden}
+#stage:fullscreen #yt,#stage:fullscreen #yt iframe,#stage:-webkit-full-screen #yt,#stage:-webkit-full-screen #yt iframe,body.pfs #stage #yt,body.pfs #stage #yt iframe{top:-200px;bottom:auto;height:calc(100% + 400px)}
+#stage:fullscreen #shield,#stage:fullscreen #timec,#stage:fullscreen #botc,body.pfs #stage #shield,body.pfs #stage #timec,body.pfs #stage #botc{display:none}
+.fl{width:16px;height:10.7px;flex:none;border-radius:2px;outline:1px solid rgba(128,128,128,.55);outline-offset:0;margin-right:8px;vertical-align:-1px}
+h1 .fl{width:34px;height:22.7px;border-radius:3px;margin-right:12px;vertical-align:baseline;align-self:center}
+nav.top .fl{margin-right:6px}nav.top a{display:inline-flex;align-items:center}
+nav.tabs .ic .fl{width:18px;height:12px;margin:0}body.menu nav.tabs .ic .fl{width:18px;height:12px}
+.lcs .fl{margin-right:9px}
+#pl .top #sndPill{flex:none;min-width:0;min-height:36px;padding:0 14px;border:0;border-radius:99px;background:var(--gold);color:#14100d;font:700 12px/1 "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.02em;white-space:nowrap;cursor:pointer;box-shadow:0 0 0 3px rgba(196,160,82,.25)}#pl .top #sndPill[hidden]{display:none}
+@media(prefers-reduced-motion:no-preference){#pl .top #sndPill{animation:pillPulse 1.6s ease-in-out infinite}@keyframes pillPulse{50%{transform:scale(1.07)}}}
+@media(max-width:360px){#pl .top #sndPill{padding:0 10px;font-size:11px}}
+/* Light mode: more contrast */
+:root[data-theme=light] .tl{background:#fffefb;box-shadow:0 0 0 1px rgba(60,40,15,.28),0 10px 22px rgba(60,40,10,.26)}
+:root[data-theme=light] .tl-up{background:color-mix(in srgb,var(--h) 100%,#000 0%);background:oklch(from var(--h) calc(l - .02) calc(c * 1.25) h)}
+:root[data-theme=light] .tl-stub{--mute:#4f4538}
+:root[data-theme=light] .tl-perf{border-top-color:rgba(60,40,15,.35)}
+:root[data-theme=light]{--mute:#574c3d;--faint:#7d7161;--line:rgba(70,48,24,.24)}
+@media(prefers-reduced-transparency:reduce){.gh{-webkit-backdrop-filter:none;backdrop-filter:none;background:var(--bg)}}
+@media(max-width:640px){.gh.mdh{flex-direction:row;flex-wrap:nowrap;align-items:baseline;gap:8px}.gh.mdh>div{min-width:0;flex:none}.mdh h2{font-size:22px;gap:6px;white-space:nowrap}.gh.mdh small{font-size:10px;letter-spacing:.03em;white-space:nowrap;text-align:right;min-width:0;overflow:hidden;text-overflow:ellipsis}}
+@media(max-width:470px){.gh.mdh small .sp,.gh.mdh small .sp+i{display:none}}
+/* Video open on a phone: hide the app header, the video takes its place */
+@media(max-width:1099px){body.pin .bar{display:none}body.pin .gh{top:var(--plh,0px)}}
+@media(prefers-reduced-transparency:reduce){.bar,body.menu nav.tabs,body.menu.nt nav.tabs{-webkit-backdrop-filter:none;backdrop-filter:none;background:var(--bg,#14100d)}}
+
+.motd{display:flex;align-items:center;gap:12px;margin:14px 0 4px;padding:0 16px;min-height:48px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;transition:border-color .2s var(--ease),background .2s var(--ease)}
+.motd:hover,.motd:focus-visible{border-color:var(--gold)}
+.motd .mk{font:600 10px/1 "Space Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--em,var(--gold));white-space:nowrap}
+.motd b{font:600 15px "Space Grotesk",system-ui,sans-serif;white-space:nowrap}
+.motd .md{flex:1;min-width:0;font-size:13px;opacity:.75;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.motd .md i{font-style:normal;opacity:.6}
+.motd svg{width:16px;height:16px;flex:none;opacity:.7}
+@media(max-width:560px){.motd{flex-wrap:wrap;gap:2px 10px;padding:10px 14px}.motd .mk{flex:0 0 100%}.motd .md{flex:1 1 auto;max-width:100%}}
+.motd .liv{display:inline-flex;align-items:center;gap:6px;font:700 10px/1 "Space Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:#d4262c;border-radius:99px;padding:5px 9px;white-space:nowrap}
+.motd .liv u{width:6px;height:6px;border-radius:50%;background:#fff;animation:lvp 1.4s ease-in-out infinite}
+.motd.lv{border-color:#d4262c}
+@keyframes lvp{50%{opacity:.3}}
+@media(prefers-reduced-motion:reduce){.motd .liv u{animation:none}}
+#pl .eq{display:none;flex:none;align-items:flex-end;gap:2px;width:16px;height:16px;margin-right:-2px}
+#pl.isp .eq{display:inline-flex}
+#pl .eq u{flex:1;height:100%;background:var(--gold);border-radius:1px;transform-origin:bottom;animation:eqb 1s ease-in-out infinite}
+#pl .eq u:nth-child(2){animation-delay:-.4s}#pl .eq u:nth-child(3){animation-delay:-.75s}
+@keyframes eqb{0%,100%{transform:scaleY(.3)}50%{transform:scaleY(1)}}
+@media(prefers-reduced-motion:reduce){#pl .eq u{animation:none}#pl .eq u:nth-child(1){transform:scaleY(.5)}#pl .eq u:nth-child(2){transform:scaleY(1)}#pl .eq u:nth-child(3){transform:scaleY(.7)}}
+dialog#ytw{max-width:min(420px,calc(100vw - 32px));padding:22px 22px 18px;border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--ink);box-shadow:0 18px 50px rgba(0,0,0,.45)}dialog#ytw::backdrop{background:rgba(0,0,0,.6)}
+#ytw h2{margin:0 0 8px;font:500 22px/1.2 Newsreader,Georgia,serif}#ytw p{margin:0 0 16px;color:var(--mute);font-size:15px;line-height:1.5}#ytw .yb{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end}
+#ytw button{min-height:44px;padding:0 20px;border-radius:99px;border:1px solid var(--gold);background:none;color:var(--ink);font:600 14px Inter,system-ui,sans-serif;cursor:pointer}#ytw button.go{background:var(--gold);color:#14100d}#ytw button:focus-visible{outline:none;box-shadow:0 0 0 3px var(--focus)}
+.xcta{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin-top:14px;padding:0 22px;border-radius:99px;background:var(--gold);color:#14100d;font:600 14px Inter,system-ui,sans-serif;text-decoration:none}.xcta[hidden]{display:none}.xcta:focus-visible{outline:none;box-shadow:0 0 0 3px var(--focus)}
+#cover:has(#coverX:not([hidden])) #coverMsg{color:#eee4d3;font-style:normal;max-width:34ch;margin-inline:auto}.xt span{white-space:normal!important}
+
+body.pin #pl.on::before{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--gold);transform-origin:left;pointer-events:none;z-index:2;animation:drawLineX 1s var(--ease) both}
+/* Phone and tablet player, option F (Kazim chose 20 Dec): editorial header with a league colour bar, video edge to edge, team colour cover, segmented sources */
+body.pin #pl{background:var(--bg);color:var(--ink);border-bottom:1px solid var(--line);box-shadow:0 10px 24px rgba(0,0,0,.16)}
+body.pin #pl .top{padding:12px 16px 10px;align-items:flex-start;gap:10px}
+body.pin #pl .top::after{display:block!important;content:"";position:absolute;left:16px;right:16px;bottom:0;height:1px;background:var(--ink);animation:none;transform:none}
+body.pin #pl .top #plT{border-left:4px solid var(--lc,var(--gold));padding-left:10px;white-space:normal;font:500 21px/1.12 "Space Grotesk",system-ui,sans-serif;letter-spacing:-.005em;overflow:visible;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+body.pin #pl .top #plT small{display:block;margin:0 0 4px;font:700 10.5px/1.3 "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.16em;color:var(--gold)}
+body.pin #pl .top #close{flex:none;min-width:36px;min-height:36px;width:36px;height:36px;border:1px solid var(--line);background:none;color:var(--mute);border-radius:50%}
+body.pin #pl .top #close svg{width:15px;height:15px}
+@media(hover:hover){body.pin #pl .top #close:hover{color:var(--gold);border-color:var(--gold)}}
+body.pin #pl .top #snd{border-color:var(--gold);color:var(--gold)}
+body.pin #stage{margin:12px 0 0;width:100%;border-radius:0;height:calc(100vw*9/16 + 74px);background:#000;isolation:isolate}
+body.pin #stage::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 2px #000;z-index:9;pointer-events:none}
+body.pin #cover{background:repeating-linear-gradient(135deg,rgba(255,255,255,.06) 0 2px,transparent 2px 14px),var(--h,#4a4a4e);color:#fff}
+/* the play button sits exactly on the centre of the video, where YouTube's own button is (Safari needs the tap there) */
+body.pin #cover:not(.err) #coverMsg{position:absolute;left:0;right:0;top:calc(50% + 52px);margin:0 auto}
+body.pin #stage:has(#cover:not(.off))::after{display:none}
+body.pin #cover.err{background:#1c1c1e}
+body.pin #cover .pb{width:76px;height:76px;border:1.5px solid #fff;background:rgba(255,255,255,.16)}
+body.pin #cover .pb svg{width:30px;height:30px;margin-left:4px;fill:#fff}
+body.pin #cover:hover .pb{background:rgba(255,255,255,.3)}
+body.pin #cover.ready .pb{border-color:#fff;animation-name:readyPulseW}
+@keyframes readyPulseW{0%{box-shadow:0 0 0 0 rgba(255,255,255,.5)}70%{box-shadow:0 0 0 16px rgba(255,255,255,0)}100%{box-shadow:0 0 0 0 rgba(255,255,255,0)}}
+body.pin #cover .ld::before{border-color:rgba(255,255,255,.3);border-top-color:#fff}body.pin #cover .ld b{background:#fff}
+body.pin #coverMsg,body.pin #cover.ready #coverMsg{color:#fff;font:700 11px/1.4 "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase}
+body.pin #cover.ready #coverMsg::after{letter-spacing:.06em;text-transform:none;font-weight:400;font-size:12px;opacity:.85}
+body.pin #cover.err #coverMsg{text-transform:none;letter-spacing:0;font:400 14px/1.45 "Space Mono",ui-monospace,Menlo,monospace}
+body.pin #cover .wm{display:none}
+/* the two crests sit in white discs at the top left of the picture, as on the tickets */
+body.pin #cover .crc{top:128px;width:34px;height:34px;padding:5px;border-radius:50%;background:#fff;transform:none;opacity:1;filter:none;box-shadow:0 1px 3px rgba(0,0,0,.25)}
+body.pin #crL{left:15px}body.pin #crR{left:55px;right:auto}
+/* sources: one segmented switch, like the app's other switches */
+body.pin #src{margin:12px 16px;width:calc(100% - 32px);box-sizing:border-box;padding:3px;gap:3px;border:1px solid var(--line);border-radius:var(--r);overflow-x:auto}
+body.pin #src .srow{flex:1 0 auto;border:0;border-radius:4px;background:none;color:var(--ink)}
+body.pin #src .srow.on{background:var(--ink);border:0;box-shadow:0 1px 3px rgba(0,0,0,.2)}
+body.pin #src .srow.on button,body.pin #src .srow.on b,body.pin #src .srow.on span,body.pin #src .srow.on .xl{color:var(--bg)!important}
+body.pin #src .srow:not(.on) b{color:var(--mute)}
+body.pin #src button{min-height:40px;padding:4px 10px;color:var(--ink)}
+body.pin #src .srow b{font:700 12px "Space Mono",ui-monospace,Menlo,monospace}
+body.pin #src .srow span{color:var(--mute)}
+body.pin #src .xl{width:34px;color:var(--mute)}
+@media(min-width:1100px){
+body.dock #pl .top{align-items:flex-start;gap:10px;padding:12px 32px 10px}
+body.dock #pl .top::after{display:block!important;content:"";position:absolute;left:32px;right:32px;bottom:0;height:1px;background:var(--ink);animation:none;transform:none}
+body.dock #pl .top #plT{border-left:4px solid var(--lc,var(--gold));padding-left:10px;white-space:normal;font:500 21px/1.12 "Space Grotesk",system-ui,sans-serif;letter-spacing:-.005em;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+body.dock #pl .top #plT small{display:block;margin:0 0 4px;font:700 10.5px/1.3 "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.16em;color:var(--gold)}
+body.dock #pl .top #close{flex:none;min-width:36px;min-height:36px;width:36px;height:36px;border:1px solid var(--line);background:none;color:var(--mute);border-radius:50%}
+body.dock #pl .top #close svg{width:15px;height:15px}
+body.dock #pl .top #close:hover{color:var(--gold);border-color:var(--gold)}
+body.dock #src .srow.on{background:var(--ink);border-color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.2)}
+body.dock #src .srow.on button,body.dock #src .srow.on b,body.dock #src .srow.on span,body.dock #src .srow.on .xl{color:var(--bg)!important}
+}
+@media(min-width:1100px){
+body.dock #cover{background:repeating-linear-gradient(135deg,rgba(255,255,255,.06) 0 2px,transparent 2px 14px),var(--h,#4a4a4e);color:#fff}
+body.dock #cover:not(.err) #coverMsg{position:absolute;left:0;right:0;top:calc(50% + 52px);margin:0 auto}
+body.dock #stage:has(#cover:not(.off))::after{display:none}
+body.dock #cover.err{background:#1c1c1e}
+body.dock #cover .pb{width:76px;height:76px;border:1.5px solid #fff;background:rgba(255,255,255,.16)}
+body.dock #cover .pb svg{width:30px;height:30px;margin-left:4px;fill:#fff}
+body.dock #cover:hover .pb{background:rgba(255,255,255,.3)}
+body.dock #cover.ready .pb{border-color:#fff;animation-name:readyPulseW}
+body.dock #cover .ld::before{border-color:rgba(255,255,255,.3);border-top-color:#fff}body.dock #cover .ld b{background:#fff}
+body.dock #coverMsg,body.dock #cover.ready #coverMsg{color:#fff;font:700 11px/1.4 "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase}
+body.dock #cover.ready #coverMsg::after{letter-spacing:.06em;text-transform:none;font-weight:400;font-size:12px;opacity:.85}
+body.dock #cover.err #coverMsg{text-transform:none;letter-spacing:0;font:400 14px/1.45 "Space Mono",ui-monospace,Menlo,monospace}
+body.dock #cover .wm{display:none}
+body.dock #cover .crc{top:136px;width:34px;height:34px;padding:5px;border-radius:50%;background:#fff;transform:none;opacity:1;filter:none;box-shadow:0 1px 3px rgba(0,0,0,.25)}
+body.dock #crL{left:15px}body.dock #crR{left:55px;right:auto}
+}
+@media(min-width:1100px){
+body.dock #cover{background:#14100d;box-shadow:inset 0 0 0 4px var(--h,#4a4a4e)}
+body.dock #cover .crc{top:calc(50% - 150px);width:64px;height:64px;padding:9px}
+body.dock #cover #crL.crc{left:calc(50% - 74px);right:auto}
+body.dock #cover #crR.crc{left:calc(50% + 10px);right:auto}
+body.dock #cover .pb{background:transparent;border-color:#eee4d3}
+body.dock #cover:not(.err) #coverMsg{top:calc(50% + 70px)}
+}
+/* Faint club crests behind the glass while a game waits to play (only the two teams' crests: nothing about the result) */
+#cover .crc{position:absolute;top:50%;width:min(30%,130px);aspect-ratio:1;object-fit:contain;transform:translateY(-62%);opacity:.22;filter:blur(1.5px) grayscale(.2);pointer-events:none}
+#crL{left:5%}#crR{right:5%}
+#cover.err .crc{display:none}
+/* Ready: the video is queued underneath and plays the moment you tap */
+#cover.ready .pb{border-color:var(--gold);animation:readyPulse 2.2s ease-out infinite}
+#cover.ready #coverMsg{color:#efe6d6;font-style:normal;font-weight:600;letter-spacing:.02em}
+#cover.ready #coverMsg::after{content:attr(data-sub);display:block;font-weight:400;font-size:13px;opacity:.7;margin-top:2px}
+@keyframes readyPulse{0%{box-shadow:0 0 0 0 rgba(214,179,90,.55)}70%{box-shadow:0 0 0 16px rgba(214,179,90,0)}100%{box-shadow:0 0 0 0 rgba(214,179,90,0)}}
+@media(prefers-reduced-motion:reduce){#cover.ready .pb{animation:none}}
+/* expected highlights timeline (kick-off, full time, highlights); built from kick-off time only */
+.hlt{grid-column:1/-1;margin-top:12px}
+.hlt .rail{position:relative;height:3px;background:var(--fill);border-radius:3px;margin:6px 6px 10px}
+.hlt .fill{position:absolute;left:0;top:0;bottom:0;background:#e5252a;border-radius:3px}
+.hlt .dot{position:absolute;top:50%;width:9px;height:9px;margin:-4.5px 0 0 -4.5px;border-radius:50%;background:var(--bg);border:2px solid var(--faint)}
+.hlt .k{left:0}.hlt .h{left:100%;border-color:var(--gold);background:var(--gold)}
+.hlt .lab{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:8px;font:600 10px "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--faint)}
+.hlt .lab b{display:block;font:500 15px "Space Grotesk",system-ui,sans-serif;letter-spacing:0;color:var(--ink);margin-top:2px;font-variant-numeric:tabular-nums}
+.hlt .lab span:nth-child(2){text-align:center}.hlt .lab span:nth-child(3){text-align:right}.hlt .lab .hl b{color:var(--gold)}
+/* inside a ticket tile the stub is only about 130px wide, so the labels shrink */
+.tl .hlt{margin-top:2px}.tl .hlt .lab{display:flex;justify-content:space-between;align-items:flex-start;gap:4px;font-size:7.5px;line-height:1.25;letter-spacing:.01em;white-space:nowrap}
+.tl .hlt .lab span,.tl .hlt .lab span:nth-child(n){text-align:left}.tl .hlt .lab span:nth-child(3){text-align:right}.tl .hlt .lab b{font-size:12px;line-height:1.3}
+.hlt .es{font:500 7px "Space Mono",ui-monospace,Menlo,monospace;font-style:normal;letter-spacing:.02em;text-transform:uppercase;color:var(--faint);margin-left:3px}
+@container (max-width:165px){.hlt .es{display:none}.tl .hlt .lab{font-size:7px;letter-spacing:0}.tl .hlt .lab b{font-size:11.5px}}
+@container (max-width:150px){.tl .hlt .lab{font-size:6.5px;gap:2px}.tl .hlt .lab b{font-size:11px}}
+@media(max-width:560px){.hlt{grid-row:5}}
+body.dock .m .hlt{grid-row:5}
+
+body{background:var(--bg);color:var(--ink);font-family:"Space Grotesk",system-ui,sans-serif;margin:0;padding:24px}
+.wrap{max-width:1180px;margin:0 auto}h1{font:700 26px "Space Grotesk";margin:0 0 4px}.sub{color:var(--mute);margin:0 0 20px;max-width:70ch}
+.opt{margin:34px 0;border-top:1px solid var(--line);padding-top:18px}.opt h2{margin:0 0 4px;font-size:20px}.opt p{color:var(--mute);margin:0 0 14px;max-width:70ch;font-size:14px}
+.cols{display:flex;gap:28px;flex-wrap:wrap;align-items:flex-start}.ph{width:390px;max-width:100%}.dt{flex:1;min-width:min(520px,100%);max-width:760px}
+.cap{font:600 11px "Space Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);margin:0 0 6px}
+.tg{display:flex;gap:8px;margin:0 0 18px}.tg button{font:600 12px "Space Grotesk";color:var(--ink);background:var(--fill);border:1px solid var(--line);border-radius:99px;padding:8px 14px;cursor:pointer}
+.note{font-size:13px;color:var(--mute);margin-top:30px;border-top:1px solid var(--line);padding-top:14px;max-width:75ch}
+.tl{opacity:1!important;transform:none!important;animation:none!important}
+/* A: pill, top right of the stub */
+.tl-stub{position:relative}.nwp{position:absolute;top:10px;right:12px;background:var(--gold);color:#14100d;font:700 9px/1 "Space Mono",monospace;letter-spacing:.14em;text-transform:uppercase;padding:5px 7px;border-radius:99px}
+/* B: line in the stub */
+.nwl{display:flex;align-items:center;gap:6px;font:600 10px "Space Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
+.nwl i{width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 0 rgba(227,191,106,.6);animation:nwp 2s ease-out infinite}
+@keyframes nwp{70%{box-shadow:0 0 0 6px rgba(227,191,106,0)}100%{box-shadow:0 0 0 0 rgba(227,191,106,0)}}
+/* C: gold footer strip */
+.ftr{display:flex;align-items:center;gap:7px;background:var(--gold);color:#14100d;font:700 8.5px/1 "Space Mono",monospace;letter-spacing:.06em;text-transform:uppercase;padding:9px 12px;border-radius:0 0 16px 16px;white-space:nowrap}
+.ftr i{width:6px;height:6px;border-radius:50%;background:#14100d}
+</style></head><body><div class="wrap">
+<h1>Newly added highlights</h1><p class="sub">Mock-up only. Three ways to flag a highlight that was uploaded in the last 12 hours. The first two tickets in each row are new (2 h and 9 h ago); the other two are older. It uses the video's upload time only, so it never says anything about the game.</p>
+<div class="tg"><button onclick="setT('dark')">Dark</button><button onclick="setT('light')">Light</button></div><section class="opt"><h2>A. A "New" pill in the stub</h2><p>A small gold pill in the top right of the white stub, level with "Watch score". Quiet, and clear of the play button. The upload age sits in its tooltip.</p><div class="cols"><div class="ph"><div class="cap">Phone, 390 px</div><iframe title="Phone view option A" src="new-highlight-badge.html#frame-A" width="390" height="720" style="border:0;max-width:100%;display:block"></iframe></div><div class="dt"><div class="cap">Desktop</div><div class="tl-grid"><article data-id="laliga-2026-12-20-celta-vigo" class="tl rv fbl in" data-hc="Celta Vigo" style="--h: #a63145; --d: 120ms;"><div class="tl-up"><div class="tl-top"><span class="tl-cr"><span class="tlc"><img src="../logos/teams/laliga-celta-vigo.png" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('CV'))"></span><span class="tlc"><img src="../logos/teams/laliga-atletico-madrid.png" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('AM'))"></span></span></div><div class="tl-nm" aria-label="Celta Vigo v Atlético Madrid"><b>Celta Vigo</b><b>v Atlético Madrid</b></div><button class="tl-pb" data-play="laliga-2026-12-20-celta-vigo" aria-label="Watch Celta Vigo v Atlético Madrid"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6a1 1 0 0 0 1.5.86l11-6.8a1 1 0 0 0 0-1.72l-11-6.8A1 1 0 0 0 8 5.2z"></path></svg></button></div><div class="tl-perf" aria-hidden="true"></div><div class="tl-stub"><span class="nwp" title="Added 2 h ago">New</span><div class="tl-rt"><span class="tl-wl">Watch score</span><span class="tl-sc"><b>4.0</b><i aria-hidden="true">🙂</i></span><span class="tl-vd">Casual watch</span><span class="tl-hl" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div><div class="tl-when">15:15 UK</div></div></article><article data-id="laliga-2026-12-20-rayo-vallecano" class="tl rv fbl in" data-hc="Rayo Vallecano" style="--h: #a68731; --d: 160ms;"><div class="tl-up"><div class="tl-top"><span class="tl-cr"><span class="tlc"><img src="../logos/teams/laliga-rayo-vallecano.png" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('RV'))"></span><span class="tlc"><img src="../logos/teams/laliga-malaga.png" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('MÁL'))"></span></span></div><div class="tl-nm" aria-label="Rayo Vallecano v Málaga"><b>Rayo Vallecano</b><b>v Málaga</b></div><button class="tl-pb" data-play="laliga-2026-12-20-rayo-vallecano" aria-label="Watch Rayo Vallecano v Málaga"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6a1 1 0 0 0 1.5.86l11-6.8a1 1 0 0 0 0-1.72l-11-6.8A1 1 0 0 0 8 5.2z"></path></svg></button></div><div class="tl-perf" aria-hidden="true"></div><div class="tl-stub"><span class="nwp" title="Added 9 h ago">New</span><div class="tl-rt"><span class="tl-wl">Watch score</span><span class="tl-sc"><b>7.0</b><i aria-hidden="true">🍿</i></span><span class="tl-vd">Worth a watch</span><span class="tl-hl" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span></div><div class="tl-when">13:00 UK</div></div></article><article data-id="laliga-2026-12-19-barcelona" class="tl rv fbl" data-hc="Barcelona" style="--h: #997f18; --d: 200ms;"><div class="tl-up"><div class="tl-top"><span class="tl-cr"><span class="tlc"><img src="../logos/teams/laliga-barcelona.png" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('BAR'))"></span><span class="tlc"><img src="../logos/teams/laliga-real-sociedad.png" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('RS'))"></span></span></div><div class="tl-nm" aria-label="Barcelona v Real Sociedad"><b>Barcelona</b><b>v Real Sociedad</b></div><button class="tl-pb" data-play="laliga-2026-12-19-barcelona" aria-label="Watch Barcelona v Real Sociedad"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6a1 1 0 0 0 1.5.86l11-6.8a1 1 0 0 0 0-1.72l-11-6.8A1 1 0 0 0 8 5.2z"></path></svg></button></div><div class="tl-perf" aria-hidden="true"></div><div class="tl-stub"><div class="tl-rt"><span class="tl-wl">Watch score</span><span class="tl-sc"><b>6.0</b><i aria-hidden="true">🍿</i></span><span class="tl-vd">Worth a watch</span><span class="tl-hl" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i></span></div><div class="tl-when">20:00 UK</div></div></article><article data-id="laliga-2026-12-19-osasuna" class="tl rv fbl" data-hc="Osasuna" style="--h: #901e19; --d: 240ms;"><div class="tl-up"><div class="tl-top"><span class="tl-cr"><span class="tlc"><img src="../logos/teams/laliga-osasuna.png" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('OSA'))"></span><span class="tlc"><img src="../logos/teams/laliga-villarreal.png" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('VIL'))"></span></span></div><div class="tl-nm" aria-label="Osasuna v Villarreal"><b>Osasuna</b><b>v Villarreal</b></div><button class="tl-pb" data-play="laliga-2026-12-19-osasuna" aria-label="Watch Osasuna v Villarreal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6a1 1 0 0 0 1.5.86l11-6.8a1 1 0 0 0 0-1.72l-11-6.8A1 1 0 0 0 8 5.2z"></path></svg></button></div><div class="tl-perf" aria-hidden="true"></div><div class="tl-stub"><div class="tl-rt"><span class="tl-wl">Watch score</span><span class="tl-sc"><b>6.5</b><i aria-hidden="true">🍿</i></span><span class="tl-vd">Worth a watch</span><span class="tl-hl" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="pt"></i><i></i><i></i><i></i></span></div><div class="tl-when">17:30 UK</div></div></article></div></div></div></section><section class="opt"><h2>B. An "Added 2 h ago" line in the stub</h2><p>A gold pulsing dot and the upload age above the time, in the white stub. Says how fresh it is, which helps when several games are new.</p><div class="cols"><div class="ph"><div class="cap">Phone, 390 px</div><iframe title="Phone view option B" src="new-highlight-badge.html#frame-B" width="390" height="740" style="border:0;max-width:100%;display:block"></iframe></div><div class="dt"><div class="cap">Desktop</div><div class="tl-grid"><article data-id="laliga-2026-12-20-celta-vigo" class="tl rv fbl in" data-hc="Celta Vigo" style="--h: #a63145; --d: 120ms;"><div class="tl-up"><div class="tl-top"><span class="tl-cr"><span class="tlc"><img src="../logos/teams/laliga-celta-vigo.png" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('CV'))"></span><span class="tlc"><img src="../logos/teams/laliga-atletico-madrid.png" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('AM'))"></span></span></div><div class="tl-nm" aria-label="Celta Vigo v Atlético Madrid"><b>Celta Vigo</b><b>v Atlético Madrid</b></div><button class="tl-pb" data-play="laliga-2026-12-20-celta-vigo" aria-label="Watch Celta Vigo v Atlético Madrid"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6a1 1 0 0 0 1.5.86l11-6.8a1 1 0 0 0 0-1.72l-11-6.8A1 1 0 0 0 8 5.2z"></path></svg></button></div><div class="tl-perf" aria-hidden="true"></div><div class="tl-stub"><div class="nwl"><i></i>Added 2 h ago</div><div class="tl-rt"><span class="tl-wl">Watch score</span><span class="tl-sc"><b>4.0</b><i aria-hidden="true">🙂</i></span><span class="tl-vd">Casual watch</span><span class="tl-hl" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div><div class="tl-when">15:15 UK</div></div></article><article data-id="laliga-2026-12-20-rayo-vallecano" class="tl rv fbl in" data-hc="Rayo Vallecano" style="--h: #a68731; --d: 160ms;"><div class="tl-up"><div class="tl-top"><span class="tl-cr"><span class="tlc"><img src="../logos/teams/laliga-rayo-vallecano.png" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('RV'))"></span><span class="tlc"><img src="../logos/teams/laliga-malaga.png" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('MÁL'))"></span></span></div><div class="tl-nm" aria-label="Rayo Vallecano v Málaga"><b>Rayo Vallecano</b><b>v Málaga</b></div><button class="tl-pb" data-play="laliga-2026-12-20-rayo-vallecano" aria-label="Watch Rayo Vallecano v Málaga"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6a1 1 0 0 0 1.5.86l11-6.8a1 1 0 0 0 0-1.72l-11-6.8A1 1 0 0 0 8 5.2z"></path></svg></button></div><div class="tl-perf" aria-hidden="true"></div><div class="tl-stub"><div class="nwl"><i></i>Added 9 h ago</div><div class="tl-rt"><span class="tl-wl">Watch score</span><span class="tl-sc"><b>7.0</b><i aria-hidden="true">🍿</i></span><span class="tl-vd">Worth a watch</span><span class="tl-hl" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span></div><div class="tl-when">13:00 UK</div></div></article><article data-id="laliga-2026-12-19-barcelona" class="tl rv fbl" data-hc="Barcelona" style="--h: #997f18; --d: 200ms;"><div class="tl-up"><div class="tl-top"><span class="tl-cr"><span class="tlc"><img src="../logos/teams/laliga-barcelona.png" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('BAR'))"></span><span class="tlc"><img src="../logos/teams/laliga-real-sociedad.png" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('RS'))"></span></span></div><div class="tl-nm" aria-label="Barcelona v Real Sociedad"><b>Barcelona</b><b>v Real Sociedad</b></div><button class="tl-pb" data-play="laliga-2026-12-19-barcelona" aria-label="Watch Barcelona v Real Sociedad"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6a1 1 0 0 0 1.5.86l11-6.8a1 1 0 0 0 0-1.72l-11-6.8A1 1 0 0 0 8 5.2z"></path></svg></button></div><div class="tl-perf" aria-hidden="true"></div><div class="tl-stub"><div class="tl-rt"><span class="tl-wl">Watch score</span><span class="tl-sc"><b>6.0</b><i aria-hidden="true">🍿</i></span><span class="tl-vd">Worth a watch</span><span class="tl-hl" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i></span></div><div class="tl-when">20:00 UK</div></div></article><article data-id="laliga-2026-12-19-osasuna" class="tl rv fbl" data-hc="Osasuna" style="--h: #901e19; --d: 240ms;"><div class="tl-up"><div class="tl-top"><span class="tl-cr"><span class="tlc"><img src="../logos/teams/laliga-osasuna.png" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('OSA'))"></span><span class="tlc"><img src="../logos/teams/laliga-villarreal.png" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('VIL'))"></span></span></div><div class="tl-nm" aria-label="Osasuna v Villarreal"><b>Osasuna</b><b>v Villarreal</b></div><button class="tl-pb" data-play="laliga-2026-12-19-osasuna" aria-label="Watch Osasuna v Villarreal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6a1 1 0 0 0 1.5.86l11-6.8a1 1 0 0 0 0-1.72l-11-6.8A1 1 0 0 0 8 5.2z"></path></svg></button></div><div class="tl-perf" aria-hidden="true"></div><div class="tl-stub"><div class="tl-rt"><span class="tl-wl">Watch score</span><span class="tl-sc"><b>6.5</b><i aria-hidden="true">🍿</i></span><span class="tl-vd">Worth a watch</span><span class="tl-hl" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="pt"></i><i></i><i></i><i></i></span></div><div class="tl-when">17:30 UK</div></div></article></div></div></div></section><section class="opt"><h2>C. A gold footer strip</h2><p>A gold strip along the bottom of the ticket saying "Just added" with the upload age. The loudest option and easiest to spot when scrolling.</p><div class="cols"><div class="ph"><div class="cap">Phone, 390 px</div><iframe title="Phone view option C" src="new-highlight-badge.html#frame-C" width="390" height="760" style="border:0;max-width:100%;display:block"></iframe></div><div class="dt"><div class="cap">Desktop</div><div class="tl-grid"><article data-id="laliga-2026-12-20-celta-vigo" class="tl rv fbl in" data-hc="Celta Vigo" style="--h: #a63145; --d: 120ms;"><div class="tl-up"><div class="tl-top"><span class="tl-cr"><span class="tlc"><img src="../logos/teams/laliga-celta-vigo.png" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('CV'))"></span><span class="tlc"><img src="../logos/teams/laliga-atletico-madrid.png" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('AM'))"></span></span></div><div class="tl-nm" aria-label="Celta Vigo v Atlético Madrid"><b>Celta Vigo</b><b>v Atlético Madrid</b></div><button class="tl-pb" data-play="laliga-2026-12-20-celta-vigo" aria-label="Watch Celta Vigo v Atlético Madrid"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6a1 1 0 0 0 1.5.86l11-6.8a1 1 0 0 0 0-1.72l-11-6.8A1 1 0 0 0 8 5.2z"></path></svg></button></div><div class="tl-perf" aria-hidden="true"></div><div class="tl-stub"><div class="tl-rt"><span class="tl-wl">Watch score</span><span class="tl-sc"><b>4.0</b><i aria-hidden="true">🙂</i></span><span class="tl-vd">Casual watch</span><span class="tl-hl" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div><div class="tl-when">15:15 UK</div></div><div class="ftr"><i></i>Just added · 2 h ago</div></article><article data-id="laliga-2026-12-20-rayo-vallecano" class="tl rv fbl in" data-hc="Rayo Vallecano" style="--h: #a68731; --d: 160ms;"><div class="tl-up"><div class="tl-top"><span class="tl-cr"><span class="tlc"><img src="../logos/teams/laliga-rayo-vallecano.png" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('RV'))"></span><span class="tlc"><img src="../logos/teams/laliga-malaga.png" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('MÁL'))"></span></span></div><div class="tl-nm" aria-label="Rayo Vallecano v Málaga"><b>Rayo Vallecano</b><b>v Málaga</b></div><button class="tl-pb" data-play="laliga-2026-12-20-rayo-vallecano" aria-label="Watch Rayo Vallecano v Málaga"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6a1 1 0 0 0 1.5.86l11-6.8a1 1 0 0 0 0-1.72l-11-6.8A1 1 0 0 0 8 5.2z"></path></svg></button></div><div class="tl-perf" aria-hidden="true"></div><div class="tl-stub"><div class="tl-rt"><span class="tl-wl">Watch score</span><span class="tl-sc"><b>7.0</b><i aria-hidden="true">🍿</i></span><span class="tl-vd">Worth a watch</span><span class="tl-hl" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span></div><div class="tl-when">13:00 UK</div></div><div class="ftr"><i></i>Just added · 9 h ago</div></article><article data-id="laliga-2026-12-19-barcelona" class="tl rv fbl" data-hc="Barcelona" style="--h: #997f18; --d: 200ms;"><div class="tl-up"><div class="tl-top"><span class="tl-cr"><span class="tlc"><img src="../logos/teams/laliga-barcelona.png" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('BAR'))"></span><span class="tlc"><img src="../logos/teams/laliga-real-sociedad.png" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('RS'))"></span></span></div><div class="tl-nm" aria-label="Barcelona v Real Sociedad"><b>Barcelona</b><b>v Real Sociedad</b></div><button class="tl-pb" data-play="laliga-2026-12-19-barcelona" aria-label="Watch Barcelona v Real Sociedad"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6a1 1 0 0 0 1.5.86l11-6.8a1 1 0 0 0 0-1.72l-11-6.8A1 1 0 0 0 8 5.2z"></path></svg></button></div><div class="tl-perf" aria-hidden="true"></div><div class="tl-stub"><div class="tl-rt"><span class="tl-wl">Watch score</span><span class="tl-sc"><b>6.0</b><i aria-hidden="true">🍿</i></span><span class="tl-vd">Worth a watch</span><span class="tl-hl" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i></span></div><div class="tl-when">20:00 UK</div></div></article><article data-id="laliga-2026-12-19-osasuna" class="tl rv fbl" data-hc="Osasuna" style="--h: #901e19; --d: 240ms;"><div class="tl-up"><div class="tl-top"><span class="tl-cr"><span class="tlc"><img src="../logos/teams/laliga-osasuna.png" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('OSA'))"></span><span class="tlc"><img src="../logos/teams/laliga-villarreal.png" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('VIL'))"></span></span></div><div class="tl-nm" aria-label="Osasuna v Villarreal"><b>Osasuna</b><b>v Villarreal</b></div><button class="tl-pb" data-play="laliga-2026-12-19-osasuna" aria-label="Watch Osasuna v Villarreal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6a1 1 0 0 0 1.5.86l11-6.8a1 1 0 0 0 0-1.72l-11-6.8A1 1 0 0 0 8 5.2z"></path></svg></button></div><div class="tl-perf" aria-hidden="true"></div><div class="tl-stub"><div class="tl-rt"><span class="tl-wl">Watch score</span><span class="tl-sc"><b>6.5</b><i aria-hidden="true">🍿</i></span><span class="tl-vd">Worth a watch</span><span class="tl-hl" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="pt"></i><i></i><i></i><i></i></span></div><div class="tl-when">17:30 UK</div></div></article></div></div></div></section>
+<p class="note">Real tickets copied from the test site. In the app the flag would disappear 12 hours after upload.</p></div><script>
+const h=location.hash;
+if(h.startsWith('#frame-')){const o=h.slice(7);const sec=document.querySelectorAll('.opt')['ABC'.indexOf(o)];const g=sec.querySelector('.tl-grid').cloneNode(true);document.body.innerHTML='';document.body.style.padding='12px';document.body.appendChild(g)}
+addEventListener('message',e=>{if(e.data&&e.data.theme)document.documentElement.dataset.theme=e.data.theme});
+function setT(t){document.documentElement.dataset.theme=t;document.querySelectorAll('iframe').forEach(f=>f.contentWindow.postMessage({theme:t},'*'))}
+</script></body></html>
