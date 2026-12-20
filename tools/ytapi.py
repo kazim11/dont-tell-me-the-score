@@ -34,7 +34,7 @@ def details(ids):
         for v in d.get('items', []):
             rr = v['contentDetails'].get('regionRestriction', {})
             out[v['id']] = dict(title=v['snippet']['title'], ch=v['snippet']['channelTitle'], chid=v['snippet']['channelId'],
-                                pub=v['snippet']['publishedAt'], len=iso_secs(v['contentDetails']['duration']),
+                                pub=v['snippet']['publishedAt'], len=iso_secs(v['contentDetails'].get('duration')),
                                 embeddable=v['status'].get('embeddable', False), privacy=v['status']['privacyStatus'],
                                 allowed=rr.get('allowed'), blocked=rr.get('blocked'),
                                 live=v['snippet'].get('liveBroadcastContent', 'none'))

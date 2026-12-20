@@ -43,7 +43,7 @@ def match(v, f, names=True):
     if not date_ok(v['title'], f): return False
     F.d_sport = f['sport']
     if names and not (F.has(v['title'], f['home']) and F.has(v['title'], f['away'])): return False
-    if f['sport'] == 'nba' and 'full game' not in t: return False
+    if f['sport'] == 'nba' and 'full game' not in t and not ('highlight' in t and v['len'] >= 300): return False  # other channels (team, ESPN) may word it 'game highlights'; player clips are under 5 minutes
     if f['sport'] == 'nfl':  # only the official 'Game Highlights' for this week (titles hold week numbers, never results)
         if 'highlights' not in t or 'full game' in t: return False
         w = re.search(r'week (\d+)', t)
@@ -69,6 +69,48 @@ def one_team_fallback(f, pool, fixtures):
         if others: continue
         out.append((i, v))
     return out
+
+def second_pass(d, only, depth, everything=False):
+    """Kazim 20 Dec: every played game should have two sources. For games with fewer than two distinct channels, search the
+    universal extra channels first (sources.json extra_ids), then the two clubs' own channels (_teams). Existing links stay.
+    Adds at most the longest video per channel. Prints game ids and counts only."""
+    teams = _SRCJ.get('_teams', {}); cache = {}; today = datetime.date.today()
+    def pool_of(chid, deep=150):
+        if chid not in cache:
+            try: cache[chid] = {i: v for i, v in details(playlist_ids('UU' + chid[2:], (deep if depth >= 400 else min(deep, 100)))).items() if v['chid'] == chid}
+            except SystemExit: cache[chid] = {}; print('channel without readable uploads:', chid)  # e.g. a channel with no public uploads
+        return cache[chid]
+    got = {}
+    for f in d['fixtures']:
+        sp = f['sport']
+        if f['state'] != 'done' or sp not in only: continue
+        if not everything and (today - datetime.date.fromisoformat(f['date'])).days > 21: continue
+        vids = list(f.get('vids') or [])
+        if f.get('vid') and not vids: vids = [{'id': f['vid'], 'src': '?', 'len': 0}]
+        have = {e['src'] for e in vids}
+        if len(have) >= 2: continue
+        def add(chids, label, deep=300):
+            for chid in chids:
+                if len({e['src'] for e in vids}) >= 2 and label == 'team': return
+                best = None
+                for i, v in pool_of(chid, deep).items():
+                    src = NICE.get(v['ch'], v['ch'])
+                    if src in {e['src'] for e in vids} or i in {e['id'] for e in vids}: continue
+                    if not match(v, f) or not uk_ok(v) or i in BLOCKED or v['ch'] in NO_EMBED: continue
+                    if best is None or v['len'] > best[1]['len']: best = (i, v)
+                if best and embed_ok(best[0]):
+                    vids.append({'id': best[0], 'src': NICE.get(best[1]['ch'], best[1]['ch']), 'len': best[1]['len']}); got[label] = got.get(label, 0) + 1
+        F.d_sport = sp
+        add(SRC[sp].get('extra_ids', []), 'universal', 600)  # big channels upload dozens of videos a day, so read deeper
+        if len({e['src'] for e in vids}) < 2:
+            add([teams.get(sp, {}).get(t) for t in (f['home'], f['away']) if teams.get(sp, {}).get(t)], 'team')
+        if len(vids) > len(f.get('vids') or []):
+            vids.sort(key=lambda e: (e['id'] in BLOCKED, -e['len']))
+            f['vids'] = vids; f['vid'] = vids[0]['id']
+            keep_ext = [x for x in (f.get('ext') or []) if x.get('src') != 'YouTube']  # a playable video replaces the external YouTube link
+            if keep_ext: f['ext'] = keep_ext
+            else: f.pop('ext', None)
+    print('second sources added', got)
 
 if __name__ == '__main__':
     data = sys.argv[1]; args = [a for a in sys.argv[2:] if not a.startswith('--')]
@@ -104,6 +146,7 @@ if __name__ == '__main__':
         top = keep[0]['len'] // 60 if keep else None
         flag = 'NONE' if not keep else ('SHORT' if keep[0]['len'] < 600 else 'ok')
         print(f['id'], flag, [(e['src'], e['len'] // 60) for e in keep], 'blocked-by-api:', len(dropped.get(f['id'], [])))
+    if '--no-second' not in sys.argv: second_pass(d, only, depth, '--all-second' in sys.argv)
     if '--write' in sys.argv:
         d['updated'] = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
         json.dump(d, open(data, 'w'), ensure_ascii=False, indent=1); print('written')

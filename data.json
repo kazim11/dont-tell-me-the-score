@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T08:29:20Z",
+ "updated": "2026-12-20T08:39:04Z",
  "sports": [
   {
    "key": "laliga",
@@ -59,6 +59,11 @@
      "len": 544
     },
     {
+     "id": "ymY6c0bP5iE",
+     "src": "Atlético de Madrid",
+     "len": 320
+    },
+    {
      "id": "WlcZM86k92M",
      "src": "Premier Sports",
      "len": 115
@@ -81,8 +86,14 @@
    "story": "Friday night at the Martínez Valero opens Matchday 16. Table: Elche are 19th on 11 points and need a lift, while Sevilla sit 5th on 25, pushing for Europe. Head-to-head: Last 5 meetings, Sevilla won 2, 3 drawn. Most recent, January 2026: a draw.",
    "score": 3.0,
    "ko": "2026-12-11T20:00:00Z",
-   "vids": [],
-   "vid": ""
+   "vids": [
+    {
+     "id": "zuRmDy7yuUg",
+     "src": "Sevilla FC",
+     "len": 762
+    }
+   ],
+   "vid": "zuRmDy7yuUg"
   },
   {
    "sport": "laliga",
@@ -159,12 +170,17 @@
    "ko": "2026-12-12T20:00:00Z",
    "vids": [
     {
+     "id": "utFeSJ4Ii8I",
+     "src": "Real Betis Balompié",
+     "len": 925
+    },
+    {
      "id": "EmHkSM6SlKk",
      "src": "ESPN UK",
      "len": 511
     }
    ],
-   "vid": "EmHkSM6SlKk"
+   "vid": "utFeSJ4Ii8I"
   },
   {
    "sport": "laliga",
@@ -186,6 +202,11 @@
      "id": "xsM-clkyf8c",
      "src": "Premier Sports",
      "len": 365
+    },
+    {
+     "id": "ViiYUsmSvsM",
+     "src": "Villarreal CF",
+     "len": 239
     }
    ],
    "ko": "2026-12-12T15:15:00Z"
@@ -204,8 +225,13 @@
    "rating": 4,
    "story": "Valencia make the trip to the Metropolitano. Table: Atlético are 3rd on 34 points, chasing the top two, and Valencia are 15th on 16, keen to stay clear of the bottom three. Head-to-head: Last 5 meetings, Atlético Madrid won 5. Most recent, May 2026: Atlético Madrid won.",
    "score": 8.0,
-   "vid": "xp3-4_XX6Wg",
+   "vid": "9XJrmUOowoQ",
    "vids": [
+    {
+     "id": "9XJrmUOowoQ",
+     "src": "Atlético de Madrid",
+     "len": 371
+    },
     {
      "id": "xp3-4_XX6Wg",
      "src": "Premier Sports",
@@ -221,7 +247,7 @@
    "away": "Athletic Club",
    "comp": "La Liga",
    "state": "done",
-   "vid": "Y29cR5vm5Co",
+   "vid": "A-AQBuBSSis",
    "id": "laliga-2026-12-13-deportivo",
    "week": 16,
    "num": 7,
@@ -230,6 +256,11 @@
    "story": "Athletic Club travel to Riazor, Deportivo's home on the Atlantic seafront. Table: Deportivo are 12th on 18 points and Athletic 7th on 23, eyeing a European place. Head-to-head: Last 5 meetings, Deportivo La Coruña won 1, Athletic Club won 3, 1 draw. Most recent, April 2018: Deportivo La Coruña won.",
    "score": 5.3,
    "vids": [
+    {
+     "id": "A-AQBuBSSis",
+     "src": "RC Deportivo",
+     "len": 653
+    },
     {
      "id": "Y29cR5vm5Co",
      "src": "Premier Sports",
@@ -258,6 +289,11 @@
      "id": "eFlzdKct01o",
      "src": "Premier Sports",
      "len": 484
+    },
+    {
+     "id": "an9PI50Rtns",
+     "src": "Real Madrid",
+     "len": 187
     }
    ],
    "ko": "2026-12-13T20:00:00Z"
@@ -282,6 +318,11 @@
      "id": "G6bmjjHR6Uc",
      "src": "Premier Sports",
      "len": 338
+    },
+    {
+     "id": "2MguxYv3zc0",
+     "src": "Getafe C.F.",
+     "len": 180
     }
    ],
    "ko": "2026-12-13T17:30:00Z"
@@ -301,8 +342,19 @@
    "story": "Monday night closes Matchday 16 in Barcelona. Table: Espanyol are 14th on 17 points and Celta 16th on 13, so both want breathing space above the bottom three. Head-to-head: Last 5 meetings, Espanyol won 3, Celta Vigo won 1, 1 draw. Most recent, February 2026: a draw.",
    "score": 6.0,
    "ko": "2026-12-14T20:00:00Z",
-   "vids": [],
-   "vid": ""
+   "vids": [
+    {
+     "id": "_KQTln84OaI",
+     "src": "RCD Espanyol de Barcelona",
+     "len": 320
+    },
+    {
+     "id": "n4eZg3Lkfag",
+     "src": "RC Celta",
+     "len": 191
+    }
+   ],
+   "vid": "_KQTln84OaI"
   },
   {
    "sport": "laliga",
@@ -319,12 +371,17 @@
    "story": "Racing Santander, one of the ten founding clubs of La Liga back in 1929, head south to the Ramón Sánchez-Pizjuán. A Saturday lunchtime start in Seville. Table: Sevilla sit 5th on 26 points, chasing a European place. Racing are 10th on 21. Head-to-head: Last 5 meetings, Sevilla won 2, Racing Santander won 2, 1 draw. Most recent, December 2013: Racing Santander won.",
    "vids": [
     {
+     "id": "YBpGYIFGoTA",
+     "src": "Sevilla FC",
+     "len": 678
+    },
+    {
      "id": "jyed6Cke-VM",
      "src": "Premier Sports",
      "len": 399
     }
    ],
-   "vid": "jyed6Cke-VM",
+   "vid": "YBpGYIFGoTA",
    "rating": 2,
    "score": 5.9
   },
@@ -343,12 +400,17 @@
    "story": "Two of Spain's oldest clubs meet at Mestalla, Valencia's home since 1923. Espanyol, founded in 1900, make the trip down the Mediterranean coast from Barcelona. Table: a scrap near the bottom half. Espanyol are 13th on 18 points and Valencia 15th on 17, so a win lifts either clear of trouble. Head-to-head: Last 5 meetings, Valencia won 1, 4 drawn. Most recent, January 2026: Valencia won.",
    "vids": [
     {
+     "id": "zVaEPzj83dg",
+     "src": "Valencia CF",
+     "len": 406
+    },
+    {
      "id": "OkwpHfDi9Yw",
      "src": "Premier Sports",
      "len": 300
     }
    ],
-   "vid": "OkwpHfDi9Yw",
+   "vid": "zVaEPzj83dg",
    "rating": 1,
    "score": 2.0
   },
@@ -367,12 +429,17 @@
    "story": "El Sadar in Pamplona is one of the tightest, loudest grounds in Spain, with fans right on top of the pitch. Villarreal, the Yellow Submarine, come from a town of only around 50,000 people. Table: Villarreal are 8th on 24 points, level with 7th. Osasuna are 12th on 19. Head-to-head: Last 5 meetings, Villarreal won 2, 3 drawn. Most recent, January 2026: a draw.",
    "vids": [
     {
+     "id": "L82aKBSTaCE",
+     "src": "Villarreal CF",
+     "len": 521
+    },
+    {
      "id": "r8jZPhz2x6o",
      "src": "Premier Sports",
      "len": 441
     }
    ],
-   "vid": "r8jZPhz2x6o",
+   "vid": "L82aKBSTaCE",
    "rating": 3,
    "score": 7.0
   },
@@ -394,6 +461,11 @@
      "id": "mW3jn8k9kRQ",
      "src": "ESPN UK",
      "len": 653
+    },
+    {
+     "id": "dnrP90hkw84",
+     "src": "FC Barcelona",
+     "len": 191
     }
    ],
    "vid": "mW3jn8k9kRQ",
@@ -586,6 +658,11 @@
      "id": "nvci52pEHBE",
      "src": "Gametime Highlights",
      "len": 585
+    },
+    {
+     "id": "NfiNFUUBdaI",
+     "src": "Phoenix Suns",
+     "len": 475
     }
    ],
    "ko": "2026-12-17T00:00:00Z"
@@ -630,6 +707,11 @@
      "id": "ksCsv6ObS30",
      "src": "Gametime Highlights",
      "len": 593
+    },
+    {
+     "id": "8xzzhJP0EGs",
+     "src": "Indiana Pacers",
+     "len": 294
     }
    ],
    "ko": "2026-12-17T00:00:00Z"
@@ -734,8 +816,13 @@
    "rating": 1,
    "story": "Cleveland visit Kia Center for an Eastern Conference game. Records before tip-off: Orlando 13-11 and Cleveland 10-16. Head-to-head: Season series Magic lead 1-0 before tip-off; Magic won the last meeting in December 2026.",
    "score": 3.6,
-   "vid": "E2QwU8UG-gs",
+   "vid": "m18xUe8PVLM",
    "vids": [
+    {
+     "id": "m18xUe8PVLM",
+     "src": "Orlando Magic",
+     "len": 605
+    },
     {
      "id": "E2QwU8UG-gs",
      "src": "Gametime Highlights",
@@ -933,12 +1020,17 @@
    "story": "Orlando Magic visit Brooklyn Nets. Records before tip-off: Brooklyn Nets 9-17 and Orlando Magic 13-12. Head-to-head: Second meeting of the season.",
    "vids": [
     {
+     "id": "9AGj2LGPZfM",
+     "src": "Orlando Magic",
+     "len": 606
+    },
+    {
      "id": "02c6FGAsr1E",
      "src": "Gametime Highlights",
      "len": 559
     }
    ],
-   "vid": "02c6FGAsr1E",
+   "vid": "9AGj2LGPZfM",
    "rating": 3,
    "score": 6.4
   },
@@ -1024,6 +1116,11 @@
      "id": "d4CnoPTCuuQ",
      "src": "Gametime Highlights",
      "len": 593
+    },
+    {
+     "id": "90hRBKtNcdg",
+     "src": "Phoenix Suns",
+     "len": 480
     }
    ],
    "vid": "d4CnoPTCuuQ",
@@ -1127,7 +1224,7 @@
    "away": "Feyenoord Rotterdam",
    "comp": "Champions League",
    "state": "done",
-   "vid": "4BwN-TznOzA",
+   "vid": "djgVdEDyNcE",
    "season": "2026-27",
    "week": 6,
    "story": "Feyenoord Rotterdam visit Viking Stadion. Table: in the 36-team league phase, Viking FK are 27th on 4 points, outside the knockout places, and Feyenoord Rotterdam are 32nd on 3, outside the knockout places.",
@@ -1135,6 +1232,11 @@
    "rating": 2,
    "score": 5.0,
    "vids": [
+    {
+     "id": "djgVdEDyNcE",
+     "src": "Feyenoord",
+     "len": 483
+    },
     {
      "id": "4BwN-TznOzA",
      "src": "TNT Sports Football",
@@ -1151,7 +1253,7 @@
    "away": "Sabah FK",
    "comp": "Champions League",
    "state": "done",
-   "vid": "7yLpSD8DBpk",
+   "vid": "BP5MUjm_HQo",
    "season": "2026-27",
    "week": 6,
    "story": "Sabah FK visit Estadio de la Cerámica. Table: in the 36-team league phase, Villarreal are 24th on 6 points, in the play-off places, and Sabah FK are 33rd on 3, outside the knockout places.",
@@ -1159,6 +1261,11 @@
    "rating": 2,
    "score": 5.9,
    "vids": [
+    {
+     "id": "BP5MUjm_HQo",
+     "src": "Villarreal CF",
+     "len": 761
+    },
     {
      "id": "7yLpSD8DBpk",
      "src": "TNT Sports Football",
@@ -1192,6 +1299,11 @@
      "id": "-x3Zbvk5f9k",
      "src": "TNT Sports Football",
      "len": 310
+    },
+    {
+     "id": "VFueLaNVc2Y",
+     "src": "Galatasaray",
+     "len": 269
     }
    ]
   },
@@ -1216,6 +1328,11 @@
      "id": "ho_Sf6_9vlw",
      "src": "TNT Sports Football",
      "len": 216
+    },
+    {
+     "id": "Zha4ERABliQ",
+     "src": "AS Roma",
+     "len": 120
     }
    ]
   },
@@ -1228,7 +1345,7 @@
    "away": "Paris Saint-Germain",
    "comp": "Champions League",
    "state": "done",
-   "vid": "PEQM5FtBy1s",
+   "vid": "mj178s-ZzGI",
    "season": "2026-27",
    "week": 6,
    "story": "Paris Saint-Germain visit Villa Park. Table: in the 36-team league phase, Aston Villa are 11th on 9 points, in the play-off places, and Paris Saint-Germain are 2nd on 13, in the top eight, on course for the last 16. Head-to-head: Last 3 meetings, Aston Villa won 1, Paris Saint-Germain won 2. Most recent, August 2026: Paris Saint-Germain won.",
@@ -1236,6 +1353,11 @@
    "rating": 3,
    "score": 7.0,
    "vids": [
+    {
+     "id": "mj178s-ZzGI",
+     "src": "CBS Sports Golazo",
+     "len": 564
+    },
     {
      "id": "PEQM5FtBy1s",
      "src": "TNT Sports Football",
@@ -1252,7 +1374,7 @@
    "away": "Manchester City",
    "comp": "Champions League",
    "state": "done",
-   "vid": "kByPhIpJ7jA",
+   "vid": "sy_yaDOl3cY",
    "season": "2026-27",
    "week": 6,
    "story": "Manchester City visit Spotify Camp Nou. Table: in the 36-team league phase, Barcelona are 4th on 12 points, in the top eight, on course for the last 16, and Manchester City are 8th on 10, in the top eight, on course for the last 16. Head-to-head: Last 5 meetings, Barcelona won 3, Manchester City won 1, 1 draw. Most recent, July 2024: Barcelona won.",
@@ -1260,6 +1382,11 @@
    "rating": 4,
    "score": 8.9,
    "vids": [
+    {
+     "id": "sy_yaDOl3cY",
+     "src": "CBS Sports Golazo",
+     "len": 531
+    },
     {
      "id": "kByPhIpJ7jA",
      "src": "TNT Sports Football",
@@ -1276,7 +1403,7 @@
    "away": "Slavia Prague",
    "comp": "Champions League",
    "state": "done",
-   "vid": "pVaN5GxS0c4",
+   "vid": "20duzs1AoMk",
    "season": "2026-27",
    "week": 6,
    "story": "Slavia Prague visit Allianz Arena. Table: in the 36-team league phase, Bayern Munich are 16th on 8 points, in the play-off places, and Slavia Prague are 35th on 1, outside the knockout places.",
@@ -1284,6 +1411,11 @@
    "rating": 3,
    "score": 7.9,
    "vids": [
+    {
+     "id": "20duzs1AoMk",
+     "src": "CBS Sports Golazo",
+     "len": 626
+    },
     {
      "id": "pVaN5GxS0c4",
      "src": "TNT Sports Football",
@@ -1300,7 +1432,7 @@
    "away": "RB Leipzig",
    "comp": "Champions League",
    "state": "done",
-   "vid": "n-NTrN7hK6c",
+   "vid": "Fjrb3enwLfU",
    "season": "2026-27",
    "week": 6,
    "story": "RB Leipzig visit Old Trafford. Table: in the 36-team league phase, Manchester United are 20th on 7 points, in the play-off places, and RB Leipzig are 25th on 6, outside the knockout places. Head-to-head: Last 2 meetings, Manchester United won 1, RB Leipzig won 1. Most recent, December 2020: RB Leipzig won.",
@@ -1308,6 +1440,11 @@
    "rating": 2,
    "score": 4.5,
    "vids": [
+    {
+     "id": "Fjrb3enwLfU",
+     "src": "CBS Sports Golazo",
+     "len": 583
+    },
     {
      "id": "n-NTrN7hK6c",
      "src": "TNT Sports Football",
@@ -1336,6 +1473,11 @@
      "id": "ggkEJsrw2AM",
      "src": "TNT Sports Football",
      "len": 355
+    },
+    {
+     "id": "oAgXyujJ3T0",
+     "src": "Club Brugge",
+     "len": 132
     }
    ]
   },
@@ -1360,6 +1502,11 @@
      "id": "jgLh6rg-Tc0",
      "src": "TNT Sports Football",
      "len": 228
+    },
+    {
+     "id": "bqxGxhXFkfo",
+     "src": "Real Betis Balompié",
+     "len": 181
     }
    ]
   },
@@ -1384,6 +1531,11 @@
      "id": "k4nuNwmZSwY",
      "src": "TNT Sports Football",
      "len": 348
+    },
+    {
+     "id": "lQr451hXJLY",
+     "src": "ŠK Slovan Bratislava",
+     "len": 120
     }
    ]
   },
@@ -1396,7 +1548,7 @@
    "away": "Real Madrid",
    "comp": "Champions League",
    "state": "done",
-   "vid": "GaA5It0Y-ZM",
+   "vid": "VnGhvY1eJ8c",
    "season": "2026-27",
    "week": 6,
    "story": "Real Madrid visit Emirates Stadium. Table: in the 36-team league phase, Arsenal are 7th on 11 points, in the top eight, on course for the last 16, and Real Madrid are 2nd on 15, in the top eight, on course for the last 16. Head-to-head: Last 5 meetings, Arsenal won 3, Real Madrid won 1, 1 draw. Most recent, April 2025: Arsenal won.",
@@ -1404,6 +1556,11 @@
    "rating": 4,
    "score": 8.0,
    "vids": [
+    {
+     "id": "VnGhvY1eJ8c",
+     "src": "CBS Sports Golazo",
+     "len": 1294
+    },
     {
      "id": "GaA5It0Y-ZM",
      "src": "TNT Sports Football",
@@ -1432,6 +1589,11 @@
      "id": "janPwj57o9M",
      "src": "TNT Sports Football",
      "len": 269
+    },
+    {
+     "id": "eKCOeBiqLPI",
+     "src": "CBS Sports Golazo",
+     "len": 69
     }
    ]
   },
@@ -1444,7 +1606,7 @@
    "away": "Fenerbahce",
    "comp": "Champions League",
    "state": "done",
-   "vid": "EqgsWhRSxZ0",
+   "vid": "4NRx81qPv2Q",
    "season": "2026-27",
    "week": 6,
    "story": "Fenerbahce visit Raiffeisen Arena (Linz). Table: in the 36-team league phase, LASK Linz are 27th on 6 points, outside the knockout places, and Fenerbahce are 18th on 8, in the play-off places. Head-to-head: One previous meeting, July 2026: Fenerbahce won.",
@@ -1452,6 +1614,11 @@
    "rating": 3,
    "score": 6.5,
    "vids": [
+    {
+     "id": "4NRx81qPv2Q",
+     "src": "Fenerbahçe SK",
+     "len": 661
+    },
     {
      "id": "EqgsWhRSxZ0",
      "src": "TNT Sports Football",
@@ -1480,6 +1647,11 @@
      "id": "ySiNT5XiSEQ",
      "src": "TNT Sports Football",
      "len": 248
+    },
+    {
+     "id": "whkYsVYioJs",
+     "src": "RCLens",
+     "len": 137
     }
    ]
   },
@@ -1504,6 +1676,11 @@
      "id": "N5Lo6_1lw5A",
      "src": "TNT Sports Football",
      "len": 365
+    },
+    {
+     "id": "bXR59w-EZdA",
+     "src": "CBS Sports Golazo",
+     "len": 72
     }
    ]
   },
@@ -1516,7 +1693,7 @@
    "away": "Atlético Madrid",
    "comp": "Champions League",
    "state": "done",
-   "vid": "HeAQamQba3E",
+   "vid": "Xa-4HJREP2I",
    "season": "2026-27",
    "week": 6,
    "story": "Atlético Madrid visit Philips Stadion. Table: in the 36-team league phase, PSV Eindhoven are 31st on 4 points, outside the knockout places, and Atlético Madrid are 21st on 7, in the play-off places. Head-to-head: Last 5 meetings, Atlético Madrid won 4, 1 draw. Most recent, December 2025: Atlético Madrid won.",
@@ -1524,6 +1701,11 @@
    "rating": 2,
    "score": 5.4,
    "vids": [
+    {
+     "id": "Xa-4HJREP2I",
+     "src": "PSV",
+     "len": 460
+    },
     {
      "id": "HeAQamQba3E",
      "src": "TNT Sports Football",
@@ -1564,7 +1746,7 @@
    "away": "Brentford",
    "comp": "Premier League",
    "state": "done",
-   "vid": "VHh5iRImTiw",
+   "vid": "ZTKVDZIgpo4",
    "season": "2026-27",
    "week": 15,
    "story": "Brentford visit Craven Cottage. This is a West London derby. Table: Fulham are 16th on 13 points and Brentford are 6th on 22. Head-to-head: Last 5 meetings, Fulham won 3, 2 drawn. Most recent, April 2026: a draw.",
@@ -1572,6 +1754,11 @@
    "rating": 2,
    "score": 4.8,
    "vids": [
+    {
+     "id": "ZTKVDZIgpo4",
+     "src": "Brentford Football Club",
+     "len": 426
+    },
     {
      "id": "VHh5iRImTiw",
      "src": "Sky Sports Premier League",
@@ -1624,6 +1811,11 @@
      "id": "HPXkPNdYqPU",
      "src": "Sky Sports Premier League",
      "len": 194
+    },
+    {
+     "id": "HIbQHWbTdYI",
+     "src": "Liverpool FC",
+     "len": 120
     }
    ]
   },
@@ -1665,7 +1857,7 @@
    "away": "AFC Bournemouth",
    "comp": "Premier League",
    "state": "done",
-   "vid": "33rDDQhGNB8",
+   "vid": "a6osL0MxhjE",
    "season": "2026-27",
    "week": 15,
    "story": "AFC Bournemouth visit Emirates Stadium. Table: Arsenal are 1st on 31 points and AFC Bournemouth are 8th on 22. Head-to-head: Last 5 meetings, Arsenal won 2, AFC Bournemouth won 3. Most recent, April 2026: AFC Bournemouth won.",
@@ -1673,6 +1865,11 @@
    "rating": 5,
    "score": 9.0,
    "vids": [
+    {
+     "id": "a6osL0MxhjE",
+     "src": "Arsenal",
+     "len": 600
+    },
     {
      "id": "33rDDQhGNB8",
      "src": "Sky Sports Premier League",
@@ -1727,7 +1924,7 @@
    "away": "Nottingham Forest",
    "comp": "Premier League",
    "state": "done",
-   "vid": "cv8KIaaxmHk",
+   "vid": "S5YThjAXWDg",
    "season": "2026-27",
    "week": 15,
    "story": "Nottingham Forest visit Stadium of Light. Table: Sunderland are 17th on 12 points and Nottingham Forest are 15th on 14. Head-to-head: Last 5 meetings, Sunderland won 2, Nottingham Forest won 2, 1 draw. Most recent, April 2026: Nottingham Forest won.",
@@ -1735,6 +1932,11 @@
    "rating": 3,
    "score": 6.0,
    "vids": [
+    {
+     "id": "S5YThjAXWDg",
+     "src": "Sunderland AFC",
+     "len": 646
+    },
     {
      "id": "cv8KIaaxmHk",
      "src": "Sky Sports Premier League",
@@ -1758,7 +1960,7 @@
    "away": "Aston Villa",
    "comp": "Premier League",
    "state": "done",
-   "vid": "ABDt8BrBzow",
+   "vid": "AauDES0NhiI",
    "season": "2026-27",
    "week": 15,
    "story": "Aston Villa visit Coventry Building Society Arena. Table: Coventry City are 15th on 15 points and Aston Villa are 12th on 19. Head-to-head: One previous meeting, September 2026: Aston Villa won.",
@@ -1766,6 +1968,11 @@
    "rating": 3,
    "score": 7.5,
    "vids": [
+    {
+     "id": "AauDES0NhiI",
+     "src": "Aston Villa Football Club",
+     "len": 684
+    },
     {
      "id": "ABDt8BrBzow",
      "src": "Sky Sports Premier League",
@@ -1789,7 +1996,7 @@
    "away": "Manchester United",
    "comp": "Premier League",
    "state": "done",
-   "vid": "Vb5cnBk47A4",
+   "vid": "HBBujq78fD4",
    "season": "2026-27",
    "week": 15,
    "story": "Manchester United visit Selhurst Park. Table: Crystal Palace are 20th on 8 points and Manchester United are 19th on 11. Points matter at the wrong end of the table. Head-to-head: Last 5 meetings, Crystal Palace won 2, Manchester United won 2, 1 draw. Most recent, March 2026: Manchester United won.",
@@ -1797,6 +2004,11 @@
    "rating": 3,
    "score": 6.8,
    "vids": [
+    {
+     "id": "HBBujq78fD4",
+     "src": "NBC Sports",
+     "len": 262
+    },
     {
      "id": "Vb5cnBk47A4",
      "src": "Sky Sports Premier League",
@@ -1820,7 +2032,7 @@
    "away": "Tottenham Hotspur",
    "comp": "Premier League",
    "state": "done",
-   "vid": "tDR5SoVwB_U",
+   "vid": "1I-131hLOtE",
    "season": "2026-27",
    "week": 15,
    "story": "Tottenham Hotspur visit The MKM Stadium. Table: Hull City are 11th on 21 points and Tottenham Hotspur are 12th on 20. Head-to-head: Last 5 meetings, Tottenham Hotspur won 4, 1 draw. Most recent, May 2017: Tottenham Hotspur won.",
@@ -1828,6 +2040,11 @@
    "rating": 1,
    "score": 3.6,
    "vids": [
+    {
+     "id": "1I-131hLOtE",
+     "src": "NBC Sports",
+     "len": 544
+    },
     {
      "id": "tDR5SoVwB_U",
      "src": "Sky Sports Premier League",
@@ -1861,6 +2078,11 @@
      "id": "2X-r8p1ilW0",
      "src": "Sky Sports Premier League",
      "len": 190
+    },
+    {
+     "id": "b1yMLYz7RPk",
+     "src": "Newcastle United",
+     "len": 144
     }
    ],
    "rating": 3,
@@ -1913,12 +2135,17 @@
    "away": "Fulham",
    "comp": "Premier League",
    "state": "done",
-   "vid": "Zd9LD0wdTfs",
+   "vid": "jNvRY4uc3QM",
    "season": "2026-27",
    "week": 16,
    "story": "Fulham visit Elland Road. Table: Leeds United are 7th on 24 points and Fulham are 16th on 13. Head-to-head: Last 5 meetings, Leeds United won 1, Fulham won 4. Most recent, January 2026: Leeds United won.",
    "num": 3,
    "vids": [
+    {
+     "id": "jNvRY4uc3QM",
+     "src": "Leeds United Official",
+     "len": 347
+    },
     {
      "id": "Zd9LD0wdTfs",
      "src": "Sky Sports Premier League",
@@ -1944,12 +2171,17 @@
    "away": "Hull City",
    "comp": "Premier League",
    "state": "done",
-   "vid": "If3JU0X_cL4",
+   "vid": "V6rtZOyq7v4",
    "season": "2026-27",
    "week": 16,
    "story": "Hull City visit Etihad Stadium. Table: Manchester City are 2nd on 28 points and Hull City are 6th on 24. Head-to-head: Last 5 meetings, Manchester City won 4, 1 draw. Most recent, April 2017: Manchester City won.",
    "num": 4,
    "vids": [
+    {
+     "id": "V6rtZOyq7v4",
+     "src": "Man City",
+     "len": 1010
+    },
     {
      "id": "If3JU0X_cL4",
      "src": "Sky Sports Premier League",
@@ -1985,6 +2217,11 @@
      "id": "igv4Hx12bVk",
      "src": "Sky Sports Premier League",
      "len": 200
+    },
+    {
+     "id": "5TaTtFuYUQo",
+     "src": "NBC Sports",
+     "len": 165
     }
    ],
    "rating": 5,
@@ -2375,7 +2612,7 @@
    "away": "Crystal Palace",
    "comp": "Premier League",
    "state": "done",
-   "vid": "JGD7spMUw7c",
+   "vid": "KiKsF7pZyp0",
    "season": "2026-27",
    "week": 13,
    "story": "Crystal Palace visit Stamford Bridge. This is a London derby. Table: Chelsea are 11th on 16 points and Crystal Palace are 20th on 7. Head-to-head: Last 5 meetings, Chelsea won 2, 3 drawn. Most recent, January 2026: Chelsea won.",
@@ -2383,6 +2620,11 @@
    "rating": 4,
    "score": 8.0,
    "vids": [
+    {
+     "id": "KiKsF7pZyp0",
+     "src": "Chelsea Football Club",
+     "len": 594
+    },
     {
      "id": "JGD7spMUw7c",
      "src": "Sky Sports Premier League",
@@ -2411,6 +2653,11 @@
      "id": "zyKFTdDde7o",
      "src": "Sky Sports Premier League",
      "len": 189
+    },
+    {
+     "id": "fnETTWkYjAY",
+     "src": "Hull City",
+     "len": 121
     }
    ]
   },
@@ -2423,7 +2670,7 @@
    "away": "Sunderland",
    "comp": "Premier League",
    "state": "done",
-   "vid": "hRdVoQOVDlg",
+   "vid": "6KT6G7dpt1Q",
    "season": "2026-27",
    "week": 13,
    "story": "Sunderland visit Anfield. Table: Liverpool are 4th on 22 points and Sunderland are 18th on 9. Head-to-head: Last 5 meetings, Liverpool won 3, 2 drawn. Most recent, July 2026: Liverpool won.",
@@ -2431,6 +2678,11 @@
    "rating": 3,
    "score": 7.1,
    "vids": [
+    {
+     "id": "6KT6G7dpt1Q",
+     "src": "Liverpool FC",
+     "len": 1015
+    },
     {
      "id": "hRdVoQOVDlg",
      "src": "Sky Sports Premier League",
@@ -2447,7 +2699,7 @@
    "away": "Leeds United",
    "comp": "Premier League",
    "state": "done",
-   "vid": "_SU3kzPwNQc",
+   "vid": "3TFOzBG8UNo",
    "season": "2026-27",
    "week": 13,
    "story": "Leeds United visit Etihad Stadium. Table: Manchester City are 2nd on 23 points and Leeds United are 7th on 20. Head-to-head: Last 5 meetings, Manchester City won 5. Most recent, February 2026: Manchester City won.",
@@ -2455,6 +2707,11 @@
    "rating": 2,
    "score": 5.5,
    "vids": [
+    {
+     "id": "3TFOzBG8UNo",
+     "src": "Man City",
+     "len": 860
+    },
     {
      "id": "_SU3kzPwNQc",
      "src": "Sky Sports Premier League",
@@ -2483,6 +2740,11 @@
      "id": "ruOcN-EPq7A",
      "src": "Sky Sports Premier League",
      "len": 185
+    },
+    {
+     "id": "baILuh9H2eU",
+     "src": "AFC Bournemouth",
+     "len": 136
     }
    ]
   },
@@ -2495,7 +2757,7 @@
    "away": "Everton",
    "comp": "Premier League",
    "state": "done",
-   "vid": "TyaZREYiOas",
+   "vid": "C1P0tjVMnQs",
    "season": "2026-27",
    "week": 13,
    "story": "Everton visit Villa Park. Table: Aston Villa are 13th on 15 points and Everton are 10th on 17. Head-to-head: Last 5 meetings, Aston Villa won 2, Everton won 1, 2 drawn. Most recent, January 2026: Everton won.",
@@ -2503,6 +2765,11 @@
    "rating": 3,
    "score": 7.0,
    "vids": [
+    {
+     "id": "C1P0tjVMnQs",
+     "src": "Aston Villa Football Club",
+     "len": 503
+    },
     {
      "id": "TyaZREYiOas",
      "src": "Sky Sports Premier League",
@@ -2519,7 +2786,7 @@
    "away": "Arsenal",
    "comp": "Premier League",
    "state": "done",
-   "vid": "l1sh5Wbc97U",
+   "vid": "Vv3Chh7ireY",
    "season": "2026-27",
    "week": 13,
    "story": "Arsenal visit Gtech Community Stadium. This is a London derby. Table: Brentford are 6th on 20 points and Arsenal are 1st on 29. Head-to-head: Last 5 meetings, Arsenal won 3, 2 drawn. Most recent, February 2026: a draw.",
@@ -2527,6 +2794,11 @@
    "rating": 3,
    "score": 7.9,
    "vids": [
+    {
+     "id": "Vv3Chh7ireY",
+     "src": "NBC Sports",
+     "len": 306
+    },
     {
      "id": "l1sh5Wbc97U",
      "src": "Sky Sports Premier League",
@@ -2543,7 +2815,7 @@
    "away": "Manchester United",
    "comp": "Premier League",
    "state": "done",
-   "vid": "ByF7wk7r4pc",
+   "vid": "1dLzsltveow",
    "season": "2026-27",
    "week": 13,
    "story": "Manchester United visit St. James' Park. Table: Newcastle United are 12th on 16 points and Manchester United are 19th on 8. Head-to-head: Last 5 meetings, Newcastle United won 3, Manchester United won 2. Most recent, March 2026: Newcastle United won.",
@@ -2551,6 +2823,11 @@
    "rating": 2,
    "score": 5.9,
    "vids": [
+    {
+     "id": "1dLzsltveow",
+     "src": "NBC Sports",
+     "len": 327
+    },
     {
      "id": "ByF7wk7r4pc",
      "src": "Sky Sports Premier League",
@@ -2567,7 +2844,7 @@
    "away": "Fulham",
    "comp": "Premier League",
    "state": "done",
-   "vid": "DWj6G0JWc_k",
+   "vid": "Kuv8ySiHHq0",
    "season": "2026-27",
    "week": 13,
    "story": "Fulham visit Tottenham Hotspur Stadium. This is a London derby. Table: Tottenham Hotspur are 8th on 18 points and Fulham are 17th on 11. Head-to-head: Last 5 meetings, Fulham won 4, 1 draw. Most recent, March 2026: Fulham won.",
@@ -2575,6 +2852,11 @@
    "rating": 1,
    "score": 3.9,
    "vids": [
+    {
+     "id": "Kuv8ySiHHq0",
+     "src": "NBC Sports",
+     "len": 224
+    },
     {
      "id": "DWj6G0JWc_k",
      "src": "Sky Sports Premier League",
@@ -2603,6 +2885,11 @@
      "id": "8iuPVFsovyw",
      "src": "Sky Sports Premier League",
      "len": 187
+    },
+    {
+     "id": "xZSmfd8Yeus",
+     "src": "NBC Sports",
+     "len": 123
     }
    ]
   },
@@ -2627,6 +2914,11 @@
      "id": "YapgMGlHXLc",
      "src": "Sky Sports Premier League",
      "len": 193
+    },
+    {
+     "id": "AxuvzuP3k_E",
+     "src": "AFC Bournemouth",
+     "len": 128
     }
    ]
   },
@@ -2651,6 +2943,11 @@
      "id": "91p4SgNZ1ZQ",
      "src": "Sky Sports Premier League",
      "len": 189
+    },
+    {
+     "id": "TcUFYtRaqjU",
+     "src": "Aston Villa Football Club",
+     "len": 139
     }
    ]
   },
@@ -2663,7 +2960,7 @@
    "away": "Ipswich Town",
    "comp": "Premier League",
    "state": "done",
-   "vid": "nx5jTxjOFgQ",
+   "vid": "zay8JDhBRDw",
    "season": "2026-27",
    "week": 14,
    "story": "Ipswich Town visit Elland Road. Table: Leeds United are 7th on 20 points and Ipswich Town are 17th on 12. Head-to-head: Last 5 meetings, Leeds United won 3, Ipswich Town won 2. Most recent, December 2023: Leeds United won.",
@@ -2671,6 +2968,11 @@
    "rating": 3,
    "score": 6.4,
    "vids": [
+    {
+     "id": "zay8JDhBRDw",
+     "src": "Leeds United Official",
+     "len": 607
+    },
     {
      "id": "nx5jTxjOFgQ",
      "src": "Sky Sports Premier League",
@@ -2687,7 +2989,7 @@
    "away": "Coventry City",
    "comp": "Premier League",
    "state": "done",
-   "vid": "1xmuhIapujI",
+   "vid": "PxjaOSo88-I",
    "season": "2026-27",
    "week": 14,
    "story": "Coventry City visit Old Trafford. Table: Manchester United are 19th on 8 points and Coventry City are 14th on 15. Head-to-head: Last 2 meetings, Manchester United won 1, Coventry City won 1. Most recent, April 2024: Manchester United won.",
@@ -2695,6 +2997,11 @@
    "rating": 2,
    "score": 4.6,
    "vids": [
+    {
+     "id": "PxjaOSo88-I",
+     "src": "NBC Sports",
+     "len": 322
+    },
     {
      "id": "1xmuhIapujI",
      "src": "Sky Sports Premier League",
@@ -2711,7 +3018,7 @@
    "away": "Brighton & Hove Albion",
    "comp": "Premier League",
    "state": "done",
-   "vid": "FRK8U7Puy4U",
+   "vid": "QmpnwaXovC4",
    "season": "2026-27",
    "week": 14,
    "story": "Brighton & Hove Albion visit The City Ground. Table: Nottingham Forest are 15th on 13 points and Brighton & Hove Albion are 4th on 23. Head-to-head: Last 5 meetings, Nottingham Forest won 2, Brighton & Hove Albion won 2, 1 draw. Most recent, March 2026: Brighton & Hove Albion won.",
@@ -2719,6 +3026,11 @@
    "rating": 1,
    "score": 2.0,
    "vids": [
+    {
+     "id": "QmpnwaXovC4",
+     "src": "Nottingham Forest FC ",
+     "len": 452
+    },
     {
      "id": "FRK8U7Puy4U",
      "src": "Sky Sports Premier League",
@@ -2747,6 +3059,11 @@
      "id": "yhukQhrH0Qc",
      "src": "Sky Sports Premier League",
      "len": 197
+    },
+    {
+     "id": "q9bcDJVr7vk",
+     "src": "NBC Sports",
+     "len": 188
     }
    ]
   },
@@ -2795,6 +3112,11 @@
      "id": "yYOmHSv4Oog",
      "src": "Sky Sports Premier League",
      "len": 184
+    },
+    {
+     "id": "XSPgGDZEq_k",
+     "src": "NBC Sports",
+     "len": 125
     }
    ]
   },
@@ -2807,7 +3129,7 @@
    "away": "Arsenal",
    "comp": "Premier League",
    "state": "done",
-   "vid": "duFn_kbPavM",
+   "vid": "GuP_7rWeVI0",
    "season": "2026-27",
    "week": 14,
    "story": "Arsenal visit Tottenham Hotspur Stadium. This is the North London derby. Table: Tottenham Hotspur are 8th on 19 points and Arsenal are 1st on 30. Head-to-head: Last 5 meetings, Tottenham Hotspur won 1, Arsenal won 4. Most recent, February 2026: Arsenal won.",
@@ -2815,6 +3137,11 @@
    "rating": 3,
    "score": 7.3,
    "vids": [
+    {
+     "id": "GuP_7rWeVI0",
+     "src": "NBC Sports",
+     "len": 270
+    },
     {
      "id": "duFn_kbPavM",
      "src": "Sky Sports Premier League",
@@ -3027,11 +3354,16 @@
    "away": "Orlando Magic",
    "comp": "NBA",
    "state": "done",
-   "vid": "wf1iZ6Uo-sw",
+   "vid": "t23fHGd1Aag",
    "id": "nba-2026-12-06-cleveland-cavaliers",
    "season": "2026-27",
    "story": "Orlando Magic visit Cleveland Cavaliers. Records before tip-off: Cleveland Cavaliers 10-12 and Orlando Magic 10-10. Head-to-head: First meeting of the season.",
    "vids": [
+    {
+     "id": "t23fHGd1Aag",
+     "src": "Orlando Magic",
+     "len": 603
+    },
     {
      "id": "wf1iZ6Uo-sw",
      "src": "Gametime Highlights",
@@ -3124,6 +3456,11 @@
      "id": "LJpbkY4sFyY",
      "src": "Gametime Highlights",
      "len": 595
+    },
+    {
+     "id": "rmk-pVPUEo0",
+     "src": "Denver Nuggets",
+     "len": 160
     }
    ],
    "rating": 1,
@@ -3146,6 +3483,11 @@
      "id": "aujeUtBgEOM",
      "src": "Gametime Highlights",
      "len": 565
+    },
+    {
+     "id": "dvJVIBW3SG0",
+     "src": "Indiana Pacers",
+     "len": 300
     }
    ],
    "rating": 2,
@@ -3291,11 +3633,16 @@
    "away": "Chicago Bulls",
    "comp": "NBA",
    "state": "done",
-   "vid": "_Doj7-ojwno",
+   "vid": "QI0H5eiXjIA",
    "id": "nba-2026-12-10-orlando-magic",
    "season": "2026-27",
    "story": "Chicago Bulls visit Orlando Magic. Records before tip-off: Orlando Magic 11-10 and Chicago Bulls 8-14. Head-to-head: First meeting of the season.",
    "vids": [
+    {
+     "id": "QI0H5eiXjIA",
+     "src": "Orlando Magic",
+     "len": 607
+    },
     {
      "id": "_Doj7-ojwno",
      "src": "Gametime Highlights",
@@ -3322,6 +3669,11 @@
      "id": "yrmXf4RrzUw",
      "src": "Gametime Highlights",
      "len": 595
+    },
+    {
+     "id": "N1xVDjtKoQY",
+     "src": "Indiana Pacers",
+     "len": 119
     }
    ],
    "rating": 3,
@@ -3615,11 +3967,16 @@
    "away": "Orlando Magic",
    "comp": "NBA",
    "state": "done",
-   "vid": "We35av22Llw",
+   "vid": "TTskC7a7sC4",
    "id": "nba-2026-12-12-philadelphia-76ers",
    "season": "2026-27",
    "story": "Orlando Magic visit Philadelphia 76ers. Records before tip-off: Philadelphia 76ers 18-7 and Orlando Magic 11-11. Head-to-head: Second meeting of the season.",
    "vids": [
+    {
+     "id": "TTskC7a7sC4",
+     "src": "Orlando Magic",
+     "len": 607
+    },
     {
      "id": "We35av22Llw",
      "src": "Gametime Highlights",
@@ -3712,6 +4069,11 @@
      "id": "oE8RK2UfTDI",
      "src": "Gametime Highlights",
      "len": 591
+    },
+    {
+     "id": "sASNseASwXs",
+     "src": "Denver Nuggets",
+     "len": 163
     }
    ],
    "rating": 1,
@@ -3800,6 +4162,11 @@
      "id": "AoSPmLmqtlA",
      "src": "Gametime Highlights",
      "len": 595
+    },
+    {
+     "id": "l2wNwXiJyTk",
+     "src": "Indiana Pacers",
+     "len": 301
     }
    ],
    "rating": 2,
@@ -3923,11 +4290,16 @@
    "away": "Philadelphia 76ers",
    "comp": "NBA",
    "state": "done",
-   "vid": "bVgoJ6q1XlY",
+   "vid": "KP5VJCzb4rs",
    "id": "nba-2026-12-14-orlando-magic",
    "season": "2026-27",
    "story": "Philadelphia 76ers visit Orlando Magic. Records before tip-off: Orlando Magic 12-11 and Philadelphia 76ers 18-8. Head-to-head: Meeting number 3 this season.",
    "vids": [
+    {
+     "id": "KP5VJCzb4rs",
+     "src": "Orlando Magic",
+     "len": 606
+    },
     {
      "id": "bVgoJ6q1XlY",
      "src": "Gametime Highlights",
@@ -4064,6 +4436,11 @@
      "id": "NgymGRpT_dU",
      "src": "Gametime Highlights",
      "len": 588
+    },
+    {
+     "id": "TDIRfRkBwkY",
+     "src": "Phoenix Suns",
+     "len": 481
     }
    ],
    "rating": 2,
@@ -4152,6 +4529,11 @@
      "id": "d3NzlbcMZKY",
      "src": "Gametime Highlights",
      "len": 585
+    },
+    {
+     "id": "BFJ4wH5rVKg",
+     "src": "Denver Nuggets",
+     "len": 196
     }
    ],
    "rating": 3,
@@ -8902,11 +9284,16 @@
    "away": "Orlando Magic",
    "comp": "NBA",
    "state": "done",
-   "vid": "nmfjkK6CsjM",
+   "vid": "S1KhifYGtPk",
    "id": "nba-2026-12-19-atlanta-hawks",
    "season": "2026-27",
    "story": "Orlando Magic visit Atlanta Hawks. Records before tip-off: Atlanta Hawks 16-10 and Orlando Magic 14-12. Head-to-head: Second meeting of the season.",
    "vids": [
+    {
+     "id": "S1KhifYGtPk",
+     "src": "Orlando Magic",
+     "len": 604
+    },
     {
      "id": "nmfjkK6CsjM",
      "src": "Gametime Highlights",

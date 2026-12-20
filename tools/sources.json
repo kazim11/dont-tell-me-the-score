@@ -11,7 +11,10 @@
    "UCk8gzAOGprcGAFMWGzZ2zQw",
    "UCZ7wY7MRDSygp63HIEfdQZA"
   ],
-  "playlist": "PLfBEcn1DYYHk"
+  "playlist": "PLfBEcn1DYYHk",
+  "extra_ids": [
+   "UCTv-XvfzLX3i4IGWAm4sbmA"
+  ]
  },
  "epl": {
   "channels": [
@@ -25,6 +28,11 @@
   "playlist": "PLUY_YSABhemI",
   "only_playlist_ids": [
    "UCNAf1k0yIjyGu3k9BwAg3lg"
+  ],
+  "extra_ids": [
+   "UCG5qGWdu8nIRZqJ_GgDwQ-w",
+   "UC7HEj8odlxsmyyzmBFK6Znw",
+   "UCqZQlzSHbVJrwrn5XvzrzcA"
   ]
  },
  "ucl": {
@@ -33,6 +41,11 @@
   ],
   "ids": [
    "UC4i_9WvfPRTuRWEaWyfKuFw"
+  ],
+  "extra_ids": [
+   "UC7HEj8odlxsmyyzmBFK6Znw",
+   "UCyGa1YEx9ST66rYrJTGIKOw",
+   "UCET00YnetHT7tOpu12v8jxg"
   ]
  },
  "nba": {
@@ -42,6 +55,11 @@
   ],
   "ids": [
    "UC0LrZO9wORIqn_aRJtKdgfA"
+  ],
+  "extra_ids": [
+   "UCiWLfSweyRNmLpgEHekhoAg",
+   "UCVSSpcmZD2PwPBqb8yKQKBA",
+   "UCWJ2lWNubArHWmf3FIHbfcQ"
   ]
  },
  "nfl": {
@@ -50,6 +68,126 @@
   ],
   "ids": [
    "UCDVYQ4Zhbm3S2dlz7P1GBDg"
+  ],
+  "extra_ids": [
+   "UCiWLfSweyRNmLpgEHekhoAg"
   ]
- }
+ },
+ "_teams": {
+  "epl": {
+   "AFC Bournemouth": "UCeOCuVSSweaEj6oVtJZEKQw",
+   "Arsenal": "UCpryVRk_VDudG8SHXgWcG0w",
+   "Aston Villa": "UCICNP0mvtr0prFwGUQIABfQ",
+   "Brentford": "UCAalMUm3LIf504ItA3rqfug",
+   "Brighton & Hove Albion": "UCf-cpC9WAdOsas19JHipukA",
+   "Chelsea": "UCU2PacFf99vhb3hNiYDmxww",
+   "Coventry City": "UCch_NWdo3JWKngAyO9XlycA",
+   "Crystal Palace": "UCWB9N0012fG6bGyj486Qxmg",
+   "Everton": "UCtK4QAczAN2mt2ow_jlGinQ",
+   "Fulham": "UC2VLfz92cTT8jHIFOecC-LA",
+   "Hull City": "UC8MRV5E-Bi5qWomGjOF0ZQg",
+   "Ipswich Town": "UCjNwxJec96lMWgCXjEDhXgQ",
+   "Leeds United": "UCyQcJHDN4uYfPa1DHzKVSnw",
+   "Liverpool": "UC9LQwHZoucFT94I2h6JOcjw",
+   "Manchester City": "UCkzCjdRMrW2vXLx8mvPVLdQ",
+   "Manchester United": "UC6yW44UGJJBvYTlfC7CRg2Q",
+   "Newcastle United": "UCywGl_BPp9QhD0uAcP2HsJw",
+   "Nottingham Forest": "UCyAxjuAr8f_BFDGCO3Htbxw",
+   "Sunderland": "UCrw-7k6yJc0EMJdf-0BAkoQ",
+   "Tottenham Hotspur": "UCEg25rdRZXg32iwai6N6l0w"
+  },
+  "laliga": {
+   "Alavés": "UCj1IgFSeXQJDZL1LnzCitIw",
+   "Athletic Club": "UCUiLE_NqFKarAXFhhmXiIFA",
+   "Atlético Madrid": "UCuzKFwdh7z2GHcIOX_tXgxA",
+   "Barcelona": "UC14UlmYlSNiQCBe9Eookf_A",
+   "Celta Vigo": "UCCJLVZYqRb_85b2Flpg04cg",
+   "Deportivo La Coruña": "UCY2s1XaPzO60Hu6M_YZCTgA",
+   "Elche": "UCrPlIOjEoI_K9iipNIyWQlA",
+   "Espanyol": "UClywhnD01yUU5kO6OgAeHUQ",
+   "Getafe": "UC34fUqq4rxJc0cj5Hart0zQ",
+   "Levante": "UCvOegN2N1FGPPv4xBNN2F9A",
+   "Málaga": "UCo_PhWZulZooYfQRo00vU-Q",
+   "Osasuna": "UC1iCMq31GZ6Sv3qIIRhQ3Tg",
+   "Racing Santander": "UCPkCdE745MkHLx8YWOwi8ew",
+   "Rayo Vallecano": "UCUTkI-vFAO7BjfpqIDFO8rQ",
+   "Real Betis": "UCeB7JZwcar2fVoK2w2f9OwA",
+   "Real Madrid": "UCWV3obpZVGgJ3j9FVhEjF2Q",
+   "Real Sociedad": "UCkNMta6lLRCaOuXl3t9iG-w",
+   "Sevilla": "UCLy9lmj_0cqffXUzbGHNmYA",
+   "Valencia": "UCgvyo5x49J8ht5H9imKfxMQ",
+   "Villarreal": "UC0MLWyQ0L7uEZY8wbkDSTkw"
+  },
+  "nba": {
+   "Atlanta Hawks": "UCpfcwELvR1wtcRJ0UxNXHYw",
+   "Boston Celtics": "UCMfT9dr6xC_RIWoA9hI0meQ",
+   "Brooklyn Nets": "UCTenKHt0h3VjdMvRWP6Lbvw",
+   "Charlotte Hornets": "UCPhFI5lIFnSggz7HgY9UuuQ",
+   "Chicago Bulls": "UCvZi1jVVZ2yq0k5kkjzmuGw",
+   "Cleveland Cavaliers": "UCOdS-I1sYkKWhtTjMUWP_TA",
+   "Dallas Mavericks": "UCwMUtT-zjoJOrtNmSWoMo0w",
+   "Denver Nuggets": "UCl8hzdP5wVlhuzNG3WCJa1w",
+   "Detroit Pistons": "UCtcSBo9EzOtXHxiPhU6RN8A",
+   "Golden State Warriors": "UCeYc_OjHs3QNxIjti2whKzg",
+   "Houston Rockets": "UChdTjGHWrl-scbthhYSGB3g",
+   "Indiana Pacers": "UCUQDCnAwU-35cOo8WCzg6zA",
+   "LA Clippers": "UCoK6pw3iIVF9WAWnQd3hj-g",
+   "Los Angeles Lakers": "UC8CSt-oVqy8pUAoKSApTxQw",
+   "Memphis Grizzlies": "UCCK5EpWKYrAmILfaZThCV-Q",
+   "Miami Heat": "UC8bZbiKoPNRi3taABIaFeBw",
+   "Milwaukee Bucks": "UCRZDEVva3Z8h_Q0VetTgDUA",
+   "Minnesota Timberwolves": "UCXWDN5NKVFgnPt25CMh98Cg",
+   "New Orleans Pelicans": "UC04bmX7KOz9wjQFoLuey86g",
+   "New York Knicks": "UC0hb8f0OXHEzDrJDUq-YVVw",
+   "Oklahoma City Thunder": "UCpXdQhy6kb5CTD8hKlmOL3w",
+   "Orlando Magic": "UCxHFH-yfbhUrsWY4prPx3oQ",
+   "Philadelphia 76ers": "UC5qJUyng_ezl0TVjVJFqtfQ",
+   "Phoenix Suns": "UCLxlWVVHz2a8SdCfxzVXzQw",
+   "Portland Trail Blazers": "UCXk66yyzXo7-2M1BMqLhltQ",
+   "Sacramento Kings": "UCSgFigczGdNMilV1K23JgUQ",
+   "San Antonio Spurs": "UCEZHE-0CoHqeL1LGFa2EmQw",
+   "Toronto Raptors": "UCYBFE432C2AmNRDGEXE4uVg",
+   "Utah Jazz": "UCv9iSdeI9IzWfV8yTDsMYWA",
+   "Washington Wizards": "UChvzoBPvORuNGtHTMzjUsIQ"
+  },
+  "ucl": {
+   "AEK Athens": "UCX8HprRO1BYnQ6Mu2nB9VsQ",
+   "AS Roma": "UCLttSYJ6kPtlcurY96kXkQw",
+   "Bayern Munich": "UCZkcxFIsqW5htimoUQKA0iA",
+   "Bodo/Glimt": "UCAyWANfxK97qXLdl4U7YjKw",
+   "Borussia Dortmund": "UCK8rTVgp3-MebXkmeJcQb1Q",
+   "Club Brugge": "UCr4sbmZGQY9T4p4KcknxSNw",
+   "Como": "UCfzbmQvXp9XKMY7Ljl7W-Sg",
+   "FC Porto": "UCQegzQwEExHgXvm_yHptzQg",
+   "Fenerbahce": "UCgqlho3-8a6FmDqQm7Q6gJw",
+   "Feyenoord Rotterdam": "UCg_DGzRRIQlXpHxCrMMiAIQ",
+   "Galatasaray": "UCQpeujIamj2ZOKXZnrxTRhA",
+   "Internazionale": "UCvXzEblUa0cfny4HAJ_ZOWw",
+   "LASK Linz": "UCNrc3yWCyT9ZeyfflPmoWow",
+   "Lens": "UCE-f1Taamum6q2S-Ve4koSw",
+   "Lille": "UCae9u1pNGzaklyZC8OKkeCQ",
+   "Napoli": "UCTnCzHi0P6MH83er5OfZbzQ",
+   "PSV Eindhoven": "UC_2ynsXrRrKP8zYrU7Hc06A",
+   "Paris Saint-Germain": "UCt9a_qP9CqHCNwilf-iULag",
+   "RB Leipzig": "UCkZwB4IGoNBvRmVT2gaO4XA",
+   "Sabah FK": "UC_P4U5u2YsiO4yzCZlTcksw",
+   "Shakhtar Donetsk": "UCmPCqUih--EyT2oxUn72MtA",
+   "Slavia Prague": "UCPi3_GbTljPZ6b2Laiw-Z5g",
+   "Slovan Bratislava": "UC7ldMqVVX6CD6NMZaqsihTw",
+   "Sporting CP": "UCnJj6L93JX3Jrhzv81ayywA",
+   "VfB Stuttgart": "UCNjHTx_URHNiZvjW-uzIf4Q",
+   "Viking FK": "UCuX3GRg0C4-_s-aDnAsp3aA",
+   "Arsenal": "UCpryVRk_VDudG8SHXgWcG0w",
+   "Aston Villa": "UCICNP0mvtr0prFwGUQIABfQ",
+   "Liverpool": "UC9LQwHZoucFT94I2h6JOcjw",
+   "Manchester City": "UCkzCjdRMrW2vXLx8mvPVLdQ",
+   "Manchester United": "UC6yW44UGJJBvYTlfC7CRg2Q",
+   "Atlético Madrid": "UCuzKFwdh7z2GHcIOX_tXgxA",
+   "Barcelona": "UC14UlmYlSNiQCBe9Eookf_A",
+   "Real Betis": "UCeB7JZwcar2fVoK2w2f9OwA",
+   "Real Madrid": "UCWV3obpZVGgJ3j9FVhEjF2Q",
+   "Villarreal": "UC0MLWyQ0L7uEZY8wbkDSTkw"
+  }
+ },
+ "_note2": "20 Dec 2026: extra_ids = universal second-source channels (searched first), _teams = each club's own channel (searched last). Kazim wants 2+ sources per game."
 }

@@ -83,6 +83,10 @@ try:  # BBC iPlayer links (Premier League). A change on the BBC page must never 
     print('Match of the Day episodes', len(dd['motd']))
 except BaseException as e:
     print('BBC step skipped:', type(e).__name__)
+_c = {}
+for _f in json.load(open(data))['fixtures']:  # second-source report: counts per league only, never titles or results
+    if _f['state'] == 'done': _k = _c.setdefault(_f['sport'], [0, 0, 0]); _k[min(len({e['src'] for e in _f.get('vids') or []}), 2)] += 1
+print('sources per played game (none, one, two or more):', {k: tuple(v) for k, v in _c.items()})
 print('videos checked', len(flags), 'without a video', flags.count('NONE'), 'short only', flags.count('SHORT'))
 if not FAST or flipped['done'] or 'new games 0' not in nba_out.replace('NBA step skipped', 'new games 0'):
     run(os.path.join(here, 'score.py'), data, '--write')
