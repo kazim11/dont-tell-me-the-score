@@ -1,0 +1,58 @@
+<!DOCTYPE html><html lang="en-GB" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hype score mock-ups</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"><style>
+:root{color-scheme:dark;--bg:#1c1c1e;--card:#2c2c2e;--ink:#fff;--mute:#d1d1d6;--faint:#aeaeb2;--line:rgba(255,255,255,.22);--gold:#e3bf6a;--hype:#6fb7d6}
+:root[data-theme=light]{color-scheme:light;--bg:#f4eee3;--card:#fbf7ef;--ink:#1d1712;--mute:#6b5f50;--faint:#968a78;--line:rgba(70,48,24,.18);--gold:#94702a;--hype:#1d6785}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Space Mono",ui-monospace,monospace;padding:20px 18px 60px}
+.wrap{max-width:760px;margin:0 auto}
+h1,h2,.tk b{font-family:"Space Grotesk",system-ui,sans-serif}
+h1{font-size:26px;margin:0 0 6px}h2{font-size:18px;margin:34px 0 4px}
+p.n{color:var(--mute);font-size:13px;margin:4px 0 12px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+button.m{border:1px solid var(--line);background:none;color:var(--mute);border-radius:20px;padding:6px 12px;font:inherit;font-size:12px;cursor:pointer}
+.lab{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);margin:16px 0 6px}
+.tk{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:grid;gap:10px}
+.tk .vs{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:baseline}
+.tk b{font-size:18px}.tk em{font-style:normal;color:var(--faint)}
+.tk .meta{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;font-size:12px;color:var(--mute)}
+.live{color:#ff6b5e;font-weight:700;letter-spacing:.1em;font-size:11px}
+.live::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#ff6b5e;margin-right:6px}
+/* hype: dashed outline = prediction, solid = rating */
+.hy{display:inline-flex;align-items:center;gap:7px;border:1px dashed var(--hype);color:var(--hype);border-radius:999px;padding:3px 10px;font-size:12px;white-space:nowrap}
+.hy i{font-style:normal;letter-spacing:-.15em}.hy small{font-size:10px;letter-spacing:.14em;text-transform:uppercase;opacity:.8}
+.pips{display:inline-flex;gap:3px}.pips s{width:14px;height:6px;border-radius:2px;background:var(--line)}.pips s.on{background:var(--hype)}
+.gauge{display:flex;align-items:center;gap:10px;font-size:12px;color:var(--mute);border-top:1px solid var(--line);padding-top:10px}
+.gauge .t{color:var(--hype);font-weight:700}.gauge .pr{margin-left:auto;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint)}
+.tl{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;font-size:11px;color:var(--faint);border-top:1px solid var(--line);padding-top:10px}
+.tl div{border-top:2px solid var(--line);padding-top:4px}.tl .on{border-color:var(--gold);color:var(--ink)}
+.fire{display:inline-flex;gap:6px;align-items:center;border-radius:999px;padding:3px 10px;font-size:12px;color:#d8613f;background:rgba(216,97,63,.12)}
+.pair{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.arrow{color:var(--faint)}
+.soon{font-size:12px;color:var(--faint);font-style:italic}
+</style></head><body><div class="wrap">
+<div class="top"><h1>Hype score mock-ups</h1><button class="m" onclick="document.documentElement.dataset.theme=document.documentElement.dataset.theme=='dark'?'light':'dark'">Dark / light</button></div>
+<p class="n">Mock-up only. The hype levels shown are sample values to show the look, not real predictions. No results appear anywhere on this page. Hype is a prediction, so it uses a dashed outline and its own bolt symbol and labels; the watch rating keeps its solid pill and emoji.</p>
+<p class="n">Scale: ⚡ Low key, ⚡⚡ Warm-up, ⚡⚡⚡ Big game, ⚡⚡⚡⚡ Huge game, ⚡⚡⚡⚡⚡ Event.</p>
+
+<h2>A. Bolt pill on the ticket</h2><p class="n">Smallest change. Sits where the rating pill sits today, so a game shows hype before it is played and the rating after.</p>
+<div class="lab">Upcoming</div>
+<div class="tk"><div class="vs"><b>Arsenal</b><em>v</em><b>Liverpool</b></div><div class="meta"><span class="hy"><i>⚡⚡⚡⚡</i> Huge game <small>Hype</small></span><span>Sun 17:30</span></div></div>
+<div class="lab">Live</div>
+<div class="tk"><div class="vs"><b>Boston Celtics</b><em>v</em><b>Los Angeles Lakers</b></div><div class="meta"><span class="live">LIVE</span><span class="hy"><i>⚡⚡⚡⚡</i> Huge game <small>Hype</small></span></div></div>
+
+<h2>B. Gauge strip under the timeline</h2><p class="n">Five pips and a plain label, with the word "Predicted". Fits next to the expected highlights timeline and is the clearest read.</p>
+<div class="lab">Upcoming</div>
+<div class="tk"><div class="vs"><b>Real Madrid</b><em>v</em><b>Barcelona</b></div>
+<div class="tl"><div class="on">Kick-off</div><div>Full time</div><div>Highlights</div></div>
+<div class="gauge"><span class="pips"><s class="on"></s><s class="on"></s><s class="on"></s><s class="on"></s><s class="on"></s></span><span class="t">Event</span><span class="pr">Predicted</span></div></div>
+<div class="lab">Live</div>
+<div class="tk"><div class="vs"><b>Manchester United</b><em>v</em><b>Newcastle United</b></div><div class="meta"><span class="live">LIVE</span></div>
+<div class="gauge"><span class="pips"><s class="on"></s><s class="on"></s><s class="on"></s><s></s><s></s></span><span class="t">Big game</span><span class="pr">Predicted</span></div></div>
+
+<h2>C. Prediction then verdict</h2><p class="n">One slot that changes with the game. Hype before kick-off and while live, then after the highlights are linked it shows hype next to the real rating, so you can see how the prediction did without any score.</p>
+<div class="lab">Upcoming</div>
+<div class="tk"><div class="vs"><b>Sevilla</b><em>v</em><b>Real Betis</b></div><div class="meta"><span class="hy"><i>⚡⚡⚡</i> Big game <small>Hype</small></span><span class="soon">Rating after highlights</span></div></div>
+<div class="lab">Live</div>
+<div class="tk"><div class="vs"><b>Chelsea</b><em>v</em><b>Aston Villa</b></div><div class="meta"><span class="live">LIVE</span><span class="hy"><i>⚡⚡</i> Warm-up <small>Hype</small></span><span class="soon">Rating after highlights</span></div></div>
+<div class="lab">Played (for comparison)</div>
+<div class="tk"><div class="vs"><b>Atlético Madrid</b><em>v</em><b>Real Betis</b></div><div class="meta pair"><span class="hy"><i>⚡⚡⚡⚡</i> Hype</span><span class="arrow">then</span><span class="fire">🔥 Must watch</span></div></div>
+</div></body></html>
