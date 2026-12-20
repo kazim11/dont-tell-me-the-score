@@ -15,7 +15,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'fast = only act if a game is waiting for highlights (used by the Cloudflare timer); full = everything'
+        description: 'fast = only act if a game is waiting for highlights (used by the Cloudflare timer); full = everything; test = everything plus the matching test'
         default: 'full'
   push:
     branches: [test]
@@ -48,7 +48,7 @@ jobs:
             echo "run=true" >> "$GITHUB_OUTPUT"
           fi
       - name: Matching test (every link must still match its game)
-        if: github.event_name == 'workflow_dispatch'
+        if: github.event_name == 'workflow_dispatch' && github.event.inputs.mode == 'test'
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           YOUTUBE_API_KEY_2: ${{ secrets.YOUTUBE_API_KEY_2 }}
