@@ -40,12 +40,16 @@ def match(v, f, names=True):
     F.d_sport = f['sport']
     if names and not (F.has(v['title'], f['home']) and F.has(v['title'], f['away'])): return False
     if f['sport'] == 'nba' and 'full game' not in t: return False
+    if f['sport'] == 'nfl':  # only the official 'Game Highlights' for this week (titles hold week numbers, never results)
+        if 'highlights' not in t or 'full game' in t: return False
+        w = re.search(r'week (\d+)', t)
+        if w and int(w.group(1)) != f['week']: return False
     return True
 
 def one_team_fallback(f, pool, fixtures):
     """No two-team match: accept a video from the same channels, posted 0-36h after kick-off, whose title names exactly one of the two
     teams, when it fits no other game and neither team has another game within 3 days. Catches unusual spellings of the other club."""
-    if f['sport'] == 'nba' or not f.get('ko'): return []
+    if f['sport'] in ('nba', 'nfl') or not f.get('ko'): return []
     ko = datetime.datetime.fromisoformat(f['ko'].replace('Z', '+00:00')); F.d_sport = f['sport']; out = []
     for i, v in pool.items():
         pub = datetime.datetime.fromisoformat(v['pub'].replace('Z', '+00:00'))

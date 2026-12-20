@@ -1,7 +1,7 @@
 """Spoiler-free watch score. Prints only fixture id, stakes, drama, total and rating.
 Usage: python3 -I score.py /mnt/project-files/app/data.json [--write]
 """
-import json, sys, re, urllib.request, unicodedata
+import json, sys, re, os, datetime, urllib.request, unicodedata
 from collections import defaultdict
 
 API = "https://site.api.espn.com/apis/site/v2/sports"
@@ -200,6 +200,64 @@ def nba_score(ev):
     if margin > 20: dr -= 15
     return st, max(0, dr)
 
+# ---------- NFL ----------
+NFL_DIV = [{"bills","dolphins","patriots","jets"}, {"ravens","bengals","browns","steelers"}, {"texans","colts","jaguars","titans"},
+           {"broncos","chiefs","raiders","chargers"}, {"cowboys","giants","eagles","commanders"}, {"bears","lions","packers","vikings"},
+           {"falcons","panthers","saints","buccaneers"}, {"cardinals","rams","49ers","seahawks"}]
+NFL_MARQUEE = {"cowboys", "chiefs", "packers", "patriots", "49ers", "steelers", "eagles"}  # pull with fans, known before kick-off
+NFL_PRIME = {"NBC", "ESPN", "ABC", "Prime Video", "Amazon Prime Video", "Netflix", "NFL Network", "ESPN2"}
+
+def nfl_score(ev, rec):
+    comp = ev["competitions"][0]
+    h, a = sorted(comp["competitors"], key=lambda c: c["homeAway"] != "home")
+    hn, an = h["team"]["displayName"].split()[-1].lower(), a["team"]["displayName"].split()[-1].lower()
+    def pct(c):
+        r = rec.get(c["team"]["displayName"])
+        if not r: return 0.5
+        w, l = (int(x) for x in r.split("-")[:2]); return w / max(w + l, 1)
+    ph, pa = pct(h), pct(a)
+    wk = ev.get("week", {}).get("number", 1)
+    st = 0
+    if ph >= .6 and pa >= .6: st += 50
+    elif ph >= .6 or pa >= .6: st += 15
+    if wk >= 12 and ph >= .5 and pa >= .5: st += 15  # both in the playoff race late on
+    if any(hn in d and an in d for d in NFL_DIV): st += 25
+    if hn in NFL_MARQUEE: st += 8
+    if an in NFL_MARQUEE: st += 8
+    names = {n for b in comp.get("broadcasts", []) for n in b.get("names", [])}
+    if names & NFL_PRIME: st += 20
+    st = min(st, 100)
+
+    s = get(f"{API}/football/nfl/summary?event={ev['id']}")
+    lead, changes, late_swing, ot = 0, 0, False, False
+    fh = fa = 0
+    for p in s.get("scoringPlays", []):
+        fh, fa = p.get("homeScore", fh), p.get("awayScore", fa)
+        diff = fh - fa; sign = (diff > 0) - (diff < 0)
+        per = p.get("period", {}).get("number", 1)
+        ot = ot or per > 4
+        if sign != lead and sign != 0 and lead != 0:
+            changes += 1
+            try: mm, ss = (p["clock"]["displayValue"].split(":") + ["0"])[:2]; secs = int(mm) * 60 + float(ss)
+            except (KeyError, ValueError): secs = 999
+            if per == 4 and secs <= 120: late_swing = True
+        if sign != 0: lead = sign
+    # biggest deficit the eventual winner faced
+    hf, af = int(h["score"]), int(a["score"]); margin = abs(hf - af)
+    dh = da = 0
+    for p in s.get("scoringPlays", []):
+        d = p.get("homeScore", 0) - p.get("awayScore", 0); dh = max(dh, -d); da = max(da, d)
+    comeback = dh if hf > af else da if af > hf else max(dh, da)
+    total = hf + af
+    dr = 30 if margin <= 3 else 20 if margin <= 7 else 10 if margin <= 10 else 0
+    if late_swing: dr += 25
+    if ot: dr += 25
+    dr += min(changes * 5, 25)
+    dr += 20 if comeback >= 14 else 10 if comeback >= 10 else 0
+    dr += 10 if total >= 60 else 5 if total >= 50 else 0
+    if margin >= 24: dr -= 15
+    return st, max(0, dr)
+
 # Five levels: 5 💎 Don't miss (9.0-10), 4 🔥 Must watch (8.0-8.9), 3 🍿 Worth a watch (6.0-7.9),
 # 2 🙂 Casual watch (4.0-5.9), 1 😴 Skip (2.0-3.9). Share of games, best first: 8%, 12%, 30%, 30%, 20%.
 RANGE = {5: (9.0, 10.0), 4: (8.0, 8.9), 3: (6.0, 7.9), 2: (4.0, 5.9), 1: (2.0, 3.9)}
@@ -251,8 +309,17 @@ def main():
             fid = f"nba-{date}-{team_slug(h['team'])}"
             if any(f["id"] == fid for f in nba):
                 res[fid] = nba_score(ev)
+    nfl = [f for f in done if f["sport"] == "nfl"]
+    if nfl:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import nfl as N
+        for wk in sorted({f["week"] for f in nfl}):
+            rec = N.records_before(wk) or {}
+            for ev in N.week_events(wk) or []:
+                h = next(c for c in ev["competitions"][0]["competitors"] if c["homeAway"] == "home")
+                fid = f"nfl-{datetime.datetime.fromisoformat(ev['date'].replace('Z', '+00:00')).astimezone(N.ET).date().isoformat()}-{team_slug(h['team'])}"
+                if any(f["id"] == fid for f in nfl): res[fid] = nfl_score(ev, rec)
     ratings = {}
-    for sport in ("laliga", "epl", "ucl", "nba"):
+    for sport in ("laliga", "epl", "ucl", "nba", "nfl"):
         lg = {fid: v for fid, v in res.items() if fid.startswith(sport)}
         ds = sorted(d for _, d in lg.values())
         # Drama as a percentile within the league (0-100): no ceiling, so top games do not tie.

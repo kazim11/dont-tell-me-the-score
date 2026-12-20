@@ -45,8 +45,8 @@ def learn_espn_names():
 def keys(team):
     if team in ALIAS: return ALIAS[team] + [k for k in EXTRA.get(team, []) if k not in ALIAS[team]]
     toks = [t for t in norm(team).split() if t not in GENERIC and len(t) > 2]
-    base = toks[-1:] if d_sport == 'nba' else toks
-    return base + ([] if d_sport == 'nba' else [k for k in EXTRA.get(team, []) if k not in base])
+    base = toks[-1:] if d_sport in ('nba', 'nfl') else toks
+    return base + ([] if d_sport in ('nba', 'nfl') else [k for k in EXTRA.get(team, []) if k not in base])
 
 def has(text, team):
     t = ' ' + norm(text) + ' '

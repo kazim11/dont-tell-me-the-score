@@ -6,7 +6,7 @@ import sys, os, re, json, subprocess, datetime, unicodedata, urllib.request
 FAST = '--fast' in sys.argv  # fast lane: only flips, new NBA games at night, videos (newest 50 uploads), ratings if a game finished
 here = os.path.dirname(os.path.abspath(__file__)); data = os.path.abspath(sys.argv[1])
 API = "https://site.api.espn.com/apis/site/v2/sports/"
-PATH = {'epl': 'soccer/eng.1', 'laliga': 'soccer/esp.1', 'ucl': 'soccer/uefa.champions', 'nba': 'basketball/nba'}
+PATH = {'epl': 'soccer/eng.1', 'laliga': 'soccer/esp.1', 'ucl': 'soccer/uefa.champions', 'nba': 'basketball/nba', 'nfl': 'football/nfl'}
 
 def get(u):
     with urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"}), timeout=30) as r:
@@ -47,6 +47,11 @@ added = {}
 for sp in (() if FAST else ('epl', 'laliga', 'ucl')):
     new = football.build(d['fixtures'], sp, datetime.date.today(), datetime.date.today() + datetime.timedelta(days=21))
     d['fixtures'] += new; added[sp] = len(new)
+import nfl  # NFL: new fixtures for the next 3 weeks (US Eastern dates) and 'records before kick-off' once earlier weeks are final
+if not FAST:
+    et0 = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=5)).date()
+    new = nfl.build(d['fixtures'], et0, et0 + datetime.timedelta(days=21)); d['fixtures'] += new; added['nfl'] = len(new)
+    added['nfl stories'] = nfl.refresh_stories(d['fixtures'])
 json.dump(d, open(data, 'w'), ensure_ascii=False, indent=1)
 print('finished', flipped['done'], 'postponed', flipped['postponed'], 'kick-off times filled', kos, 'new football fixtures', added)
 

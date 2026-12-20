@@ -714,7 +714,7 @@ nav.tabs .ic .fl{width:18px;height:12px;margin:0}body.menu nav.tabs .ic .fl{widt
 <main id="out"></main>
 </div>
 <footer>
-<details id="chg"><summary>Version <span id="ver">1.22.22</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.23.0</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
@@ -759,9 +759,10 @@ const fmtDay=d=>{const dt=toDate(d),t=new Date();t.setHours(0,0,0,0);const n=Mat
 const shortDay=d=>toDate(d).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'});
 const ukDay=iso=>new Date(iso).toLocaleDateString('en-GB',{weekday:'short',timeZone:'Europe/London'});
 const ukClock=iso=>new Date(iso).toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/London'});
-const liveNow=f=>f.state!=='done'&&f.state!=='postponed'&&f.ko&&(()=>{const d=Date.now()-Date.parse(f.ko);return d>=0&&d<2*36e5})();
+const dur=f=>(f.sport==='nfl'?3.5:2)*36e5; /* a game's length: NFL games run longer */
+const liveNow=f=>f.state!=='done'&&f.state!=='postponed'&&f.ko&&(()=>{const d=Date.now()-Date.parse(f.ko);return d>=0&&d<dur(f)})();
 const notYet=f=>!f.vid&&f.state!=='done'&&f.state!=='postponed'&&f.ko&&Date.parse(f.ko)>Date.now();
-const awaitHl=f=>!f.vid&&f.state!=='postponed'&&(f.state==='done'||(f.ko&&Date.now()-Date.parse(f.ko)>=2*36e5));
+const awaitHl=f=>!f.vid&&f.state!=='postponed'&&(f.state==='done'||(f.ko&&Date.now()-Date.parse(f.ko)>=dur(f)));
 const ageMs=f=>Date.now()-(f.ko?Date.parse(f.ko):Date.parse(f.date)+24*36e5);
 const noHl=f=>awaitHl(f)&&ageMs(f)>24*36e5;
 const NOHL='<span class="lvd aw no" role="img" aria-label="No highlights available"><i></i>No highlights available</span>';
@@ -769,12 +770,12 @@ const AWAIT='<span class="lvd aw" role="img" aria-label="Finished, awaiting high
 const LIVE='<span class="lvd" role="img" aria-label="Live now"><i></i>Live</span>';
 const whenRow=f=>liveNow(f)?`<b>${LIVE}</b>`:`<b>${esc(ukClock(f.ko))}</b>${esc(ukDay(f.ko))} UK`;
 const whenTile=f=>liveNow(f)?LIVE:noHl(f)?NOHL:awaitHl(f)?AWAIT:f.ko?(ageMs(f)>48*36e5?'':esc(ukClock(f.ko))+' UK'):'Time TBC';
-const played=f=>f.state==='done'||(f.state!=='postponed'&&f.ko&&Date.now()-new Date(f.ko)>3*36e5);
+const played=f=>f.state==='done'||(f.state!=='postponed'&&f.ko&&Date.now()-new Date(f.ko)>dur(f)+36e5);
 const ready=f=>f.vid&&!watched.has(f.id);
 const season=f=>{if(f.season)return f.season;const [y,m]=f.date.split('-').map(Number),a=m>=(f.sport==='nba'?10:8)?y:y-1;return a+'-'+String(a+1).slice(2)};
 const initials=n=>{const w=String(n).replace(/[^\p{L}\p{N} ]/gu,'').split(/\s+/).filter(Boolean);return(w.length>1?w.slice(0,2).map(x=>x[0]).join(''):(w[0]||'?').slice(0,3)).toUpperCase()};
 const crest=(sp,t)=>{const u=teams[sp]?.[t];return u?`<i class="cr img"><img src="${esc(u)}" alt="" width="24" height="24" loading="lazy" decoding="async" onerror="const i=this.parentNode;i.className='cr';i.textContent='${esc(initials(t))}'"></i>`:`<i class="cr">${esc(initials(t))}</i>`};
-const FLAG={epl:'en',laliga:'es',ucl:'eu',nba:'us'},fl=k=>k?`<svg class="fl" viewBox="0 0 30 20" aria-hidden="true"><use href="#f-${k}"/></svg>`:'';
+const FLAG={epl:'en',laliga:'es',ucl:'eu',nba:'us',nfl:'us'},fl=k=>k?`<svg class="fl" viewBox="0 0 30 20" aria-hidden="true"><use href="#f-${k}"/></svg>`:'';
 const logo=s=>`<span class="lg" style="--c:${esc(s.colour)}">${s.logo?`<img src="${esc(s.logo)}" alt="">`:`<b>${esc(s.mono||s.name[0])}</b>`}</span>`;
 const RL=['Skip','Casual watch','Worth a watch','Must watch',"Don't miss"],RE=['😴','🙂','🍿','🔥','💎'];
 const rating=f=>{if(!opts.showR||!f.rating)return'';const r=Math.max(1,Math.min(5,f.rating|0));const sc=Number.isFinite(f.score)?`<b class="sc">${Math.max(0,Math.min(10,f.score)).toFixed(1)}</b>`:'';return`<span class="fire r${r}" title="${RL[r-1]}"><span aria-hidden="true">${RE[r-1]}</span>${sc}${RL[r-1]}</span>`};
@@ -820,11 +821,11 @@ const spotlight=()=>{ /* best-rated unwatched game with a video in the latest se
    <div class="sp-m">${rating(f)}<span>${s?esc(s.name):''} <i>·</i> ${esc(shortDay(f.date))}</span></div>
    <button class="watch sp-w" data-play="${esc(f.id)}" aria-label="Watch ${esc(f.home)} v ${esc(f.away)}">${ICON.play}<span>Watch</span></button></section>`};
 const DN={ucl:'UEFA Champions League'},dn=s=>DN[s.key]||s.name,brandC=s=>s.key==='ucl'?'#2f5bc4':s.colour;
-const REGION={epl:'England',laliga:'Spain',ucl:'Europe',nba:'United States'};
-const SOON=[{n:'NFL',d:'National Football League',c:'#013369',f:'us'},{n:'FA Cup',d:'England',c:'#9b1b30',f:'en'},{n:'UEFA Nations League',d:'International',c:'#0d6b8a',f:'eu'}];
+const REGION={epl:'England',laliga:'Spain',ucl:'Europe',nba:'United States',nfl:'United States'};
+const SOON=[{n:'FA Cup',d:'England',c:'#9b1b30',f:'en'},{n:'UEFA Nations League',d:'International',c:'#0d6b8a',f:'eu'}];
 function home(){
  /* home: a menu of leagues, available now and coming soon. Counts only say how many highlights are waiting, never anything about a result */
- $('out').innerHTML=(opts.showR?spotlight():'')+`<h2 class="lm-h"><span>Available now</span><span>${sports.length} leagues</span></h2><nav class="lmenu" aria-label="Leagues">`+[...sports].sort((a,b)=>(['epl','laliga','ucl','nba'].indexOf(a.key)+1||9)-(['epl','laliga','ucl','nba'].indexOf(b.key)+1||9)).map(s=>{const n=fx.filter(f=>f.sport===s.key&&ready(f)).length;
+ $('out').innerHTML=(opts.showR?spotlight():'')+`<h2 class="lm-h"><span>Available now</span><span>${sports.length} leagues</span></h2><nav class="lmenu" aria-label="Leagues">`+[...sports].sort((a,b)=>(['epl','laliga','ucl','nba','nfl'].indexOf(a.key)+1||9)-(['epl','laliga','ucl','nba','nfl'].indexOf(b.key)+1||9)).map(s=>{const n=fx.filter(f=>f.sport===s.key&&ready(f)).length;
   return`<a class="lcard" href="#${esc(s.key)}" style="--c:${esc(brandC(s))}"><span class="lc-t"><b>${fl(FLAG[s.key])}${esc(dn(s))}</b><small>${esc(REGION[s.key]||'')}</small></span><span class="lc-go" aria-hidden="true">${ICON.chev}</span></a>`}).join('')+`</nav>`
  +`<h2 class="lm-h"><span>Coming soon</span><span>${SOON.length} more</span></h2><div class="lmenu lsoon">`+SOON.map(x=>`<div class="lcs" style="--c:${x.c}"><span class="lc-t"><b>${fl(x.f)}${esc(x.n)}</b><small>${esc(x.d)}</small></span><span class="lcs-tag">Soon</span></div>`).join('')+`</div>`}
 
@@ -833,11 +834,11 @@ function home(){
 const fold=new Set((()=>{const v=LS('sfh-fold');return Array.isArray(v)?v:[]})());
 const foldBtn=(k,id,label,tag)=>{const c=fold.has(k);return`<${tag}><button type="button" class="fh" data-fold="${k}" aria-expanded="${!c}" aria-controls="${id}"><i class="fc" aria-hidden="true">${ICON.chev}</i>${label}</button></${tag}>`};
 function setFold(k,c){c?fold.add(k):fold.delete(k);LS('sfh-fold',[...fold]);document.querySelectorAll(`[data-fold="${k}"]`).forEach(b=>{b.setAttribute('aria-expanded',!c);const t=document.getElementById(b.getAttribute('aria-controls'));if(t){t.hidden=c;if(!c){t.classList.remove('fo');void t.offsetWidth;t.classList.add('fo');setTimeout(()=>t.classList.remove('fo'),400)}}})}
-const NBAC={"Atlanta Hawks":"#c8102e","Boston Celtics":"#008348","Brooklyn Nets":"#000000","Charlotte Hornets":"#008ca8","Chicago Bulls":"#ce1141","Cleveland Cavaliers":"#860038","Dallas Mavericks":"#0064b1","Denver Nuggets":"#0e2240","Detroit Pistons":"#1d428a","Golden State Warriors":"#fdb927","Houston Rockets":"#ce0e2d","Indiana Pacers":"#0c2340","LA Clippers":"#12173f","Los Angeles Lakers":"#552583","Memphis Grizzlies":"#5d76a9","Miami Heat":"#98002e","Milwaukee Bucks":"#00471b","Minnesota Timberwolves":"#266092","New Orleans Pelicans":"#0a2240","New York Knicks":"#1d428a","Oklahoma City Thunder":"#007ac1","Orlando Magic":"#0150b5","Philadelphia 76ers":"#1d428a","Phoenix Suns":"#29127a","Portland Trail Blazers":"#e03a3e","Sacramento Kings":"#5a2d81","San Antonio Spurs":"#000000","Toronto Raptors":"#d91244","Utah Jazz":"#4e008e","Washington Wizards":"#e31837"},NBAW0=Date.UTC(2026,9,19);
+const NBAC={"Arizona Cardinals":"#a40227","Atlanta Falcons":"#a71930","Baltimore Ravens":"#29126f","Buffalo Bills":"#00338d","Carolina Panthers":"#0085ca","Chicago Bears":"#0b1c3a","Cincinnati Bengals":"#fb4f14","Cleveland Browns":"#472a08","Dallas Cowboys":"#002a5c","Denver Broncos":"#0a2343","Detroit Lions":"#0076b6","Green Bay Packers":"#204e32","Houston Texans":"#021018","Indianapolis Colts":"#003b75","Jacksonville Jaguars":"#007487","Kansas City Chiefs":"#e31837","Las Vegas Raiders":"#000000","Los Angeles Chargers":"#0080c6","Los Angeles Rams":"#003594","Miami Dolphins":"#008e97","Minnesota Vikings":"#4f2683","New England Patriots":"#002a5c","New Orleans Saints":"#d3bc8d","New York Giants":"#003c7f","New York Jets":"#115740","Philadelphia Eagles":"#06424d","Pittsburgh Steelers":"#000000","San Francisco 49ers":"#aa0000","Seattle Seahawks":"#002a5c","Tampa Bay Buccaneers":"#bd1c36","Tennessee Titans":"#4495d2","Washington Commanders":"#5a1414","Atlanta Hawks":"#c8102e","Boston Celtics":"#008348","Brooklyn Nets":"#000000","Charlotte Hornets":"#008ca8","Chicago Bulls":"#ce1141","Cleveland Cavaliers":"#860038","Dallas Mavericks":"#0064b1","Denver Nuggets":"#0e2240","Detroit Pistons":"#1d428a","Golden State Warriors":"#fdb927","Houston Rockets":"#ce0e2d","Indiana Pacers":"#0c2340","LA Clippers":"#12173f","Los Angeles Lakers":"#552583","Memphis Grizzlies":"#5d76a9","Miami Heat":"#98002e","Milwaukee Bucks":"#00471b","Minnesota Timberwolves":"#266092","New Orleans Pelicans":"#0a2240","New York Knicks":"#1d428a","Oklahoma City Thunder":"#007ac1","Orlando Magic":"#0150b5","Philadelphia 76ers":"#1d428a","Phoenix Suns":"#29127a","Portland Trail Blazers":"#e03a3e","Sacramento Kings":"#5a2d81","San Antonio Spurs":"#000000","Toronto Raptors":"#d91244","Utah Jazz":"#4e008e","Washington Wizards":"#e31837"},NBAW0=Date.UTC(2026,9,19);
 const nbaWk=d=>{const[y,m,dd]=d.split('-').map(Number);return Math.floor((Date.UTC(y,m-1,dd)-NBAW0)/6048e5)+1};
 const ukDate=f=>f.ko?new Date(f.ko).toLocaleDateString('en-CA',{timeZone:'Europe/London'}):f.date;
 const muteC=h=>{const a=[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)),b=[0x4a,0x42,0x38];return'#'+a.map((x,i)=>Math.round(x*.58+b[i]*.42).toString(16).padStart(2,'0')).join('')};
-const nbaTeam=n=>n.replace(/^(Golden State|New Orleans|Oklahoma City|San Antonio|New York|Los Angeles|\S+)\s+/,'');
+const nbaTeam=n=>n.replace(/^(Golden State|New Orleans|Oklahoma City|San Antonio|New York|Los Angeles|Green Bay|New England|Kansas City|Las Vegas|Tampa Bay|San Francisco|\S+)\s+/,'');
 const lumOf=h=>{const n=parseInt(h.slice(1),16),f=v=>{v/=255;return v<=.03928?v/12.92:Math.pow((v+.055)/1.055,2.4)};return .2126*f(n>>16)+.7152*f(n>>8&255)+.0722*f(n&255)};
 const tlWhen=f=>(f.ko?new Date(f.ko).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'long',timeZone:'Europe/London'}):toDate(f.date).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'long'})).replace(',','');
 const tlCrest=(sp,t)=>{const u=teams[sp]?.[t],i=esc(initials(t));return u?`<span class="tlc"><img src="${esc(u)}" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('${i}'))"></span>`:`<span class="tlc">${i}</span>`};
@@ -846,13 +847,13 @@ const teamCol=LS('sfh-tc')||{};
 function domCol(src){return new Promise(res=>{const im=new Image();im.onload=()=>{try{const c=document.createElement('canvas');c.width=c.height=32;const x=c.getContext('2d');x.drawImage(im,0,0,32,32);const d=x.getImageData(0,0,32,32).data,bins={};for(let i=0;i<d.length;i+=4){if(d[i+3]<200)continue;const r=d[i],g=d[i+1],b=d[i+2],mx=Math.max(r,g,b),mn=Math.min(r,g,b),l=(mx+mn)/510,sat=mx?(mx-mn)/mx:0;if(sat<.3||l<.15||l>.88)continue;const k=(r>>5)+','+(g>>5)+','+(b>>5),o=bins[k]??=[0,0,0,0];o[0]+=r;o[1]+=g;o[2]+=b;o[3]++}let best=null;for(const k in bins)if(!best||bins[k][3]>best[3])best=bins[k];res(best&&best[3]>6?'#'+[0,1,2].map(i=>Math.round(best[i]/best[3]).toString(16).padStart(2,'0')).join(''):'')}catch(e){res('')}};im.onerror=()=>res('');im.src=src})}
 async function paintTiles(){let dirty=false;for(const t of document.querySelectorAll('.tl[data-hc]')){const n=t.dataset.hc;if(!n)continue;const sp=t.dataset.id.split('-')[0];if(teamCol[n]===undefined){const u=teams[sp]?.[n];teamCol[n]=u?await domCol(u):'';dirty=true}const c=teamCol[n];if(c){const m=muteC(c);t.style.setProperty('--h',m);t.classList.toggle('lt',lumOf(m)>.5)}}if(dirty)LS('sfh-tc',teamCol)}
 const holes=v=>{let h='';for(let k=0;k<10;k++){const p=Math.max(0,Math.min(1,v-k));h+=`<i${p>=1?' class="on"':p>0?' class="pt"':''}></i>`}return`<span class="tl-hl" aria-hidden="true">${h}</span>`};
-function tile(f){const w=watched.has(f.id),p=played(f),sp=sports.find(x=>x.key===f.sport),nb=f.sport==='nba',c=muteC(nb?(NBAC[f.home]||'#1d428a'):(teamCol[f.home]||sp?.colour||'#4a4238')),lt=lumOf(c)>.5;
+function tile(f){const w=watched.has(f.id),p=played(f),sp=sports.find(x=>x.key===f.sport),nb=f.sport==='nba'||f.sport==='nfl',c=muteC(nb?(NBAC[f.home]||'#1d428a'):(teamCol[f.home]||sp?.colour||'#4a4238')),lt=lumOf(c)>.5;
  const r=opts.showR&&f.rating?Math.max(1,Math.min(5,f.rating|0)):0,sc=r&&Number.isFinite(f.score)?Math.max(0,Math.min(10,f.score)).toFixed(1):'';
  const rt=r?`<div class="tl-rt"><span class="tl-wl">Watch score</span><span class="tl-sc">${sc?`<b>${sc}</b>`:''}<i aria-hidden="true">${RE[r-1]}</i></span><span class="tl-vd">${RL[r-1]}</span>${sc?holes(+sc):''}</div>`:opts.showR?`<div class="tl-rt"><span class="tl-wl">Watch score</span><span class="tl-sc"><b class="tbc">TBC</b></span></div>`:'';
  const tick=false?`<button class="tick tl-chk" data-t="${esc(f.id)}" aria-pressed="${w}" aria-label="${w?'Watched. Press to undo':'Mark as watched'}" title="${w?'Watched. Click to undo':'Mark as watched'}"><i class="box">${ICON.tick}</i></button>`:'';
  const play=f.vid?`<button class="tl-pb" data-play="${esc(f.id)}" aria-label="Watch ${esc(f.home)} v ${esc(f.away)}">${TLPLAY}</button>`:'';
  return`<article data-id="${esc(f.id)}" class="tl rv${w?' w':''}${notYet(f)?' up':''}${nowId===f.id?' now':''}${lt?' lt':''}${nb?'':' fbl'}" data-hc="${nb?'':esc(f.home)}" style="--h:${c}"><div class="tl-up"><div class="tl-top"><span class="tl-cr">${tlCrest(f.sport,f.home)}${tlCrest(f.sport,f.away)}</span>${tick}</div><div class="tl-nm" aria-label="${esc(f.home)} v ${esc(f.away)}"><b>${esc(nb?nbaTeam(f.home):f.home)}</b><b>v ${esc(nb?nbaTeam(f.away):f.away)}</b></div>${play}</div><div class="tl-perf" aria-hidden="true"></div><div class="tl-stub">${rt}<div class="tl-when">${whenTile(f)}</div></div></article>`}
-const LBL={epl:'Matchweek',laliga:'Matchday',ucl:'Matchday'};
+const LBL={epl:'Matchweek',laliga:'Matchday',ucl:'Matchday',nfl:'Week'};
 function top3(){ /* three best-rated played games with a video from the last 30 days (NBA) */
  if(!opts.showR)return'';const d=new Date();d.setDate(d.getDate()-30);const from=d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
  const g=fx.filter(f=>f.sport==='nba'&&f.vid&&played(f)&&f.rating&&Number.isFinite(f.score)&&ukDate(f)>=from).sort((a,b)=>b.score-a.score||(b.ko||b.date).localeCompare(a.ko||a.date)).slice(0,3);if(!g.length)return'';
