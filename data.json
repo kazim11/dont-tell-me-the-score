@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T18:45:22Z",
+ "updated": "2026-12-20T19:00:23Z",
  "sports": [
   {
    "key": "laliga",
@@ -2108,12 +2108,18 @@
    "away": "Manchester United",
    "comp": "Premier League",
    "state": "done",
-   "vid": "",
+   "vid": "IsrVuBPK8pY",
    "season": "2026-27",
    "week": 16,
    "story": "Manchester United visit Emirates Stadium. This is a rivalry that defined the Premier League era. Table: Arsenal are 1st on 34 points and Manchester United are 19th on 11. Points matter at the wrong end of the table. Head-to-head: Last 5 meetings, Arsenal won 2, Manchester United won 2, 1 draw. Most recent, January 2026: Manchester United won.",
    "num": 9,
-   "vids": [],
+   "vids": [
+    {
+     "id": "IsrVuBPK8pY",
+     "src": "Sky Sports Premier League",
+     "len": 179
+    }
+   ],
    "rating": 5,
    "score": 9.0
   },
