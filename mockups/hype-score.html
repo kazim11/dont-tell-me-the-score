@@ -28,11 +28,18 @@ button.m{border:1px solid var(--line);background:none;color:var(--mute);border-r
 .fire{display:inline-flex;gap:6px;align-items:center;border-radius:999px;padding:3px 10px;font-size:12px;color:#d8613f;background:rgba(216,97,63,.12)}
 .pair{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.arrow{color:var(--faint)}
 .soon{font-size:12px;color:var(--faint);font-style:italic}
-</style></head><body><div class="wrap">
+.bolt{display:inline-flex;align-items:center;gap:5px;color:var(--gold);font-size:13px;font-weight:700}.bolt small{font-size:10px;letter-spacing:.14em;text-transform:uppercase;font-weight:400;color:var(--faint)}</style></head><body><div class="wrap">
 <div class="top"><h1>Hype score mock-ups</h1><button class="m" onclick="document.documentElement.dataset.theme=document.documentElement.dataset.theme=='dark'?'light':'dark'">Dark / light</button></div>
 <p class="n">Mock-up only. The hype levels shown are sample values to show the look, not real predictions. No results appear anywhere on this page. Hype is a prediction, so it uses a dashed outline and its own bolt symbol and labels; the watch rating keeps its solid pill and emoji.</p>
 <p class="n">Scale: ⚡ Low key, ⚡⚡ Warm-up, ⚡⚡⚡ Big game, ⚡⚡⚡⚡ Huge game, ⚡⚡⚡⚡⚡ Event.</p>
 
+<h2>D. Just a single bolt (your request)</h2><p class="n">One ⚡ next to the teams, only on big games. Games that are not big show nothing. The same mark is used before kick-off and while live.</p>
+<div class="lab">Upcoming, big game</div>
+<div class="tk"><div class="vs"><b>Arsenal</b><em>v</em><b>Liverpool</b><span class="bolt" title="Big game">⚡ <small>Big game</small></span></div><div class="meta"><span>Sun 17:30</span></div></div>
+<div class="lab">Upcoming, not a big game (no mark)</div>
+<div class="tk"><div class="vs"><b>Brentford</b><em>v</em><b>Fulham</b></div><div class="meta"><span>Sun 14:00</span></div></div>
+<div class="lab">Live, big game</div>
+<div class="tk"><div class="vs"><b>Boston Celtics</b><em>v</em><b>Los Angeles Lakers</b><span class="bolt">⚡ <small>Big game</small></span></div><div class="meta"><span class="live">LIVE</span></div></div>
 <h2>A. Bolt pill on the ticket</h2><p class="n">Smallest change. Sits where the rating pill sits today, so a game shows hype before it is played and the rating after.</p>
 <div class="lab">Upcoming</div>
 <div class="tk"><div class="vs"><b>Arsenal</b><em>v</em><b>Liverpool</b></div><div class="meta"><span class="hy"><i>⚡⚡⚡⚡</i> Huge game <small>Hype</small></span><span>Sun 17:30</span></div></div>
