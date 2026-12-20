@@ -167,7 +167,7 @@ if __name__ == '__main__':
     cutoff = (datetime.date.today() - datetime.timedelta(days=14)).isoformat()  # older games with a video are left alone
     for f in d['fixtures']:
         if f['state'] != 'done' or f['sport'] not in only: continue
-        if f.get('vid') and (f['date'] < cutoff or depth < 100) and '--all' not in sys.argv: continue  # shallow (fast) reads only fill games with no video
+        if (f.get('vid') or (f['sport'] == 'nfl' and f.get('ext'))) and (f['date'] < cutoff or depth < 100) and '--all' not in sys.argv: continue  # NFL external links count as a video: a shallow pool must not wipe them  # shallow (fast) reads only fill games with no video
         hits = [(i, v) for i, v in pools[f['sport']].items() if match(v, f)]
         if not hits: hits = one_team_fallback(f, pools[f['sport']], d['fixtures'])
         keep = []
