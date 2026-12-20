@@ -28,6 +28,7 @@ th,td{border-bottom:1px solid #3a3128;padding:6px 4px;text-align:left;font-size:
 <div class="row">
 <button id="a" type="button">Test A: build player on tap</button>
 <button id="b" type="button">Test B: player ready first</button>
+<button id="c" type="button">Test C: privacy-enhanced player</button>
 </div>
 <p id="st">Loading YouTube's script…</p>
 <table><thead><tr><th>#</th><th>Test</th><th>Player ready</th><th>Buffering</th><th>Playing</th></tr></thead><tbody id="out"></tbody></table>
@@ -35,19 +36,20 @@ th,td{border-bottom:1px solid #3a3128;padding:6px 4px;text-align:left;font-size:
 const VIDS=['H4KvZtaFKVQ','2X-r8p1ilW0','jyed6Cke-VM'];let n=0,player=null,ready=false,run=null,guard=null;
 const $=id=>document.getElementById(id),st=t=>$('st').textContent=t,ms=x=>x==null?'—':(x/1000).toFixed(1)+' s';
 function row(r){const tr=document.createElement('tr');tr.innerHTML=`<td>${r.n}</td><td>${r.mode}</td><td>${ms(r.ready)}</td><td>${ms(r.buf)}</td><td>${r.err?'error '+r.err:ms(r.play)}</td>`;$('out').prepend(tr)}
-function done(){clearTimeout(guard);try{player.stopVideo()}catch(e){}row(run);st(run.err?'Error '+run.err+'. Try another run.':run.play==null?'Gave up after 40 s.':'Started in '+ms(run.play)+'. Run again for a few more readings.');run=null;$('a').disabled=$('b').disabled=false}
+function done(){clearTimeout(guard);try{player.stopVideo()}catch(e){}row(run);st(run.err?'Error '+run.err+'. Try another run.':run.play==null?'Gave up after 40 s.':'Started in '+ms(run.play)+'. Run again for a few more readings.');run=null;$('a').disabled=$('b').disabled=$('c').disabled=false}
 function onState(e){if(!run)return;const t=performance.now()-run.t0;if(e.data===3&&run.buf==null)run.buf=t;if(e.data===1){run.play=t;done()}}
 function onErr(e){if(!run)return;run.err=e.data;done()}
 function fresh(){if(player){try{player.destroy()}catch(e){}player=null;ready=false}if(!$('yt')){const d=document.createElement('div');d.id='yt';$('box').prepend(d)}}
-function build(vid,onReady){player=new YT.Player('yt',{host:'https://www.youtube.com',...(vid?{videoId:vid}:{}),playerVars:{autoplay:vid?1:0,mute:1,controls:0,playsinline:1,rel:0,iv_load_policy:3,cc_load_policy:0,origin:location.origin},
+function build(vid,onReady,host){player=new YT.Player('yt',{host:host||'https://www.youtube.com',...(vid?{videoId:vid}:{}),playerVars:{autoplay:vid?1:0,mute:1,controls:0,playsinline:1,rel:0,iv_load_policy:3,cc_load_policy:0,origin:location.origin},
  events:{onReady:()=>{ready=true;onReady&&onReady()},onStateChange:onState,onError:onErr}})}
 function start(mode){const vid=VIDS[n%VIDS.length];n++;$('a').disabled=$('b').disabled=true;run={n,mode,t0:performance.now()};guard=setTimeout(done,40000);
  if(mode==='A'){fresh();st('Building the player…');build(vid,()=>{run.ready=performance.now()-run.t0;st('Player ready, waiting for the video…');player.playVideo()})}
  else{run.ready=0;st('Asking for the video…');player.loadVideoById(vid)}}
 $('a').onclick=()=>start('A');
-$('b').onclick=()=>{if(player&&ready)return start('B');fresh();$('a').disabled=$('b').disabled=true;st('Building the player first, please wait…');build(null,()=>{$('a').disabled=$('b').disabled=false;st('Player ready. Tap Test B again to time the video start.')})};
-$('a').disabled=$('b').disabled=true;
-window.onYouTubeIframeAPIReady=()=>{$('a').disabled=$('b').disabled=false;st('Ready. Tap a test. Do each one 3 times.')};
+$('c').onclick=()=>{const vid=VIDS[n%VIDS.length];n++;$('a').disabled=$('b').disabled=$('c').disabled=true;run={n,mode:'C',t0:performance.now()};guard=setTimeout(done,40000);fresh();st('Building the privacy-enhanced player…');build(vid,()=>{run.ready=performance.now()-run.t0;st('Player ready, waiting for the video…');player.playVideo()},'https://www.youtube-nocookie.com')};
+$('b').onclick=()=>{if(player&&ready)return start('B');fresh();$('a').disabled=$('b').disabled=true;st('Building the player first, please wait…');build(null,()=>{$('a').disabled=$('b').disabled=$('c').disabled=false;st('Player ready. Tap Test B again to time the video start.')})};
+$('a').disabled=$('b').disabled=$('c').disabled=true;
+window.onYouTubeIframeAPIReady=()=>{$('a').disabled=$('b').disabled=$('c').disabled=false;st('Ready. Tap a test. Do each one 3 times.')};
 const s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';document.head.append(s);
 </script>
 </body>
