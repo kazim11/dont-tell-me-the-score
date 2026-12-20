@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T23:30:20Z",
+ "updated": "2026-12-20T23:45:34Z",
  "sports": [
   {
    "key": "laliga",
@@ -8536,10 +8536,17 @@
    "away": "Houston Rockets",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "rxjMRPlro7Y",
    "season": "2026-27",
    "story": "Houston Rockets visit Scotiabank Arena.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "rxjMRPlro7Y",
+     "src": "Gametime Highlights",
+     "len": 583,
+     "pub": "2026-12-20T23:37:28Z"
+    }
+   ],
    "rating": 4,
    "score": 8.4
   },
