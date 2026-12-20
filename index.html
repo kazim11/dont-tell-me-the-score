@@ -807,6 +807,21 @@ body.dock #cover:not(.err) #coverMsg{top:calc(50% + 70px)}
 .tl .hlt .lab span:nth-child(2){text-align:center}
 @media(max-width:560px){.hlt{grid-row:5}}
 body.dock .m .hlt{grid-row:5}
+/* v1.30 league Spotlight strips on the home cards, desktop only */
+.sa{display:contents}.sa-strip{display:none}
+@media(min-width:1100px){
+.wrap:has(.sa-grid){max-width:1040px}
+.sa-grid{align-items:start;gap:16px}
+.sa{display:flex;flex-direction:column;border-radius:var(--r);overflow:hidden;box-shadow:0 6px 14px rgba(0,0,0,.22);background:var(--c)}
+.sa .lcard{box-shadow:none;border-radius:0}
+.sa-strip{display:grid;gap:8px;padding:12px 18px 14px;background:rgba(0,0,0,.28);border-top:1px solid rgba(255,255,255,.18);color:#fff}
+.sa-eb{font:700 9.5px "Space Mono",ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.85)}.sa-eb i{font-style:normal;opacity:.6}
+.sa-row{display:flex;align-items:center;gap:12px;min-width:0}
+.sa-cr{display:flex;gap:6px;flex:none}
+.sa-nm{display:grid;min-width:0;flex:1;font:600 14px/1.25 "Space Grotesk",system-ui,sans-serif}.sa-nm b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:600}.sa-nm em{font:italic 400 12px "Space Grotesk",sans-serif;opacity:.75}
+.sa .fire{background:#fffdf8;flex:none;white-space:nowrap;font-size:11px;padding:5px 8px;gap:4px}.sa .fire .sc{font-size:12px}.sa .fire.r5{color:#1d6785}.sa .fire.r4{color:#a8402c}.sa .fire.r3{color:#94702a}.sa .fire.r2{color:#5d6d38}.sa .fire.r1{color:#7d7262}
+.sa-pb{position:static;flex:none;width:44px;height:44px}
+}
 </style>
 </head>
 <body>
@@ -833,7 +848,7 @@ body.dock .m .hlt{grid-row:5}
 <main id="out"></main>
 </div>
 <footer>
-<details id="chg"><summary>Version <span id="ver">1.30.0</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.31.0</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
@@ -948,22 +963,31 @@ function story(f){if(!f.story)return'';const m=f.story.match(/^(.*?)\s*((?:Table
  const blk=tb&&!showT.has(f.id)&&fx.filter(g=>g.id!==f.id&&g.sport===f.sport&&(g.ko||g.date)<(f.ko||f.date)&&played(g)&&!watched.has(g.id)&&[g.home,g.away].some(t=>t===f.home||t===f.away)).sort((a,b)=>(b.ko||b.date).localeCompare(a.ko||a.date))[0];
  return`<div class="story"><span class="kick">${f.sport==='nba'?'Before tip-off':'Before kick-off'}</span><p>${esc(bg)}</p>${tb?blk?`<p class="tb locked">${f.sport==='nba'?'Records':'Table'} and head-to-head hidden until you watch ${esc(vs(blk)[0])} v ${esc(vs(blk)[1])}. <button class="reveal" data-rv="${esc(f.id)}">Show anyway</button></p>`:`<p class="tb">${esc(tb).replace(/\s*Head-to-head:\s*/,'</p><p class="tb"><span class="h2h">Head-to-head</span> ')}</p>`:''}</div>`}
 
-const spotlight=()=>{ /* best-rated unwatched game with a video in the latest seven days that have played games, across all leagues */
-  const g=fx.filter(f=>f.vid&&played(f)&&f.rating&&Number.isFinite(f.score));if(!g.length)return'';
-  const last=g.map(f=>f.date).sort().pop(),d=toDate(last);d.setDate(d.getDate()-6);const from=d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
-  const w=g.filter(f=>f.date>=from),pool=w.filter(f=>!watched.has(f.id)).length?w.filter(f=>!watched.has(f.id)):w;
-  const f=pool.sort((a,b)=>b.score-a.score||(b.ko||b.date).localeCompare(a.ko||a.date))[0],s=sports.find(x=>x.key===f.sport);
-  return`<section class="spot" style="--c:${esc(s?.colour||'#c4a052')}" aria-label="Spotlight"><span class="eb">Spotlight <i>·</i> best rated this week</span>
+/* The Spotlight changes every Monday morning (UK time): the window is the last full Monday to Sunday week (two weeks for the league strips), so the pick stays the same all week */
+const monUK=()=>{const t=new Date().toLocaleDateString('en-CA',{timeZone:'Europe/London'}),d=toDate(t);d.setDate(d.getDate()-((d.getDay()+6)%7));return d};
+const dStr=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const wkWin=n=>{const m=monUK(),a=new Date(m),b=new Date(m);a.setDate(a.getDate()-7*n);b.setDate(b.getDate()-1);return[dStr(a),dStr(b)]};
+const pickBest=(g,n)=>{const[a,b]=wkWin(n);let w=g.filter(f=>ukDate(f)>=a&&ukDate(f)<=b);if(!w.length){const last=g.map(ukDate).sort().pop(),d=toDate(last);d.setDate(d.getDate()-(7*n-1));w=g.filter(f=>ukDate(f)>=dStr(d))}
+ const pool=w.filter(f=>!watched.has(f.id)).length?w.filter(f=>!watched.has(f.id)):w;return pool.sort((x,y)=>y.score-x.score||(y.ko||y.date).localeCompare(x.ko||x.date))[0]}
+const spotlight=()=>{ /* best-rated football game with a video from last week (Monday to Sunday). Never NBA or NFL */
+  const g=fx.filter(f=>['epl','laliga','ucl'].includes(f.sport)&&f.vid&&played(f)&&f.rating&&Number.isFinite(f.score));if(!g.length)return'';
+  const f=pickBest(g,1),s=sports.find(x=>x.key===f.sport);
+  return`<section class="spot" style="--c:${esc(s?.colour||'#c4a052')}" aria-label="Spotlight"><span class="eb">Spotlight <i>·</i> best football last week</span>
    <div class="sp-t"><span class="sp-tm">${crest(f.sport,vs(f)[0])}<b>${esc(vs(f)[0])}</b></span><em>v</em><span class="sp-tm">${crest(f.sport,vs(f)[1])}<b>${esc(vs(f)[1])}</b></span></div>
    <div class="sp-m">${rating(f)}<span>${s?esc(s.name):''} <i>·</i> ${esc(shortDay(f.date))}</span></div>
    <button class="watch sp-w" data-play="${esc(f.id)}" aria-label="Watch ${esc(vs(f)[0])} v ${esc(vs(f)[1])}">${ICON.play}<span>Watch</span></button></section>`};
 const DN={ucl:'UEFA Champions League'},dn=s=>DN[s.key]||s.name,brandC=s=>s.key==='ucl'?'#2f5bc4':s.colour;
 const REGION={epl:'England',laliga:'Spain',ucl:'Europe',nba:'United States',nfl:'United States'};
 const SOON=[{n:'FA Cup',d:'England',c:'#9b1b30',f:'en'},{n:'UEFA Nations League',d:'International',c:'#0d6b8a',f:'eu'}];
+function leagueSpot(k){ /* highest rated game with a video from the last two full weeks (Monday to Sunday) for this league. Needs Ratings on */
+ const g=fx.filter(f=>f.sport===k&&f.vid&&played(f)&&f.rating&&Number.isFinite(f.score));return g.length?pickBest(g,2):null}
 function home(){
- /* home: a menu of leagues, available now and coming soon. Counts only say how many highlights are waiting, never anything about a result */
- $('out').innerHTML=(opts.showR?spotlight():'')+`<h2 class="lm-h"><span>Available now</span><span>${sports.length} leagues</span></h2><nav class="lmenu" aria-label="Leagues">`+[...sports].sort((a,b)=>(['epl','laliga','ucl','nba','nfl'].indexOf(a.key)+1||9)-(['epl','laliga','ucl','nba','nfl'].indexOf(b.key)+1||9)).map(s=>{const n=fx.filter(f=>f.sport===s.key&&ready(f)).length;
-  return`<a class="lcard" href="#${esc(s.key)}" style="--c:${esc(brandC(s))}"><span class="lc-t"><b>${fl(FLAG[s.key])}${esc(dn(s))}</b><small>${esc(REGION[s.key]||'')}</small></span><span class="lc-go" aria-hidden="true">${ICON.chev}</span></a>`}).join('')+`</nav>`
+ /* home: a menu of leagues, available now and coming soon. Counts only say how many highlights are waiting, never anything about a result. On desktop each league card carries its own Spotlight strip */
+ const ord=['epl','laliga','ucl','nba','nfl'],rk=k=>ord.indexOf(k)+1||9;
+ $('out').innerHTML=(opts.showR?spotlight():'')+`<h2 class="lm-h"><span>Available now</span><span>${sports.length} leagues</span></h2><nav class="lmenu sa-grid" aria-label="Leagues">`+[...sports].sort((a,b)=>rk(a.key)-rk(b.key)).map(s=>{
+  const f=opts.showR?leagueSpot(s.key):null,[h,a]=f?vs(f):[],
+  strip=f?`<div class="sa-strip"><span class="sa-eb">Spotlight <i>·</i> best of the last two weeks</span><div class="sa-row"><span class="sa-cr">${tlCrest(f.sport,h)}${tlCrest(f.sport,a)}</span><span class="sa-nm"><b>${esc(h)}</b><em>v</em><b>${esc(a)}</b></span>${rating(f)}<button class="tl-pb sa-pb" data-play="${esc(f.id)}" aria-label="Watch ${esc(h)} v ${esc(a)}">${TLPLAY}</button></div></div>`:'';
+  return`<div class="sa" style="--c:${esc(brandC(s))}"><a class="lcard" href="#${esc(s.key)}" style="--c:${esc(brandC(s))}"><span class="lc-t"><b>${fl(FLAG[s.key])}${esc(dn(s))}</b><small>${esc(REGION[s.key]||'')}</small></span><span class="lc-go" aria-hidden="true">${ICON.chev}</span></a>${strip}</div>`}).join('')+`</nav>`
  +`<h2 class="lm-h"><span>Coming soon</span><span>${SOON.length} more</span></h2><div class="lmenu lsoon">`+SOON.map(x=>`<div class="lcs" style="--c:${x.c}"><span class="lc-t"><b>${fl(x.f)}${esc(x.n)}</b><small>${esc(x.d)}</small></span><span class="lcs-tag">Soon</span></div>`).join('')+`</div>`}
 
 
