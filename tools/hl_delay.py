@@ -8,6 +8,7 @@ from datetime import datetime
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ytapi
 GL = {'epl': 115, 'laliga': 115, 'ucl': 115, 'nba': 155, 'nfl': 200}
+MINN = 8; HOLD = 60  # fewer than MINN measured games: hold the league at a one hour estimate (flagged est) until enough are measured
 MAXD = 72 * 60  # a delay over 3 days means a late or mistaken link, not the channel's normal speed
 
 def feeds():
@@ -47,12 +48,13 @@ print('measured', len(todo), 'new games,', len(ids), 'videos, units', ytapi.UNIT
 byid = {f['id']: f for f in d['fixtures']}
 for sp in GL:
     a = [(m, s) for g, (m, s) in games.items() if g in byid and byid[g]['sport'] == sp and -60 <= m <= MAXD]
-    if not a: hl.pop(sp, None); continue
+    if not a: hl[sp] = {'min': HOLD, 'n': 0, 'est': True}; continue
     m = sorted(x for x, _ in a); q = lambda p: m[min(len(m) - 1, int(p * len(m)))]
     srcs = {}
     for x, s in a: srcs.setdefault(s, []).append(x)
     hl[sp] = {'min': round(statistics.median(m)), 'p25': q(.25), 'p75': q(.75), 'n': len(m),
               'src': {s: {'min': round(statistics.median(v)), 'n': len(v)} for s, v in srcs.items()}}
-    print(sp, 'n', len(m), 'median', hl[sp]['min'], 'min; middle half', q(.25), 'to', q(.75), '; by source', {s: (round(statistics.median(v)), len(v)) for s, v in srcs.items()})
+    if len(m) < MINN: hl[sp].update(est=True, med=hl[sp]['min'], min=HOLD)  # med keeps the thin measured median for reference
+    print(sp, 'n', len(m), 'median', hl[sp].get('med', hl[sp]['min']), 'min; middle half', q(.25), 'to', q(.75), '; by source', {s: (round(statistics.median(v)), len(v)) for s, v in srcs.items()})
 hl['games'] = {g: v for g, v in games.items() if g in byid}
 if WRITE: json.dump(d, open(data, 'w'), ensure_ascii=False, indent=1)

@@ -831,7 +831,7 @@ body.dock .m .hlt{grid-row:5}
 <main id="out"></main>
 </div>
 <footer>
-<details id="chg"><summary>Version <span id="ver">1.29.0</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.29.1</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
@@ -889,12 +889,14 @@ const LIVE='<span class="lvd" role="img" aria-label="Live now"><i></i>Live</span
    tools/hl_delay.py from real upload times). A league with fewer than HLN measured games shows no timeline. */
 const HLG={epl:115,laliga:115,ucl:115,nba:155,nfl:200},HLN=8;let hlStat={};
 const r5=ms=>Math.round(ms/3e5)*3e5;
-const hlOk=f=>{const h=hlStat[f.sport];return!!h&&h.n>=HLN&&Number.isFinite(h.min)};
-const hlAt=f=>{const ko=Date.parse(f.ko),ft=r5(ko+(HLG[f.sport]||115)*6e4);return{ko,ft,hl:r5(ft+hlStat[f.sport].min*6e4)}};
+const hlEst=f=>!hlStat[f.sport]||hlStat[f.sport].est||!(hlStat[f.sport].n>=HLN);
+const hlMin=f=>hlEst(f)?60:hlStat[f.sport].min; /* fewer than HLN measured games: a one hour holding estimate */
+const hlOk=f=>Number.isFinite(hlMin(f));
+const hlAt=f=>{const ko=Date.parse(f.ko),ft=r5(ko+(HLG[f.sport]||115)*6e4);return{ko,ft,hl:r5(ft+hlMin(f)*6e4)}};
 const showHlt=f=>!!f.ko&&hlOk(f)&&!f.vid&&!f.ext?.length&&f.state!=='done'&&f.state!=='postponed'&&Date.now()<hlAt(f).hl;
 const hlClock=ms=>ukClock(new Date(ms).toISOString());
 const hltBox=f=>{if(!showHlt(f))return'';const t=hlAt(f),sp=t.hl-t.ko,pc=Math.max(0,Math.min(1,(Date.now()-t.ko)/sp))*100,fp=(t.ft-t.ko)/sp*100;
- return`<div class="hlt" aria-label="Highlights usually appear around ${hlClock(t.hl)} UK"><div class="rail"><i class="fill" style="width:${pc.toFixed(1)}%"></i><i class="dot k"></i><i class="dot" style="left:${fp.toFixed(1)}%"></i><i class="dot h"></i></div><div class="lab"><span>Kick-off<b>${hlClock(t.ko)}</b></span><span>Full time<b>${hlClock(t.ft)}</b></span><span class="hl">Highlights<b>${hlClock(t.hl)}</b></span></div></div>`};
+ return`<div class="hlt" aria-label="Highlights usually appear around ${hlClock(t.hl)} UK${hlEst(f)?" (estimate)":""}"><div class="rail"><i class="fill" style="width:${pc.toFixed(1)}%"></i><i class="dot k"></i><i class="dot" style="left:${fp.toFixed(1)}%"></i><i class="dot h"></i></div><div class="lab"><span>Kick-off<b>${hlClock(t.ko)}</b></span><span>Full time<b>${hlClock(t.ft)}</b></span><span class="hl">Highlights${hlEst(f)?' (est.)':''}<b>${hlClock(t.hl)}</b></span></div></div>`};
 const whenRow=f=>liveNow(f)?`<b>${LIVE}</b>`:`<b>${esc(ukClock(f.ko))}</b>${esc(ukDay(f.ko))} UK`;
 const YTX='<span class="lvd aw" role="img" aria-label="Embedding is not allowed by the channel, so the link opens YouTube and may show spoilers"><i></i>Opens YouTube, may spoil</span>';
 /* US sports (NBA, NFL) name the visiting team first: 'Bills v Packers'. Data keeps home and away as ESPN has them. */
