@@ -56,8 +56,8 @@ button,input{font:inherit;color:inherit}a{color:inherit;text-decoration:none}
 .wrap{max-width:760px;margin:0 auto;padding:0 22px}
 
 /* masthead */
-.bar{position:sticky;top:0;z-index:5;background:var(--glass);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
-.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:60px}
+.bar{position:sticky;top:0;z-index:5;padding-top:env(safe-area-inset-top,0px);background:var(--glass);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:60px;padding-left:max(22px,env(safe-area-inset-left,0px));padding-right:max(22px,env(safe-area-inset-right,0px))}
 .brand{display:flex;align-items:center;gap:11px}
 .appicon{width:38px;height:38px;flex:none;border-radius:10px;background:#111;display:grid;place-items:center;box-shadow:0 1px 2px rgba(0,0,0,.25),inset 0 0 0 .5px rgba(255,255,255,.08)}
 .appicon .mark{width:28px;height:auto;color:#f5f3ee}
@@ -256,7 +256,7 @@ footer p{margin:6px 0}.vtag{display:block;font:500 11px/1 "Space Mono",ui-monosp
 #pinfo{display:none}
 @media(min-width:1100px){
  body.dock>.wrap,body.dock>footer{width:var(--lw,40%);max-width:none;margin-left:0;margin-right:0;padding-left:32px;padding-right:28px}
- body.dock #pl.on{display:block;position:fixed;inset:61px 0 0 var(--lw,40%);overflow-y:auto;background:var(--bg);border-left:1px solid var(--line);z-index:4}
+ body.dock #pl.on{display:block;position:fixed;inset:calc(61px + env(safe-area-inset-top,0px)) 0 0 var(--lw,40%);overflow-y:auto;background:var(--bg);border-left:1px solid var(--line);z-index:4}
  body.dock #pl .top{padding:8px 32px}
  body.dock #pl .top b{font-size:16px;line-height:1.25;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
  body.dock #pl .top b small{display:none}
@@ -274,7 +274,7 @@ footer p{margin:6px 0}.vtag{display:block;font:500 11px/1 "Space Mono",ui-monosp
  body.dock #src .xt{padding:10px 16px}body.dock #src .xtx{flex-direction:row;align-items:baseline;flex-wrap:wrap;gap:2px 16px}body.dock #src .xt span{font:400 16px "Space Grotesk",system-ui,sans-serif;color:var(--ink)}
  body.dock #pinfo{display:block;padding:10px 32px 40px}
  #split{display:none}
- body.dock #split{display:block;position:fixed;top:61px;bottom:0;left:var(--lw,40%);width:16px;margin-left:-8px;z-index:5;cursor:col-resize;touch-action:none}
+ body.dock #split{display:block;position:fixed;top:calc(61px + env(safe-area-inset-top,0px));bottom:0;left:var(--lw,40%);width:16px;margin-left:-8px;z-index:5;cursor:col-resize;touch-action:none}
  #split::after{content:"";position:absolute;left:50%;top:50%;width:4px;height:56px;margin:-28px 0 0 -2px;border-radius:4px;background:var(--faint);opacity:.55;transition:opacity .3s,background .3s}
  #split:hover::after,#split:focus-visible::after,#split.drag::after{opacity:1;background:var(--gold)}
  #split:focus-visible{outline:none}
@@ -342,7 +342,7 @@ body.dock #pl.on::before{content:"";position:absolute;left:-1px;top:0;bottom:0;w
 @keyframes shape{0%,100%{border-radius:50%;clip-path:none;transform:scale(1)}30%,33%{border-radius:2px;transform:scale(.9) rotate(90deg)}66%{border-radius:2px;clip-path:polygon(50% 0,100% 100%,0 100%);transform:scale(1.15) rotate(180deg)}90%{border-radius:50%;clip-path:none}}
 @keyframes sweep{from{transform:translateX(-100%)}to{transform:translateX(300%)}}
 @keyframes fadein{from{opacity:0}}
-#tm{position:fixed;left:8px;bottom:8px;z-index:60;max-width:min(92vw,340px);padding:10px 12px;border-radius:8px;background:rgba(0,0,0,.82);color:#e8d9b5;font:11px/1.45 ui-monospace,Menlo,monospace;white-space:pre-wrap;pointer-events:none}
+#tm{position:fixed;left:8px;bottom:calc(8px + env(safe-area-inset-bottom,0px));z-index:60;max-width:min(92vw,340px);padding:10px 12px;border-radius:8px;background:rgba(0,0,0,.82);color:#e8d9b5;font:11px/1.45 ui-monospace,Menlo,monospace;white-space:pre-wrap;pointer-events:none}
 #adnote{position:absolute;left:50%;bottom:10px;transform:translateX(-50%);z-index:5;background:rgba(0,0,0,.8);color:#e8d9b5;padding:6px 12px;border-radius:99px;font:600 12px "Space Mono",ui-monospace,Menlo,monospace;white-space:nowrap;pointer-events:none}
 #pl .top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:16px 20px}
 #pl .top b{font-size:22px;font-weight:500}
@@ -391,7 +391,7 @@ body.dock #pl.on::before{content:"";position:absolute;left:-1px;top:0;bottom:0;w
 #src button b,#src .xt b{font-size:13px;font-weight:600}
 #src button span,#src .xt span{font-size:11.5px;color:var(--mute)}
 #src button[aria-checked=true] b{color:var(--gold)}
-#toast{position:fixed;left:50%;bottom:24px;translate:-50% 12px;opacity:0;display:flex;align-items:center;gap:14px;background:var(--raise);color:var(--ink);border:1px solid var(--line);padding:6px 6px 6px 18px;border-radius:99px;font-size:14px;z-index:20;transition:opacity .35s var(--ease),translate .45s var(--ease);pointer-events:none;box-shadow:0 12px 30px rgba(0,0,0,.4)}
+#toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));translate:-50% 12px;opacity:0;display:flex;align-items:center;gap:14px;background:var(--raise);color:var(--ink);border:1px solid var(--line);padding:6px 6px 6px 18px;border-radius:99px;font-size:14px;z-index:20;transition:opacity .35s var(--ease),translate .45s var(--ease);pointer-events:none;box-shadow:0 12px 30px rgba(0,0,0,.4)}
 #toast.on{opacity:1;translate:-50% 0;pointer-events:auto}
 @media(max-width:640px){#toast{bottom:96px}}
 #toast button{height:32px;padding:0 14px;border-radius:99px;border:0;background:var(--gold);color:#14100d;font-weight:600;cursor:pointer}
@@ -406,7 +406,7 @@ body.dock #pl.on::before{content:"";position:absolute;left:-1px;top:0;bottom:0;w
  @keyframes rvIn{from{opacity:0;transform:translateY(16px)}}
  /* 2. week and day headings stick under the top bar and shrink a little as their section scrolls away */
  .grp{view-timeline:--g block}
- .gh{position:sticky;top:61px;z-index:3;background:var(--bg);padding-top:8px}
+ .gh{position:sticky;top:calc(61px + env(safe-area-inset-top,0px));z-index:3;background:var(--bg);padding-top:8px}
  .gh>div:first-child{transform-origin:left center}
  /* 3. a thin line in the league colour grows across the top as you scroll */
  /* 5. the Spotlight eases up to full size as it reaches the middle of the screen */
@@ -446,9 +446,9 @@ body:not(.dock):not(.pin) #pl{--ink:#eee4d3;--mute:#a3957f;--faint:#6f6354;--lin
 #pc{display:none}
 @media(max-width:1099px){
  body.pin{padding-top:var(--plh,0px)}
- body.pin #pl{inset:0 0 auto 0;border-bottom:1px solid var(--line)}
+ body.pin #pl{inset:0 0 auto 0;padding-top:env(safe-area-inset-top,0px);border-bottom:1px solid var(--line)}
  body.pin .bar{top:var(--plh,0px)}
- body.pin .gh{top:calc(var(--plh,0px) + 61px)}
+ body.pin .gh{top:calc(var(--plh,0px) + 61px + env(safe-area-inset-top,0px))}
  body.pin #pl .top{padding:8px 12px}
  body.pin #pl .top b{font-size:16px;line-height:1.25;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
  body.pin #pl .top b small{display:none}
@@ -473,7 +473,7 @@ body:not(.dock):not(.pin) #pl{--ink:#eee4d3;--mute:#a3957f;--faint:#6f6354;--lin
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 /* with reduce motion on, opening a league from home still fades in softly (no movement) */
-@media (prefers-reduced-motion:reduce){@keyframes pgFd{from{opacity:0}}#out.pg.pgs{animation:pgFd .4s ease!important}@keyframes pgLn{0%{transform:scaleX(0);opacity:1}70%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}html.pgl body::after{content:"";position:fixed;left:0;right:0;top:61px;height:4px;z-index:60;pointer-events:none;background:color-mix(in srgb,var(--c,#c4a052) 25%,#fff);transform-origin:left;animation:pgLn .55s var(--ease) both!important}}
+@media (prefers-reduced-motion:reduce){@keyframes pgFd{from{opacity:0}}#out.pg.pgs{animation:pgFd .4s ease!important}@keyframes pgLn{0%{transform:scaleX(0);opacity:1}70%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}html.pgl body::after{content:"";position:fixed;left:0;right:0;top:calc(61px + env(safe-area-inset-top,0px));height:4px;z-index:60;pointer-events:none;background:color-mix(in srgb,var(--c,#c4a052) 25%,#fff);transform-origin:left;animation:pgLn .55s var(--ease) both!important}}
 
 /* NBA tickets */
 .tl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px;margin-top:16px}
@@ -568,7 +568,7 @@ body:not(.dock):not(.pin) #pl{--ink:#eee4d3;--mute:#a3957f;--faint:#6f6354;--lin
 body.nt .bar .wrap{justify-content:flex-start}body.nt .bar .wrap .right{margin-left:auto}
 body.nt #lgBtn{display:grid}body.nt{padding-bottom:24px}
 nav.tabs,body.nt nav.tabs{display:none}
-body.menu nav.tabs,body.menu.nt nav.tabs{display:flex;flex-direction:column;position:fixed;top:calc(var(--plh,0px) + 60px);bottom:auto;left:12px;right:auto;width:min(250px,calc(100vw - 24px));padding:6px;gap:2px;border:1px solid rgba(255,255,255,.16);border-radius:22px;-webkit-backdrop-filter:blur(22px) saturate(1.8);backdrop-filter:blur(22px) saturate(1.8);box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 12px 32px rgba(0,0,0,.32);z-index:9}
+body.menu nav.tabs,body.menu.nt nav.tabs{display:flex;flex-direction:column;position:fixed;top:calc(var(--plh,0px) + 60px + env(safe-area-inset-top,0px));bottom:auto;left:12px;right:auto;width:min(250px,calc(100vw - 24px));padding:6px;gap:2px;border:1px solid rgba(255,255,255,.16);border-radius:22px;-webkit-backdrop-filter:blur(22px) saturate(1.8);backdrop-filter:blur(22px) saturate(1.8);box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 12px 32px rgba(0,0,0,.32);z-index:9}
 body.menu nav.tabs a,body.menu.nt nav.tabs a{flex:none;flex-direction:row;justify-content:flex-start;gap:12px;padding:8px 12px;border-radius:16px;font-size:12px;transition:background .25s var(--ease)}
 body.menu nav.tabs a[aria-current=page],body.menu.nt nav.tabs a[aria-current=page]{background:rgba(196,160,82,.18)}
 body.menu nav.tabs .ic{width:24px;height:24px;display:grid;place-items:center;flex:none}body.menu nav.tabs .ic svg{width:21px;height:21px}body.menu nav.tabs .ic img{width:20px;height:20px;object-fit:contain}
@@ -643,7 +643,7 @@ body:not([data-sport]) h1,body[data-sport=""] h1{font-size:clamp(18px,6.2vw,50px
 .lcs{display:flex;align-items:center;justify-content:space-between;gap:12px;min-width:0;padding:14px 18px;border:1.5px dashed var(--line);border-left:6px solid var(--c);border-radius:var(--r);color:var(--ink)}
 .lcs-tag{flex:none;font:700 9px "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--line);border-radius:99px;padding:5px 9px;color:var(--mute)}
 /* Week and matchday headers: sticky milky frosted glass, square corners, full width. Mostly opaque so the tickets underneath only show as soft colour. Blur is on the header strip only. */
-.gh{position:sticky;top:61px;z-index:3;padding-top:8px;--gv:1;background:rgba(58,58,60,.93);-webkit-backdrop-filter:blur(40px) saturate(1.6);backdrop-filter:blur(40px) saturate(1.6);border-bottom:0;box-shadow:inset 0 1px 0 rgba(255,255,255,.3)}
+.gh{position:sticky;top:calc(61px + env(safe-area-inset-top,0px));z-index:3;padding-top:8px;--gv:1;background:rgba(58,58,60,.93);-webkit-backdrop-filter:blur(40px) saturate(1.6);backdrop-filter:blur(40px) saturate(1.6);border-bottom:0;box-shadow:inset 0 1px 0 rgba(255,255,255,.3)}
 :root[data-theme=light] .gh{background:rgba(255,252,246,.94);box-shadow:inset 0 1px 0 #fff}
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.gh{background:var(--bg)}}
 @media(prefers-reduced-transparency:reduce){.gh{-webkit-backdrop-filter:none;backdrop-filter:none;background:var(--bg)}}
@@ -940,7 +940,7 @@ if(window.animOn)document.querySelectorAll('style').forEach(t=>{t.textContent=t.
 </div>
 <footer>
 <details><summary>Animations</summary><p><label class="sw"><input type="checkbox" id="animOn" role="switch">Always play animations</label></p><p id="animNote"></p></details>
-<details id="chg"><summary>Version <span id="ver">1.35.4</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.35.5</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
