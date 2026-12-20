@@ -59,8 +59,8 @@ button,input{font:inherit;color:inherit}a{color:inherit;text-decoration:none}
 .bar{position:sticky;top:0;z-index:5;background:var(--glass);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
 .bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:60px}
 .brand{display:flex;align-items:center;gap:11px}
-.appicon{width:38px;height:38px;flex:none;border-radius:10px;background:var(--ink);display:grid;place-items:center;box-shadow:0 1px 2px rgba(0,0,0,.25),inset 0 0 0 .5px rgba(255,255,255,.08)}
-.appicon .mark{width:28px;height:auto;color:var(--bg)}
+.appicon{width:38px;height:38px;flex:none;border-radius:10px;background:#111;display:grid;place-items:center;box-shadow:0 1px 2px rgba(0,0,0,.25),inset 0 0 0 .5px rgba(255,255,255,.08)}
+.appicon .mark{width:28px;height:auto;color:#f5f3ee}
 .appicon .mark circle{fill:#c9a227}
 .brand span{white-space:nowrap}
 .brand span{font:500 18px/1 "Space Grotesk",system-ui,sans-serif;letter-spacing:.01em}.brand em{color:var(--em,var(--gold))}:root[data-theme=light]{--em:#7a5a1a}
@@ -622,7 +622,15 @@ body[data-sport]:not([data-sport=""]) .head .vtag{color:rgba(255,255,255,.7)}
 body[data-sport]:not([data-sport=""]) .tools{margin-top:18px}
 /* Home page: tag line, league menu in each league's header colour, coming soon */
 body:not([data-sport]) h1,body[data-sport=""] h1{font-size:clamp(22px,8.8vw,56px);line-height:1.04;margin:12px 0 12px}
-.tg{display:block;flex:1;min-width:0}.tg1,.tg2{display:block}.tg1{font:italic 500 1.1em/1 "Newsreader",Georgia,serif;letter-spacing:0}.tg2{margin-top:.04em;font:700 .94em/1.02 "Space Grotesk",system-ui,sans-serif;letter-spacing:-.02em;color:var(--em,var(--gold))}
+.tg{display:flex;flex-direction:column;justify-content:space-between;flex:1;min-width:0;min-height:3.2em;padding:.2em 0}.tg>span{display:block}
+/* Tag line, option 2 (Kazim chose 20 Dec): heavy grotesk, serif italic in gold, solid mono tab. Each line has its own font. */
+.tg1{font:700 .9em/1 "Space Grotesk",system-ui,sans-serif;letter-spacing:-.03em;color:var(--ink)}.tg2{font:italic 500 1em/1.05 "Newsreader",Georgia,serif;color:var(--em,var(--gold))}.tg3{margin-top:0;align-self:flex-start;display:block!important;padding:.2em .5em .16em;background:var(--ink);color:var(--bg);font:700 .44em/1.2 "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.14em}
+/* App logo on the home page: sits left of the tag line, as tall as its three lines (Kazim chose B3, 20 Dec) */
+body:not([data-sport]) h1,body[data-sport=""] h1{font-size:clamp(18px,6.2vw,50px);gap:clamp(10px,2.4vw,22px)}
+.hlw{align-self:stretch;width:2.8em;flex:none;position:relative}.hlw .hlg{position:absolute;inset:0;width:100%;height:100%}
+.hlg{display:block;--lb:#111;--li:#f5f3ee;--ld:#c9a227;--lg:#c9a227;--lr:rgba(255,255,255,.14)}
+.hlg .lb{fill:var(--lb)}.hlg .lr{fill:none;stroke:var(--lr);stroke-width:1.5}.hlg .li{fill:var(--li)}.hlg .ld{fill:var(--ld)}.hlg .lq{fill:var(--lg)}
+.hlg .lt{font:italic 500 26px Newsreader,Georgia,serif;fill:var(--li)}.hlg .ls{font:700 32px "Space Grotesk",system-ui,sans-serif;letter-spacing:-.6px;fill:var(--lg)}
 .lm-h{display:flex;justify-content:space-between;margin:26px 0 10px;font:700 10px "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
 .lmenu{margin-top:0}
 .lcard{border:0;border-left:0;background:var(--c);color:#fff;box-shadow:0 6px 14px rgba(0,0,0,.22)}
@@ -835,15 +843,21 @@ body.dock .m .hlt{grid-row:5}
 .sa-pb{position:static;flex:none;width:44px;height:44px}.sa-soon{flex:none;font:700 10px "Space Mono",ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:#fff}
 }
 /* v1.32 league page banner: the same strip as the home cards, larger */
-.lb{display:none}
-@media(min-width:1100px){
-.lb{display:block;margin:22px 0 4px;border-radius:16px;overflow:hidden;background:var(--c);box-shadow:0 10px 26px rgba(0,0,0,.24)}
-.lb .sa-strip{display:grid;gap:12px;padding:18px 22px 20px;border-top:0;background:rgba(0,0,0,.28)}
-.lb .sa-eb{font-size:10.5px}
-.lb .sa-row{gap:16px}
-.lb .sa-cr .tlc{width:44px;height:44px}.lb .sa-cr .tlc img{width:100%;height:100%}
-.lb .sa-nm{font-size:22px;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px}.lb .sa-nm em{font:italic 500 18px "Newsreader",Georgia,serif}
-.lb .sa .fire,.lb .fire{background:#fffdf8;white-space:nowrap;font-size:12px;padding:6px 10px}.lb .fire.r5{color:#1d6785}.lb .fire.r4{color:#a8402c}.lb .fire.r3{color:#94702a}.lb .fire.r2{color:#5d6d38}.lb .fire.r1{color:#7d7262}
+.lb{display:block;margin:18px 0 4px;border-radius:16px;overflow:hidden;background:var(--c);box-shadow:0 10px 26px rgba(0,0,0,.24)}
+.lb .sa-strip{display:grid;gap:12px;padding:16px 16px 18px;border-top:0;background:rgba(0,0,0,.28);color:#fff}
+.lb .sa-eb{font:700 10.5px "Space Mono",ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.9)}
+.lb .sa-row{display:grid;grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:"cr nm pb" "fr fr fr";align-items:center;gap:12px 12px}
+.lb .sa-cr{grid-area:cr}.lb .sa-nm{grid-area:nm}.lb .sa-pb{grid-area:pb}.lb .fire{grid-area:fr;justify-self:start}
+.lb .sa-cr{display:flex;gap:6px}.lb .sa-cr .tlc{width:40px;height:40px}.lb .sa-cr .tlc img{width:100%;height:100%}
+.lb .sa-nm{font-size:18px;display:grid;gap:0}.lb .sa-nm b{font-weight:600;overflow-wrap:anywhere}.lb .sa-nm em{font:italic 500 15px "Newsreader",Georgia,serif;opacity:.85}
+.lb .fire{background:#fffdf8;white-space:nowrap;font-size:12px;padding:6px 10px}.lb .fire.r5{color:#1d6785}.lb .fire.r4{color:#a8402c}.lb .fire.r3{color:#94702a}.lb .fire.r2{color:#5d6d38}.lb .fire.r1{color:#7d7262}
+.lb .sa-pb{position:static;width:46px;height:46px}
+.lb .sa-soon{grid-area:pb}
+@media(min-width:600px){
+.lb{margin-top:22px}.lb .sa-strip{padding:18px 22px 20px}
+.lb .sa-row{grid-template-columns:auto minmax(0,1fr) auto auto;grid-template-areas:"cr nm fr pb";gap:16px}
+.lb .fire{justify-self:auto}.lb .sa-cr .tlc{width:44px;height:44px}
+.lb .sa-nm{font-size:22px;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px}.lb .sa-nm em{font-size:18px}
 .lb .sa-pb{width:50px;height:50px}
 }
 :root[data-theme=light] .nwp{background:#e3bf6a}:root[data-theme=light] .spot .eb{color:#7a5a1a}:root[data-theme=light] .spot .eb i,:root[data-theme=light] .sp-m i{color:var(--mute)}
@@ -926,7 +940,7 @@ if(window.animOn)document.querySelectorAll('style').forEach(t=>{t.textContent=t.
 </div>
 <footer>
 <details><summary>Animations</summary><p><label class="sw"><input type="checkbox" id="animOn" role="switch">Always play animations</label></p><p id="animNote"></p></details>
-<details id="chg"><summary>Version <span id="ver">1.34.7</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.35.4</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
@@ -1165,7 +1179,8 @@ function render(){const k=route(),s=sports.find(x=>x.key===k);navs();
  if(lastRoute!==null&&lastRoute!==k){const o=$('out');o.classList.remove('pg','pgs');void o.offsetWidth;o.classList.add('pg');if(!lastRoute&&k){o.classList.add('pgs');const h=document.documentElement;h.classList.remove('pgl');void h.offsetWidth;h.classList.add('pgl');setTimeout(()=>h.classList.remove('pgl'),700)}setTimeout(()=>o.classList.remove('pg','pgs'),560)}lastRoute=k;
  document.documentElement.style.setProperty('--c',s?s.colour:'#c4a052');
  $('eyebrow').textContent=s?(fx.find(f=>f.sport===k)?season(fx.find(f=>f.sport===k))+' season':''):new Date().toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'});
- document.body.dataset.sport=s?s.key:'';$('h1').innerHTML=s?fl(FLAG[s.key])+esc(dn(s)):'<span class="tg"><span class="tg1">The drama of sport.</span><span class="tg2">No spoilers.</span></span>';$('mini').textContent=s?s.name:'';
+ document.body.dataset.sport=s?s.key:'';$('h1').innerHTML=s?fl(FLAG[s.key])+esc(dn(s)):'<span class="hlw"><svg class="hlg" viewBox="0 0 200 200" role="img" aria-label="Don\'t Tell Me the Score" xmlns="http://www.w3.org/2000/svg"><rect class="lb" width="200" height="200" rx="46"/><rect class="lr" x=".75" y=".75" width="198.5" height="198.5" rx="45.5"/><g class="li" transform="translate(25.8 70) scale(.8)"><path transform="translate(0.00 0) scale(0.03516 -0.03516)" d="M572 -22Q370 -22 238.5 64.0Q107 150 78 306L357 354Q400 198 581 198Q667 198 716.5 230.5Q766 263 766 313Q766 398 622 428L429 468Q107 534 107 785Q107 946 236.0 1039.0Q365 1132 577 1132Q776 1132 894.0 1051.0Q1012 970 1043 834L777 787Q759 844 711.0 880.5Q663 917 581 917Q507 917 457.0 885.5Q407 854 407 804Q407 762 439.5 732.5Q472 703 551 687L752 647Q1072 582 1072 345Q1072 235 1008.0 152.5Q944 70 831.0 24.0Q718 -22 572 -22Z"/><path transform="translate(38.92 0) scale(0.03516 -0.03516)" d="M428 647V0H128V1490H422V904Q471 1013 555.0 1072.5Q639 1132 763 1132Q937 1132 1042.5 1020.0Q1148 908 1148 711V0H847V659Q847 763 793.5 822.0Q740 881 645 881Q549 881 488.5 819.5Q428 758 428 647Z"/><path transform="translate(82.34 0) scale(0.03516 -0.03516)" d="M428 647V0H128V1490H422V904Q471 1013 555.0 1072.5Q639 1132 763 1132Q937 1132 1042.5 1020.0Q1148 908 1148 711V0H847V659Q847 763 793.5 822.0Q740 881 645 881Q549 881 488.5 819.5Q428 758 428 647Z"/><circle class="ld" cx="135.75" cy="-7" r="8"/></g><rect class="lq" x="28" y="84" width="36" height="3"/><text class="lt" x="28" y="116">Don’t tell</text><text class="lt" x="28" y="143">me the</text><text class="ls" x="28" y="173">Score</text></svg></span><span class="tg"><span class="tg1">Sports highlights,</span><span class="tg2">no spoilers.</span><span class="tg3">Simple.</span></span>';$('mini').textContent=s?s.name:'';
+ {const lw=$('h1').querySelector('.hlw'),tg=$('h1').querySelector('.tg');if(lw&&tg&&window.ResizeObserver){window.hlRO&&window.hlRO.disconnect();window.hlRO=new ResizeObserver(()=>{const hh=tg.getBoundingClientRect().height;if(hh)lw.style.width=hh+'px'});window.hlRO.observe(tg)}}
  $('tools').hidden=!s;
  const n=fx.filter(f=>(!s||f.sport===k)&&ready(f)).length;
  

@@ -1,0 +1,29 @@
+<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Tag line mock-up</title>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,600;1,500&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="m.css">
+<style>
+body{height:auto}.pg{max-width:1320px;margin:0 auto;padding:0 16px 40px}
+h2{font:600 22px Newsreader,Georgia,serif;margin:22px 0 4px}p.d{margin:0 0 12px;color:var(--mut);font-size:13px;line-height:1.45}
+.grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(min(100%,390px),1fr));align-items:start}
+.cell{min-width:0}.cell .mono{display:block;margin:0 0 6px}
+.ph{width:390px;max-width:100%;height:560px;border:1.5px solid rgba(29,23,18,.35);border-radius:14px;overflow:hidden;background:#000}
+.ph iframe{width:100%;height:100%;border:0;display:block}
+.dk{position:relative;width:100%;border:1.5px solid rgba(29,23,18,.35);border-radius:10px;overflow:hidden;background:#000}
+.dk iframe{position:absolute;left:0;top:0;width:1280px;height:560px;border:0;transform-origin:0 0}
+.nav{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 0}.nav a{padding:6px 10px;border:1.5px solid var(--ink);border-radius:4px;font-size:12px;font-weight:600;color:var(--ink);text-decoration:none}.nav a.on{background:var(--ink);color:var(--cream)}
+.rows{display:grid;gap:26px;margin-top:10px}
+</style></head><body><div class="top"><a href="tagline-index.html" aria-label="Back">&#8249;</a><b id="ttl">Tag line</b></div>
+<div class="pg"><div class="note">The frames below are the real home page with only the tag line swapped. Nothing here shows any result.</div>
+<div class="nav" id="nav"></div><h2 id="h"></h2><p class="d" id="d"></p>
+<div class="rows"><div><span class="mono">Desktop, dark</span><div class="dk" data-t="dark"></div></div><div><span class="mono">Desktop, light</span><div class="dk" data-t="light"></div></div>
+<div class="grid"><div class="cell"><span class="mono">Phone, dark</span><div class="ph" data-t="dark"></div></div><div class="cell"><span class="mono">Phone, light</span><div class="ph" data-t="light"></div></div></div></div></div>
+<script>
+var O={1:['1 Editorial','Serif italic, bold grotesk in gold, small mono. "Simple" as typed, no full stop.'],2:['2 Bauhaus','Heavy grotesk, serif italic in gold, "Simple." in a solid mono tab, with a full stop.'],3:['3 Cigar lounge','Calm serif, light grotesk in gold, "Simple" in serif italic under a brass rule, as typed.'],4:['4 Stepped','Small mono label, big serif, big gold grotesk, "Simple." with a full stop.']};
+var o=new URLSearchParams(location.search).get('o');if(!O[o])o='1';
+document.getElementById('h').textContent=O[o][0];document.getElementById('d').textContent=O[o][1];
+document.getElementById('nav').innerHTML=Object.keys(O).map(function(k){return'<a href="?o='+k+'"'+(k==o?' class="on"':'')+'>'+O[k][0]+'</a>'}).join('');
+function src(t){return'tagline-app.html?o='+o+'&theme='+t}
+document.querySelectorAll('.ph').forEach(function(e){e.innerHTML='<iframe title="Phone" src="'+src(e.dataset.t)+'"></iframe>'});
+var dk=[].slice.call(document.querySelectorAll('.dk'));dk.forEach(function(e){e.innerHTML='<iframe title="Desktop" src="'+src(e.dataset.t)+'"></iframe>'});
+function fit(){dk.forEach(function(e){var s=Math.min(1,e.clientWidth/1280);e.style.height=(560*s)+'px';e.firstChild.style.transform='scale('+s+')'})}
+addEventListener('resize',fit);fit();
+</script></body></html>
