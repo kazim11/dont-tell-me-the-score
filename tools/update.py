@@ -74,7 +74,7 @@ else: out = run(os.path.join(here, 'collect_api.py'), data, *([SPORTS] if FAST a
 for l in out.splitlines():
     if l.startswith(('YouTube units', 'units spent', 'second sources')): print(l)  # counts only
 if not (FAST or LITE):  # measured upload delay per league, for the app's expected highlights time (units only for newly finished games)
-    for l in run(os.path.join(here, 'hl_delay.py'), data, '--write').splitlines(): print(l)  # minutes and counts only
+    for l in run(os.path.join(here, 'hl_delay.py'), data, '--write', '--feeds').splitlines(): print(l)  # minutes and counts only
 flags = [l.split()[1] for l in out.splitlines() if re.match(r'^[a-z]+-\d{4}-\d\d-\d\d-', l)]
 now = datetime.datetime.now(datetime.timezone.utc)
 late = [f['id'] for f in json.load(open(data))['fixtures'] if f['state'] == 'done' and not f.get('vid') and f.get('ko')

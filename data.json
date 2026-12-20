@@ -9166,6 +9166,10 @@
    "nba-2026-12-19-atlanta-hawks": [
     46,
     "Gametime Highlights"
+   ],
+   "nfl-2026-12-19-buffalo-bills": [
+    15,
+    "NFL"
    ]
   },
   "epl": {
@@ -9205,6 +9209,18 @@
     "Gametime Highlights": {
      "min": 43,
      "n": 15
+    }
+   }
+  },
+  "nfl": {
+   "min": 15,
+   "p25": 15,
+   "p75": 15,
+   "n": 1,
+   "src": {
+    "NFL": {
+     "min": 15,
+     "n": 1
     }
    }
   }
