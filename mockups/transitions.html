@@ -28,41 +28,42 @@ iframe.dt{width:100%;height:640px}
 <div class="seg" id="o" role="group" aria-label="Option"><button data-v="a" aria-pressed="true">A Fade up</button><button data-v="b" aria-pressed="false">B Slide in</button><button data-v="c" aria-pressed="false">C Colour line</button></div>
 <div class="seg" id="d" role="group" aria-label="Device"><button data-v="ph" aria-pressed="true">Phone</button><button data-v="dt" aria-pressed="false">Desktop</button></div>
 <div class="seg" id="t" role="group" aria-label="Theme"><button data-v="l" aria-pressed="true">Light</button><button data-v="dk" aria-pressed="false">Dark</button></div>
+<div class="seg" id="sl" role="group" aria-label="Speed"><button data-v="2" aria-pressed="true">Slow preview (2x)</button><button data-v="1" aria-pressed="false">Real speed</button></div>
 <button class="go" id="r">Replay</button></div>
 <div class="desc" id="ds"></div>
 <div class="stage"><iframe id="f" class="ph" src="../index.html" title="Test site preview"></iframe></div>
-<p class="m">All three last about half a second, use one gentle movement, and switch off when your device is set to reduce motion. In the frame, Replay goes back to the home screen and then opens Premier League.</p>
+<p class="m">Slow preview plays at half speed so you can see the movement. In the app all three last about half a second, use one gentle movement, and switch off when your device is set to reduce motion. In the frame, Replay goes back to the home screen and then opens Premier League.</p>
 </div>
 <script>
 const D={a:["A. Fade up","The league page fades in while rising about 12 pixels. 0.5 seconds. The calmest of the three."],
 b:["B. Slide in","The league page fades in while sliding about 28 pixels in from the right, so it feels like going one step deeper. 0.5 seconds."],
-c:["C. Colour line","The page fades in on its own, and a thin line in the league's colour draws across the top once. 0.55 seconds."]};
+c:["C. Colour line","The page fades in on its own, and a thin line in the league's colour draws across the top once in a lighter shade of the league's colour. 0.55 seconds."]};
 const CSS=`
 @media (prefers-reduced-motion:no-preference){
 @keyframes txA{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
 @keyframes txB{from{opacity:0;transform:translateX(28px)}to{opacity:1;transform:none}}
 @keyframes txC{from{opacity:0}to{opacity:1}}
 @keyframes txL{0%{transform:scaleX(0);opacity:1}70%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}
-html[data-tx=a] #out.txgo{animation:txA .5s cubic-bezier(.25,.6,.3,1) backwards}
-html[data-tx=b] #out.txgo{animation:txB .5s cubic-bezier(.25,.6,.3,1) backwards}
-html[data-tx=c] #out.txgo{animation:txC .45s ease-out backwards}
-html[data-tx=c].txgo body::after{content:"";position:fixed;left:0;right:0;top:61px;height:3px;background:var(--lc,#c4a052);transform-origin:left;animation:txL .55s cubic-bezier(.25,.6,.3,1) both;z-index:5}
+html[data-tx=a] #out.txgo{animation:txA calc(.5s*var(--k,1)) cubic-bezier(.25,.6,.3,1) backwards}
+html[data-tx=b] #out.txgo{animation:txB calc(.5s*var(--k,1)) cubic-bezier(.25,.6,.3,1) backwards}
+html[data-tx=c] #out.txgo{animation:txC calc(.45s*var(--k,1)) ease-out backwards}
+html[data-tx=c].txgo body::after{content:"";position:fixed;left:0;right:0;top:61px;height:5px;z-index:2147483647;background:color-mix(in srgb,var(--lc,#c4a052) 25%,#fff);transform-origin:left;animation:txL calc(.55s*var(--k,1)) cubic-bezier(.25,.6,.3,1) both;}
 }`;
-const f=document.getElementById('f');let opt='a',th='l',lc='';
+const f=document.getElementById('f');let opt='a',th='l',lc='',k='2';
 const doc=()=>f.contentDocument;
 function setup(){const d=doc();if(!d||!d.head)return;
  if(!d.getElementById('txs')){const s=d.createElement('style');s.id='txs';s.textContent=CSS;d.head.appendChild(s);
   d.addEventListener('click',e=>{const c=e.target.closest&&e.target.closest('.lcard');if(c)lc=getComputedStyle(c).getPropertyValue('--c')||''},true);
   d.defaultView.addEventListener('hashchange',()=>{const o=d.getElementById('out');if(!o)return;o.classList.remove('txgo');d.documentElement.classList.remove('txgo');if(!d.defaultView.location.hash||d.defaultView.location.hash==='#')return;
-   d.documentElement.style.setProperty('--lc',lc||'#c4a052');void o.offsetWidth;o.classList.add('txgo');d.documentElement.classList.add('txgo');setTimeout(()=>d.documentElement.classList.remove('txgo'),700)})}
- d.documentElement.dataset.tx=opt;d.documentElement.dataset.theme=th==='dk'?'dark':'light'}
+   d.documentElement.style.setProperty('--lc',(lc||'').trim()||'#c4a052');void o.offsetWidth;o.classList.add('txgo');d.documentElement.classList.add('txgo');setTimeout(()=>d.documentElement.classList.remove('txgo'),700)})}
+ d.documentElement.dataset.tx=opt;d.documentElement.style.setProperty('--k',k);d.documentElement.dataset.theme=th==='dk'?'dark':'light'}
 f.addEventListener('load',()=>{setup();setTimeout(setup,400)});
 function apply(){document.body.classList.toggle('dk',th==='dk');setup();const[n,t]=D[opt];document.getElementById('ds').innerHTML='<b>'+n+'</b><span>'+t+'</span>'}
 function replay(){const d=doc();if(!d)return;setup();d.defaultView.location.hash='';
  setTimeout(()=>{const c=d.querySelector('.lcard[href="#epl"]')||d.querySelector('.lcard');if(c){lc=getComputedStyle(c).getPropertyValue('--c');c.click()}},600)}
 function seg(id,fn){document.getElementById(id).addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
  [...b.parentNode.children].forEach(x=>x.setAttribute('aria-pressed',x===b));fn(b.dataset.v)})}
-seg('o',v=>{opt=v;apply();replay()});seg('t',v=>{th=v;apply()});
+seg('sl',v=>{k=v;setup();replay()});seg('o',v=>{opt=v;apply();replay()});seg('t',v=>{th=v;apply()});
 seg('d',v=>{f.className=v;setTimeout(replay,200)});
 document.getElementById('r').onclick=replay;apply();
 </script></body></html>
