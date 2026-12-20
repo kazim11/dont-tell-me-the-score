@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T19:45:21Z",
+ "updated": "2026-12-20T22:20:32Z",
  "sports": [
   {
    "key": "laliga",
@@ -56,7 +56,8 @@
     {
      "id": "y-qkM_ETHTA",
      "src": "Premier Sports",
-     "len": 544
+     "len": 544,
+     "pub": "2026-12-06T22:21:01Z"
     }
    ],
    "ko": "2026-12-06T20:00:00Z"
@@ -80,7 +81,8 @@
     {
      "id": "ouh7mESGu9Q",
      "src": "Sevilla FC",
-     "len": 186
+     "len": 186,
+     "pub": "2026-12-11T22:31:04Z"
     }
    ],
    "vid": "ouh7mESGu9Q"
@@ -104,12 +106,14 @@
     {
      "id": "oqOG1vlsDHY",
      "src": "Premier Sports",
-     "len": 424
+     "len": 424,
+     "pub": "2026-12-12T17:39:37Z"
     },
     {
      "id": "sO3L26FBD4o",
      "src": "Sky Sports Football",
-     "len": 123
+     "len": 123,
+     "pub": "2026-12-12T18:39:28Z"
     }
    ],
    "ko": "2026-12-12T13:00:00Z"
@@ -133,12 +137,14 @@
     {
      "id": "HsNS4223-gg",
      "src": "Premier Sports",
-     "len": 497
+     "len": 497,
+     "pub": "2026-12-12T19:36:50Z"
     },
     {
      "id": "VWg4BDO53Ss",
      "src": "Málaga CF",
-     "len": 180
+     "len": 180,
+     "pub": "2026-12-12T20:19:42Z"
     }
    ],
    "ko": "2026-12-12T17:30:00Z"
@@ -156,18 +162,20 @@
    "season": "2026-27",
    "rating": 2,
    "story": "Racing Santander, one of the ten founding clubs of La Liga, travel to the Benito Villamarín. Table: Betis are 4th on 30 points, holding a Champions League place, and Racing are 10th on 20. Head-to-head: Last 5 meetings, Real Betis won 4, 1 draw. Most recent, December 2018: Real Betis won.",
-   "score": 5.0,
+   "score": 5.1,
    "ko": "2026-12-12T20:00:00Z",
    "vids": [
     {
      "id": "EmHkSM6SlKk",
      "src": "ESPN UK",
-     "len": 511
+     "len": 511,
+     "pub": "2026-12-12T22:03:28Z"
     },
     {
      "id": "Gtnic6q3s4E",
      "src": "Real Betis Balompié",
-     "len": 189
+     "len": 189,
+     "pub": "2026-12-12T23:25:00Z"
     }
    ],
    "vid": "EmHkSM6SlKk"
@@ -185,18 +193,20 @@
    "season": "2026-27",
    "rating": 2,
    "story": "Villarreal welcome Rayo Vallecano to the Estadio de la Cerámica. Table: Villarreal are 8th on 21 points and Rayo 13th on 18, with only three points between them. Head-to-head: Last 5 meetings, Villarreal won 3, Rayo Vallecano won 1, 1 draw. Most recent, May 2026: Rayo Vallecano won.",
-   "score": 4.5,
+   "score": 4.4,
    "vid": "xsM-clkyf8c",
    "vids": [
     {
      "id": "xsM-clkyf8c",
      "src": "Premier Sports",
-     "len": 365
+     "len": 365,
+     "pub": "2026-12-12T21:49:53Z"
     },
     {
      "id": "TCAFltcNWKM",
      "src": "Villarreal CF",
-     "len": 120
+     "len": 120,
+     "pub": "2026-12-12T22:00:19Z"
     }
    ],
    "ko": "2026-12-12T15:15:00Z"
@@ -220,12 +230,14 @@
     {
      "id": "xp3-4_XX6Wg",
      "src": "Premier Sports",
-     "len": 329
+     "len": 329,
+     "pub": "2026-12-13T16:00:16Z"
     },
     {
      "id": "maSaUo9JiEc",
      "src": "Atlético de Madrid",
-     "len": 181
+     "len": 181,
+     "pub": "2026-12-13T22:05:02Z"
     }
    ],
    "ko": "2026-12-13T13:00:00Z"
@@ -244,17 +256,19 @@
    "season": "2026-27",
    "rating": 2,
    "story": "Athletic Club travel to Riazor, Deportivo's home on the Atlantic seafront. Table: Deportivo are 12th on 18 points and Athletic 7th on 23, eyeing a European place. Head-to-head: Last 5 meetings, Deportivo La Coruña won 1, Athletic Club won 3, 1 draw. Most recent, April 2018: Deportivo La Coruña won.",
-   "score": 5.4,
+   "score": 4.8,
    "vids": [
     {
      "id": "Y29cR5vm5Co",
      "src": "Premier Sports",
-     "len": 365
+     "len": 365,
+     "pub": "2026-12-13T19:55:43Z"
     },
     {
      "id": "SMFVsNt_24Q",
      "src": "RC Deportivo",
-     "len": 179
+     "len": 179,
+     "pub": "2026-12-13T22:00:27Z"
     }
    ],
    "ko": "2026-12-13T15:15:00Z"
@@ -278,12 +292,14 @@
     {
      "id": "eFlzdKct01o",
      "src": "Premier Sports",
-     "len": 484
+     "len": 484,
+     "pub": "2026-12-13T22:12:58Z"
     },
     {
      "id": "an9PI50Rtns",
      "src": "Real Madrid",
-     "len": 187
+     "len": 187,
+     "pub": "2026-12-13T23:05:17Z"
     }
    ],
    "ko": "2026-12-13T20:00:00Z"
@@ -307,12 +323,14 @@
     {
      "id": "G6bmjjHR6Uc",
      "src": "Premier Sports",
-     "len": 338
+     "len": 338,
+     "pub": "2026-12-13T19:59:00Z"
     },
     {
      "id": "2MguxYv3zc0",
      "src": "Getafe C.F.",
-     "len": 180
+     "len": 180,
+     "pub": "2026-12-13T22:30:11Z"
     }
    ],
    "ko": "2026-12-13T17:30:00Z"
@@ -336,12 +354,14 @@
     {
      "id": "n4eZg3Lkfag",
      "src": "RC Celta",
-     "len": 191
+     "len": 191,
+     "pub": "2026-12-14T22:22:27Z"
     },
     {
      "id": "u2_SUlAAYms",
      "src": "RCD Espanyol de Barcelona",
-     "len": 180
+     "len": 180,
+     "pub": "2026-12-14T22:31:41Z"
     }
    ],
    "vid": "n4eZg3Lkfag"
@@ -363,12 +383,14 @@
     {
      "id": "jyed6Cke-VM",
      "src": "Premier Sports",
-     "len": 399
+     "len": 399,
+     "pub": "2026-12-19T17:30:42Z"
     },
     {
      "id": "z9AILGKW3AU",
      "src": "Sevilla FC",
-     "len": 186
+     "len": 186,
+     "pub": "2026-12-19T22:02:56Z"
     }
    ],
    "vid": "jyed6Cke-VM",
@@ -392,12 +414,14 @@
     {
      "id": "OkwpHfDi9Yw",
      "src": "Premier Sports",
-     "len": 300
+     "len": 300,
+     "pub": "2026-12-19T17:38:05Z"
     },
     {
-     "id": "mZGv-N_621g",
-     "src": "Valencia CF",
-     "len": 180
+     "id": "7K99QqkCvVk",
+     "src": "RCD Espanyol de Barcelona",
+     "len": 182,
+     "pub": "2026-12-19T22:00:18Z"
     }
    ],
    "vid": "OkwpHfDi9Yw",
@@ -421,12 +445,13 @@
     {
      "id": "r8jZPhz2x6o",
      "src": "Premier Sports",
-     "len": 441
+     "len": 441,
+     "pub": "2026-12-19T20:24:13Z"
     }
    ],
    "vid": "r8jZPhz2x6o",
    "rating": 3,
-   "score": 7.1
+   "score": 7.5
   },
   {
    "sport": "laliga",
@@ -445,7 +470,8 @@
     {
      "id": "mW3jn8k9kRQ",
      "src": "ESPN UK",
-     "len": 653
+     "len": 653,
+     "pub": "2026-12-19T22:10:33Z"
     }
    ],
    "vid": "mW3jn8k9kRQ",
@@ -469,17 +495,19 @@
     {
      "id": "OaVHwkWh0cM",
      "src": "Premier Sports",
-     "len": 305
+     "len": 305,
+     "pub": "2026-12-20T15:38:09Z"
     },
     {
      "id": "9eb6kXRv3Ww",
      "src": "Málaga CF",
-     "len": 179
+     "len": 179,
+     "pub": "2026-12-20T15:26:10Z"
     }
    ],
    "vid": "OaVHwkWh0cM",
    "rating": 3,
-   "score": 7.5
+   "score": 7.1
   },
   {
    "sport": "laliga",
@@ -498,7 +526,14 @@
     {
      "id": "5_aUFsZqpNk",
      "src": "Premier Sports",
-     "len": 248
+     "len": 248,
+     "pub": "2026-12-20T17:25:23Z"
+    },
+    {
+     "id": "2PQW2RqNT2c",
+     "src": "RC Celta",
+     "len": 198,
+     "pub": "2026-12-20T22:00:15Z"
     }
    ],
    "vid": "5_aUFsZqpNk",
@@ -522,7 +557,8 @@
     {
      "id": "XgDUtDpLB3s",
      "src": "Premier Sports",
-     "len": 301
+     "len": 301,
+     "pub": "2026-12-20T19:40:51Z"
     }
    ],
    "vid": "XgDUtDpLB3s",
@@ -580,7 +616,8 @@
     {
      "id": "TXNwIgaWXaI",
      "src": "Gametime Highlights",
-     "len": 596
+     "len": 596,
+     "pub": "2026-12-17T03:12:10Z"
     }
    ],
    "ko": "2026-12-17T00:00:00Z"
@@ -602,7 +639,8 @@
     {
      "id": "3XkpDlJQ1XM",
      "src": "Gametime Highlights",
-     "len": 577
+     "len": 577,
+     "pub": "2026-12-17T03:47:41Z"
     }
    ],
    "ko": "2026-12-17T00:30:00Z"
@@ -624,7 +662,8 @@
     {
      "id": "YOLmL-Qs5GQ",
      "src": "Gametime Highlights",
-     "len": 589
+     "len": 589,
+     "pub": "2026-12-17T03:16:13Z"
     }
    ],
    "ko": "2026-12-17T00:00:00Z"
@@ -646,7 +685,8 @@
     {
      "id": "TGowvIyzVUw",
      "src": "Gametime Highlights",
-     "len": 590
+     "len": 590,
+     "pub": "2026-12-17T03:54:58Z"
     }
    ],
    "ko": "2026-12-17T01:00:00Z"
@@ -668,7 +708,8 @@
     {
      "id": "nvci52pEHBE",
      "src": "Gametime Highlights",
-     "len": 585
+     "len": 585,
+     "pub": "2026-12-17T02:56:24Z"
     }
    ],
    "ko": "2026-12-17T00:00:00Z"
@@ -690,7 +731,8 @@
     {
      "id": "oGLu2CEqmVA",
      "src": "Gametime Highlights",
-     "len": 594
+     "len": 594,
+     "pub": "2026-12-17T04:39:06Z"
     }
    ],
    "ko": "2026-12-17T01:30:00Z"
@@ -712,7 +754,8 @@
     {
      "id": "ksCsv6ObS30",
      "src": "Gametime Highlights",
-     "len": 593
+     "len": 593,
+     "pub": "2026-12-17T02:26:49Z"
     }
    ],
    "ko": "2026-12-17T00:00:00Z"
@@ -734,7 +777,8 @@
     {
      "id": "Uyc3o1aEmxA",
      "src": "Gametime Highlights",
-     "len": 595
+     "len": 595,
+     "pub": "2026-12-17T04:03:08Z"
     }
    ],
    "ko": "2026-12-17T01:00:00Z"
@@ -756,7 +800,8 @@
     {
      "id": "rbAhT_o--jQ",
      "src": "Gametime Highlights",
-     "len": 553
+     "len": 553,
+     "pub": "2026-12-17T05:13:25Z"
     }
    ],
    "ko": "2026-12-17T02:47:00Z"
@@ -778,7 +823,8 @@
     {
      "id": "iPUSkpcsmYg",
      "src": "Gametime Highlights",
-     "len": 581
+     "len": 581,
+     "pub": "2026-12-17T04:17:33Z"
     }
    ],
    "ko": "2026-12-17T01:00:00Z"
@@ -800,7 +846,8 @@
     {
      "id": "rrfNw6L6WTs",
      "src": "Gametime Highlights",
-     "len": 594
+     "len": 594,
+     "pub": "2026-12-17T04:23:15Z"
     }
    ],
    "ko": "2026-12-17T01:00:00Z"
@@ -822,7 +869,8 @@
     {
      "id": "E2QwU8UG-gs",
      "src": "Gametime Highlights",
-     "len": 596
+     "len": 596,
+     "pub": "2026-12-17T02:51:26Z"
     }
    ],
    "ko": "2026-12-17T00:00:00Z"
@@ -844,7 +892,8 @@
     {
      "id": "JTYdvfEue0s",
      "src": "Gametime Highlights",
-     "len": 566
+     "len": 566,
+     "pub": "2026-12-17T03:40:52Z"
     }
    ],
    "ko": "2026-12-17T00:30:00Z"
@@ -864,7 +913,8 @@
     {
      "id": "Xij3gvPkkjE",
      "src": "Gametime Highlights",
-     "len": 594
+     "len": 594,
+     "pub": "2026-12-18T03:13:50Z"
     }
    ],
    "vid": "Xij3gvPkkjE",
@@ -886,7 +936,8 @@
     {
      "id": "pNxjVaIrA14",
      "src": "Gametime Highlights",
-     "len": 594
+     "len": 594,
+     "pub": "2026-12-18T02:31:22Z"
     }
    ],
    "vid": "pNxjVaIrA14",
@@ -908,7 +959,8 @@
     {
      "id": "JzvfqvC2iMs",
      "src": "Gametime Highlights",
-     "len": 590
+     "len": 590,
+     "pub": "2026-12-18T04:57:18Z"
     }
    ],
    "vid": "JzvfqvC2iMs",
@@ -930,7 +982,8 @@
     {
      "id": "7t5YwdWWtf8",
      "src": "Gametime Highlights",
-     "len": 559
+     "len": 559,
+     "pub": "2026-12-19T02:50:32Z"
     }
    ],
    "vid": "7t5YwdWWtf8",
@@ -952,7 +1005,8 @@
     {
      "id": "S-bAAt7FE9g",
      "src": "Gametime Highlights",
-     "len": 593
+     "len": 593,
+     "pub": "2026-12-19T02:54:25Z"
     }
    ],
    "vid": "S-bAAt7FE9g",
@@ -974,7 +1028,8 @@
     {
      "id": "eQi3s6WRvfQ",
      "src": "Gametime Highlights",
-     "len": 594
+     "len": 594,
+     "pub": "2026-12-19T03:20:04Z"
     }
    ],
    "vid": "eQi3s6WRvfQ",
@@ -996,7 +1051,8 @@
     {
      "id": "DCHPn8s-uK8",
      "src": "Gametime Highlights",
-     "len": 591
+     "len": 591,
+     "pub": "2026-12-19T03:48:19Z"
     }
    ],
    "vid": "DCHPn8s-uK8",
@@ -1018,7 +1074,8 @@
     {
      "id": "02c6FGAsr1E",
      "src": "Gametime Highlights",
-     "len": 559
+     "len": 559,
+     "pub": "2026-12-19T04:04:01Z"
     }
    ],
    "vid": "02c6FGAsr1E",
@@ -1040,7 +1097,8 @@
     {
      "id": "1EvZTtmrXlQ",
      "src": "Gametime Highlights",
-     "len": 590
+     "len": 590,
+     "pub": "2026-12-19T03:42:18Z"
     }
    ],
    "vid": "1EvZTtmrXlQ",
@@ -1062,7 +1120,8 @@
     {
      "id": "8LjhGisRBDU",
      "src": "Gametime Highlights",
-     "len": 591
+     "len": 591,
+     "pub": "2026-12-19T03:54:49Z"
     }
    ],
    "vid": "8LjhGisRBDU",
@@ -1084,7 +1143,8 @@
     {
      "id": "OhnmYXMV0vE",
      "src": "Gametime Highlights",
-     "len": 563
+     "len": 563,
+     "pub": "2026-12-19T04:19:27Z"
     }
    ],
    "vid": "OhnmYXMV0vE",
@@ -1106,7 +1166,8 @@
     {
      "id": "d4CnoPTCuuQ",
      "src": "Gametime Highlights",
-     "len": 593
+     "len": 593,
+     "pub": "2026-12-19T03:58:42Z"
     }
    ],
    "vid": "d4CnoPTCuuQ",
@@ -1128,7 +1189,8 @@
     {
      "id": "k_BdNV96iy0",
      "src": "Gametime Highlights",
-     "len": 571
+     "len": 571,
+     "pub": "2026-12-19T03:35:43Z"
     }
    ],
    "vid": "k_BdNV96iy0",
@@ -1150,7 +1212,8 @@
     {
      "id": "2uUbxGT-ZDE",
      "src": "Gametime Highlights",
-     "len": 592
+     "len": 592,
+     "pub": "2026-12-19T04:23:54Z"
     }
    ],
    "vid": "2uUbxGT-ZDE",
@@ -1172,7 +1235,8 @@
     {
      "id": "_FPzkUgGnHw",
      "src": "Gametime Highlights",
-     "len": 589
+     "len": 589,
+     "pub": "2026-12-19T04:14:40Z"
     }
    ],
    "vid": "_FPzkUgGnHw",
@@ -1194,7 +1258,8 @@
     {
      "id": "H4KvZtaFKVQ",
      "src": "Gametime Highlights",
-     "len": 592
+     "len": 592,
+     "pub": "2026-12-20T02:35:28Z"
     }
    ],
    "vid": "H4KvZtaFKVQ",
@@ -1221,7 +1286,8 @@
     {
      "id": "4BwN-TznOzA",
      "src": "TNT Sports Football",
-     "len": 329
+     "len": 329,
+     "pub": "2026-12-08T19:58:12Z"
     }
    ]
   },
@@ -1245,7 +1311,8 @@
     {
      "id": "7yLpSD8DBpk",
      "src": "TNT Sports Football",
-     "len": 335
+     "len": 335,
+     "pub": "2026-12-08T20:12:40Z"
     }
    ]
   },
@@ -1269,7 +1336,8 @@
     {
      "id": "-x3Zbvk5f9k",
      "src": "TNT Sports Football",
-     "len": 310
+     "len": 310,
+     "pub": "2026-12-08T22:28:33Z"
     }
    ]
   },
@@ -1293,7 +1361,8 @@
     {
      "id": "ho_Sf6_9vlw",
      "src": "TNT Sports Football",
-     "len": 216
+     "len": 216,
+     "pub": "2026-12-08T22:17:02Z"
     }
    ]
   },
@@ -1317,7 +1386,8 @@
     {
      "id": "PEQM5FtBy1s",
      "src": "TNT Sports Football",
-     "len": 288
+     "len": 288,
+     "pub": "2026-12-08T22:23:57Z"
     }
    ]
   },
@@ -1341,7 +1411,8 @@
     {
      "id": "kByPhIpJ7jA",
      "src": "TNT Sports Football",
-     "len": 194
+     "len": 194,
+     "pub": "2026-12-08T22:03:39Z"
     }
    ]
   },
@@ -1365,7 +1436,8 @@
     {
      "id": "pVaN5GxS0c4",
      "src": "TNT Sports Football",
-     "len": 299
+     "len": 299,
+     "pub": "2026-12-08T22:25:29Z"
     }
    ]
   },
@@ -1389,7 +1461,8 @@
     {
      "id": "n-NTrN7hK6c",
      "src": "TNT Sports Football",
-     "len": 331
+     "len": 331,
+     "pub": "2026-12-08T22:10:08Z"
     }
    ]
   },
@@ -1413,7 +1486,8 @@
     {
      "id": "ggkEJsrw2AM",
      "src": "TNT Sports Football",
-     "len": 355
+     "len": 355,
+     "pub": "2026-12-08T22:15:53Z"
     }
    ]
   },
@@ -1437,12 +1511,14 @@
     {
      "id": "jgLh6rg-Tc0",
      "src": "TNT Sports Football",
-     "len": 228
+     "len": 228,
+     "pub": "2026-12-09T20:04:34Z"
     },
     {
      "id": "bqxGxhXFkfo",
      "src": "Real Betis Balompié",
-     "len": 181
+     "len": 181,
+     "pub": "2026-12-10T18:00:11Z"
     }
    ]
   },
@@ -1466,7 +1542,8 @@
     {
      "id": "k4nuNwmZSwY",
      "src": "TNT Sports Football",
-     "len": 348
+     "len": 348,
+     "pub": "2026-12-09T20:04:53Z"
     }
    ]
   },
@@ -1490,7 +1567,8 @@
     {
      "id": "GaA5It0Y-ZM",
      "src": "TNT Sports Football",
-     "len": 344
+     "len": 344,
+     "pub": "2026-12-09T22:12:42Z"
     }
    ]
   },
@@ -1532,7 +1610,8 @@
     {
      "id": "EqgsWhRSxZ0",
      "src": "TNT Sports Football",
-     "len": 245
+     "len": 245,
+     "pub": "2026-12-09T22:03:20Z"
     }
    ]
   },
@@ -1556,7 +1635,8 @@
     {
      "id": "ySiNT5XiSEQ",
      "src": "TNT Sports Football",
-     "len": 248
+     "len": 248,
+     "pub": "2026-12-09T22:12:39Z"
     }
    ]
   },
@@ -1580,7 +1660,8 @@
     {
      "id": "N5Lo6_1lw5A",
      "src": "TNT Sports Football",
-     "len": 365
+     "len": 365,
+     "pub": "2026-12-09T22:19:09Z"
     }
    ]
   },
@@ -1604,7 +1685,8 @@
     {
      "id": "HeAQamQba3E",
      "src": "TNT Sports Football",
-     "len": 265
+     "len": 265,
+     "pub": "2026-12-09T22:08:16Z"
     }
    ]
   },
@@ -1628,7 +1710,8 @@
     {
      "id": "ifKfMmL1iPE",
      "src": "TNT Sports Football",
-     "len": 232
+     "len": 232,
+     "pub": "2026-12-09T22:10:39Z"
     }
    ]
   },
@@ -1652,12 +1735,8 @@
     {
      "id": "VHh5iRImTiw",
      "src": "Sky Sports Premier League",
-     "len": 191
-    },
-    {
-     "id": "y7L6g-urAhA",
-     "src": "Brentford Football Club",
-     "len": 127
+     "len": 191,
+     "pub": "2026-12-12T17:24:03Z"
     }
    ]
   },
@@ -1681,7 +1760,8 @@
     {
      "id": "0DGSrNt-w14",
      "src": "Sky Sports Premier League",
-     "len": 181
+     "len": 181,
+     "pub": "2026-12-12T17:22:25Z"
     }
    ]
   },
@@ -1705,12 +1785,14 @@
     {
      "id": "HPXkPNdYqPU",
      "src": "Sky Sports Premier League",
-     "len": 194
+     "len": 194,
+     "pub": "2026-12-12T17:35:03Z"
     },
     {
      "id": "HIbQHWbTdYI",
      "src": "Liverpool FC",
-     "len": 120
+     "len": 120,
+     "pub": "2026-12-12T22:00:34Z"
     }
    ]
   },
@@ -1736,6 +1818,12 @@
      "src": "Sky Sports Premier League",
      "len": 196,
      "pub": "2026-12-12T20:14:43Z"
+    },
+    {
+     "id": "vzFtX1wyCSA",
+     "src": "Man City",
+     "len": 137,
+     "pub": "2026-12-12T22:05:51Z"
     }
    ]
   },
@@ -1759,12 +1847,14 @@
     {
      "id": "a6osL0MxhjE",
      "src": "Arsenal",
-     "len": 600
+     "len": 600,
+     "pub": "2026-12-15T00:01:13Z"
     },
     {
      "id": "33rDDQhGNB8",
      "src": "Sky Sports Premier League",
-     "len": 199
+     "len": 199,
+     "pub": "2026-12-13T16:15:40Z"
     }
    ],
    "ext": [
@@ -1795,7 +1885,8 @@
     {
      "id": "JfIOeL7mJnc",
      "src": "Sky Sports Premier League",
-     "len": 185
+     "len": 185,
+     "pub": "2026-12-13T16:21:01Z"
     }
    ],
    "ext": [
@@ -1826,12 +1917,14 @@
     {
      "id": "S5YThjAXWDg",
      "src": "Sunderland AFC",
-     "len": 646
+     "len": 646,
+     "pub": "2026-12-15T00:00:10Z"
     },
     {
      "id": "cv8KIaaxmHk",
      "src": "Sky Sports Premier League",
-     "len": 187
+     "len": 187,
+     "pub": "2026-12-13T16:13:21Z"
     }
    ],
    "ext": [
@@ -1862,12 +1955,14 @@
     {
      "id": "ABDt8BrBzow",
      "src": "Sky Sports Premier League",
-     "len": 205
+     "len": 205,
+     "pub": "2026-12-13T18:55:37Z"
     },
     {
      "id": "TwVZKb6l3XU",
      "src": "Aston Villa Football Club",
-     "len": 169
+     "len": 169,
+     "pub": "2026-12-13T22:00:30Z"
     }
    ],
    "ext": [
@@ -1898,12 +1993,14 @@
     {
      "id": "mGJKlDdIks8",
      "src": "Crystal Palace FC",
-     "len": 667
+     "len": 667,
+     "pub": "2026-12-15T09:00:05Z"
     },
     {
      "id": "Vb5cnBk47A4",
      "src": "Sky Sports Premier League",
-     "len": 188
+     "len": 188,
+     "pub": "2026-12-13T21:21:14Z"
     }
    ],
    "ext": [
@@ -1934,12 +2031,14 @@
     {
      "id": "tDR5SoVwB_U",
      "src": "Sky Sports Premier League",
-     "len": 182
+     "len": 182,
+     "pub": "2026-12-14T22:22:15Z"
     },
     {
      "id": "T_Ge1iCc_9M",
      "src": "Hull City",
-     "len": 124
+     "len": 124,
+     "pub": "2026-12-15T00:10:08Z"
     }
    ],
    "ext": [
@@ -1968,12 +2067,14 @@
     {
      "id": "2X-r8p1ilW0",
      "src": "Sky Sports Premier League",
-     "len": 190
+     "len": 190,
+     "pub": "2026-12-19T17:15:34Z"
     },
     {
      "id": "qIMtUIACNE4",
      "src": "Brentford Football Club",
-     "len": 123
+     "len": 123,
+     "pub": "2026-12-20T10:25:15Z"
     }
    ],
    "rating": 3,
@@ -2004,7 +2105,8 @@
     {
      "id": "CAI2JMliJHk",
      "src": "Sky Sports Premier League",
-     "len": 151
+     "len": 151,
+     "pub": "2026-12-19T17:21:38Z"
     }
    ],
    "rating": 2,
@@ -2035,12 +2137,14 @@
     {
      "id": "Zd9LD0wdTfs",
      "src": "Sky Sports Premier League",
-     "len": 183
+     "len": 183,
+     "pub": "2026-12-19T18:14:36Z"
     },
     {
      "id": "11SEUgriauI",
      "src": "Leeds United Official",
-     "len": 120
+     "len": 120,
+     "pub": "2026-12-19T22:00:11Z"
     }
    ],
    "rating": 2,
@@ -2071,12 +2175,14 @@
     {
      "id": "If3JU0X_cL4",
      "src": "Sky Sports Premier League",
-     "len": 198
+     "len": 198,
+     "pub": "2026-12-19T17:38:50Z"
     },
     {
      "id": "woaWgq1axhE",
      "src": "Hull City",
-     "len": 123
+     "len": 123,
+     "pub": "2026-12-19T22:00:04Z"
     }
    ],
    "rating": 3,
@@ -2107,12 +2213,14 @@
     {
      "id": "igv4Hx12bVk",
      "src": "Sky Sports Premier League",
-     "len": 200
+     "len": 200,
+     "pub": "2026-12-19T19:48:02Z"
     },
     {
      "id": "A4GTbfMFN2w",
      "src": "Liverpool FC",
-     "len": 120
+     "len": 120,
+     "pub": "2026-12-19T22:00:02Z"
     }
    ],
    "rating": 5,
@@ -2143,11 +2251,19 @@
     {
      "id": "SZcruJcU228",
      "src": "Sky Sports Premier League",
-     "len": 183
+     "len": 183,
+     "pub": "2026-12-20T16:14:38Z"
     }
    ],
    "rating": 2,
-   "score": 4.0
+   "score": 4.0,
+   "ext": [
+    {
+     "src": "BBC iPlayer",
+     "url": "https://www.bbc.co.uk/iplayer/episode/m00362lh",
+     "len": 540
+    }
+   ]
   },
   {
    "id": "epl-2026-12-20-nottingham-forest",
@@ -2167,11 +2283,25 @@
     {
      "id": "jMinCBLzeJk",
      "src": "Sky Sports Premier League",
-     "len": 195
+     "len": 195,
+     "pub": "2026-12-20T16:32:45Z"
+    },
+    {
+     "id": "BXD5sF19W1M",
+     "src": "Everton Football Club",
+     "len": 146,
+     "pub": "2026-12-20T22:00:32Z"
     }
    ],
    "rating": 2,
-   "score": 5.3
+   "score": 5.3,
+   "ext": [
+    {
+     "src": "BBC iPlayer",
+     "url": "https://www.bbc.co.uk/iplayer/episode/m00362ln",
+     "len": 480
+    }
+   ]
   },
   {
    "id": "epl-2026-12-20-sunderland",
@@ -2191,11 +2321,25 @@
     {
      "id": "HfqaMIGMCLA",
      "src": "Sky Sports Premier League",
-     "len": 197
+     "len": 197,
+     "pub": "2026-12-20T16:31:06Z"
+    },
+    {
+     "id": "xXnedSH0xzE",
+     "src": "Sunderland AFC",
+     "len": 138,
+     "pub": "2026-12-20T22:00:16Z"
     }
    ],
    "rating": 4,
-   "score": 8.7
+   "score": 8.7,
+   "ext": [
+    {
+     "src": "BBC iPlayer",
+     "url": "https://www.bbc.co.uk/iplayer/episode/m00362m1",
+     "len": 720
+    }
+   ]
   },
   {
    "id": "epl-2026-12-20-arsenal",
@@ -2215,11 +2359,25 @@
     {
      "id": "IsrVuBPK8pY",
      "src": "Sky Sports Premier League",
-     "len": 179
+     "len": 179,
+     "pub": "2026-12-20T18:52:34Z"
+    },
+    {
+     "id": "q8cYJ7AG1v8",
+     "src": "Manchester United",
+     "len": 127,
+     "pub": "2026-12-20T22:00:18Z"
     }
    ],
    "rating": 5,
-   "score": 9.0
+   "score": 9.0,
+   "ext": [
+    {
+     "src": "BBC iPlayer",
+     "url": "https://www.bbc.co.uk/iplayer/episode/m00362mj",
+     "len": 600
+    }
+   ]
   },
   {
    "id": "epl-2026-12-21-chelsea",
@@ -2234,7 +2392,8 @@
    "season": "2026-27",
    "week": 16,
    "story": "Aston Villa visit Stamford Bridge. Table: Chelsea are 8th on 23 points and Aston Villa are 9th on 22. Head-to-head: Last 5 meetings, Chelsea won 2, Aston Villa won 2, 1 draw. Most recent, March 2026: Chelsea won.",
-   "num": 10
+   "num": 10,
+   "big": 1
   },
   {
    "id": "ucl-2027-01-19-bodoglimt",
@@ -2526,7 +2685,8 @@
     {
      "id": "JkUqJbGTTfA",
      "src": "Sky Sports Premier League",
-     "len": 184
+     "len": 184,
+     "pub": "2026-12-01T22:22:08Z"
     }
    ]
   },
@@ -2550,12 +2710,14 @@
     {
      "id": "KiKsF7pZyp0",
      "src": "Chelsea Football Club",
-     "len": 594
+     "len": 594,
+     "pub": "2026-12-04T00:01:35Z"
     },
     {
      "id": "JGD7spMUw7c",
      "src": "Sky Sports Premier League",
-     "len": 187
+     "len": 187,
+     "pub": "2026-12-02T22:00:19Z"
     }
    ]
   },
@@ -2579,12 +2741,14 @@
     {
      "id": "zyKFTdDde7o",
      "src": "Sky Sports Premier League",
-     "len": 189
+     "len": 189,
+     "pub": "2026-12-02T22:12:08Z"
     },
     {
      "id": "fnETTWkYjAY",
      "src": "Hull City",
-     "len": 121
+     "len": 121,
+     "pub": "2026-12-03T17:15:31Z"
     }
    ]
   },
@@ -2608,7 +2772,8 @@
     {
      "id": "hRdVoQOVDlg",
      "src": "Sky Sports Premier League",
-     "len": 178
+     "len": 178,
+     "pub": "2026-12-02T22:06:21Z"
     }
    ]
   },
@@ -2632,7 +2797,8 @@
     {
      "id": "_SU3kzPwNQc",
      "src": "Sky Sports Premier League",
-     "len": 150
+     "len": 150,
+     "pub": "2026-12-02T21:48:50Z"
     }
    ]
   },
@@ -2656,7 +2822,8 @@
     {
      "id": "ruOcN-EPq7A",
      "src": "Sky Sports Premier League",
-     "len": 185
+     "len": 185,
+     "pub": "2026-12-02T22:35:21Z"
     }
    ]
   },
@@ -2680,7 +2847,8 @@
     {
      "id": "TyaZREYiOas",
      "src": "Sky Sports Premier League",
-     "len": 186
+     "len": 186,
+     "pub": "2026-12-02T22:48:29Z"
     }
    ]
   },
@@ -2704,7 +2872,8 @@
     {
      "id": "l1sh5Wbc97U",
      "src": "Sky Sports Premier League",
-     "len": 191
+     "len": 191,
+     "pub": "2026-12-02T22:31:31Z"
     }
    ]
   },
@@ -2728,7 +2897,8 @@
     {
      "id": "ByF7wk7r4pc",
      "src": "Sky Sports Premier League",
-     "len": 197
+     "len": 197,
+     "pub": "2026-12-02T22:50:25Z"
     }
    ]
   },
@@ -2752,7 +2922,8 @@
     {
      "id": "DWj6G0JWc_k",
      "src": "Sky Sports Premier League",
-     "len": 183
+     "len": 183,
+     "pub": "2026-12-03T22:11:24Z"
     }
    ]
   },
@@ -2776,7 +2947,8 @@
     {
      "id": "8iuPVFsovyw",
      "src": "Sky Sports Premier League",
-     "len": 187
+     "len": 187,
+     "pub": "2026-12-05T17:15:04Z"
     }
    ]
   },
@@ -2800,7 +2972,8 @@
     {
      "id": "YapgMGlHXLc",
      "src": "Sky Sports Premier League",
-     "len": 193
+     "len": 193,
+     "pub": "2026-12-05T17:27:06Z"
     }
    ]
   },
@@ -2824,12 +2997,14 @@
     {
      "id": "91p4SgNZ1ZQ",
      "src": "Sky Sports Premier League",
-     "len": 189
+     "len": 189,
+     "pub": "2026-12-05T17:25:12Z"
     },
     {
      "id": "TcUFYtRaqjU",
      "src": "Aston Villa Football Club",
-     "len": 139
+     "len": 139,
+     "pub": "2026-12-05T22:00:05Z"
     }
    ]
   },
@@ -2853,7 +3028,8 @@
     {
      "id": "nx5jTxjOFgQ",
      "src": "Sky Sports Premier League",
-     "len": 184
+     "len": 184,
+     "pub": "2026-12-05T17:17:32Z"
     }
    ]
   },
@@ -2877,7 +3053,8 @@
     {
      "id": "1xmuhIapujI",
      "src": "Sky Sports Premier League",
-     "len": 203
+     "len": 203,
+     "pub": "2026-12-05T19:08:09Z"
     }
    ]
   },
@@ -2901,12 +3078,14 @@
     {
      "id": "QmpnwaXovC4",
      "src": "Nottingham Forest FC ",
-     "len": 452
+     "len": 452,
+     "pub": "2026-12-07T00:00:36Z"
     },
     {
      "id": "FRK8U7Puy4U",
      "src": "Sky Sports Premier League",
-     "len": 192
+     "len": 192,
+     "pub": "2026-12-05T19:44:01Z"
     }
    ]
   },
@@ -2930,7 +3109,8 @@
     {
      "id": "yhukQhrH0Qc",
      "src": "Sky Sports Premier League",
-     "len": 197
+     "len": 197,
+     "pub": "2026-12-05T22:19:45Z"
     }
    ]
   },
@@ -2954,7 +3134,8 @@
     {
      "id": "PAmpOJ7VRMA",
      "src": "Sky Sports Premier League",
-     "len": 178
+     "len": 178,
+     "pub": "2026-12-06T16:14:24Z"
     }
    ]
   },
@@ -2978,7 +3159,8 @@
     {
      "id": "yYOmHSv4Oog",
      "src": "Sky Sports Premier League",
-     "len": 184
+     "len": 184,
+     "pub": "2026-12-06T16:26:36Z"
     }
    ]
   },
@@ -3002,7 +3184,8 @@
     {
      "id": "duFn_kbPavM",
      "src": "Sky Sports Premier League",
-     "len": 191
+     "len": 191,
+     "pub": "2026-12-06T18:42:06Z"
     }
    ]
   },
@@ -3021,7 +3204,8 @@
     {
      "id": "uU071Q71f3w",
      "src": "Gametime Highlights",
-     "len": 596
+     "len": 596,
+     "pub": "2026-12-04T03:35:39Z"
     }
    ],
    "rating": 4,
@@ -3043,7 +3227,8 @@
     {
      "id": "yaKR6bsWW2U",
      "src": "Gametime Highlights",
-     "len": 595
+     "len": 595,
+     "pub": "2026-12-04T04:04:11Z"
     }
    ],
    "rating": 2,
@@ -3065,7 +3250,8 @@
     {
      "id": "f7ZH7i8x150",
      "src": "Gametime Highlights",
-     "len": 576
+     "len": 576,
+     "pub": "2026-12-04T06:00:35Z"
     }
    ],
    "rating": 2,
@@ -3087,7 +3273,8 @@
     {
      "id": "SCF76xCucnw",
      "src": "Gametime Highlights",
-     "len": 573
+     "len": 573,
+     "pub": "2026-12-05T02:40:30Z"
     }
    ],
    "rating": 5,
@@ -3109,7 +3296,8 @@
     {
      "id": "TYSfC6VP8pY",
      "src": "Gametime Highlights",
-     "len": 584
+     "len": 584,
+     "pub": "2026-12-05T05:53:47Z"
     }
    ],
    "rating": 5,
@@ -3131,7 +3319,8 @@
     {
      "id": "QL81vbAkgUE",
      "src": "Gametime Highlights",
-     "len": 556
+     "len": 556,
+     "pub": "2026-12-06T03:39:25Z"
     }
    ],
    "rating": 4,
@@ -3153,7 +3342,8 @@
     {
      "id": "AbyxD1IHsRs",
      "src": "Gametime Highlights",
-     "len": 572
+     "len": 572,
+     "pub": "2026-12-06T05:27:41Z"
     }
    ],
    "rating": 3,
@@ -3175,7 +3365,8 @@
     {
      "id": "WG3H5sw4ufc",
      "src": "Gametime Highlights",
-     "len": 595
+     "len": 595,
+     "pub": "2026-12-07T01:06:20Z"
     }
    ],
    "rating": 2,
@@ -3197,7 +3388,8 @@
     {
      "id": "fINksjQyuwU",
      "src": "Gametime Highlights",
-     "len": 592
+     "len": 592,
+     "pub": "2026-12-07T02:33:33Z"
     }
    ],
    "rating": 1,
@@ -3219,7 +3411,8 @@
     {
      "id": "wf1iZ6Uo-sw",
      "src": "Gametime Highlights",
-     "len": 592
+     "len": 592,
+     "pub": "2026-12-07T02:14:22Z"
     }
    ],
    "rating": 2,
@@ -3241,7 +3434,8 @@
     {
      "id": "n4ePVj11pFk",
      "src": "Gametime Highlights",
-     "len": 594
+     "len": 594,
+     "pub": "2026-12-07T02:24:14Z"
     }
    ],
    "rating": 3,
@@ -3263,7 +3457,8 @@
     {
      "id": "nbCW6fqPgO4",
      "src": "Gametime Highlights",
-     "len": 591
+     "len": 591,
+     "pub": "2026-12-07T03:07:54Z"
     }
    ],
    "rating": 3,
@@ -3285,7 +3480,8 @@
     {
      "id": "9fmFf8uWncQ",
      "src": "Gametime Highlights",
-     "len": 594
+     "len": 594,
+     "pub": "2026-12-07T02:27:20Z"
     }
    ],
    "rating": 3,
@@ -3307,7 +3503,8 @@
     {
      "id": "LJpbkY4sFyY",
      "src": "Gametime Highlights",
-     "len": 595
+     "len": 595,
+     "pub": "2026-12-07T04:54:56Z"
     }
    ],
    "rating": 1,
@@ -3329,7 +3526,8 @@
     {
      "id": "aujeUtBgEOM",
      "src": "Gametime Highlights",
-     "len": 565
+     "len": 565,
+     "pub": "2026-12-08T02:54:05Z"
     }
    ],
    "rating": 2,
@@ -3351,7 +3549,8 @@
     {
      "id": "C8qBCZ_SDSw",
      "src": "Gametime Highlights",
-     "len": 585
+     "len": 585,
+     "pub": "2026-12-08T03:38:19Z"
     }
    ],
    "rating": 3,
@@ -3373,7 +3572,8 @@
     {
      "id": "oG8i4mUIo0E",
      "src": "Gametime Highlights",
-     "len": 584
+     "len": 584,
+     "pub": "2026-12-08T04:01:09Z"
     }
    ],
    "rating": 1,
@@ -3395,7 +3595,8 @@
     {
      "id": "-eWCVPCchu4",
      "src": "Gametime Highlights",
-     "len": 592
+     "len": 592,
+     "pub": "2026-12-08T03:49:01Z"
     }
    ],
    "rating": 3,
@@ -3409,17 +3610,11 @@
    "away": "Boston Celtics",
    "comp": "NBA",
    "state": "done",
-   "vid": "LUpPp9SEkzw",
+   "vid": "",
    "id": "nba-2026-12-08-atlanta-hawks",
    "season": "2026-27",
    "story": "Boston Celtics visit Atlanta Hawks. Records before tip-off: Atlanta Hawks 14-8 and Boston Celtics 15-8. Head-to-head: Second meeting of the season.",
-   "vids": [
-    {
-     "id": "LUpPp9SEkzw",
-     "src": "Gametime Highlights",
-     "len": 554
-    }
-   ],
+   "vids": [],
    "rating": 3,
    "score": 7.1,
    "ko": "2026-12-09T00:00:00Z"
@@ -3431,17 +3626,11 @@
    "away": "San Antonio Spurs",
    "comp": "NBA",
    "state": "done",
-   "vid": "HyHcHGxpnv0",
+   "vid": "",
    "id": "nba-2026-12-08-memphis-grizzlies",
    "season": "2026-27",
    "story": "San Antonio Spurs visit Memphis Grizzlies. Records before tip-off: Memphis Grizzlies 16-8 and San Antonio Spurs 19-5. Head-to-head: First meeting of the season.",
-   "vids": [
-    {
-     "id": "HyHcHGxpnv0",
-     "src": "Gametime Highlights",
-     "len": 559
-    }
-   ],
+   "vids": [],
    "rating": 3,
    "score": 6.3,
    "ko": "2026-12-09T02:30:00Z"
@@ -3461,7 +3650,8 @@
     {
      "id": "vCaaOYT5Ens",
      "src": "Gametime Highlights",
-     "len": 570
+     "len": 570,
+     "pub": "2026-12-11T03:02:20Z"
     }
    ],
    "rating": 2,
@@ -3483,7 +3673,8 @@
     {
      "id": "_Doj7-ojwno",
      "src": "Gametime Highlights",
-     "len": 593
+     "len": 593,
+     "pub": "2026-12-11T03:28:53Z"
     }
    ],
    "rating": 3,
@@ -3505,7 +3696,8 @@
     {
      "id": "yrmXf4RrzUw",
      "src": "Gametime Highlights",
-     "len": 595
+     "len": 595,
+     "pub": "2026-12-11T02:56:44Z"
     }
    ],
    "rating": 3,
@@ -3527,7 +3719,8 @@
     {
      "id": "i_-T5_AfU3U",
      "src": "Gametime Highlights",
-     "len": 567
+     "len": 567,
+     "pub": "2026-12-11T02:42:57Z"
     }
    ],
    "rating": 3,
@@ -3549,7 +3742,8 @@
     {
      "id": "CiwVcF4_L8k",
      "src": "Gametime Highlights",
-     "len": 595
+     "len": 595,
+     "pub": "2026-12-11T04:26:18Z"
     }
    ],
    "rating": 4,
@@ -3571,7 +3765,8 @@
     {
      "id": "T521Kj0K_ww",
      "src": "Gametime Highlights",
-     "len": 596
+     "len": 596,
+     "pub": "2026-12-11T03:22:05Z"
     }
    ],
    "rating": 1,
@@ -3593,7 +3788,8 @@
     {
      "id": "7ElEx9szLL4",
      "src": "Gametime Highlights",
-     "len": 589
+     "len": 589,
+     "pub": "2026-12-11T04:10:33Z"
     }
    ],
    "rating": 1,
@@ -3615,7 +3811,8 @@
     {
      "id": "3hSeWoLDTsw",
      "src": "Gametime Highlights",
-     "len": 595
+     "len": 595,
+     "pub": "2026-12-11T04:17:36Z"
     }
    ],
    "rating": 1,
@@ -3637,7 +3834,8 @@
     {
      "id": "lHig3WTF0DQ",
      "src": "Gametime Highlights",
-     "len": 596
+     "len": 596,
+     "pub": "2026-12-11T05:17:13Z"
     }
    ],
    "rating": 2,
@@ -3659,7 +3857,8 @@
     {
      "id": "sNijGhYgbok",
      "src": "Gametime Highlights",
-     "len": 587
+     "len": 587,
+     "pub": "2026-12-11T05:34:29Z"
     }
    ],
    "rating": 1,
@@ -3681,7 +3880,8 @@
     {
      "id": "rwN_i_QiB3o",
      "src": "Gametime Highlights",
-     "len": 592
+     "len": 592,
+     "pub": "2026-12-11T05:48:26Z"
     }
    ],
    "rating": 4,
@@ -3703,7 +3903,8 @@
     {
      "id": "EB2mCxZVYLA",
      "src": "Gametime Highlights",
-     "len": 588
+     "len": 588,
+     "pub": "2026-12-11T06:00:43Z"
     }
    ],
    "rating": 4,
@@ -3733,17 +3934,11 @@
    "away": "San Antonio Spurs",
    "comp": "NBA",
    "state": "done",
-   "vid": "huMcoh-fY3s",
+   "vid": "",
    "id": "nba-2026-12-11-boston-celtics",
    "season": "2026-27",
    "story": "San Antonio Spurs visit Boston Celtics. Records before tip-off: Boston Celtics 16-8 and San Antonio Spurs 20-5. Head-to-head: Second meeting of the season.",
-   "vids": [
-    {
-     "id": "huMcoh-fY3s",
-     "src": "Gametime Highlights",
-     "len": 583
-    }
-   ],
+   "vids": [],
    "rating": 3,
    "score": 6.7,
    "ko": "2026-12-12T01:00:00Z"
@@ -3763,7 +3958,8 @@
     {
      "id": "2p44Oxd2Mfc",
      "src": "Gametime Highlights",
-     "len": 593
+     "len": 593,
+     "pub": "2026-12-13T00:43:15Z"
     }
    ],
    "rating": 1,
@@ -3785,7 +3981,8 @@
     {
      "id": "wtQSG9Y7Byc",
      "src": "Gametime Highlights",
-     "len": 593
+     "len": 593,
+     "pub": "2026-12-13T03:03:10Z"
     }
    ],
    "rating": 3,
@@ -3807,7 +4004,8 @@
     {
      "id": "We35av22Llw",
      "src": "Gametime Highlights",
-     "len": 567
+     "len": 567,
+     "pub": "2026-12-13T03:13:29Z"
     }
    ],
    "rating": 1,
@@ -3829,7 +4027,8 @@
     {
      "id": "FfiySkxwLUI",
      "src": "Gametime Highlights",
-     "len": 586
+     "len": 586,
+     "pub": "2026-12-13T03:31:26Z"
     }
    ],
    "rating": 3,
@@ -3851,7 +4050,8 @@
     {
      "id": "0HgNDiBmT0s",
      "src": "Gametime Highlights",
-     "len": 588
+     "len": 588,
+     "pub": "2026-12-13T04:31:09Z"
     }
    ],
    "rating": 5,
@@ -3873,7 +4073,8 @@
     {
      "id": "SZJ29vYqInY",
      "src": "Gametime Highlights",
-     "len": 575
+     "len": 575,
+     "pub": "2026-12-13T05:15:33Z"
     }
    ],
    "rating": 1,
@@ -3895,7 +4096,8 @@
     {
      "id": "oE8RK2UfTDI",
      "src": "Gametime Highlights",
-     "len": 591
+     "len": 591,
+     "pub": "2026-12-13T05:39:24Z"
     }
    ],
    "rating": 1,
@@ -3917,7 +4119,8 @@
     {
      "id": "hq38fsoS44M",
      "src": "Gametime Highlights",
-     "len": 592
+     "len": 592,
+     "pub": "2026-12-13T06:31:06Z"
     }
    ],
    "rating": 4,
@@ -3939,7 +4142,8 @@
     {
      "id": "5BPbvZyNBD4",
      "src": "Gametime Highlights",
-     "len": 595
+     "len": 595,
+     "pub": "2026-12-13T23:26:25Z"
     }
    ],
    "rating": 2,
@@ -3961,7 +4165,8 @@
     {
      "id": "8yn8rQ_Yf-I",
      "src": "Gametime Highlights",
-     "len": 595
+     "len": 595,
+     "pub": "2026-12-13T23:48:38Z"
     }
    ],
    "rating": 2,
@@ -3983,7 +4188,8 @@
     {
      "id": "AoSPmLmqtlA",
      "src": "Gametime Highlights",
-     "len": 595
+     "len": 595,
+     "pub": "2026-12-14T01:14:33Z"
     }
    ],
    "rating": 2,
@@ -4005,7 +4211,8 @@
     {
      "id": "MIrxpgtt1iQ",
      "src": "Gametime Highlights",
-     "len": 591
+     "len": 591,
+     "pub": "2026-12-14T02:00:02Z"
     }
    ],
    "rating": 2,
@@ -4027,7 +4234,8 @@
     {
      "id": "u-mTwezJZws",
      "src": "Gametime Highlights",
-     "len": 596
+     "len": 596,
+     "pub": "2026-12-14T03:16:16Z"
     }
    ],
    "rating": 4,
@@ -4049,7 +4257,8 @@
     {
      "id": "gbmERYpYluA",
      "src": "Gametime Highlights",
-     "len": 574
+     "len": 574,
+     "pub": "2026-12-14T05:33:09Z"
     }
    ],
    "rating": 2,
@@ -4071,7 +4280,8 @@
     {
      "id": "Y7hNUjGIGVw",
      "src": "Gametime Highlights",
-     "len": 595
+     "len": 595,
+     "pub": "2026-12-15T03:05:57Z"
     }
    ],
    "rating": 2,
@@ -4093,7 +4303,8 @@
     {
      "id": "n_zfIF03KL8",
      "src": "Gametime Highlights",
-     "len": 558
+     "len": 558,
+     "pub": "2026-12-15T03:32:53Z"
     }
    ],
    "rating": 4,
@@ -4115,7 +4326,8 @@
     {
      "id": "bVgoJ6q1XlY",
      "src": "Gametime Highlights",
-     "len": 568
+     "len": 568,
+     "pub": "2026-12-15T02:28:03Z"
     }
    ],
    "rating": 2,
@@ -4137,7 +4349,8 @@
     {
      "id": "XCiBkJnDc4o",
      "src": "Gametime Highlights",
-     "len": 594
+     "len": 594,
+     "pub": "2026-12-15T03:41:18Z"
     }
    ],
    "rating": 1,
@@ -4159,7 +4372,8 @@
     {
      "id": "iUA1alBAmbk",
      "src": "Gametime Highlights",
-     "len": 589
+     "len": 589,
+     "pub": "2026-12-15T04:37:21Z"
     }
    ],
    "rating": 3,
@@ -4181,7 +4395,8 @@
     {
      "id": "sCdHLA0Pkho",
      "src": "Gametime Highlights",
-     "len": 588
+     "len": 588,
+     "pub": "2026-12-15T03:59:58Z"
     }
    ],
    "rating": 2,
@@ -4203,7 +4418,8 @@
     {
      "id": "ydiAI9cs5XM",
      "src": "Gametime Highlights",
-     "len": 591
+     "len": 591,
+     "pub": "2026-12-15T03:44:27Z"
     }
    ],
    "rating": 5,
@@ -4225,7 +4441,8 @@
     {
      "id": "GvLlnxFEjvM",
      "src": "Gametime Highlights",
-     "len": 593
+     "len": 593,
+     "pub": "2026-12-15T04:30:27Z"
     }
    ],
    "rating": 3,
@@ -4247,7 +4464,8 @@
     {
      "id": "NgymGRpT_dU",
      "src": "Gametime Highlights",
-     "len": 588
+     "len": 588,
+     "pub": "2026-12-15T05:17:00Z"
     }
    ],
    "rating": 2,
@@ -4269,7 +4487,8 @@
     {
      "id": "ZghFwrZixAE",
      "src": "Gametime Highlights",
-     "len": 593
+     "len": 593,
+     "pub": "2026-12-15T05:07:10Z"
     }
    ],
    "rating": 2,
@@ -4291,7 +4510,8 @@
     {
      "id": "6bCY1t7PcQM",
      "src": "Gametime Highlights",
-     "len": 572
+     "len": 572,
+     "pub": "2026-12-15T05:32:21Z"
     }
    ],
    "rating": 3,
@@ -4313,7 +4533,8 @@
     {
      "id": "oVbh0ujW4sc",
      "src": "Gametime Highlights",
-     "len": 592
+     "len": 592,
+     "pub": "2026-12-16T04:26:18Z"
     }
    ],
    "rating": 4,
@@ -4335,7 +4556,8 @@
     {
      "id": "d3NzlbcMZKY",
      "src": "Gametime Highlights",
-     "len": 585
+     "len": 585,
+     "pub": "2026-12-16T07:26:55Z"
     }
    ],
    "rating": 3,
@@ -4452,7 +4674,8 @@
    "week": 17,
    "num": 7,
    "story": "Manchester City visit St. James' Park.",
-   "vids": []
+   "vids": [],
+   "big": 1
   },
   {
    "id": "epl-2026-12-27-coventry-city",
@@ -4804,7 +5027,8 @@
    "week": 19,
    "num": 9,
    "story": "Newcastle United visit Stamford Bridge.",
-   "vids": []
+   "vids": [],
+   "big": 1
   },
   {
    "id": "epl-2027-01-03-manchester-city",
@@ -4820,7 +5044,8 @@
    "week": 19,
    "num": 10,
    "story": "Tottenham Hotspur visit Etihad Stadium.",
-   "vids": []
+   "vids": [],
+   "big": 1
   },
   {
    "id": "epl-2027-01-05-arsenal",
@@ -5044,7 +5269,8 @@
    "week": 18,
    "num": 4,
    "story": "Barcelona visit RCDE Stadium.",
-   "vids": []
+   "vids": [],
+   "big": 1
   },
   {
    "id": "laliga-2027-01-03-villarreal",
@@ -5237,14 +5463,7 @@
    "story": "Minnesota Vikings visit Gillette Stadium. Records before kick-off: New England Patriots 7-5 and Minnesota Vikings 9-3.",
    "vids": [],
    "rating": 4,
-   "score": 8.4,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=79_H9Smw_rM",
-     "len": 722
-    }
-   ]
+   "score": 8.4
   },
   {
    "id": "nfl-2026-12-13-cincinnati-bengals",
@@ -5261,14 +5480,7 @@
    "story": "Kansas City Chiefs visit Paycor Stadium. Records before kick-off: Cincinnati Bengals 8-4 and Kansas City Chiefs 9-3.",
    "vids": [],
    "rating": 3,
-   "score": 7.4,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=iV5xpvlL5TA",
-     "len": 932
-    }
-   ]
+   "score": 7.4
   },
   {
    "id": "nfl-2026-12-13-cleveland-browns",
@@ -5285,14 +5497,7 @@
    "story": "Atlanta Falcons visit Huntington Bank Field. Records before kick-off: Cleveland Browns 7-5 and Atlanta Falcons 3-9.",
    "vids": [],
    "rating": 1,
-   "score": 2.0,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=cQYWD4QweFY",
-     "len": 783
-    }
-   ]
+   "score": 2.0
   },
   {
    "id": "nfl-2026-12-13-detroit-lions",
@@ -5309,14 +5514,7 @@
    "story": "Tennessee Titans visit Ford Field. Records before kick-off: Detroit Lions 9-3 and Tennessee Titans 2-10.",
    "vids": [],
    "rating": 2,
-   "score": 5.5,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=RgB7X4e9k64",
-     "len": 845
-    }
-   ]
+   "score": 5.5
   },
   {
    "id": "nfl-2026-12-13-miami-dolphins",
@@ -5333,14 +5531,7 @@
    "story": "Chicago Bears visit Hard Rock Stadium. Records before kick-off: Miami Dolphins 1-11 and Chicago Bears 10-2.",
    "vids": [],
    "rating": 2,
-   "score": 5.5,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=zYtbvkhUhps",
-     "len": 919
-    }
-   ]
+   "score": 5.5
   },
   {
    "id": "nfl-2026-12-13-new-york-jets",
@@ -5356,15 +5547,8 @@
    "week": 14,
    "story": "Denver Broncos visit MetLife Stadium. Records before kick-off: New York Jets 4-8 and Denver Broncos 9-3.",
    "vids": [],
-   "rating": 3,
-   "score": 7.9,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=jQQeI2wZGxA",
-     "len": 1087
-    }
-   ]
+   "rating": 4,
+   "score": 8.0
   },
   {
    "id": "nfl-2026-12-13-philadelphia-eagles",
@@ -5381,14 +5565,7 @@
    "story": "Indianapolis Colts visit Lincoln Financial Field. Records before kick-off: Philadelphia Eagles 4-8 and Indianapolis Colts 3-9.",
    "vids": [],
    "rating": 1,
-   "score": 2.3,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=G7zDEdu1aeo",
-     "len": 764
-    }
-   ]
+   "score": 2.3
   },
   {
    "id": "nfl-2026-12-13-washington-commanders",
@@ -5405,14 +5582,7 @@
    "story": "Houston Texans visit Northwest Stadium. Records before kick-off: Washington Commanders 5-6-1 and Houston Texans 5-7.",
    "vids": [],
    "rating": 3,
-   "score": 6.7,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=VXcRodg7YOE",
-     "len": 993
-    }
-   ]
+   "score": 6.8
   },
   {
    "id": "nfl-2026-12-13-carolina-panthers",
@@ -5429,14 +5599,7 @@
    "story": "New Orleans Saints visit Bank of America Stadium. Records before kick-off: Carolina Panthers 6-6 and New Orleans Saints 3-9.",
    "vids": [],
    "rating": 2,
-   "score": 4.8,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=VaFE-c6bhEA",
-     "len": 971
-    }
-   ]
+   "score": 4.8
   },
   {
    "id": "nfl-2026-12-13-baltimore-ravens",
@@ -5453,14 +5616,7 @@
    "story": "Tampa Bay Buccaneers visit M&T Bank Stadium. Records before kick-off: Baltimore Ravens 4-8 and Tampa Bay Buccaneers 4-8.",
    "vids": [],
    "rating": 3,
-   "score": 7.3,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=AMUhLubvI1o",
-     "len": 895
-    }
-   ]
+   "score": 7.3
   },
   {
    "id": "nfl-2026-12-13-las-vegas-raiders",
@@ -5477,14 +5633,7 @@
    "story": "Los Angeles Chargers visit Allegiant Stadium. Records before kick-off: Las Vegas Raiders 5-7 and Los Angeles Chargers 1-11.",
    "vids": [],
    "rating": 2,
-   "score": 4.2,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=nE0Zjrwqof4",
-     "len": 896
-    }
-   ]
+   "score": 4.3
   },
   {
    "id": "nfl-2026-12-13-san-francisco-49ers",
@@ -5501,14 +5650,7 @@
    "story": "Los Angeles Rams visit Levi's Stadium. Records before kick-off: San Francisco 49ers 11-1 and Los Angeles Rams 7-5.",
    "vids": [],
    "rating": 2,
-   "score": 5.9,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=zxG1F_ojnfU",
-     "len": 780
-    }
-   ]
+   "score": 5.9
   },
   {
    "id": "nfl-2026-12-13-seattle-seahawks",
@@ -5525,14 +5667,7 @@
    "story": "New York Giants visit Lumen Field. Records before kick-off: Seattle Seahawks 7-5 and New York Giants 7-4-1.",
    "vids": [],
    "rating": 1,
-   "score": 3.3,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=KFD5SqnV2Aw",
-     "len": 746
-    }
-   ]
+   "score": 3.4
   },
   {
    "id": "nfl-2026-12-13-green-bay-packers",
@@ -5549,14 +5684,7 @@
    "story": "Buffalo Bills visit Lambeau Field. Records before kick-off: Green Bay Packers 7-5 and Buffalo Bills 10-2.",
    "vids": [],
    "rating": 5,
-   "score": 9.7,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=sQO1lJJYIYc",
-     "len": 1202
-    }
-   ]
+   "score": 9.7
   },
   {
    "id": "nfl-2026-12-14-jacksonville-jaguars",
@@ -5573,7 +5701,7 @@
    "story": "Pittsburgh Steelers visit EverBank Stadium. Records before kick-off: Jacksonville Jaguars 8-4 and Pittsburgh Steelers 8-4.",
    "vids": [],
    "rating": 3,
-   "score": 7.2,
+   "score": 7.1,
    "ext": [
     {
      "src": "YouTube",
@@ -5621,7 +5749,7 @@
    "story": "Seattle Seahawks visit Lincoln Financial Field. Records before kick-off: Philadelphia Eagles 4-9 and Seattle Seahawks 8-5.",
    "vids": [],
    "rating": 2,
-   "score": 4.5,
+   "score": 5.0,
    "ext": [
     {
      "src": "YouTube",
@@ -5644,8 +5772,8 @@
    "week": 15,
    "story": "Chicago Bears visit Highmark Stadium. Records before kick-off: Buffalo Bills 11-2 and Chicago Bears 11-2.",
    "vids": [],
-   "rating": 4,
-   "score": 8.9,
+   "rating": 5,
+   "score": 9.1,
    "ext": [
     {
      "src": "YouTube",
@@ -5662,12 +5790,21 @@
    "home": "Green Bay Packers",
    "away": "Miami Dolphins",
    "comp": "NFL",
-   "state": "pre",
+   "state": "done",
    "vid": "",
    "season": "2026",
    "week": 15,
    "story": "Miami Dolphins visit Lambeau Field. Records before kick-off: Green Bay Packers 7-6 and Miami Dolphins 1-12.",
-   "vids": []
+   "vids": [],
+   "ext": [
+    {
+     "src": "YouTube",
+     "url": "https://www.youtube.com/watch?v=Oy1MzTjWU7M",
+     "len": 669
+    }
+   ],
+   "rating": 1,
+   "score": 2.3
   },
   {
    "id": "nfl-2026-12-20-tennessee-titans",
@@ -5677,12 +5814,21 @@
    "home": "Tennessee Titans",
    "away": "Indianapolis Colts",
    "comp": "NFL",
-   "state": "pre",
+   "state": "done",
    "vid": "",
    "season": "2026",
    "week": 15,
    "story": "Indianapolis Colts visit Nissan Stadium. Records before kick-off: Tennessee Titans 2-11 and Indianapolis Colts 4-9.",
-   "vids": []
+   "vids": [],
+   "ext": [
+    {
+     "src": "YouTube",
+     "url": "https://www.youtube.com/watch?v=NC6fuHhQTbs",
+     "len": 688
+    }
+   ],
+   "rating": 2,
+   "score": 5.6
   },
   {
    "id": "nfl-2026-12-20-new-york-giants",
@@ -5692,12 +5838,21 @@
    "home": "New York Giants",
    "away": "Cleveland Browns",
    "comp": "NFL",
-   "state": "pre",
+   "state": "done",
    "vid": "",
    "season": "2026",
    "week": 15,
    "story": "Cleveland Browns visit MetLife Stadium. Records before kick-off: New York Giants 7-5-1 and Cleveland Browns 8-5.",
-   "vids": []
+   "vids": [],
+   "ext": [
+    {
+     "src": "YouTube",
+     "url": "https://www.youtube.com/watch?v=qI6R5ZwvhF0",
+     "len": 767
+    }
+   ],
+   "rating": 3,
+   "score": 6.4
   },
   {
    "id": "nfl-2026-12-20-pittsburgh-steelers",
@@ -5707,12 +5862,21 @@
    "home": "Pittsburgh Steelers",
    "away": "Baltimore Ravens",
    "comp": "NFL",
-   "state": "pre",
+   "state": "done",
    "vid": "",
    "season": "2026",
    "week": 15,
    "story": "Baltimore Ravens visit Acrisure Stadium. Records before kick-off: Pittsburgh Steelers 8-5 and Baltimore Ravens 4-9.",
-   "vids": []
+   "vids": [],
+   "ext": [
+    {
+     "src": "YouTube",
+     "url": "https://www.youtube.com/watch?v=HAmST8frwbQ",
+     "len": 1050
+    }
+   ],
+   "rating": 4,
+   "score": 8.3
   },
   {
    "id": "nfl-2026-12-20-tampa-bay-buccaneers",
@@ -5722,12 +5886,21 @@
    "home": "Tampa Bay Buccaneers",
    "away": "New Orleans Saints",
    "comp": "NFL",
-   "state": "pre",
+   "state": "done",
    "vid": "",
    "season": "2026",
    "week": 15,
    "story": "New Orleans Saints visit Raymond James Stadium. Records before kick-off: Tampa Bay Buccaneers 5-8 and New Orleans Saints 3-10.",
-   "vids": []
+   "vids": [],
+   "ext": [
+    {
+     "src": "YouTube",
+     "url": "https://www.youtube.com/watch?v=J7BMtjDnn74",
+     "len": 881
+    }
+   ],
+   "rating": 3,
+   "score": 6.2
   },
   {
    "id": "nfl-2026-12-20-washington-commanders",
@@ -5737,12 +5910,21 @@
    "home": "Washington Commanders",
    "away": "Atlanta Falcons",
    "comp": "NFL",
-   "state": "pre",
+   "state": "done",
    "vid": "",
    "season": "2026",
    "week": 15,
    "story": "Atlanta Falcons visit Northwest Stadium. Records before kick-off: Washington Commanders 6-6-1 and Atlanta Falcons 3-10.",
-   "vids": []
+   "vids": [],
+   "ext": [
+    {
+     "src": "YouTube",
+     "url": "https://www.youtube.com/watch?v=c3ZTkL1XTfw",
+     "len": 842
+    }
+   ],
+   "rating": 3,
+   "score": 6.8
   },
   {
    "id": "nfl-2026-12-20-carolina-panthers",
@@ -5752,12 +5934,21 @@
    "home": "Carolina Panthers",
    "away": "Cincinnati Bengals",
    "comp": "NFL",
-   "state": "pre",
+   "state": "done",
    "vid": "",
    "season": "2026",
    "week": 15,
    "story": "Cincinnati Bengals visit Bank of America Stadium. Records before kick-off: Carolina Panthers 7-6 and Cincinnati Bengals 9-4.",
-   "vids": []
+   "vids": [],
+   "ext": [
+    {
+     "src": "YouTube",
+     "url": "https://www.youtube.com/watch?v=dypMzlJo25k",
+     "len": 795
+    }
+   ],
+   "rating": 1,
+   "score": 3.3
   },
   {
    "id": "nfl-2026-12-20-houston-texans",
@@ -5767,12 +5958,21 @@
    "home": "Houston Texans",
    "away": "Jacksonville Jaguars",
    "comp": "NFL",
-   "state": "pre",
+   "state": "done",
    "vid": "",
    "season": "2026",
    "week": 15,
    "story": "Jacksonville Jaguars visit Reliant Stadium. Records before kick-off: Houston Texans 5-8 and Jacksonville Jaguars 9-4.",
-   "vids": []
+   "vids": [],
+   "ext": [
+    {
+     "src": "YouTube",
+     "url": "https://www.youtube.com/watch?v=7sLxoapGr04",
+     "len": 729
+    }
+   ],
+   "rating": 3,
+   "score": 6.4
   },
   {
    "id": "nfl-2026-12-20-arizona-cardinals",
@@ -8281,7 +8481,8 @@
     {
      "id": "asnWxgJ2NTo",
      "src": "Gametime Highlights",
-     "len": 590
+     "len": 590,
+     "pub": "2026-12-20T04:20:49Z"
     }
    ],
    "rating": 1,
@@ -8303,7 +8504,8 @@
     {
      "id": "xAwoPpUt_-I",
      "src": "Gametime Highlights",
-     "len": 560
+     "len": 560,
+     "pub": "2026-12-20T04:41:42Z"
     }
    ],
    "rating": 4,
@@ -8629,7 +8831,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "Dallas Mavericks visit Chase Center.",
-   "vids": []
+   "vids": [],
+   "big": 1
   },
   {
    "id": "laliga-2026-12-20-deportivo",
@@ -8639,13 +8842,22 @@
    "home": "Deportivo",
    "away": "Real Madrid",
    "comp": "La Liga",
-   "state": "pre",
-   "vid": "",
+   "state": "done",
+   "vid": "HfXAbfTkfNE",
    "season": "2026-27",
    "week": 17,
    "num": 11,
    "story": "Real Madrid visit Riazor.",
-   "vids": []
+   "vids": [
+    {
+     "id": "HfXAbfTkfNE",
+     "src": "Premier Sports",
+     "len": 429,
+     "pub": "2026-12-20T22:08:13Z"
+    }
+   ],
+   "rating": 2,
+   "score": 5.5
   },
   {
    "id": "nfl-2027-01-10-buffalo-bills",
@@ -8941,7 +9153,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "Portland Trail Blazers visit TD Garden.",
-   "vids": []
+   "vids": [],
+   "big": 1
   },
   {
    "id": "nba-2026-12-23-brooklyn-nets",
@@ -8997,7 +9210,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "Houston Rockets visit Xfinity Mobile Arena.",
-   "vids": []
+   "vids": [],
+   "big": 1
   },
   {
    "id": "nba-2026-12-23-memphis-grizzlies",
@@ -9112,7 +9326,8 @@
     {
      "id": "nmfjkK6CsjM",
      "src": "Gametime Highlights",
-     "len": 531
+     "len": 531,
+     "pub": "2026-12-20T03:21:00Z"
     }
    ],
    "rating": 3,
@@ -9134,7 +9349,7 @@
    "story": "New England Patriots visit Lumen Field.",
    "vids": [],
    "rating": 3,
-   "score": 7.4,
+   "score": 7.5,
    "ext": [
     {
      "src": "YouTube",
@@ -9206,7 +9421,7 @@
    "story": "New Orleans Saints visit Ford Field.",
    "vids": [],
    "rating": 3,
-   "score": 6.9,
+   "score": 7.0,
    "ext": [
     {
      "src": "YouTube",
@@ -9254,7 +9469,7 @@
    "story": "Baltimore Ravens visit Lucas Oil Stadium.",
    "vids": [],
    "rating": 2,
-   "score": 4.4,
+   "score": 4.2,
    "ext": [
     {
      "src": "YouTube",
@@ -9302,7 +9517,7 @@
    "story": "Chicago Bears visit Bank of America Stadium.",
    "vids": [],
    "rating": 2,
-   "score": 4.4,
+   "score": 4.2,
    "ext": [
     {
      "src": "YouTube",
@@ -9422,7 +9637,7 @@
    "story": "Washington Commanders visit Lincoln Financial Field.",
    "vids": [],
    "rating": 3,
-   "score": 7.1,
+   "score": 7.2,
    "ext": [
     {
      "src": "YouTube",
@@ -9470,7 +9685,7 @@
    "story": "Dallas Cowboys visit MetLife Stadium.",
    "vids": [],
    "rating": 3,
-   "score": 6.1,
+   "score": 6.0,
    "ext": [
     {
      "src": "YouTube",
@@ -9542,7 +9757,7 @@
    "story": "Carolina Panthers visit Mercedes-Benz Stadium. Records before kick-off: Atlanta Falcons 0-1 and Carolina Panthers 0-1.",
    "vids": [],
    "rating": 1,
-   "score": 3.3,
+   "score": 3.2,
    "ext": [
     {
      "src": "YouTube",
@@ -9566,7 +9781,7 @@
    "story": "Minnesota Vikings visit Soldier Field. Records before kick-off: Chicago Bears 1-0 and Minnesota Vikings 1-0.",
    "vids": [],
    "rating": 3,
-   "score": 7.8,
+   "score": 7.9,
    "ext": [
     {
      "src": "YouTube",
@@ -9590,7 +9805,7 @@
    "story": "Philadelphia Eagles visit Nissan Stadium. Records before kick-off: Tennessee Titans 0-1 and Philadelphia Eagles 1-0.",
    "vids": [],
    "rating": 3,
-   "score": 7.7,
+   "score": 7.8,
    "ext": [
     {
      "src": "YouTube",
@@ -9614,7 +9829,7 @@
    "story": "Pittsburgh Steelers visit Gillette Stadium. Records before kick-off: New England Patriots 0-1 and Pittsburgh Steelers 1-0.",
    "vids": [],
    "rating": 1,
-   "score": 3.4,
+   "score": 3.5,
    "ext": [
     {
      "src": "YouTube",
@@ -9727,7 +9942,7 @@
    "story": "Jacksonville Jaguars visit Empower Field at Mile High. Records before kick-off: Denver Broncos 0-1 and Jacksonville Jaguars 1-0.",
    "vids": [],
    "rating": 3,
-   "score": 6.4,
+   "score": 6.5,
    "ext": [
     {
      "src": "YouTube",
@@ -9799,7 +10014,7 @@
    "story": "Seattle Seahawks visit State Farm Stadium. Records before kick-off: Arizona Cardinals 1-0 and Seattle Seahawks 1-0.",
    "vids": [],
    "rating": 2,
-   "score": 5.3,
+   "score": 5.2,
    "ext": [
     {
      "src": "YouTube",
@@ -9823,7 +10038,7 @@
    "story": "Miami Dolphins visit Levi's Stadium. Records before kick-off: San Francisco 49ers 1-0 and Miami Dolphins 0-1.",
    "vids": [],
    "rating": 1,
-   "score": 3.0,
+   "score": 3.1,
    "ext": [
     {
      "src": "YouTube",
@@ -9895,7 +10110,7 @@
    "story": "Atlanta Falcons visit Lambeau Field. Records before kick-off: Green Bay Packers 1-1 and Atlanta Falcons 0-2.",
    "vids": [],
    "rating": 2,
-   "score": 4.4,
+   "score": 4.6,
    "ext": [
     {
      "src": "YouTube",
@@ -9943,7 +10158,7 @@
    "story": "Carolina Panthers visit Huntington Bank Field. Records before kick-off: Cleveland Browns 1-1 and Carolina Panthers 1-1.",
    "vids": [],
    "rating": 3,
-   "score": 7.1,
+   "score": 7.2,
    "ext": [
     {
      "src": "YouTube",
@@ -9967,7 +10182,7 @@
    "story": "New York Jets visit Ford Field. Records before kick-off: Detroit Lions 1-1 and New York Jets 1-1.",
    "vids": [],
    "rating": 2,
-   "score": 5.7,
+   "score": 5.8,
    "ext": [
     {
      "src": "YouTube",
@@ -9991,7 +10206,7 @@
    "story": "Houston Texans visit Lucas Oil Stadium. Records before kick-off: Indianapolis Colts 0-2 and Houston Texans 0-2.",
    "vids": [],
    "rating": 4,
-   "score": 8.0,
+   "score": 8.1,
    "ext": [
     {
      "src": "YouTube",
@@ -10015,7 +10230,7 @@
    "story": "Kansas City Chiefs visit Hard Rock Stadium. Records before kick-off: Miami Dolphins 0-2 and Kansas City Chiefs 2-0.",
    "vids": [],
    "rating": 1,
-   "score": 2.9,
+   "score": 3.0,
    "ext": [
     {
      "src": "YouTube",
@@ -10087,7 +10302,7 @@
    "story": "Seattle Seahawks visit Northwest Stadium. Records before kick-off: Washington Commanders 0-2 and Seattle Seahawks 2-0.",
    "vids": [],
    "rating": 3,
-   "score": 6.6,
+   "score": 6.7,
    "ext": [
     {
      "src": "YouTube",
@@ -10135,7 +10350,7 @@
    "story": "Arizona Cardinals visit Levi's Stadium. Records before kick-off: San Francisco 49ers 2-0 and Arizona Cardinals 1-1.",
    "vids": [],
    "rating": 3,
-   "score": 7.5,
+   "score": 7.6,
    "ext": [
     {
      "src": "YouTube",
@@ -10183,7 +10398,7 @@
    "story": "Baltimore Ravens visit Maracanã Stadium. Records before kick-off: Dallas Cowboys 1-1 and Baltimore Ravens 1-1.",
    "vids": [],
    "rating": 4,
-   "score": 8.1,
+   "score": 8.0,
    "ext": [
     {
      "src": "YouTube",
@@ -10207,7 +10422,7 @@
    "story": "Las Vegas Raiders visit Caesars Superdome. Records before kick-off: New Orleans Saints 1-1 and Las Vegas Raiders 2-0.",
    "vids": [],
    "rating": 3,
-   "score": 7.0,
+   "score": 7.1,
    "ext": [
     {
      "src": "YouTube",
@@ -10231,7 +10446,7 @@
    "story": "Los Angeles Rams visit Empower Field at Mile High. Records before kick-off: Denver Broncos 1-1 and Los Angeles Rams 1-1.",
    "vids": [],
    "rating": 4,
-   "score": 8.4,
+   "score": 8.5,
    "ext": [
     {
      "src": "YouTube",
@@ -10303,7 +10518,7 @@
    "story": "Indianapolis Colts visit Tottenham Hotspur Stadium. Records before kick-off: Washington Commanders 1-2 and Indianapolis Colts 1-2.",
    "vids": [],
    "rating": 1,
-   "score": 3.1,
+   "score": 2.8,
    "ext": [
     {
      "src": "YouTube",
@@ -10327,7 +10542,7 @@
    "story": "New England Patriots visit Highmark Stadium. Records before kick-off: Buffalo Bills 3-0 and New England Patriots 1-2.",
    "vids": [],
    "rating": 5,
-   "score": 9.1,
+   "score": 9.2,
    "ext": [
     {
      "src": "YouTube",
@@ -10351,7 +10566,7 @@
    "story": "New York Jets visit Soldier Field. Records before kick-off: Chicago Bears 2-1 and New York Jets 1-2.",
    "vids": [],
    "rating": 1,
-   "score": 2.6,
+   "score": 2.7,
    "ext": [
     {
      "src": "YouTube",
@@ -10423,7 +10638,7 @@
    "story": "Los Angeles Rams visit Lincoln Financial Field. Records before kick-off: Philadelphia Eagles 2-1 and Los Angeles Rams 1-2.",
    "vids": [],
    "rating": 3,
-   "score": 7.7,
+   "score": 7.8,
    "ext": [
     {
      "src": "YouTube",
@@ -10471,7 +10686,7 @@
    "story": "Tennessee Titans visit M&T Bank Stadium. Records before kick-off: Baltimore Ravens 2-1 and Tennessee Titans 0-3.",
    "vids": [],
    "rating": 2,
-   "score": 5.2,
+   "score": 5.1,
    "ext": [
     {
      "src": "YouTube",
@@ -10543,7 +10758,7 @@
    "story": "Kansas City Chiefs visit Allegiant Stadium. Records before kick-off: Las Vegas Raiders 3-0 and Kansas City Chiefs 3-0.",
    "vids": [],
    "rating": 5,
-   "score": 9.4,
+   "score": 9.5,
    "ext": [
     {
      "src": "YouTube",
@@ -10567,7 +10782,7 @@
    "story": "Denver Broncos visit Levi's Stadium. Records before kick-off: San Francisco 49ers 3-0 and Denver Broncos 2-1.",
    "vids": [],
    "rating": 3,
-   "score": 6.8,
+   "score": 6.7,
    "ext": [
     {
      "src": "YouTube",
@@ -10615,7 +10830,7 @@
    "story": "Detroit Lions visit Bank of America Stadium. Records before kick-off: Carolina Panthers 1-2 and Detroit Lions 2-1.",
    "vids": [],
    "rating": 3,
-   "score": 6.9,
+   "score": 7.0,
    "ext": [
     {
      "src": "YouTube",
@@ -10639,7 +10854,7 @@
    "story": "Atlanta Falcons visit Caesars Superdome. Records before kick-off: New Orleans Saints 1-2 and Atlanta Falcons 1-2.",
    "vids": [],
    "rating": 2,
-   "score": 5.6,
+   "score": 5.5,
    "ext": [
     {
      "src": "YouTube",
@@ -10663,7 +10878,7 @@
    "story": "Tampa Bay Buccaneers visit AT&T Stadium. Records before kick-off: Dallas Cowboys 2-2 and Tampa Bay Buccaneers 0-4.",
    "vids": [],
    "rating": 2,
-   "score": 5.4,
+   "score": 5.2,
    "ext": [
     {
      "src": "YouTube",
@@ -10687,7 +10902,7 @@
    "story": "Philadelphia Eagles visit Tottenham Hotspur Stadium. Records before kick-off: Jacksonville Jaguars 3-1 and Philadelphia Eagles 2-2.",
    "vids": [],
    "rating": 4,
-   "score": 8.2,
+   "score": 8.3,
    "ext": [
     {
      "src": "YouTube",
@@ -10711,7 +10926,7 @@
    "story": "Chicago Bears visit Lambeau Field. Records before kick-off: Green Bay Packers 2-2 and Chicago Bears 3-1.",
    "vids": [],
    "rating": 2,
-   "score": 4.2,
+   "score": 4.4,
    "ext": [
     {
      "src": "YouTube",
@@ -10783,7 +10998,7 @@
    "story": "Las Vegas Raiders visit Gillette Stadium. Records before kick-off: New England Patriots 2-2 and Las Vegas Raiders 3-1.",
    "vids": [],
    "rating": 1,
-   "score": 2.9,
+   "score": 3.0,
    "ext": [
     {
      "src": "YouTube",
@@ -10824,7 +11039,7 @@
    "story": "Cleveland Browns visit MetLife Stadium. Records before kick-off: New York Jets 1-3 and Cleveland Browns 3-1.",
    "vids": [],
    "rating": 3,
-   "score": 6.2,
+   "score": 6.1,
    "ext": [
     {
      "src": "YouTube",
@@ -10872,7 +11087,7 @@
    "story": "New York Giants visit Northwest Stadium. Records before kick-off: Washington Commanders 1-3 and New York Giants 3-1.",
    "vids": [],
    "rating": 4,
-   "score": 8.3,
+   "score": 8.4,
    "ext": [
     {
      "src": "YouTube",
@@ -10896,7 +11111,7 @@
    "story": "Denver Broncos visit SoFi Stadium. Records before kick-off: Los Angeles Chargers 0-4 and Denver Broncos 2-2.",
    "vids": [],
    "rating": 3,
-   "score": 6.5,
+   "score": 6.6,
    "ext": [
     {
      "src": "YouTube",
@@ -10968,7 +11183,7 @@
    "story": "Baltimore Ravens visit Mercedes-Benz Stadium. Records before kick-off: Atlanta Falcons 2-2 and Baltimore Ravens 3-1.",
    "vids": [],
    "rating": 4,
-   "score": 8.3,
+   "score": 8.4,
    "ext": [
     {
      "src": "YouTube",
@@ -10992,7 +11207,7 @@
    "story": "Buffalo Bills visit SoFi Stadium. Records before kick-off: Los Angeles Rams 2-2 and Buffalo Bills 3-1.",
    "vids": [],
    "rating": 4,
-   "score": 8.8,
+   "score": 8.9,
    "ext": [
     {
      "src": "YouTube",
@@ -11016,7 +11231,7 @@
    "story": "Seattle Seahawks visit Empower Field at Mile High. Records before kick-off: Denver Broncos 3-2 and Seattle Seahawks 3-2.",
    "vids": [],
    "rating": 5,
-   "score": 9.3,
+   "score": 9.4,
    "ext": [
     {
      "src": "YouTube",
@@ -11064,7 +11279,7 @@
    "story": "Chicago Bears visit Mercedes-Benz Stadium. Records before kick-off: Atlanta Falcons 2-3 and Chicago Bears 3-2.",
    "vids": [],
    "rating": 2,
-   "score": 4.9,
+   "score": 4.8,
    "ext": [
     {
      "src": "YouTube",
@@ -11112,7 +11327,7 @@
    "story": "Tennessee Titans visit Lucas Oil Stadium. Records before kick-off: Indianapolis Colts 2-3 and Tennessee Titans 0-5.",
    "vids": [],
    "rating": 3,
-   "score": 6.8,
+   "score": 6.9,
    "ext": [
     {
      "src": "YouTube",
@@ -11136,7 +11351,7 @@
    "story": "New York Jets visit Gillette Stadium. Records before kick-off: New England Patriots 3-2 and New York Jets 2-3.",
    "vids": [],
    "rating": 3,
-   "score": 7.0,
+   "score": 7.1,
    "ext": [
     {
      "src": "YouTube",
@@ -11232,7 +11447,7 @@
    "story": "Arizona Cardinals visit SoFi Stadium. Records before kick-off: Los Angeles Rams 2-3 and Arizona Cardinals 1-4.",
    "vids": [],
    "rating": 4,
-   "score": 8.5,
+   "score": 8.6,
    "ext": [
     {
      "src": "YouTube",
@@ -11256,7 +11471,7 @@
    "story": "Los Angeles Chargers visit Arrowhead Stadium. Records before kick-off: Kansas City Chiefs 4-0 and Los Angeles Chargers 0-5.",
    "vids": [],
    "rating": 2,
-   "score": 4.2,
+   "score": 4.4,
    "ext": [
     {
      "src": "YouTube",
@@ -11280,7 +11495,7 @@
    "story": "Buffalo Bills visit Allegiant Stadium. Records before kick-off: Las Vegas Raiders 3-2 and Buffalo Bills 4-1.",
    "vids": [],
    "rating": 4,
-   "score": 8.6,
+   "score": 8.7,
    "ext": [
     {
      "src": "YouTube",
@@ -11303,8 +11518,8 @@
    "week": 6,
    "story": "Dallas Cowboys visit Lambeau Field. Records before kick-off: Green Bay Packers 3-2 and Dallas Cowboys 2-3.",
    "vids": [],
-   "rating": 3,
-   "score": 6.0,
+   "rating": 2,
+   "score": 5.9,
    "ext": [
     {
      "src": "YouTube",
@@ -11376,7 +11591,7 @@
    "story": "Pittsburgh Steelers visit Stade de France. Records before kick-off: New Orleans Saints 2-4 and Pittsburgh Steelers 4-2.",
    "vids": [],
    "rating": 2,
-   "score": 5.5,
+   "score": 5.4,
    "ext": [
     {
      "src": "YouTube",
@@ -11424,7 +11639,7 @@
    "story": "Cleveland Browns visit Nissan Stadium. Records before kick-off: Tennessee Titans 1-5 and Cleveland Browns 4-2.",
    "vids": [],
    "rating": 3,
-   "score": 7.3,
+   "score": 7.4,
    "ext": [
     {
      "src": "YouTube",
@@ -11448,7 +11663,7 @@
    "story": "Indianapolis Colts visit U.S. Bank Stadium. Records before kick-off: Minnesota Vikings 5-0 and Indianapolis Colts 2-4.",
    "vids": [],
    "rating": 2,
-   "score": 5.6,
+   "score": 5.5,
    "ext": [
     {
      "src": "YouTube",
@@ -11472,7 +11687,7 @@
    "story": "Miami Dolphins visit MetLife Stadium. Records before kick-off: New York Jets 2-4 and Miami Dolphins 0-5.",
    "vids": [],
    "rating": 3,
-   "score": 6.8,
+   "score": 6.9,
    "ext": [
     {
      "src": "YouTube",
@@ -11520,7 +11735,7 @@
    "story": "Cincinnati Bengals visit M&T Bank Stadium. Records before kick-off: Baltimore Ravens 4-2 and Cincinnati Bengals 3-2.",
    "vids": [],
    "rating": 3,
-   "score": 7.6,
+   "score": 7.5,
    "ext": [
     {
      "src": "YouTube",
@@ -11592,7 +11807,7 @@
    "story": "Green Bay Packers visit Ford Field. Records before kick-off: Detroit Lions 3-2 and Green Bay Packers 4-2.",
    "vids": [],
    "rating": 5,
-   "score": 9.2,
+   "score": 9.3,
    "ext": [
     {
      "src": "YouTube",
@@ -11616,7 +11831,7 @@
    "story": "Los Angeles Rams visit Allegiant Stadium. Records before kick-off: Las Vegas Raiders 3-3 and Los Angeles Rams 2-4.",
    "vids": [],
    "rating": 1,
-   "score": 3.0,
+   "score": 2.8,
    "ext": [
     {
      "src": "YouTube",
@@ -11736,7 +11951,7 @@
    "story": "Tennessee Titans visit Paycor Stadium. Records before kick-off: Cincinnati Bengals 4-2 and Tennessee Titans 1-6.",
    "vids": [],
    "rating": 4,
-   "score": 8.4,
+   "score": 8.5,
    "ext": [
     {
      "src": "YouTube",
@@ -11759,8 +11974,8 @@
    "week": 8,
    "story": "Arizona Cardinals visit AT&T Stadium. Records before kick-off: Dallas Cowboys 3-4 and Arizona Cardinals 2-5.",
    "vids": [],
-   "rating": 4,
-   "score": 8.0,
+   "rating": 3,
+   "score": 7.9,
    "ext": [
     {
      "src": "YouTube",
@@ -11783,8 +11998,8 @@
    "week": 8,
    "story": "Minnesota Vikings visit Ford Field. Records before kick-off: Detroit Lions 4-2 and Minnesota Vikings 6-0.",
    "vids": [],
-   "rating": 4,
-   "score": 8.9,
+   "rating": 5,
+   "score": 9.0,
    "ext": [
     {
      "src": "YouTube",
@@ -11808,7 +12023,7 @@
    "story": "Las Vegas Raiders visit MetLife Stadium. Records before kick-off: New York Jets 2-5 and Las Vegas Raiders 3-4.",
    "vids": [],
    "rating": 3,
-   "score": 6.5,
+   "score": 6.6,
    "ext": [
     {
      "src": "YouTube",
@@ -11832,7 +12047,7 @@
    "story": "Cleveland Browns visit Acrisure Stadium. Records before kick-off: Pittsburgh Steelers 5-2 and Cleveland Browns 5-2.",
    "vids": [],
    "rating": 2,
-   "score": 5.9,
+   "score": 5.7,
    "ext": [
     {
      "src": "YouTube",
@@ -11952,7 +12167,7 @@
    "story": "New England Patriots visit Hard Rock Stadium. Records before kick-off: Miami Dolphins 1-5 and New England Patriots 4-3.",
    "vids": [],
    "rating": 3,
-   "score": 7.5,
+   "score": 7.6,
    "ext": [
     {
      "src": "YouTube",
@@ -12000,7 +12215,7 @@
    "story": "Chicago Bears visit Lumen Field. Records before kick-off: Seattle Seahawks 4-3 and Chicago Bears 5-2.",
    "vids": [],
    "rating": 2,
-   "score": 4.8,
+   "score": 4.7,
    "ext": [
     {
      "src": "YouTube",
@@ -12048,7 +12263,7 @@
    "story": "Cincinnati Bengals visit Santiago Bernabéu. Records before kick-off: Atlanta Falcons 3-5 and Cincinnati Bengals 5-2.",
    "vids": [],
    "rating": 2,
-   "score": 4.6,
+   "score": 4.5,
    "ext": [
     {
      "src": "YouTube",
@@ -12072,7 +12287,7 @@
    "story": "Dallas Cowboys visit Lucas Oil Stadium. Records before kick-off: Indianapolis Colts 2-6 and Dallas Cowboys 3-5.",
    "vids": [],
    "rating": 3,
-   "score": 7.4,
+   "score": 7.5,
    "ext": [
     {
      "src": "YouTube",
@@ -12096,7 +12311,7 @@
    "story": "New York Jets visit Arrowhead Stadium. Records before kick-off: Kansas City Chiefs 5-2 and New York Jets 2-6.",
    "vids": [],
    "rating": 2,
-   "score": 5.1,
+   "score": 5.0,
    "ext": [
     {
      "src": "YouTube",
@@ -12120,7 +12335,7 @@
    "story": "Detroit Lions visit Hard Rock Stadium. Records before kick-off: Miami Dolphins 1-6 and Detroit Lions 5-2.",
    "vids": [],
    "rating": 2,
-   "score": 4.6,
+   "score": 4.5,
    "ext": [
     {
      "src": "YouTube",
@@ -12216,7 +12431,7 @@
    "story": "Denver Broncos visit Bank of America Stadium. Records before kick-off: Carolina Panthers 3-4 and Denver Broncos 6-2.",
    "vids": [],
    "rating": 3,
-   "score": 6.2,
+   "score": 6.1,
    "ext": [
     {
      "src": "YouTube",
@@ -12288,7 +12503,7 @@
    "story": "Las Vegas Raiders visit Levi's Stadium. Records before kick-off: San Francisco 49ers 6-1 and Las Vegas Raiders 4-4.",
    "vids": [],
    "rating": 2,
-   "score": 4.2,
+   "score": 4.1,
    "ext": [
     {
      "src": "YouTube",
@@ -12336,7 +12551,7 @@
    "story": "Tampa Bay Buccaneers visit Soldier Field. Records before kick-off: Chicago Bears 6-2 and Tampa Bay Buccaneers 3-5.",
    "vids": [],
    "rating": 3,
-   "score": 7.2,
+   "score": 7.3,
    "ext": [
     {
      "src": "YouTube",
@@ -12408,7 +12623,7 @@
    "story": "New England Patriots visit FC Bayern Munich Stadium. Records before kick-off: Detroit Lions 6-2 and New England Patriots 5-4.",
    "vids": [],
    "rating": 1,
-   "score": 2.8,
+   "score": 2.9,
    "ext": [
     {
      "src": "YouTube",
@@ -12432,7 +12647,7 @@
    "story": "Kansas City Chiefs visit Mercedes-Benz Stadium. Records before kick-off: Atlanta Falcons 3-6 and Kansas City Chiefs 6-2.",
    "vids": [],
    "rating": 1,
-   "score": 2.8,
+   "score": 2.9,
    "ext": [
     {
      "src": "YouTube",
@@ -12480,7 +12695,7 @@
    "story": "Minnesota Vikings visit Lambeau Field. Records before kick-off: Green Bay Packers 6-3 and Minnesota Vikings 6-2.",
    "vids": [],
    "rating": 2,
-   "score": 5.8,
+   "score": 5.6,
    "ext": [
     {
      "src": "YouTube",
@@ -12551,8 +12766,8 @@
    "week": 10,
    "story": "Carolina Panthers visit Caesars Superdome. Records before kick-off: New Orleans Saints 3-5 and Carolina Panthers 3-5.",
    "vids": [],
-   "rating": 3,
-   "score": 7.9,
+   "rating": 4,
+   "score": 8.1,
    "ext": [
     {
      "src": "YouTube",
@@ -12600,7 +12815,7 @@
    "story": "Seattle Seahawks visit Allegiant Stadium. Records before kick-off: Las Vegas Raiders 4-5 and Seattle Seahawks 5-4.",
    "vids": [],
    "rating": 2,
-   "score": 4.3,
+   "score": 4.2,
    "ext": [
     {
      "src": "YouTube",
@@ -12624,7 +12839,7 @@
    "story": "Los Angeles Rams visit State Farm Stadium. Records before kick-off: Arizona Cardinals 3-6 and Los Angeles Rams 5-4.",
    "vids": [],
    "rating": 1,
-   "score": 3.2,
+   "score": 3.1,
    "ext": [
     {
      "src": "YouTube",
@@ -12648,7 +12863,7 @@
    "story": "San Francisco 49ers visit AT&T Stadium. Records before kick-off: Dallas Cowboys 4-5 and San Francisco 49ers 7-1.",
    "vids": [],
    "rating": 3,
-   "score": 7.6,
+   "score": 7.7,
    "ext": [
     {
      "src": "YouTube",
@@ -12840,7 +13055,7 @@
    "story": "Arizona Cardinals visit Arrowhead Stadium. Records before kick-off: Kansas City Chiefs 7-2 and Arizona Cardinals 3-7.",
    "vids": [],
    "rating": 1,
-   "score": 2.7,
+   "score": 2.8,
    "ext": [
     {
      "src": "YouTube",
@@ -12864,7 +13079,7 @@
    "story": "Pittsburgh Steelers visit Lincoln Financial Field. Records before kick-off: Philadelphia Eagles 2-7 and Pittsburgh Steelers 6-3.",
    "vids": [],
    "rating": 3,
-   "score": 6.7,
+   "score": 6.8,
    "ext": [
     {
      "src": "YouTube",
@@ -12912,7 +13127,7 @@
    "story": "New York Jets visit SoFi Stadium. Records before kick-off: Los Angeles Chargers 1-8 and New York Jets 2-8.",
    "vids": [],
    "rating": 2,
-   "score": 5.7,
+   "score": 5.8,
    "ext": [
     {
      "src": "YouTube",
@@ -12960,7 +13175,7 @@
    "story": "Jacksonville Jaguars visit MetLife Stadium. Records before kick-off: New York Giants 5-3-1 and Jacksonville Jaguars 7-2.",
    "vids": [],
    "rating": 3,
-   "score": 7.1,
+   "score": 7.2,
    "ext": [
     {
      "src": "YouTube",
@@ -13008,7 +13223,7 @@
    "story": "Cincinnati Bengals visit Northwest Stadium. Records before kick-off: Washington Commanders 3-5-1 and Cincinnati Bengals 7-2.",
    "vids": [],
    "rating": 4,
-   "score": 8.7,
+   "score": 8.8,
    "ext": [
     {
      "src": "YouTube",
@@ -13152,7 +13367,7 @@
    "story": "New Orleans Saints visit Paycor Stadium. Records before kick-off: Cincinnati Bengals 7-3 and New Orleans Saints 3-7.",
    "vids": [],
    "rating": 2,
-   "score": 4.5,
+   "score": 4.4,
    "ext": [
     {
      "src": "YouTube",
@@ -13296,7 +13511,7 @@
    "story": "New England Patriots visit SoFi Stadium. Records before kick-off: Los Angeles Chargers 1-9 and New England Patriots 5-5.",
    "vids": [],
    "rating": 1,
-   "score": 2.3,
+   "score": 2.4,
    "ext": [
     {
      "src": "YouTube",
@@ -13368,7 +13583,7 @@
    "story": "Las Vegas Raiders visit Huntington Bank Field. Records before kick-off: Cleveland Browns 6-4 and Las Vegas Raiders 4-7.",
    "vids": [],
    "rating": 3,
-   "score": 7.2,
+   "score": 7.3,
    "ext": [
     {
      "src": "YouTube",
@@ -13392,7 +13607,7 @@
    "story": "Carolina Panthers visit Raymond James Stadium. Records before kick-off: Tampa Bay Buccaneers 3-7 and Carolina Panthers 5-5.",
    "vids": [],
    "rating": 2,
-   "score": 5.0,
+   "score": 4.9,
    "ext": [
     {
      "src": "YouTube",
@@ -13440,14 +13655,7 @@
    "story": "Detroit Lions visit Mercedes-Benz Stadium. Records before kick-off: Atlanta Falcons 3-8 and Detroit Lions 8-3.",
    "vids": [],
    "rating": 2,
-   "score": 4.5,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=faARBmYfDtM",
-     "len": 796
-    }
-   ]
+   "score": 4.4
   },
   {
    "id": "nfl-2026-12-06-chicago-bears",
@@ -13464,14 +13672,7 @@
    "story": "Jacksonville Jaguars visit Soldier Field. Records before kick-off: Chicago Bears 9-2 and Jacksonville Jaguars 8-3.",
    "vids": [],
    "rating": 3,
-   "score": 6.0,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=JeCHKnM9n0k",
-     "len": 889
-    }
-   ]
+   "score": 6.0
   },
   {
    "id": "nfl-2026-12-06-cleveland-browns",
@@ -13488,14 +13689,7 @@
    "story": "Cincinnati Bengals visit Huntington Bank Field. Records before kick-off: Cleveland Browns 6-5 and Cincinnati Bengals 8-3.",
    "vids": [],
    "rating": 2,
-   "score": 4.6,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=M6LbjW0tMg4",
-     "len": 876
-    }
-   ]
+   "score": 4.6
   },
   {
    "id": "nfl-2026-12-06-tennessee-titans",
@@ -13512,14 +13706,7 @@
    "story": "Washington Commanders visit Nissan Stadium. Records before kick-off: Tennessee Titans 1-10 and Washington Commanders 5-5-1.",
    "vids": [],
    "rating": 2,
-   "score": 4.7,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=R_bnzX7wLgg",
-     "len": 829
-    }
-   ]
+   "score": 4.7
   },
   {
    "id": "nfl-2026-12-06-new-orleans-saints",
@@ -13536,14 +13723,7 @@
    "story": "Green Bay Packers visit Caesars Superdome. Records before kick-off: New Orleans Saints 3-8 and Green Bay Packers 6-5.",
    "vids": [],
    "rating": 1,
-   "score": 3.5,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=PAkhv-yDP8c",
-     "len": 962
-    }
-   ]
+   "score": 3.5
   },
   {
    "id": "nfl-2026-12-06-new-york-giants",
@@ -13560,14 +13740,7 @@
    "story": "San Francisco 49ers visit MetLife Stadium. Records before kick-off: New York Giants 7-3-1 and San Francisco 49ers 10-1.",
    "vids": [],
    "rating": 4,
-   "score": 8.9,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=q3QIHoo82js",
-     "len": 930
-    }
-   ]
+   "score": 8.9
   },
   {
    "id": "nfl-2026-12-06-tampa-bay-buccaneers",
@@ -13584,14 +13757,7 @@
    "story": "Los Angeles Chargers visit Raymond James Stadium. Records before kick-off: Tampa Bay Buccaneers 3-8 and Los Angeles Chargers 1-10.",
    "vids": [],
    "rating": 1,
-   "score": 3.6,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=lGe23MskN8Y",
-     "len": 710
-    }
-   ]
+   "score": 3.6
   },
   {
    "id": "nfl-2026-12-06-denver-broncos",
@@ -13608,14 +13774,7 @@
    "story": "Miami Dolphins visit Empower Field at Mile High. Records before kick-off: Denver Broncos 8-3 and Miami Dolphins 1-10.",
    "vids": [],
    "rating": 1,
-   "score": 2.5,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=OSeIPtGmx6o",
-     "len": 782
-    }
-   ]
+   "score": 2.5
   },
   {
    "id": "nfl-2026-12-06-arizona-cardinals",
@@ -13632,14 +13791,7 @@
    "story": "Philadelphia Eagles visit State Farm Stadium. Records before kick-off: Arizona Cardinals 3-9 and Philadelphia Eagles 4-7.",
    "vids": [],
    "rating": 4,
-   "score": 8.2,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=ZI_ud5eIe1c",
-     "len": 831
-    }
-   ]
+   "score": 8.2
   },
   {
    "id": "nfl-2026-12-06-minnesota-vikings",
@@ -13656,14 +13808,7 @@
    "story": "Carolina Panthers visit U.S. Bank Stadium. Records before kick-off: Minnesota Vikings 8-3 and Carolina Panthers 6-5.",
    "vids": [],
    "rating": 1,
-   "score": 3.4,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=1ptu5AHC09w",
-     "len": 931
-    }
-   ]
+   "score": 3.4
   },
   {
    "id": "nfl-2026-12-06-new-england-patriots",
@@ -13680,14 +13825,7 @@
    "story": "Buffalo Bills visit Gillette Stadium. Records before kick-off: New England Patriots 6-5 and Buffalo Bills 10-1.",
    "vids": [],
    "rating": 4,
-   "score": 8.8,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=i4tYnf3BbyY",
-     "len": 838
-    }
-   ]
+   "score": 8.8
   },
   {
    "id": "nfl-2026-12-06-pittsburgh-steelers",
@@ -13704,14 +13842,7 @@
    "story": "Houston Texans visit Acrisure Stadium. Records before kick-off: Pittsburgh Steelers 7-4 and Houston Texans 5-6.",
    "vids": [],
    "rating": 4,
-   "score": 8.8,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=RwSes5_Izy8",
-     "len": 751
-    }
-   ]
+   "score": 8.8
   },
   {
    "id": "nfl-2026-12-07-seattle-seahawks",
@@ -13728,14 +13859,7 @@
    "story": "Dallas Cowboys visit Lumen Field. Records before kick-off: Seattle Seahawks 6-5 and Dallas Cowboys 5-7.",
    "vids": [],
    "rating": 1,
-   "score": 3.3,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=Oic-NnPrJcU",
-     "len": 714
-    }
-   ]
+   "score": 3.3
   }
  ],
  "teams": {
@@ -13887,6 +14011,13 @@
   }
  },
  "motd": [
+  {
+   "url": "https://www.bbc.co.uk/iplayer/episode/m0035xqv",
+   "len": 3840,
+   "date": "2026-12-20",
+   "expires": "2026-12-20",
+   "live": true
+  },
   {
    "url": "https://www.bbc.co.uk/iplayer/episode/m0035znn",
    "len": 4140,
@@ -14061,68 +14192,637 @@
    "nfl-2026-12-19-buffalo-bills": [
     15,
     "NFL"
+   ],
+   "laliga-2026-12-06-atletico-madrid": [
+    26,
+    "Premier Sports"
+   ],
+   "laliga-2026-12-11-elche": [
+    36,
+    "Sevilla FC"
+   ],
+   "laliga-2026-12-12-levante": [
+    165,
+    "Premier Sports"
+   ],
+   "laliga-2026-12-12-malaga": [
+    12,
+    "Premier Sports"
+   ],
+   "laliga-2026-12-12-real-betis": [
+    8,
+    "ESPN UK"
+   ],
+   "laliga-2026-12-12-villarreal": [
+    280,
+    "Premier Sports"
+   ],
+   "laliga-2026-12-13-atletico-madrid": [
+    65,
+    "Premier Sports"
+   ],
+   "laliga-2026-12-13-deportivo": [
+    166,
+    "Premier Sports"
+   ],
+   "laliga-2026-12-13-real-madrid": [
+    18,
+    "Premier Sports"
+   ],
+   "laliga-2026-12-13-real-sociedad": [
+    34,
+    "Premier Sports"
+   ],
+   "laliga-2026-12-14-espanyol": [
+    27,
+    "RC Celta"
+   ],
+   "laliga-2026-12-19-sevilla": [
+    156,
+    "Premier Sports"
+   ],
+   "laliga-2026-12-19-valencia": [
+    28,
+    "Premier Sports"
+   ],
+   "laliga-2026-12-20-alaves": [
+    16,
+    "Premier Sports"
+   ],
+   "nba-2026-12-16-boston-celtics": [
+    37,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-16-brooklyn-nets": [
+    43,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-16-charlotte-hornets": [
+    41,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-16-chicago-bulls": [
+    20,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-16-detroit-pistons": [
+    21,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-16-houston-rockets": [
+    34,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-16-indiana-pacers": [
+    -8,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-16-memphis-grizzlies": [
+    28,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-16-minnesota-timberwolves": [
+    -9,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-16-new-orleans-pelicans": [
+    43,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-16-oklahoma-city-thunder": [
+    48,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-16-orlando-magic": [
+    16,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-16-toronto-raptors": [
+    36,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-17-indiana-pacers": [
+    39,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-17-philadelphia-76ers": [
+    -4,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-17-denver-nuggets": [
+    22,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-18-charlotte-hornets": [
+    16,
+    "Gametime Highlights"
+   ],
+   "ucl-2026-12-08-viking-fk": [
+    18,
+    "TNT Sports Football"
+   ],
+   "ucl-2026-12-08-villarreal": [
+    33,
+    "TNT Sports Football"
+   ],
+   "ucl-2026-12-08-aek-athens": [
+    34,
+    "TNT Sports Football"
+   ],
+   "ucl-2026-12-08-as-roma": [
+    22,
+    "TNT Sports Football"
+   ],
+   "ucl-2026-12-08-aston-villa": [
+    29,
+    "TNT Sports Football"
+   ],
+   "ucl-2026-12-08-barcelona": [
+    9,
+    "TNT Sports Football"
+   ],
+   "ucl-2026-12-08-bayern-munich": [
+    30,
+    "TNT Sports Football"
+   ],
+   "ucl-2026-12-08-manchester-united": [
+    15,
+    "TNT Sports Football"
+   ],
+   "ucl-2026-12-08-napoli": [
+    21,
+    "TNT Sports Football"
+   ],
+   "ucl-2026-12-09-real-betis": [
+    25,
+    "TNT Sports Football"
+   ],
+   "ucl-2026-12-09-slovan-bratislava": [
+    25,
+    "TNT Sports Football"
+   ],
+   "ucl-2026-12-09-arsenal": [
+    18,
+    "TNT Sports Football"
+   ],
+   "ucl-2026-12-09-lask-linz": [
+    8,
+    "TNT Sports Football"
+   ],
+   "ucl-2026-12-09-lens": [
+    18,
+    "TNT Sports Football"
+   ],
+   "ucl-2026-12-09-liverpool": [
+    24,
+    "TNT Sports Football"
+   ],
+   "ucl-2026-12-09-psv-eindhoven": [
+    13,
+    "TNT Sports Football"
+   ],
+   "ucl-2026-12-09-vfb-stuttgart": [
+    16,
+    "TNT Sports Football"
+   ],
+   "epl-2026-12-12-fulham": [
+    29,
+    "Sky Sports Premier League"
+   ],
+   "epl-2026-12-12-ipswich-town": [
+    27,
+    "Sky Sports Premier League"
+   ],
+   "epl-2026-12-12-liverpool": [
+    40,
+    "Sky Sports Premier League"
+   ],
+   "epl-2026-12-12-manchester-city": [
+    50,
+    "Sky Sports Premier League"
+   ],
+   "epl-2026-12-13-arsenal": [
+    21,
+    "Sky Sports Premier League"
+   ],
+   "epl-2026-12-13-brighton-hove-albion": [
+    26,
+    "Sky Sports Premier League"
+   ],
+   "epl-2026-12-13-sunderland": [
+    18,
+    "Sky Sports Premier League"
+   ],
+   "epl-2026-12-13-coventry-city": [
+    31,
+    "Sky Sports Premier League"
+   ],
+   "epl-2026-12-13-crystal-palace": [
+    26,
+    "Sky Sports Premier League"
+   ],
+   "epl-2026-12-14-hull-city": [
+    27,
+    "Sky Sports Premier League"
+   ],
+   "epl-2026-12-20-arsenal": [
+    28,
+    "Sky Sports Premier League"
+   ],
+   "epl-2026-12-01-coventry-city": [
+    27,
+    "Sky Sports Premier League"
+   ],
+   "epl-2026-12-02-chelsea": [
+    35,
+    "Sky Sports Premier League"
+   ],
+   "epl-2026-12-02-hull-city": [
+    47,
+    "Sky Sports Premier League"
+   ],
+   "epl-2026-12-02-liverpool": [
+    41,
+    "Sky Sports Premier League"
+   ],
+   "epl-2026-12-02-manchester-city": [
+    24,
+    "Sky Sports Premier League"
+   ],
+   "epl-2026-12-02-afc-bournemouth": [
+    25,
+    "Sky Sports Premier League"
+   ],
+   "epl-2026-12-02-aston-villa": [
+    38,
+    "Sky Sports Premier League"
+   ],
+   "epl-2026-12-02-brentford": [
+    22,
+    "Sky Sports Premier League"
+   ],
+   "epl-2026-12-02-newcastle-united": [
+    40,
+    "Sky Sports Premier League"
+   ],
+   "epl-2026-12-03-tottenham-hotspur": [
+    16,
+    "Sky Sports Premier League"
+   ],
+   "epl-2026-12-05-chelsea": [
+    170,
+    "Sky Sports Premier League"
+   ],
+   "epl-2026-12-05-afc-bournemouth": [
+    32,
+    "Sky Sports Premier League"
+   ],
+   "epl-2026-12-05-aston-villa": [
+    30,
+    "Sky Sports Premier League"
+   ],
+   "epl-2026-12-05-leeds-united": [
+    23,
+    "Sky Sports Premier League"
+   ],
+   "epl-2026-12-05-manchester-united": [
+    38,
+    "Sky Sports Premier League"
+   ],
+   "epl-2026-12-05-nottingham-forest": [
+    19,
+    "Sky Sports Premier League"
+   ],
+   "epl-2026-12-05-brentford": [
+    25,
+    "Sky Sports Premier League"
+   ],
+   "epl-2026-12-06-everton": [
+    19,
+    "Sky Sports Premier League"
+   ],
+   "epl-2026-12-06-newcastle-united": [
+    32,
+    "Sky Sports Premier League"
+   ],
+   "epl-2026-12-06-tottenham-hotspur": [
+    17,
+    "Sky Sports Premier League"
+   ],
+   "nba-2026-12-03-miami-heat": [
+    31,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-03-chicago-bulls": [
+    29,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-03-portland-trail-blazers": [
+    26,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-04-atlanta-hawks": [
+    6,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-04-dallas-mavericks": [
+    49,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-05-detroit-pistons": [
+    34,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-05-portland-trail-blazers": [
+    -7,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-06-houston-rockets": [
+    121,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-06-utah-jazz": [
+    119,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-06-cleveland-cavaliers": [
+    39,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-06-new-york-knicks": [
+    49,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-06-minnesota-timberwolves": [
+    33,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-06-oklahoma-city-thunder": [
+    -8,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-06-denver-nuggets": [
+    20,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-07-indiana-pacers": [
+    19,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-07-toronto-raptors": [
+    33,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-07-chicago-bulls": [
+    26,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-07-new-orleans-pelicans": [
+    14,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-10-charlotte-hornets": [
+    27,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-10-orlando-magic": [
+    54,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-10-washington-wizards": [
+    22,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-10-philadelphia-76ers": [
+    8,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-10-brooklyn-nets": [
+    81,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-10-miami-heat": [
+    17,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-10-milwaukee-bucks": [
+    36,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-10-dallas-mavericks": [
+    43,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-10-phoenix-suns": [
+    42,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-10-golden-state-warriors": [
+    -1,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-10-los-angeles-lakers": [
+    13,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-10-sacramento-kings": [
+    26,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-12-memphis-grizzlies": [
+    8,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-12-washington-wizards": [
+    28,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-12-philadelphia-76ers": [
+    8,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-12-cleveland-cavaliers": [
+    -4,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-12-miami-heat": [
+    26,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-12-phoenix-suns": [
+    41,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-12-utah-jazz": [
+    34,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-12-portland-trail-blazers": [
+    56,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-13-brooklyn-nets": [
+    51,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-13-oklahoma-city-thunder": [
+    44,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-13-indiana-pacers": [
+    40,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-13-chicago-bulls": [
+    25,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-13-san-antonio-spurs": [
+    41,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-13-sacramento-kings": [
+    58,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-14-charlotte-hornets": [
+    31,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-14-detroit-pistons": [
+    58,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-14-orlando-magic": [
+    -7,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-14-boston-celtics": [
+    36,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-14-chicago-bulls": [
+    62,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-14-dallas-mavericks": [
+    25,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-14-memphis-grizzlies": [
+    9,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-14-houston-rockets": [
+    25,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-14-phoenix-suns": [
+    42,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-14-utah-jazz": [
+    32,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-14-los-angeles-lakers": [
+    -3,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-15-cleveland-cavaliers": [
+    51,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-15-portland-trail-blazers": [
+    52,
+    "Gametime Highlights"
+   ],
+   "laliga-2026-12-20-deportivo": [
+    13,
+    "Premier Sports"
+   ],
+   "nfl-2026-12-20-pittsburgh-steelers": [
+    34,
+    "NFL"
+   ],
+   "nfl-2026-12-20-carolina-panthers": [
+    30,
+    "NFL"
    ]
   },
   "epl": {
-   "min": 37,
-   "p25": 27,
-   "p75": 80,
-   "n": 8,
+   "min": 28,
+   "p25": 23,
+   "p75": 38,
+   "n": 39,
    "src": {
     "Sky Sports Premier League": {
-     "min": 37,
-     "n": 8
+     "min": 28,
+     "n": 39
     }
    }
   },
   "laliga": {
-   "min": 60,
+   "min": 28,
    "p25": 16,
-   "p75": 59,
-   "n": 4,
+   "p75": 65,
+   "n": 19,
    "src": {
     "Premier Sports": {
-     "min": 43,
-     "n": 3
+     "min": 34,
+     "n": 15
     },
     "ESPN UK": {
-     "min": 16,
+     "min": 12,
+     "n": 2
+    },
+    "Sevilla FC": {
+     "min": 36,
+     "n": 1
+    },
+    "RC Celta": {
+     "min": 27,
      "n": 1
     }
-   },
-   "est": true,
-   "med": 30
+   }
   },
   "nba": {
-   "min": 43,
-   "p25": 20,
-   "p75": 46,
-   "n": 15,
+   "min": 33,
+   "p25": 19,
+   "p75": 43,
+   "n": 89,
    "src": {
     "Gametime Highlights": {
-     "min": 43,
-     "n": 15
+     "min": 33,
+     "n": 89
     }
    }
   },
   "nfl": {
    "min": 60,
    "p25": 15,
-   "p75": 15,
-   "n": 1,
+   "p75": 34,
+   "n": 3,
    "src": {
     "NFL": {
-     "min": 15,
-     "n": 1
+     "min": 30,
+     "n": 3
     }
    },
    "est": true,
-   "med": 15
+   "med": 30
   },
   "ucl": {
-   "min": 60,
-   "n": 0,
-   "est": true
+   "min": 21,
+   "p25": 16,
+   "p75": 25,
+   "n": 17,
+   "src": {
+    "TNT Sports Football": {
+     "min": 21,
+     "n": 17
+    }
+   }
   }
  }
 }
