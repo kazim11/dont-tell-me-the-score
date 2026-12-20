@@ -2,12 +2,12 @@
 <title>Player opening animations: mock-ups</title>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f4eee3;--card:#fbf7ef;--raise:#fffdf8;--ink:#1d1712;--mute:#574c3d;--faint:#7d7161;--line:rgba(70,48,24,.24);--gold:#94702a;--lg:#c8102e;--h:#a50044;--ease:cubic-bezier(.2,.8,.2,1);--spring:cubic-bezier(.34,1.5,.64,1)}
+:root{--bg:#f4eee3;--card:#fbf7ef;--raise:#fffdf8;--ink:#1d1712;--mute:#574c3d;--faint:#7d7161;--line:rgba(70,48,24,.24);--gold:#94702a;--lg:#c8102e;--h:#a50044;--ease:cubic-bezier(.25,.1,.25,1);--spring:cubic-bezier(.3,1.12,.5,1)}
 [data-theme=dark]{--bg:#1c1c1e;--card:#2c2c2e;--raise:#3a3a3c;--ink:#fff;--mute:#d1d1d6;--faint:#aeaeb2;--line:rgba(255,255,255,.22);--gold:#e3bf6a}
 *{box-sizing:border-box}body{margin:0;background:#8a8378;font:14px/1.4 "Space Mono",monospace;color:var(--ink)}
 header.pg{padding:22px 24px 6px;color:#fff;font-family:"Space Grotesk";display:flex;gap:12px;align-items:center;flex-wrap:wrap}
 header.pg h1{margin:0 auto 0 0;font-size:22px;font-weight:500}
-header.pg button,.rp{font:700 12px "Space Mono";padding:8px 14px;border-radius:99px;border:1px solid #fff;background:none;color:#fff;cursor:pointer;transition:background .2s,color .2s}
+header.pg button,.rp{font:700 12px "Space Mono";padding:8px 14px;border-radius:99px;border:1px solid #fff;background:none;color:#fff;cursor:pointer;transition:background .2s,color 0.52s}
 header.pg button:hover,.rp:hover{background:#fff;color:#2a241c}
 .lead{margin:0;padding:0 24px;color:#f1ece3;font-size:12px;max-width:760px}
 .row{display:flex;gap:26px;padding:18px 24px 40px;overflow-x:auto;align-items:flex-start}
@@ -56,68 +56,68 @@ header.pg button:hover,.rp:hover{background:#fff;color:#2a241c}
 @media(prefers-reduced-motion:no-preference){
 .go .pw,.go .pin .in>*,.go .vid,.go .pb,.go .seg,.go .seg .on,.go .rule,.go .vid .crs,.go .ring,.go .hd .t{animation-fill-mode:both}
 @keyframes grow{from{grid-template-rows:0fr}to{grid-template-rows:1fr}}
-@keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 @keyframes fade{from{opacity:0}to{opacity:1}}
 @keyframes draw{from{transform:scaleX(0)}to{transform:scaleX(1)}}
-@keyframes pop{0%{opacity:0;scale:.5}100%{opacity:1;scale:1}}
+@keyframes pop{0%{opacity:0;scale:.85}100%{opacity:1;scale:1}}
 @keyframes ringdraw{from{stroke-dashoffset:189}to{stroke-dashoffset:0}}
 @keyframes iris{from{clip-path:circle(0% at 50% 50%)}to{clip-path:circle(75% at 50% 50%)}}
 @keyframes wipe{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
 @keyframes sweep{from{translate:-101% 0}to{translate:0 0}}
-@keyframes drop{0%{transform:translateY(-40px);opacity:0}100%{transform:none;opacity:1}}
+@keyframes drop{0%{transform:translateY(-14px);opacity:0}100%{transform:none;opacity:1}}
 @keyframes thumb{from{transform:scaleX(.001)}to{transform:scaleX(1)}}
 @keyframes tick{0%{outline-offset:2px}50%{outline-offset:6px}100%{outline-offset:2px}}
 
 /* 1 Unfold */
-.a1.go .pw{animation:grow .55s var(--ease)}
-.a1.go .hd{animation:fadeUp .45s .15s var(--ease)}
-.a1.go .rule{animation:draw .5s .25s var(--ease)}
-.a1.go .vwrap{animation:fade .4s .3s var(--ease)}
-.a1.go .pb{animation:pop .45s .5s var(--spring)}
-.a1.go .seg{animation:fadeUp .4s .55s var(--ease)}
-.a1.go .tt.now{animation:tick .6s var(--ease)}
+.a1.go .pw{animation:grow 1.43s var(--ease)}
+.a1.go .hd{animation:fadeUp 1.17s 0.39s var(--ease)}
+.a1.go .rule{animation:draw 1.3s 0.65s var(--ease)}
+.a1.go .vwrap{animation:fade 1.04s 0.78s var(--ease)}
+.a1.go .pb{animation:pop 1.17s 1.3s var(--spring)}
+.a1.go .seg{animation:fadeUp 1.04s 1.43s var(--ease)}
+.a1.go .tt.now{animation:tick 1.56s var(--ease)}
 
 /* 2 Curtain: team colour sweeps across, then stripes, crests and play button arrive */
-.a2.go .pw{animation:grow .35s var(--ease)}
-.a2.go .hd{animation:fade .3s .1s}
-.a2.go .vid{animation:sweep .55s .15s var(--ease)}
-.a2.go .vid::before{animation:fade .5s .55s}
-.a2.go .vid .crs{animation:fadeUp .35s .6s var(--ease)}
-.a2.go .vid .rdy{animation:fade .35s .75s}
-.a2.go .pb{animation:pop .45s .7s var(--spring)}
-.a2.go .seg{animation:fadeUp .35s .7s var(--ease)}
+.a2.go .pw{animation:grow 0.91s var(--ease)}
+.a2.go .hd{animation:fade 0.78s 0.26s}
+.a2.go .vid{animation:sweep 1.43s 0.39s var(--ease)}
+.a2.go .vid::before{animation:fade 1.3s 1.43s}
+.a2.go .vid .crs{animation:fadeUp 0.91s 1.56s var(--ease)}
+.a2.go .vid .rdy{animation:fade 0.91s 1.95s}
+.a2.go .pb{animation:pop 1.17s 1.82s var(--spring)}
+.a2.go .seg{animation:fadeUp 0.91s 1.82s var(--ease)}
 
 /* 3 Rise in order */
-.a3.go .pw{animation:grow .4s var(--ease)}
-.a3.go .hd .eb{animation:fadeUp .45s .1s var(--ease)}
-.a3.go .hd h3{animation:fadeUp .45s .17s var(--ease)}
-.a3.go .rule{animation:draw .45s .24s var(--ease)}
-.a3.go .vwrap{animation:fadeUp .5s .31s var(--ease)}
-.a3.go .seg{animation:fadeUp .45s .42s var(--ease)}
-.a3.go .pb{animation:pop .4s .55s var(--spring)}
+.a3.go .pw{animation:grow 1.04s var(--ease)}
+.a3.go .hd .eb{animation:fadeUp 1.17s 0.26s var(--ease)}
+.a3.go .hd h3{animation:fadeUp 1.17s 0.44s var(--ease)}
+.a3.go .rule{animation:draw 1.17s 0.62s var(--ease)}
+.a3.go .vwrap{animation:fadeUp 1.3s 0.81s var(--ease)}
+.a3.go .seg{animation:fadeUp 1.17s 1.09s var(--ease)}
+.a3.go .pb{animation:pop 1.04s 1.43s var(--spring)}
 
 /* 4 Aperture: the picture opens from the centre, play ring draws itself */
-.a4.go .pw{animation:grow .4s var(--ease)}
-.a4.go .hd .t{animation:wipe .5s .15s var(--ease)}
-.a4.go .vid{animation:iris .7s .2s var(--ease)}
-.a4.go .ring{animation:ringdraw .6s .6s var(--ease)}
-.a4.go .pb svg.p{animation:fade .3s .95s}
-.a4.go .seg{animation:fadeUp .4s .65s var(--ease)}
+.a4.go .pw{animation:grow 1.04s var(--ease)}
+.a4.go .hd .t{animation:wipe 1.3s 0.39s var(--ease)}
+.a4.go .vid{animation:iris 1.82s 0.52s var(--ease)}
+.a4.go .ring{animation:ringdraw 1.56s 1.56s var(--ease)}
+.a4.go .pb svg.p{animation:fade 0.78s 2.47s}
+.a4.go .seg{animation:fadeUp 1.04s 1.69s var(--ease)}
 
 /* 5 Ticket drop: the pinned ticket drops in with a little bounce, the source switch fills in */
-.a5.go .pw{animation:grow .5s var(--spring)}
-.a5.go .pin .in{animation:drop .55s var(--spring)}
-.a5.go .seg .on{animation:thumb .5s .5s var(--ease)}
-.a5.go .seg div:not(.on){animation:fade .4s .7s}
-.a5.go .pb{animation:pop .45s .45s var(--spring)}
-.a5.go .tt.now{animation:tick .7s var(--spring)}
+.a5.go .pw{animation:grow 1.3s var(--spring)}
+.a5.go .pin .in{animation:drop 1.43s var(--spring)}
+.a5.go .seg .on{animation:thumb 1.3s 1.3s var(--ease)}
+.a5.go .seg div:not(.on){animation:fade 1.04s 1.82s}
+.a5.go .pb{animation:pop 1.17s 1.17s var(--spring)}
+.a5.go .tt.now{animation:tick 1.82s var(--spring)}
 }
 .note{margin:0;padding:0 24px 30px;color:#f1ece3;font-size:12px}
 @media(max-width:860px){.row{flex-direction:column;align-items:center}}
 @media(max-width:440px){.row{padding:12px 0 30px}.opt{width:100%}.ph{width:100%;border-radius:0}.opt>h2,.opt>p,.bar{padding:0 16px}}
 </style></head><body>
 <header class="pg"><h1>Player opening animations</h1><button id="all">Replay all</button><button id="th">Light / dark</button></header>
-<p class="lead">Five ways for the pinned player (style F) to appear. Tap a phone, or press Replay, to see it again. Each one pushes the games down rather than covering them. The video stays fully covered, with no title shown. If your phone is set to reduce motion, you will see only the finished state.</p>
+<p class="lead">Five gentle ways for the pinned player (style F) to appear. Tap a phone, or press Replay, to see it again. Each one pushes the games down rather than covering them. The video stays fully covered, with no title shown. If your phone is set to reduce motion, you will see only the finished state.</p>
 <div class="row" id="row"></div>
 <p class="note">Mock-ups only. Nothing in the app has changed.</p>
 <script>
@@ -134,7 +134,7 @@ const PIN=`<div class="pw"><div class="pin"><div class="in">
 </div></div></div>`;
 const LIST=`<div class="lstw"><div class="gh"><b>Sat 19 December</b><span class="eb">4 games</span></div><div class="tg">${TK('#a50044','Barcelona','Real Sociedad','now','barcelona','real-sociedad')}${TK('#c63d2f','Osasuna','Villarreal','','osasuna','villarreal')}${TK('#b8860b','Rayo','Málaga','','rayo-vallecano','malaga')}${TK('#2a4b8d','Getafe','Celta','','getafe','celta-vigo')}</div></div>`;
 const O=[
-['1. Unfold','The player slides open under the header. The headline, rule, video and sources arrive one after another, and the play button pops last. The ticket you tapped gives a small pulse.'],
+['1. Unfold','The player eases open under the header. The headline, rule, video and sources arrive one after another, and the play button pops last. The ticket you tapped gives a small pulse.'],
 ['2. Curtain','The ticket colour sweeps across the video area from the left. Then the stripes, crests and play button arrive. Quick and bold.'],
 ['3. Rise in order','Kicker, headline, rule, video and sources each rise into place a beat apart, like a magazine page being set. The most calm of the five.'],
 ['4. Aperture','The picture opens from the centre like a camera iris, the headline is wiped in, and the play button draws its own ring.'],
