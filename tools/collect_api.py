@@ -9,6 +9,7 @@ from ytapi import playlist_ids, details, uk_ok, embed_ok
 try: BLOCKED = set(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'uk_blocked.json'))))
 except Exception: BLOCKED = set()  # IDs that failed (error 100/101/150) on Kazim's UK device, from uk-check.html
 import find as F
+import nfl_search
 
 MAX_LEN = 20 * 60  # Kazim 18 Dec: a highlight video is never longer than 20 minutes
 BAD = ['u19', 'u21', 'u18', 'academy', 'women', 'classic', 'full show', 'react', 'preview', 'analy', 'press conference',
@@ -83,6 +84,7 @@ if __name__ == '__main__':
         for i, v in hits:
             if uk_ok(v) and (not SRC[f['sport']].get('check_embed') or embed_ok(i)): keep.append({'id': i, 'src': NICE.get(v['ch'], v['ch']), 'len': v['len']})
             else: dropped.setdefault(f['id'], []).append(i)
+        if not keep and f['sport'] == 'nfl' and depth >= 400 and f.get('ko') and f['ko'] >= cutoff: keep = nfl_search.find(f)  # full runs only: search costs quota
         keep.sort(key=lambda e: (e['id'] in BLOCKED, -e['len']))  # known-blocked go last; no bypass, they stay listed
         f['vids'] = keep; f['vid'] = keep[0]['id'] if keep else ''
         top = keep[0]['len'] // 60 if keep else None

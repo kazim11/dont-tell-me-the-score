@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T07:19:58Z",
+ "updated": "2026-12-20T07:25:01Z",
  "sports": [
   {
    "key": "laliga",
@@ -5044,11 +5044,37 @@
    "away": "Minnesota Vikings",
    "comp": "NFL",
    "state": "done",
-   "vid": "",
+   "vid": "nH4gM65jvpk",
    "season": "2026",
    "week": 14,
    "story": "Minnesota Vikings visit Gillette Stadium. Records before kick-off: New England Patriots 7-5 and Minnesota Vikings 9-3.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "nH4gM65jvpk",
+     "src": "Miền Nam TV",
+     "len": 796
+    },
+    {
+     "id": "RisoEtHJRy0",
+     "src": "Người Bản Địa ",
+     "len": 602
+    },
+    {
+     "id": "7m8Hj_f3g3E",
+     "src": "Hồng Khàn",
+     "len": 594
+    },
+    {
+     "id": "wvHPtAoRRyQ",
+     "src": "Hồng Khàn",
+     "len": 540
+    },
+    {
+     "id": "saGAUyMYMSM",
+     "src": "Anel Gomez",
+     "len": 501
+    }
+   ],
    "rating": 4,
    "score": 8.9
   },
@@ -5061,11 +5087,32 @@
    "away": "Kansas City Chiefs",
    "comp": "NFL",
    "state": "done",
-   "vid": "",
+   "vid": "PjUVwtxZ9ac",
    "season": "2026",
    "week": 14,
    "story": "Kansas City Chiefs visit Paycor Stadium. Records before kick-off: Cincinnati Bengals 8-4 and Kansas City Chiefs 9-3.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "PjUVwtxZ9ac",
+     "src": "DokPlay",
+     "len": 602
+    },
+    {
+     "id": "N9bVHLcWfvU",
+     "src": "DokPlay",
+     "len": 563
+    },
+    {
+     "id": "frdBf-DRRls",
+     "src": "DokPlay",
+     "len": 551
+    },
+    {
+     "id": "S4jeGSkyqSk",
+     "src": "Nguyen Linh",
+     "len": 504
+    }
+   ],
    "rating": 4,
    "score": 8.0
   },
@@ -5078,11 +5125,32 @@
    "away": "Atlanta Falcons",
    "comp": "NFL",
    "state": "done",
-   "vid": "",
+   "vid": "ZlxovmsFOCI",
    "season": "2026",
    "week": 14,
    "story": "Atlanta Falcons visit Huntington Bank Field. Records before kick-off: Cleveland Browns 7-5 and Atlanta Falcons 3-9.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "ZlxovmsFOCI",
+     "src": "Van Truong Vlog",
+     "len": 640
+    },
+    {
+     "id": "RptJ1ZTdM-A",
+     "src": "Hoàng Dũng BN3",
+     "len": 564
+    },
+    {
+     "id": "9JAy5MwX1Ko",
+     "src": "Nguyen Linh",
+     "len": 503
+    },
+    {
+     "id": "sEW9ni6d5cc",
+     "src": "Nguyen Linh",
+     "len": 499
+    }
+   ],
    "rating": 1,
    "score": 2.0
   },
@@ -5095,11 +5163,37 @@
    "away": "Tennessee Titans",
    "comp": "NFL",
    "state": "done",
-   "vid": "",
+   "vid": "EZ40uE1c_gs",
    "season": "2026",
    "week": 14,
    "story": "Tennessee Titans visit Ford Field. Records before kick-off: Detroit Lions 9-3 and Tennessee Titans 2-10.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "EZ40uE1c_gs",
+     "src": "Hoàng Dũng BN3",
+     "len": 570
+    },
+    {
+     "id": "InP_Tuez6hk",
+     "src": "Hoàng Dũng BN3",
+     "len": 527
+    },
+    {
+     "id": "LrIOVGvlo-w",
+     "src": "Anel Gomez",
+     "len": 500
+    },
+    {
+     "id": "_6Rqh1IpB1w",
+     "src": "Hồng Khàn",
+     "len": 484
+    },
+    {
+     "id": "xnMYIrNHPXM",
+     "src": "Hồng Khàn",
+     "len": 481
+    }
+   ],
    "rating": 2,
    "score": 5.9
   },
@@ -5112,11 +5206,37 @@
    "away": "Chicago Bears",
    "comp": "NFL",
    "state": "done",
-   "vid": "",
+   "vid": "PYd7GCYzCV8",
    "season": "2026",
    "week": 14,
    "story": "Chicago Bears visit Hard Rock Stadium. Records before kick-off: Miami Dolphins 1-11 and Chicago Bears 10-2.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "PYd7GCYzCV8",
+     "src": "Nguyen Linh",
+     "len": 572
+    },
+    {
+     "id": "fnzVOxTNI-A",
+     "src": "Hồng Khàn",
+     "len": 567
+    },
+    {
+     "id": "_Sb9v5ek9jU",
+     "src": "DokPlay",
+     "len": 539
+    },
+    {
+     "id": "xPaSD8O0-Kc",
+     "src": "DokPlay",
+     "len": 530
+    },
+    {
+     "id": "z0eH81n1XIs",
+     "src": "Hồng Khàn",
+     "len": 526
+    }
+   ],
    "rating": 2,
    "score": 5.4
   },
@@ -5129,11 +5249,37 @@
    "away": "Denver Broncos",
    "comp": "NFL",
    "state": "done",
-   "vid": "",
+   "vid": "LIOpTY50gA4",
    "season": "2026",
    "week": 14,
    "story": "Denver Broncos visit MetLife Stadium. Records before kick-off: New York Jets 4-8 and Denver Broncos 9-3.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "LIOpTY50gA4",
+     "src": "Thú Nuôi. TV",
+     "len": 676
+    },
+    {
+     "id": "OXREFoHaYXg",
+     "src": "Thú Nuôi. TV",
+     "len": 669
+    },
+    {
+     "id": "v2ZkcJqyPfI",
+     "src": "Thú Nuôi. TV",
+     "len": 586
+    },
+    {
+     "id": "rP1lEc__1po",
+     "src": "Saeed Lahoria",
+     "len": 539
+    },
+    {
+     "id": "QwGsEz1iEzg",
+     "src": "Thú Nuôi. TV",
+     "len": 529
+    }
+   ],
    "rating": 3,
    "score": 7.9
   },
@@ -5146,11 +5292,37 @@
    "away": "Indianapolis Colts",
    "comp": "NFL",
    "state": "done",
-   "vid": "",
+   "vid": "gmGtaPO1YlU",
    "season": "2026",
    "week": 14,
    "story": "Indianapolis Colts visit Lincoln Financial Field. Records before kick-off: Philadelphia Eagles 4-8 and Indianapolis Colts 3-9.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "gmGtaPO1YlU",
+     "src": "NFL Daily Insider",
+     "len": 665
+    },
+    {
+     "id": "0SPvV9QClzw",
+     "src": "DokPlay",
+     "len": 526
+    },
+    {
+     "id": "zp7Glc-sqCM",
+     "src": "Nguyen Linh",
+     "len": 517
+    },
+    {
+     "id": "fEgdbkDeCp0",
+     "src": "DokPlay",
+     "len": 489
+    },
+    {
+     "id": "DqBCu7l6X9I",
+     "src": "Nguyen Linh",
+     "len": 483
+    }
+   ],
    "rating": 1,
    "score": 3.0
   },
@@ -5163,11 +5335,17 @@
    "away": "Houston Texans",
    "comp": "NFL",
    "state": "done",
-   "vid": "",
+   "vid": "69apI1bncgo",
    "season": "2026",
    "week": 14,
    "story": "Houston Texans visit Northwest Stadium. Records before kick-off: Washington Commanders 5-6-1 and Houston Texans 5-7.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "69apI1bncgo",
+     "src": "Nguyen Linh",
+     "len": 597
+    }
+   ],
    "rating": 3,
    "score": 6.0
   },
@@ -5180,11 +5358,17 @@
    "away": "New Orleans Saints",
    "comp": "NFL",
    "state": "done",
-   "vid": "",
+   "vid": "1yNJ8as_qz0",
    "season": "2026",
    "week": 14,
    "story": "New Orleans Saints visit Bank of America Stadium. Records before kick-off: Carolina Panthers 6-6 and New Orleans Saints 3-9.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "1yNJ8as_qz0",
+     "src": "Sky Sport DE",
+     "len": 666
+    }
+   ],
    "rating": 2,
    "score": 4.5
   },
