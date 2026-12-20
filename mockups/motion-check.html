@@ -1,0 +1,26 @@
+<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Motion check</title>
+<style>
+body{margin:0;background:#f4eee3;color:#1d1712;font:16px/1.5 system-ui,sans-serif;padding:24px;max-width:640px}
+h1{font-size:24px;margin:0 0 6px}.r{padding:12px 14px;border:1px solid rgba(70,48,24,.25);border-radius:8px;margin:10px 0;background:#fbf7ef}
+b.yes{color:#b3261e}b.no{color:#2f7a3c}
+.box{width:90px;height:50px;border-radius:8px;background:#3d195b;margin:8px 0}
+@keyframes sl{from{opacity:0;transform:translateX(120px)}to{opacity:1;transform:none}}
+button{font:600 15px system-ui;padding:12px 20px;border-radius:999px;border:0;background:#94702a;color:#fff;min-height:44px;cursor:pointer}
+</style></head><body>
+<h1>Motion check</h1><p>This tells us why animations may not show in your browser. Please send us a screenshot.</p>
+<div class="r">Browser reports reduce motion: <b id="rm"></b></div>
+<div class="r">Browser: <span id="ua"></span></div>
+<div class="r">Screen width: <span id="w"></span> px. Battery saver or low power: <span id="bt">unknown</span></div>
+<div class="r">Test 1, CSS animation (plain, ignores the reduce motion setting in this page):<div class="box" id="b1"></div></div>
+<div class="r">Test 2, script animation:<div class="box" id="b2"></div></div>
+<button id="g">Play both</button>
+<div class="r" id="res"></div>
+<script>
+const $=i=>document.getElementById(i),m=matchMedia('(prefers-reduced-motion:reduce)');
+function s(){$('rm').textContent=m.matches?'YES (animations in the app are reduced)':'No';$('rm').className=m.matches?'yes':'no'}
+s();m.addEventListener?.('change',s);$('ua').textContent=navigator.userAgent;$('w').textContent=innerWidth;
+navigator.getBattery?.().then(b=>$('bt').textContent='battery '+Math.round(b.level*100)+'%'+(b.charging?', charging':', not charging'));
+$('g').onclick=()=>{const a=$('b1');a.style.animation='none';void a.offsetWidth;a.style.animation='sl 1.5s ease';
+ const x=$('b2').animate([{opacity:0,transform:'translateX(120px)'},{opacity:1,transform:'none'}],{duration:1500,easing:'ease'});
+ let moved=0;const t0=performance.now();(function f(){const v=getComputedStyle(a).transform;if(v&&v!=='none'&&v!=='matrix(1, 0, 0, 1, 0, 0)')moved=1;if(performance.now()-t0<1600)requestAnimationFrame(f);else $('res').textContent='CSS animation ran: '+(moved?'yes':'NO')+'. Script animation state: '+x.playState+'.'})()};
+</script></body></html>

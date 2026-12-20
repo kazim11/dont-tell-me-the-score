@@ -473,7 +473,7 @@ body:not(.dock):not(.pin) #pl{--ink:#eee4d3;--mute:#a3957f;--faint:#6f6354;--lin
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 /* with reduce motion on, opening a league from home still fades in softly (no movement) */
-@media (prefers-reduced-motion:reduce){@keyframes pgFd{from{opacity:0}}#out.pg.pgs{animation:pgFd .4s ease!important}}
+@media (prefers-reduced-motion:reduce){@keyframes pgFd{from{opacity:0}}#out.pg.pgs{animation:pgFd .4s ease!important}@keyframes pgLn{0%{transform:scaleX(0);opacity:1}70%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}html.pgl body::after{content:"";position:fixed;left:0;right:0;top:61px;height:4px;z-index:60;pointer-events:none;background:color-mix(in srgb,var(--c,#c4a052) 25%,#fff);transform-origin:left;animation:pgLn .55s var(--ease) both!important}}
 
 /* NBA tickets */
 .tl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px;margin-top:16px}
@@ -830,7 +830,24 @@ body.dock .m .hlt{grid-row:5}
 .sa .fire{background:#fffdf8;flex:none;white-space:nowrap;font-size:11px;padding:5px 8px;gap:4px}.sa .fire .sc{font-size:12px}.sa .fire.r5{color:#1d6785}.sa .fire.r4{color:#a8402c}.sa .fire.r3{color:#94702a}.sa .fire.r2{color:#5d6d38}.sa .fire.r1{color:#7d7262}
 .sa-pb{position:static;flex:none;width:44px;height:44px}
 }
+/* v1.32 league page banner: the same strip as the home cards, larger */
+.lb{display:none}
+@media(min-width:1100px){
+.lb{display:block;margin:22px 0 4px;border-radius:16px;overflow:hidden;background:var(--c);box-shadow:0 10px 26px rgba(0,0,0,.24)}
+.lb .sa-strip{display:grid;gap:12px;padding:18px 22px 20px;border-top:0;background:rgba(0,0,0,.28)}
+.lb .sa-eb{font-size:10.5px}
+.lb .sa-row{gap:16px}
+.lb .sa-cr .tlc{width:44px;height:44px}.lb .sa-cr .tlc img{width:100%;height:100%}
+.lb .sa-nm{font-size:22px;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px}.lb .sa-nm em{font:italic 500 18px "Newsreader",Georgia,serif}
+.lb .sa .fire,.lb .fire{background:#fffdf8;white-space:nowrap;font-size:12px;padding:6px 10px}.lb .fire.r5{color:#1d6785}.lb .fire.r4{color:#a8402c}.lb .fire.r3{color:#94702a}.lb .fire.r2{color:#5d6d38}.lb .fire.r1{color:#7d7262}
+.lb .sa-pb{width:50px;height:50px}
+}
 </style>
+<script>/* Animations: Auto follows the device's reduce motion setting; "on" plays them anyway (switch in the footer) */
+window.animOn=(()=>{try{return localStorage.getItem('sfh-anim')==='on'}catch(e){return false}})();
+window.reduceMotion=()=>!window.animOn&&matchMedia('(prefers-reduced-motion:reduce)').matches;
+if(window.animOn)document.querySelectorAll('style').forEach(t=>{t.textContent=t.textContent.split('(prefers-reduced-motion:no-preference)').join('(min-width:0px)').split('(prefers-reduced-motion:reduce)').join('(max-width:0px)')});
+</script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="f-en" viewBox="0 0 30 20"><rect width="30" height="20" fill="#fff"/><rect x="12.5" width="5" height="20" fill="#ce1124"/><rect y="7.5" width="30" height="5" fill="#ce1124"/></symbol><symbol id="f-es" viewBox="0 0 30 20"><rect width="30" height="20" fill="#aa151b"/><rect y="5" width="30" height="10" fill="#f1bf00"/></symbol><symbol id="f-us" viewBox="0 0 30 20"><rect width="30" height="20" fill="#fff"/><rect y="0.00" width="30" height="1.54" fill="#b22234"/><rect y="3.08" width="30" height="1.54" fill="#b22234"/><rect y="6.15" width="30" height="1.54" fill="#b22234"/><rect y="9.23" width="30" height="1.54" fill="#b22234"/><rect y="12.31" width="30" height="1.54" fill="#b22234"/><rect y="15.38" width="30" height="1.54" fill="#b22234"/><rect y="18.46" width="30" height="1.54" fill="#b22234"/><rect width="13" height="10.8" fill="#3c3b6e"/><circle cx="2.0" cy="1.2" r=".5" fill="#fff"/><circle cx="4.8" cy="1.2" r=".5" fill="#fff"/><circle cx="7.6" cy="1.2" r=".5" fill="#fff"/><circle cx="10.4" cy="1.2" r=".5" fill="#fff"/><circle cx="3.4" cy="2.8" r=".5" fill="#fff"/><circle cx="6.2" cy="2.8" r=".5" fill="#fff"/><circle cx="9.0" cy="2.8" r=".5" fill="#fff"/><circle cx="11.8" cy="2.8" r=".5" fill="#fff"/><circle cx="2.0" cy="4.4" r=".5" fill="#fff"/><circle cx="4.8" cy="4.4" r=".5" fill="#fff"/><circle cx="7.6" cy="4.4" r=".5" fill="#fff"/><circle cx="10.4" cy="4.4" r=".5" fill="#fff"/><circle cx="3.4" cy="6.0" r=".5" fill="#fff"/><circle cx="6.2" cy="6.0" r=".5" fill="#fff"/><circle cx="9.0" cy="6.0" r=".5" fill="#fff"/><circle cx="11.8" cy="6.0" r=".5" fill="#fff"/><circle cx="2.0" cy="7.6" r=".5" fill="#fff"/><circle cx="4.8" cy="7.6" r=".5" fill="#fff"/><circle cx="7.6" cy="7.6" r=".5" fill="#fff"/><circle cx="10.4" cy="7.6" r=".5" fill="#fff"/></symbol><symbol id="f-eu" viewBox="0 0 30 20"><rect width="30" height="20" fill="#039"/><circle cx="15.00" cy="4.00" r=".95" fill="#fc0"/><circle cx="18.00" cy="4.80" r=".95" fill="#fc0"/><circle cx="20.20" cy="7.00" r=".95" fill="#fc0"/><circle cx="21.00" cy="10.00" r=".95" fill="#fc0"/><circle cx="20.20" cy="13.00" r=".95" fill="#fc0"/><circle cx="18.00" cy="15.20" r=".95" fill="#fc0"/><circle cx="15.00" cy="16.00" r=".95" fill="#fc0"/><circle cx="12.00" cy="15.20" r=".95" fill="#fc0"/><circle cx="9.80" cy="13.00" r=".95" fill="#fc0"/><circle cx="9.00" cy="10.00" r=".95" fill="#fc0"/><circle cx="9.80" cy="7.00" r=".95" fill="#fc0"/><circle cx="12.00" cy="4.80" r=".95" fill="#fc0"/></symbol></defs></svg><header class="bar" id="bar"><i id="bk" aria-hidden="true"></i><div class="wrap">
@@ -856,7 +873,8 @@ body.dock .m .hlt{grid-row:5}
 <main id="out"></main>
 </div>
 <footer>
-<details id="chg"><summary>Version <span id="ver">1.31.4</span> · What's new</summary><div id="chgB"></div></details>
+<details><summary>Animations</summary><p><label class="sw"><input type="checkbox" id="animOn" role="switch">Always play animations</label></p><p id="animNote"></p></details>
+<details id="chg"><summary>Version <span id="ver">1.32.3</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
@@ -999,12 +1017,17 @@ function leagueSpot(k){ /* best rated game with a video from the last complete m
  const g=day.filter(f=>f.vid&&played(f)&&f.rating&&Number.isFinite(f.score));if(!g.length)return null;
  const pool=g.filter(f=>!watched.has(f.id)).length?g.filter(f=>!watched.has(f.id)):g;
  return pool.sort((x,y)=>y.score-x.score||(y.ko||y.date).localeCompare(x.ko||x.date))[0]}
+const spotStrip=f=>{const[h,a]=vs(f);return`<div class="sa-strip"><span class="sa-eb">Spotlight</span><div class="sa-row"><span class="sa-cr">${tlCrest(f.sport,h)}${tlCrest(f.sport,a)}</span><span class="sa-nm"><b>${esc(h)}</b><em>v</em><b>${esc(a)}</b></span>${rating(f)}<button class="tl-pb sa-pb" data-play="${esc(f.id)}" aria-label="Watch ${esc(h)} v ${esc(a)}">${TLPLAY}</button></div></div>`};
+function leagueBanner(k){ /* same strip as the home league cards, shown above the games on a league page. Desktop only (CSS), needs Ratings on */
+ const o=$('out');o.querySelector('.lb')?.remove();if(!opts.showR||$('q').value.trim()||(opts.teams[k]||[]).length)return;
+ const f=leagueSpot(k);if(!f)return;const s=sports.find(x=>x.key===k),g=o.querySelector('.grp'),h=`<div class="lb" style="--c:${esc(brandC(s))}">${spotStrip(f)}</div>`;
+ g?g.insertAdjacentHTML('beforebegin',h):o.insertAdjacentHTML('afterbegin',h)}
 function home(){
  /* home: a menu of leagues, available now and coming soon. Counts only say how many highlights are waiting, never anything about a result. On desktop each league card carries its own Spotlight strip */
  const ord=['epl','laliga','ucl','nba','nfl'],rk=k=>ord.indexOf(k)+1||9;
  $('out').innerHTML=(opts.showR?spotlight():'')+`<h2 class="lm-h"><span>Available now</span><span>${sports.length} leagues</span></h2><nav class="lmenu sa-grid" aria-label="Leagues">`+[...sports].sort((a,b)=>rk(a.key)-rk(b.key)).map(s=>{
   const f=opts.showR?leagueSpot(s.key):null,[h,a]=f?vs(f):[],
-  strip=f?`<div class="sa-strip"><span class="sa-eb">Spotlight</span><div class="sa-row"><span class="sa-cr">${tlCrest(f.sport,h)}${tlCrest(f.sport,a)}</span><span class="sa-nm"><b>${esc(h)}</b><em>v</em><b>${esc(a)}</b></span>${rating(f)}<button class="tl-pb sa-pb" data-play="${esc(f.id)}" aria-label="Watch ${esc(h)} v ${esc(a)}">${TLPLAY}</button></div></div>`:'';
+  strip=f?spotStrip(f):'';
   return`<div class="sa" style="--c:${esc(brandC(s))}"><a class="lcard" href="#${esc(s.key)}" style="--c:${esc(brandC(s))}"><span class="lc-t"><b>${fl(FLAG[s.key])}${esc(dn(s))}</b><small>${esc(REGION[s.key]||'')}</small></span><span class="lc-go" aria-hidden="true">${ICON.chev}</span></a>${strip}</div>`}).join('')+`</nav>`
  +`<h2 class="lm-h"><span>Coming soon</span><span>${SOON.length} more</span></h2><div class="lmenu lsoon">`+SOON.map(x=>`<div class="lcs" style="--c:${x.c}"><span class="lc-t"><b>${fl(x.f)}${esc(x.n)}</b><small>${esc(x.d)}</small></span><span class="lcs-tag">Soon</span></div>`).join('')+`</div>`}
 
@@ -1056,7 +1079,7 @@ function leaguePage(k,rows){const nb=k==='nba',wkOf=f=>nb?nbaWk(ukDate(f)):(f.we
 function sportPage(k){const s=sports.find(x=>x.key===k),q=$('q').value.trim().toLowerCase();
  const sel=[],rows=fx.filter(f=>f.sport===k&&(!q||(f.home+' '+f.away).toLowerCase().includes(q))&&(!sel.length||sel.includes(f.home)||sel.includes(f.away)));
  if(!rows.length){$('out').innerHTML=`<div class="empty">${q||sel.length?'No games match those teams.':'No fixtures yet. The next update will add them.'}</div>`;return}
-  {leaguePage(k,rows);return}
+  {leaguePage(k,rows);leagueBanner(k);return}
  if(false){const t=today(),mds={};rows.forEach(f=>(mds[f.week]??=[]).push(f));
   const past=w=>mds[w].some(f=>played(f)),ws=Object.keys(mds).map(Number).sort((a,b)=>past(a)!==past(b)?(past(a)?-1:1):past(a)?b-a:a-b);
   const span=g=>{const ds=[...new Set(g.map(f=>f.date))].sort(),fm=d=>toDate(d).toLocaleDateString('en-GB',{day:'numeric',month:'short'});return fm(ds[0])+(ds.length>1?' to '+fm(ds[ds.length-1]):'')};
@@ -1075,7 +1098,7 @@ function segs(){const k=route(),pk=$('tpick'),ch=$('tchips');if(!k||!pk)return;
 
 let lastRoute=null;
 function render(){const k=route(),s=sports.find(x=>x.key===k);navs();
- if(lastRoute!==null&&lastRoute!==k){const o=$('out');o.classList.remove('pg','pgs');void o.offsetWidth;o.classList.add('pg');if(!lastRoute&&k)o.classList.add('pgs');setTimeout(()=>o.classList.remove('pg','pgs'),560)}lastRoute=k;
+ if(lastRoute!==null&&lastRoute!==k){const o=$('out');o.classList.remove('pg','pgs');void o.offsetWidth;o.classList.add('pg');if(!lastRoute&&k){o.classList.add('pgs');const h=document.documentElement;h.classList.remove('pgl');void h.offsetWidth;h.classList.add('pgl');setTimeout(()=>h.classList.remove('pgl'),700)}setTimeout(()=>o.classList.remove('pg','pgs'),560)}lastRoute=k;
  document.documentElement.style.setProperty('--c',s?s.colour:'#c4a052');
  $('eyebrow').textContent=s?(fx.find(f=>f.sport===k)?season(fx.find(f=>f.sport===k))+' season':''):new Date().toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'});
  document.body.dataset.sport=s?s.key:'';$('h1').innerHTML=s?fl(FLAG[s.key])+esc(dn(s)):'<span class="tg"><span class="tg1">The drama of sport.</span><span class="tg2">No spoilers.</span></span>';$('mini').textContent=s?s.name:'';
@@ -1107,7 +1130,7 @@ addEventListener('scroll',()=>{const b=$('bar'),hh=$('h1').getBoundingClientRect
  window.__measBar=meas;new MutationObserver(()=>requestAnimationFrame(meas)).observe($('out'),{childList:true})}
 
 // Week and day headers: once stuck under the top bar they shrink as their section scrolls away. Plain scroll + rAF so it works in every browser.
-if(!matchMedia('(prefers-reduced-motion:reduce)').matches){let q=0,prev=new Map();
+if(!reduceMotion()){let q=0,prev=new Map();
  const run=()=>{q=0;const gs=document.querySelectorAll('.grp>.gh');if(!gs.length)return;const top=parseFloat(getComputedStyle(gs[0]).top)||0,vh=innerHeight,rd=[];
   for(const g of gs){const r=g.getBoundingClientRect(),b=g.parentElement.getBoundingClientRect().bottom;if(b<top-40||r.top>vh)continue;const rem=b-(top+r.height);rd.push([g,r.top<=top+1?Math.min(1,Math.max(0,1-rem/110)):0,Math.min(1,Math.max(0,(top+10-r.top)/10))])}
   for(const [g,v,sv] of rd){const k=Math.round(v*50)/50,gv=Math.round(sv*10)/10,key=k+'|'+gv;if(prev.get(g)===key)continue;prev.set(g,key);const d=g.firstElementChild;d.style.transform=k?'scale('+(1-.16*k).toFixed(3)+')':'';g.classList.toggle('st',gv>0);g.style.setProperty('--gv',gv)}};
@@ -1145,10 +1168,11 @@ setMode(LS('sfh-theme')||(mq.matches?'light':'dark'),!LS('sfh-theme'));
 mq.addEventListener('change',e=>{if(!LS('sfh-theme'))setMode(e.matches?'light':'dark',true)});
 $('mode').addEventListener('click',()=>setMode(document.documentElement.dataset.theme==='light'?'dark':'light'));
 {let qt;$('q').addEventListener('input',()=>{clearTimeout(qt);qt=setTimeout(render,120)})}
+$('animOn').checked=animOn;$('animNote').textContent='Your device currently reports reduce motion as '+(matchMedia('(prefers-reduced-motion:reduce)').matches?'on':'off')+'. '+(animOn?'Animations are always on here.':'Auto follows that setting.');$('animOn').addEventListener('change',()=>{try{$('animOn').checked?localStorage.setItem('sfh-anim','on'):localStorage.removeItem('sfh-anim')}catch(e){}location.reload()});
 $('showR').addEventListener('change',()=>{opts.showR=$('showR').checked;saveOpts();render()});
 $('out').addEventListener('change',e=>{if(e.target.matches('[data-r]')){opts.showR=e.target.checked;$('showR').checked=opts.showR;saveOpts();render()}});
 $('out').addEventListener('click',e=>{const fb=e.target.closest('[data-fold]');if(fb){setFold(fb.dataset.fold,fb.getAttribute('aria-expanded')==='true');return}
- const c=e.target.closest('[data-md]');if(c){setFold(route()+':w'+c.dataset.md,false);document.getElementById('md-'+c.dataset.md)?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'});return}
+ const c=e.target.closest('[data-md]');if(c){setFold(route()+':w'+c.dataset.md,false);document.getElementById('md-'+c.dataset.md)?.scrollIntoView({behavior:reduceMotion()?'auto':'smooth',block:'start'});return}
  const p=e.target.closest('[data-play]');if(p){openPlayer(p.dataset.play);return}
  const t=e.target.closest('.tick');if(t){const id=t.dataset.t;setW(id,!watched.has(id));return}
  const v=e.target.closest('[data-rv]');if(v){showT.add(v.dataset.rv);render()}});
@@ -1198,7 +1222,7 @@ function markNow(){document.querySelectorAll('#out article.m,#out article.tl').f
 function dockSet(){const open=$('pl').classList.contains('on'),d=open&&dockMQ.matches,pin=open&&!d,B=document.body;
  // the games slide aside as the video pane comes up (and back when it closes): sideways beside the docked player, down under the pinned one. Same 600ms curve on both.
  const chg=d!==B.classList.contains('dock')||pin!==B.classList.contains('pin');
- const els=chg&&!matchMedia('(prefers-reduced-motion:reduce)').matches?[...document.querySelectorAll('body>.wrap,body>footer')]:[];
+ const els=chg&&!reduceMotion()?[...document.querySelectorAll('body>.wrap,body>footer')]:[];
  const before=els.map(e=>e.getBoundingClientRect());
  B.classList.toggle('dock',d);B.classList.toggle('pin',pin);B.style.overflow='';plh();
  els.forEach((e,i)=>{const r=e.getBoundingClientRect(),dx=before[i].left-r.left,dy=pin||B.classList.contains('pin')?before[i].top-r.top:0;if(Math.abs(dx)>1||Math.abs(dy)>1)e.animate([{transform:`translate(${dx}px,${dy}px)`},{transform:'none'}],{duration:600,easing:'cubic-bezier(.22,.7,.2,1)'})})}
@@ -1341,7 +1365,12 @@ addEventListener('keydown',e=>{if(!$('pl').classList.contains('on')||e.ctrlKey||
 (function(){const paint=()=>{if(!loaded)return;const m=new Map(fx.map(f=>[f.id,f]));document.querySelectorAll('#out article[data-id]').forEach(a=>{const f=m.get(a.dataset.id);if(!f)return;{const np=a.querySelector('.nwp');if(np&&!isNew(f))np.remove()}if(f.vid)return;const lv=liveNow(f),aw=awaitHl(f),k=lv?'l':noHl(f)?'n':aw?'a':'p';a.classList.toggle('up',!!notYet(f));{const b=a.querySelector('.hlt'),n=hltBox(f);if(b&&!n)b.remove();else if(b){const fl=b.querySelector('.fill'),m=n.match(/class="fill" style="width:([\d.]+%)/);if(fl&&m)fl.style.width=m[1]}}if(a.dataset.lv===k)return;a.dataset.lv=k;const w=a.querySelector('.tl-when');if(w){w.innerHTML=whenTile(f);return}const r=a.querySelector('.when');if(r){r.innerHTML=whenRow(f);return}const st=a.querySelector('.state');if(st&&aw)st.innerHTML=noHl(f)?NOHL:AWAIT})};setInterval(()=>{if(!document.hidden)paint()},60e3);document.addEventListener('visibilitychange',()=>{if(!document.hidden)paint()})})();
 }
 document.getElementById('chg').addEventListener('toggle',function(e){const b=document.getElementById('chgB');if(!e.target.open||b.dataset.l)return;b.dataset.l=1;fetch('changelog.json').then(r=>r.json()).then(d=>{b.textContent='';d.releases.forEach(r=>{const h=document.createElement('h4');h.textContent='Version '+r.v+' ';const m=document.createElement('small');m.textContent=r.date;h.append(m);const u=document.createElement('ul');r.notes.forEach(n=>{const l=document.createElement('li');l.textContent=n;u.append(l)});b.append(h,u)})}).catch(()=>{b.textContent='Change notes are unavailable.'})});
+<<<<<<< HEAD
 (function(){const t=document.getElementById('vtag');t.textContent='v'+document.getElementById('ver').textContent;if(/\/test(\/|$)/.test(location.pathname)){const b=document.createElement('span');b.className='tbadge';b.textContent='Test site';t.append(b);const f=document.getElementById('ver');f.after(' (test site)')}t.addEventListener('click',e=>{e.preventDefault();const d=document.getElementById('chg');d.open=true;d.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'center'})})})();
+=======
+(function(){const t=document.getElementById('vtag');t.textContent='v'+document.getElementById('ver').textContent;if(/\/test(\/|$)/.test(location.pathname)){const b=document.createElement('span');b.className='tbadge';b.textContent='Test site';t.append(b);const f=document.getElementById('ver');f.after(' (test site)')}t.addEventListener('click',e=>{e.preventDefault();const d=document.getElementById('chg');d.open=true;d.scrollIntoView({behavior:reduceMotion()?'auto':'smooth',block:'center'})})})();
+(function(){const paint=()=>{if(!loaded)return;const m=new Map(fx.map(f=>[f.id,f]));document.querySelectorAll('#out article[data-id]').forEach(a=>{const f=m.get(a.dataset.id);if(!f||f.vid)return;const lv=liveNow(f),aw=awaitHl(f),k=lv?'l':noHl(f)?'n':aw?'a':'p';a.classList.toggle('up',!!notYet(f));{const b=a.querySelector('.hlt'),n=hltBox(f);if(b&&!n)b.remove();else if(b){const fl=b.querySelector('.fill'),m=n.match(/class="fill" style="width:([\d.]+%)/);if(fl&&m)fl.style.width=m[1]}}if(a.dataset.lv===k)return;a.dataset.lv=k;const w=a.querySelector('.tl-when');if(w){w.innerHTML=whenTile(f);return}const r=a.querySelector('.when');if(r){r.innerHTML=whenRow(f);return}const st=a.querySelector('.state');if(st&&aw)st.innerHTML=noHl(f)?NOHL:AWAIT})};setInterval(()=>{if(!document.hidden)paint()},60e3);document.addEventListener('visibilitychange',()=>{if(!document.hidden)paint()})})();
+>>>>>>> origin/test
 
 /* Warning before any external YouTube link: embedding was not allowed, and YouTube's page may show spoilers */
 addEventListener('DOMContentLoaded',()=>{let ytUrl='';const w=document.getElementById('ytw');
