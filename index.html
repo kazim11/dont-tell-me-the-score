@@ -745,6 +745,17 @@ body.pin #src button{min-height:40px;padding:4px 10px;color:var(--ink)}
 body.pin #src .srow b{font:700 12px "Space Mono",ui-monospace,Menlo,monospace}
 body.pin #src .srow span{color:var(--mute)}
 body.pin #src .xl{width:34px;color:var(--mute)}
+@media(min-width:1100px){
+body.dock #pl .top{align-items:flex-start;gap:10px;padding:12px 32px 10px}
+body.dock #pl .top::after{display:block!important;content:"";position:absolute;left:32px;right:32px;bottom:0;height:1px;background:var(--ink);animation:none;transform:none}
+body.dock #pl .top #plT{border-left:4px solid var(--lc,var(--gold));padding-left:10px;white-space:normal;font:500 21px/1.12 "Space Grotesk",system-ui,sans-serif;letter-spacing:-.005em;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+body.dock #pl .top #plT small{display:block;margin:0 0 4px;font:700 10.5px/1.3 "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.16em;color:var(--gold)}
+body.dock #pl .top #close{flex:none;min-width:36px;min-height:36px;width:36px;height:36px;border:1px solid var(--line);background:none;color:var(--mute);border-radius:50%}
+body.dock #pl .top #close svg{width:15px;height:15px}
+body.dock #pl .top #close:hover{color:var(--gold);border-color:var(--gold)}
+body.dock #src .srow.on{background:var(--ink);border-color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.2)}
+body.dock #src .srow.on button,body.dock #src .srow.on b,body.dock #src .srow.on span,body.dock #src .srow.on .xl{color:var(--bg)!important}
+}
 /* Faint club crests behind the glass while a game waits to play (only the two teams' crests: nothing about the result) */
 #cover .crc{position:absolute;top:50%;width:min(30%,130px);aspect-ratio:1;object-fit:contain;transform:translateY(-62%);opacity:.22;filter:blur(1.5px) grayscale(.2);pointer-events:none}
 #crL{left:5%}#crR{right:5%}
@@ -781,7 +792,7 @@ body.pin #src .xl{width:34px;color:var(--mute)}
 <main id="out"></main>
 </div>
 <footer>
-<details id="chg"><summary>Version <span id="ver">1.28.0</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.28.1</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
