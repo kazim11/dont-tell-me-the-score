@@ -622,7 +622,7 @@ body[data-sport]:not([data-sport=""]) .head .vtag{color:rgba(255,255,255,.7)}
 body[data-sport]:not([data-sport=""]) .tools{margin-top:18px}
 /* Home page: tag line, league menu in each league's header colour, coming soon */
 body:not([data-sport]) h1,body[data-sport=""] h1{font-size:clamp(22px,8.8vw,56px);line-height:1.04;margin:12px 0 12px}
-.tg{display:flex;flex-direction:column;justify-content:space-between;flex:1;min-width:0;min-height:3.2em}.tg>span{display:block}
+.tg{display:flex;flex-direction:column;justify-content:space-between;flex:1;min-width:0;min-height:3.2em;padding:.2em 0}.tg>span{display:block}
 /* Tag line, option 2 (Kazim chose 20 Dec): heavy grotesk, serif italic in gold, solid mono tab. Each line has its own font. */
 .tg1{font:700 .9em/1 "Space Grotesk",system-ui,sans-serif;letter-spacing:-.03em;color:var(--ink)}.tg2{font:italic 500 1em/1.05 "Newsreader",Georgia,serif;color:var(--em,var(--gold))}.tg3{margin-top:0;align-self:flex-start;display:block!important;padding:.2em .5em .16em;background:var(--ink);color:var(--bg);font:700 .44em/1.2 "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.14em}
 /* App logo on the home page: sits left of the tag line, as tall as its three lines (Kazim chose B3, 20 Dec) */
@@ -940,7 +940,7 @@ if(window.animOn)document.querySelectorAll('style').forEach(t=>{t.textContent=t.
 </div>
 <footer>
 <details><summary>Animations</summary><p><label class="sw"><input type="checkbox" id="animOn" role="switch">Always play animations</label></p><p id="animNote"></p></details>
-<details id="chg"><summary>Version <span id="ver">1.35.3</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.35.4</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
