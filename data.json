@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T03:50:11Z",
+ "updated": "2026-12-20T15:36:06Z",
  "sports": [
   {
    "key": "laliga",
@@ -150,7 +150,7 @@
    "season": "2026-27",
    "rating": 4,
    "story": "Barcelona visit La Rosaleda as leaders. Table: Málaga are bottom on 5 points, while Barcelona top the league on 45. The biggest gap in the division, first against last. Head-to-head: Last 5 meetings, Málaga won 1, Barcelona won 3, 1 draw. Most recent, March 2018: Barcelona won.",
-   "score": 8.9,
+   "score": 8.0,
    "vid": "LOn1ExSlrKY",
    "vids": [
     {
@@ -189,7 +189,7 @@
    "season": "2026-27",
    "rating": 2,
    "story": "Racing Santander, one of the ten founding clubs of La Liga, travel to the Benito Villamarín. Table: Betis are 4th on 30 points, holding a Champions League place, and Racing are 10th on 20. Head-to-head: Last 5 meetings, Real Betis won 4, 1 draw. Most recent, December 2018: Real Betis won.",
-   "score": 4.6,
+   "score": 4.5,
    "ko": "2026-12-12T20:00:00Z",
    "vids": [
     {
@@ -242,7 +242,7 @@
    "season": "2026-27",
    "rating": 4,
    "story": "Valencia make the trip to the Metropolitano. Table: Atlético are 3rd on 34 points, chasing the top two, and Valencia are 15th on 16, keen to stay clear of the bottom three. Head-to-head: Last 5 meetings, Atlético Madrid won 5. Most recent, May 2026: Atlético Madrid won.",
-   "score": 8.0,
+   "score": 8.9,
    "vid": "q84l-AEDCBU",
    "vids": [
     {
@@ -282,7 +282,7 @@
    "season": "2026-27",
    "rating": 2,
    "story": "Athletic Club travel to Riazor, Deportivo's home on the Atlantic seafront. Table: Deportivo are 12th on 18 points and Athletic 7th on 23, eyeing a European place. Head-to-head: Last 5 meetings, Deportivo La Coruña won 1, Athletic Club won 3, 1 draw. Most recent, April 2018: Deportivo La Coruña won.",
-   "score": 5.3,
+   "score": 5.0,
    "vids": [
     {
      "id": "Y29cR5vm5Co",
@@ -376,9 +376,9 @@
    "week": 16,
    "num": 10,
    "season": "2026-27",
-   "rating": 3,
+   "rating": 2,
    "story": "Monday night closes Matchday 16 in Barcelona. Table: Espanyol are 14th on 17 points and Celta 16th on 13, so both want breathing space above the bottom three. Head-to-head: Last 5 meetings, Espanyol won 3, Celta Vigo won 1, 1 draw. Most recent, February 2026: a draw.",
-   "score": 6.0,
+   "score": 5.9,
    "ko": "2026-12-14T20:00:00Z",
    "vids": [
     {
@@ -416,7 +416,7 @@
    ],
    "vid": "jyed6Cke-VM",
    "rating": 2,
-   "score": 5.9
+   "score": 5.4
   },
   {
    "sport": "laliga",
@@ -474,7 +474,7 @@
    ],
    "vid": "r8jZPhz2x6o",
    "rating": 3,
-   "score": 7.0
+   "score": 6.5
   },
   {
    "sport": "laliga",
@@ -503,7 +503,7 @@
    ],
    "vid": "y4r-IIDVqWY",
    "rating": 3,
-   "score": 6.5
+   "score": 6.0
   },
   {
    "sport": "laliga",
@@ -511,13 +511,23 @@
    "home": "Rayo Vallecano",
    "away": "Málaga",
    "comp": "La Liga",
-   "state": "pre",
+   "state": "done",
    "ko": "2026-12-20T13:00:00Z",
    "id": "laliga-2026-12-20-rayo-vallecano",
    "week": 17,
    "num": 5,
    "season": "2026-27",
-   "story": "Vallecas is a proper neighbourhood ground in working-class Madrid, famous for the wall behind one goal where a stand would normally be. Málaga visit from the Costa del Sol. Table: Rayo are 14th on 18 points. Málaga are in the bottom three, so this is a big one for both ends of the lower half. Head-to-head: Last 5 meetings, Rayo Vallecano won 1, Málaga won 1, 3 drawn. Most recent, February 2021: Málaga won."
+   "story": "Vallecas is a proper neighbourhood ground in working-class Madrid, famous for the wall behind one goal where a stand would normally be. Málaga visit from the Costa del Sol. Table: Rayo are 14th on 18 points. Málaga are in the bottom three, so this is a big one for both ends of the lower half. Head-to-head: Last 5 meetings, Rayo Vallecano won 1, Málaga won 1, 3 drawn. Most recent, February 2021: Málaga won.",
+   "vids": [
+    {
+     "id": "L1D_s0Cr0Pw",
+     "src": "LALIGA EA SPORTS",
+     "len": 195
+    }
+   ],
+   "vid": "L1D_s0Cr0Pw",
+   "rating": 3,
+   "score": 7.0
   },
   {
    "sport": "laliga",
@@ -5153,7 +5163,8 @@
     }
    ],
    "rating": 3,
-   "score": 6.6
+   "score": 6.6,
+   "ko": "2026-12-20T00:00:00Z"
   },
   {
    "sport": "nba",
@@ -5162,13 +5173,20 @@
    "away": "Chicago Bulls",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "asnWxgJ2NTo",
    "id": "nba-2026-12-19-dallas-mavericks",
    "season": "2026-27",
    "story": "Chicago Bulls visit Dallas Mavericks. Records before tip-off: Dallas Mavericks 15-11 and Chicago Bulls 12-15. Head-to-head: First meeting of the season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "asnWxgJ2NTo",
+     "src": "Gametime Highlights",
+     "len": 590
+    }
+   ],
    "rating": 1,
-   "score": 2.4
+   "score": 2.4,
+   "ko": "2026-12-20T01:00:00Z"
   }
  ],
  "teams": {
