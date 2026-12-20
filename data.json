@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T07:25:01Z",
+ "updated": "2026-12-20T07:25:58Z",
  "sports": [
   {
    "key": "laliga",
@@ -558,7 +558,7 @@
    "season": "2026-27",
    "rating": 1,
    "story": "Utah come to the United Center. Records before tip-off: Chicago 10-15 and Utah 7-20, both trying to turn their seasons around. Head-to-head: First meeting of the season.",
-   "score": 2.4,
+   "score": 2.5,
    "vids": [
     {
      "id": "TGowvIyzVUw",
@@ -579,7 +579,7 @@
    "season": "2026-27",
    "rating": 2,
    "story": "Phoenix visit Little Caesars Arena. Records before tip-off: Detroit 15-10, in the East playoff picture, and Phoenix 11-14. Head-to-head: First meeting of the season.",
-   "score": 4.9,
+   "score": 4.8,
    "vid": "nvci52pEHBE",
    "vids": [
     {
@@ -690,7 +690,7 @@
    "season": "2026-27",
    "rating": 3,
    "story": "The Knicks visit Smoothie King Center. Records before tip-off: New Orleans 8-19 and New York 14-12. Head-to-head: First meeting of the season.",
-   "score": 7.7,
+   "score": 7.8,
    "vids": [
     {
      "id": "iPUSkpcsmYg",
@@ -756,7 +756,7 @@
    "season": "2026-27",
    "rating": 2,
    "story": "The Spurs, the league's best team, visit Scotiabank Arena. Records before tip-off: Toronto 10-15 and San Antonio 22-5. Head-to-head: Season series Spurs lead 1-0 before tip-off; Spurs won the last meeting in December 2026.",
-   "score": 5.2,
+   "score": 5.1,
    "vids": [
     {
      "id": "JTYdvfEue0s",
@@ -830,7 +830,7 @@
    ],
    "vid": "JzvfqvC2iMs",
    "rating": 3,
-   "score": 7.3
+   "score": 7.2
   },
   {
    "sport": "nba",
@@ -852,7 +852,7 @@
    ],
    "vid": "7t5YwdWWtf8",
    "rating": 2,
-   "score": 5.4
+   "score": 5.3
   },
   {
    "sport": "nba",
@@ -874,7 +874,7 @@
    ],
    "vid": "S-bAAt7FE9g",
    "rating": 4,
-   "score": 8.6
+   "score": 8.8
   },
   {
    "sport": "nba",
@@ -896,7 +896,7 @@
    ],
    "vid": "eQi3s6WRvfQ",
    "rating": 3,
-   "score": 6.2
+   "score": 6.1
   },
   {
    "sport": "nba",
@@ -940,7 +940,7 @@
    ],
    "vid": "02c6FGAsr1E",
    "rating": 3,
-   "score": 6.5
+   "score": 6.4
   },
   {
    "sport": "nba",
@@ -1006,7 +1006,7 @@
    ],
    "vid": "OhnmYXMV0vE",
    "rating": 2,
-   "score": 5.5
+   "score": 5.4
   },
   {
    "sport": "nba",
@@ -1102,11 +1102,21 @@
    "home": "Charlotte Hornets",
    "away": "Portland Trail Blazers",
    "comp": "NBA",
-   "state": "pre",
+   "state": "done",
    "ko": "2026-12-19T23:00:00Z",
    "id": "nba-2026-12-19-charlotte-hornets",
    "season": "2026-27",
-   "story": "The Portland Trail Blazers visit the Charlotte Hornets. Records on 17 December: Charlotte Hornets 8-17, 14th in the East; Portland Trail Blazers 15-11, 8th in the West. Head-to-head: First meeting of the season."
+   "story": "Portland Trail Blazers visit Charlotte Hornets. Records before tip-off: Charlotte Hornets 9-17 and Portland Trail Blazers 16-11. Head-to-head: First meeting of the season.",
+   "vids": [
+    {
+     "id": "H4KvZtaFKVQ",
+     "src": "Gametime Highlights",
+     "len": 592
+    }
+   ],
+   "vid": "H4KvZtaFKVQ",
+   "rating": 3,
+   "score": 7.3
   },
   {
    "id": "ucl-2026-12-08-viking-fk",
@@ -1643,13 +1653,6 @@
      "id": "1VYo6iQW1wU",
      "src": "Sky Sports Premier League",
      "len": 196
-    }
-   ],
-   "ext": [
-    {
-     "src": "BBC iPlayer",
-     "url": "https://www.bbc.co.uk/iplayer/episode/m0035m4p",
-     "len": 3540
     }
    ]
   },
@@ -2860,7 +2863,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.7,
+   "score": 4.6,
    "ko": "2026-12-04T01:00:00Z"
   },
   {
@@ -2948,7 +2951,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.8,
+   "score": 8.7,
    "ko": "2026-12-06T00:30:00Z"
   },
   {
@@ -3058,7 +3061,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.5,
+   "score": 6.4,
    "ko": "2026-12-06T23:00:00Z"
   },
   {
@@ -3102,7 +3105,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.6,
+   "score": 7.5,
    "ko": "2026-12-07T00:00:00Z"
   },
   {
@@ -3146,7 +3149,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.7,
+   "score": 5.6,
    "ko": "2026-12-08T00:00:00Z"
   },
   {
@@ -3256,7 +3259,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.4,
+   "score": 6.3,
    "ko": "2026-12-09T02:30:00Z"
   },
   {
@@ -3278,7 +3281,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.0,
+   "score": 4.9,
    "ko": "2026-12-11T00:00:00Z"
   },
   {
@@ -3300,7 +3303,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.8,
+   "score": 6.7,
    "ko": "2026-12-11T00:00:00Z"
   },
   {
@@ -3322,7 +3325,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.4,
+   "score": 7.7,
    "ko": "2026-12-11T00:00:00Z"
   },
   {
@@ -3344,7 +3347,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.1,
+   "score": 6.0,
    "ko": "2026-12-11T00:00:00Z"
   },
   {
@@ -3476,7 +3479,7 @@
     }
    ],
    "rating": 1,
-   "score": 3.3,
+   "score": 3.4,
    "ko": "2026-12-11T03:00:00Z"
   },
   {
@@ -3498,7 +3501,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.4,
+   "score": 8.5,
    "ko": "2026-12-11T03:00:00Z"
   },
   {
@@ -3536,7 +3539,7 @@
    "story": "Houston Rockets visit LA Clippers. Records before tip-off: LA Clippers 5-17 and Houston Rockets 18-5. Head-to-head: Second meeting of the season.",
    "vids": [],
    "rating": 1,
-   "score": 3.1,
+   "score": 3.2,
    "ko": "2026-12-11T03:30:00Z"
   },
   {
@@ -3580,7 +3583,7 @@
     }
    ],
    "rating": 1,
-   "score": 3.0,
+   "score": 3.1,
    "ko": "2026-12-12T22:00:00Z"
   },
   {
@@ -3646,7 +3649,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.3,
+   "score": 6.2,
    "ko": "2026-12-13T01:00:00Z"
   },
   {
@@ -3690,7 +3693,7 @@
     }
    ],
    "rating": 1,
-   "score": 2.9,
+   "score": 3.0,
    "ko": "2026-12-13T02:00:00Z"
   },
   {
@@ -3756,7 +3759,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.9,
+   "score": 5.8,
    "ko": "2026-12-13T20:00:00Z"
   },
   {
@@ -3778,7 +3781,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.6,
+   "score": 5.5,
    "ko": "2026-12-13T20:30:00Z"
   },
   {
@@ -3822,7 +3825,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.8,
+   "score": 5.7,
    "ko": "2026-12-13T23:00:00Z"
   },
   {
@@ -3844,7 +3847,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.5,
+   "score": 8.6,
    "ko": "2026-12-14T00:00:00Z"
   },
   {
@@ -3954,7 +3957,7 @@
     }
    ],
    "rating": 1,
-   "score": 3.2,
+   "score": 3.3,
    "ko": "2026-12-15T00:30:00Z"
   },
   {
@@ -3976,7 +3979,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.7,
+   "score": 7.6,
    "ko": "2026-12-15T01:00:00Z"
   },
   {
@@ -4085,8 +4088,8 @@
      "len": 593
     }
    ],
-   "rating": 3,
-   "score": 6.0,
+   "rating": 2,
+   "score": 5.9,
    "ko": "2026-12-15T02:00:00Z"
   },
   {
@@ -4108,7 +4111,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.1,
+   "score": 7.0,
    "ko": "2026-12-15T03:00:00Z"
   },
   {
@@ -4152,7 +4155,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.2,
+   "score": 6.1,
    "ko": "2026-12-16T04:00:00Z"
   },
   {
@@ -5044,16 +5047,11 @@
    "away": "Minnesota Vikings",
    "comp": "NFL",
    "state": "done",
-   "vid": "nH4gM65jvpk",
+   "vid": "RisoEtHJRy0",
    "season": "2026",
    "week": 14,
    "story": "Minnesota Vikings visit Gillette Stadium. Records before kick-off: New England Patriots 7-5 and Minnesota Vikings 9-3.",
    "vids": [
-    {
-     "id": "nH4gM65jvpk",
-     "src": "Miền Nam TV",
-     "len": 796
-    },
     {
      "id": "RisoEtHJRy0",
      "src": "Người Bản Địa ",
@@ -5070,13 +5068,13 @@
      "len": 540
     },
     {
-     "id": "saGAUyMYMSM",
-     "src": "Anel Gomez",
-     "len": 501
+     "id": "0z_-3QEZy9M",
+     "src": "Samodelki Vitmana",
+     "len": 488
     }
    ],
    "rating": 4,
-   "score": 8.9
+   "score": 8.4
   },
   {
    "id": "nfl-2026-12-13-cincinnati-bengals",
@@ -5087,11 +5085,16 @@
    "away": "Kansas City Chiefs",
    "comp": "NFL",
    "state": "done",
-   "vid": "PjUVwtxZ9ac",
+   "vid": "igWkfryB1j0",
    "season": "2026",
    "week": 14,
    "story": "Kansas City Chiefs visit Paycor Stadium. Records before kick-off: Cincinnati Bengals 8-4 and Kansas City Chiefs 9-3.",
    "vids": [
+    {
+     "id": "igWkfryB1j0",
+     "src": "Saeed Lahoria",
+     "len": 1049
+    },
     {
      "id": "PjUVwtxZ9ac",
      "src": "DokPlay",
@@ -5103,18 +5106,18 @@
      "len": 563
     },
     {
+     "id": "xGM_IOho8DE",
+     "src": "DokPlay",
+     "len": 559
+    },
+    {
      "id": "frdBf-DRRls",
      "src": "DokPlay",
      "len": 551
-    },
-    {
-     "id": "S4jeGSkyqSk",
-     "src": "Nguyen Linh",
-     "len": 504
     }
    ],
-   "rating": 4,
-   "score": 8.0
+   "rating": 3,
+   "score": 7.9
   },
   {
    "id": "nfl-2026-12-13-cleveland-browns",
@@ -5125,11 +5128,16 @@
    "away": "Atlanta Falcons",
    "comp": "NFL",
    "state": "done",
-   "vid": "ZlxovmsFOCI",
+   "vid": "9j6kLJ7aST0",
    "season": "2026",
    "week": 14,
    "story": "Atlanta Falcons visit Huntington Bank Field. Records before kick-off: Cleveland Browns 7-5 and Atlanta Falcons 3-9.",
    "vids": [
+    {
+     "id": "9j6kLJ7aST0",
+     "src": "Van Truong Vlog",
+     "len": 665
+    },
     {
      "id": "ZlxovmsFOCI",
      "src": "Van Truong Vlog",
@@ -5174,6 +5182,11 @@
      "len": 570
     },
     {
+     "id": "GUJfHfSRC5s",
+     "src": "Anel Gomez",
+     "len": 569
+    },
+    {
      "id": "InP_Tuez6hk",
      "src": "Hoàng Dũng BN3",
      "len": 527
@@ -5187,11 +5200,6 @@
      "id": "_6Rqh1IpB1w",
      "src": "Hồng Khàn",
      "len": 484
-    },
-    {
-     "id": "xnMYIrNHPXM",
-     "src": "Hồng Khàn",
-     "len": 481
     }
    ],
    "rating": 2,
@@ -5280,8 +5288,8 @@
      "len": 529
     }
    ],
-   "rating": 3,
-   "score": 7.9
+   "rating": 4,
+   "score": 8.0
   },
   {
    "id": "nfl-2026-12-13-philadelphia-eagles",
@@ -5324,7 +5332,7 @@
     }
    ],
    "rating": 1,
-   "score": 3.0
+   "score": 2.6
   },
   {
    "id": "nfl-2026-12-13-washington-commanders",
@@ -5347,7 +5355,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.0
+   "score": 6.5
   },
   {
    "id": "nfl-2026-12-13-carolina-panthers",
@@ -5370,7 +5378,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.5
+   "score": 4.0
   },
   {
    "id": "nfl-2026-12-13-baltimore-ravens",
@@ -5381,13 +5389,19 @@
    "away": "Tampa Bay Buccaneers",
    "comp": "NFL",
    "state": "done",
-   "vid": "",
+   "vid": "BrabRmu_Q3c",
    "season": "2026",
    "week": 14,
    "story": "Tampa Bay Buccaneers visit M&T Bank Stadium. Records before kick-off: Baltimore Ravens 4-8 and Tampa Bay Buccaneers 4-8.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "BrabRmu_Q3c",
+     "src": "Saeed Lahoria",
+     "len": 505
+    }
+   ],
    "rating": 3,
-   "score": 7.0
+   "score": 7.4
   },
   {
    "id": "nfl-2026-12-13-las-vegas-raiders",
@@ -5403,8 +5417,8 @@
    "week": 14,
    "story": "Los Angeles Chargers visit Allegiant Stadium. Records before kick-off: Las Vegas Raiders 5-7 and Los Angeles Chargers 1-11.",
    "vids": [],
-   "rating": 2,
-   "score": 4.0
+   "rating": 1,
+   "score": 3.9
   },
   {
    "id": "nfl-2026-12-13-san-francisco-49ers",
@@ -5438,7 +5452,7 @@
    "story": "New York Giants visit Lumen Field. Records before kick-off: Seattle Seahawks 7-5 and New York Giants 7-4-1.",
    "vids": [],
    "rating": 1,
-   "score": 3.9
+   "score": 3.3
   },
   {
    "id": "nfl-2026-12-13-green-bay-packers",
@@ -5472,7 +5486,7 @@
    "story": "Pittsburgh Steelers visit EverBank Stadium. Records before kick-off: Jacksonville Jaguars 8-4 and Pittsburgh Steelers 8-4.",
    "vids": [],
    "rating": 3,
-   "score": 7.4
+   "score": 7.0
   },
   {
    "id": "nfl-2026-12-17-los-angeles-chargers",
@@ -5489,7 +5503,7 @@
    "story": "San Francisco 49ers visit SoFi Stadium. Records before kick-off: Los Angeles Chargers 2-11 and San Francisco 49ers 12-1.",
    "vids": [],
    "rating": 3,
-   "score": 6.5
+   "score": 6.0
   },
   {
    "id": "nfl-2026-12-19-philadelphia-eagles",
@@ -5499,12 +5513,14 @@
    "home": "Philadelphia Eagles",
    "away": "Seattle Seahawks",
    "comp": "NFL",
-   "state": "pre",
+   "state": "done",
    "vid": "",
    "season": "2026",
    "week": 15,
    "story": "Seattle Seahawks visit Lincoln Financial Field. Records before kick-off: Philadelphia Eagles 4-9 and Seattle Seahawks 8-5.",
-   "vids": []
+   "vids": [],
+   "rating": 2,
+   "score": 4.5
   },
   {
    "id": "nfl-2026-12-19-buffalo-bills",
@@ -5514,12 +5530,14 @@
    "home": "Buffalo Bills",
    "away": "Chicago Bears",
    "comp": "NFL",
-   "state": "pre",
+   "state": "done",
    "vid": "",
    "season": "2026",
    "week": 15,
    "story": "Chicago Bears visit Highmark Stadium. Records before kick-off: Buffalo Bills 11-2 and Chicago Bears 11-2.",
-   "vids": []
+   "vids": [],
+   "rating": 4,
+   "score": 8.9
   },
   {
    "id": "nfl-2026-12-20-green-bay-packers",
@@ -8140,11 +8158,19 @@
    "home": "Dallas Mavericks",
    "away": "Chicago Bulls",
    "comp": "NBA",
-   "state": "pre",
-   "vid": "",
+   "state": "done",
+   "vid": "asnWxgJ2NTo",
    "season": "2026-27",
-   "story": "Chicago Bulls visit American Airlines Center.",
-   "vids": []
+   "story": "Chicago Bulls visit Dallas Mavericks. Records before tip-off: Dallas Mavericks 15-11 and Chicago Bulls 12-15. Head-to-head: First meeting of the season.",
+   "vids": [
+    {
+     "id": "asnWxgJ2NTo",
+     "src": "Gametime Highlights",
+     "len": 590
+    }
+   ],
+   "rating": 1,
+   "score": 2.4
   },
   {
    "id": "nba-2026-12-19-denver-nuggets",
@@ -8154,11 +8180,19 @@
    "home": "Denver Nuggets",
    "away": "Los Angeles Lakers",
    "comp": "NBA",
-   "state": "pre",
-   "vid": "",
+   "state": "done",
+   "vid": "xAwoPpUt_-I",
    "season": "2026-27",
-   "story": "Los Angeles Lakers visit Ball Arena.",
-   "vids": []
+   "story": "Los Angeles Lakers visit Denver Nuggets. Records before tip-off: Denver Nuggets 14-11 and Los Angeles Lakers 21-6. Head-to-head: First meeting of the season.",
+   "vids": [
+    {
+     "id": "xAwoPpUt_-I",
+     "src": "Gametime Highlights",
+     "len": 560
+    }
+   ],
+   "rating": 4,
+   "score": 8.2
   },
   {
    "id": "nba-2026-12-20-brooklyn-nets",
@@ -8481,6 +8515,493 @@
    "season": "2026-27",
    "story": "Dallas Mavericks visit Chase Center.",
    "vids": []
+  },
+  {
+   "id": "laliga-2026-12-20-deportivo",
+   "sport": "laliga",
+   "date": "2026-12-20",
+   "ko": "2026-12-20T20:00:00Z",
+   "home": "Deportivo",
+   "away": "Real Madrid",
+   "comp": "La Liga",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 17,
+   "num": 11,
+   "story": "Real Madrid visit Riazor.",
+   "vids": []
+  },
+  {
+   "id": "nfl-2027-01-10-buffalo-bills",
+   "sport": "nfl",
+   "date": "2027-01-10",
+   "ko": "2027-01-10T05:00:00Z",
+   "home": "Buffalo Bills",
+   "away": "New York Jets",
+   "comp": "NFL",
+   "state": "pre",
+   "vid": "",
+   "season": "2026",
+   "week": 18,
+   "story": "New York Jets visit Highmark Stadium.",
+   "vids": []
+  },
+  {
+   "id": "nfl-2027-01-10-cincinnati-bengals",
+   "sport": "nfl",
+   "date": "2027-01-10",
+   "ko": "2027-01-10T05:00:00Z",
+   "home": "Cincinnati Bengals",
+   "away": "Cleveland Browns",
+   "comp": "NFL",
+   "state": "pre",
+   "vid": "",
+   "season": "2026",
+   "week": 18,
+   "story": "Cleveland Browns visit Paycor Stadium.",
+   "vids": []
+  },
+  {
+   "id": "nfl-2027-01-10-denver-broncos",
+   "sport": "nfl",
+   "date": "2027-01-10",
+   "ko": "2027-01-10T05:00:00Z",
+   "home": "Denver Broncos",
+   "away": "Los Angeles Chargers",
+   "comp": "NFL",
+   "state": "pre",
+   "vid": "",
+   "season": "2026",
+   "week": 18,
+   "story": "Los Angeles Chargers visit Empower Field at Mile High.",
+   "vids": []
+  },
+  {
+   "id": "nfl-2027-01-10-green-bay-packers",
+   "sport": "nfl",
+   "date": "2027-01-10",
+   "ko": "2027-01-10T05:00:00Z",
+   "home": "Green Bay Packers",
+   "away": "Detroit Lions",
+   "comp": "NFL",
+   "state": "pre",
+   "vid": "",
+   "season": "2026",
+   "week": 18,
+   "story": "Detroit Lions visit Lambeau Field.",
+   "vids": []
+  },
+  {
+   "id": "nfl-2027-01-10-indianapolis-colts",
+   "sport": "nfl",
+   "date": "2027-01-10",
+   "ko": "2027-01-10T05:00:00Z",
+   "home": "Indianapolis Colts",
+   "away": "Jacksonville Jaguars",
+   "comp": "NFL",
+   "state": "pre",
+   "vid": "",
+   "season": "2026",
+   "week": 18,
+   "story": "Jacksonville Jaguars visit Lucas Oil Stadium.",
+   "vids": []
+  },
+  {
+   "id": "nfl-2027-01-10-kansas-city-chiefs",
+   "sport": "nfl",
+   "date": "2027-01-10",
+   "ko": "2027-01-10T05:00:00Z",
+   "home": "Kansas City Chiefs",
+   "away": "Las Vegas Raiders",
+   "comp": "NFL",
+   "state": "pre",
+   "vid": "",
+   "season": "2026",
+   "week": 18,
+   "story": "Las Vegas Raiders visit Arrowhead Stadium.",
+   "vids": []
+  },
+  {
+   "id": "nfl-2027-01-10-los-angeles-rams",
+   "sport": "nfl",
+   "date": "2027-01-10",
+   "ko": "2027-01-10T05:00:00Z",
+   "home": "Los Angeles Rams",
+   "away": "Seattle Seahawks",
+   "comp": "NFL",
+   "state": "pre",
+   "vid": "",
+   "season": "2026",
+   "week": 18,
+   "story": "Seattle Seahawks visit SoFi Stadium.",
+   "vids": []
+  },
+  {
+   "id": "nfl-2027-01-10-minnesota-vikings",
+   "sport": "nfl",
+   "date": "2027-01-10",
+   "ko": "2027-01-10T05:00:00Z",
+   "home": "Minnesota Vikings",
+   "away": "Chicago Bears",
+   "comp": "NFL",
+   "state": "pre",
+   "vid": "",
+   "season": "2026",
+   "week": 18,
+   "story": "Chicago Bears visit U.S. Bank Stadium.",
+   "vids": []
+  },
+  {
+   "id": "nfl-2027-01-10-new-england-patriots",
+   "sport": "nfl",
+   "date": "2027-01-10",
+   "ko": "2027-01-10T05:00:00Z",
+   "home": "New England Patriots",
+   "away": "Miami Dolphins",
+   "comp": "NFL",
+   "state": "pre",
+   "vid": "",
+   "season": "2026",
+   "week": 18,
+   "story": "Miami Dolphins visit Gillette Stadium.",
+   "vids": []
+  },
+  {
+   "id": "nfl-2027-01-10-new-orleans-saints",
+   "sport": "nfl",
+   "date": "2027-01-10",
+   "ko": "2027-01-10T05:00:00Z",
+   "home": "New Orleans Saints",
+   "away": "Tampa Bay Buccaneers",
+   "comp": "NFL",
+   "state": "pre",
+   "vid": "",
+   "season": "2026",
+   "week": 18,
+   "story": "Tampa Bay Buccaneers visit Caesars Superdome.",
+   "vids": []
+  },
+  {
+   "id": "nfl-2027-01-10-new-york-giants",
+   "sport": "nfl",
+   "date": "2027-01-10",
+   "ko": "2027-01-10T05:00:00Z",
+   "home": "New York Giants",
+   "away": "Philadelphia Eagles",
+   "comp": "NFL",
+   "state": "pre",
+   "vid": "",
+   "season": "2026",
+   "week": 18,
+   "story": "Philadelphia Eagles visit MetLife Stadium.",
+   "vids": []
+  },
+  {
+   "id": "nfl-2027-01-10-arizona-cardinals",
+   "sport": "nfl",
+   "date": "2027-01-10",
+   "ko": "2027-01-10T05:00:00Z",
+   "home": "Arizona Cardinals",
+   "away": "San Francisco 49ers",
+   "comp": "NFL",
+   "state": "pre",
+   "vid": "",
+   "season": "2026",
+   "week": 18,
+   "story": "San Francisco 49ers visit State Farm Stadium.",
+   "vids": []
+  },
+  {
+   "id": "nfl-2027-01-10-washington-commanders",
+   "sport": "nfl",
+   "date": "2027-01-10",
+   "ko": "2027-01-10T05:00:00Z",
+   "home": "Washington Commanders",
+   "away": "Dallas Cowboys",
+   "comp": "NFL",
+   "state": "pre",
+   "vid": "",
+   "season": "2026",
+   "week": 18,
+   "story": "Dallas Cowboys visit Northwest Stadium.",
+   "vids": []
+  },
+  {
+   "id": "nfl-2027-01-10-carolina-panthers",
+   "sport": "nfl",
+   "date": "2027-01-10",
+   "ko": "2027-01-10T05:00:00Z",
+   "home": "Carolina Panthers",
+   "away": "Atlanta Falcons",
+   "comp": "NFL",
+   "state": "pre",
+   "vid": "",
+   "season": "2026",
+   "week": 18,
+   "story": "Atlanta Falcons visit Bank of America Stadium.",
+   "vids": []
+  },
+  {
+   "id": "nfl-2027-01-10-baltimore-ravens",
+   "sport": "nfl",
+   "date": "2027-01-10",
+   "ko": "2027-01-10T05:00:00Z",
+   "home": "Baltimore Ravens",
+   "away": "Pittsburgh Steelers",
+   "comp": "NFL",
+   "state": "pre",
+   "vid": "",
+   "season": "2026",
+   "week": 18,
+   "story": "Pittsburgh Steelers visit M&T Bank Stadium.",
+   "vids": []
+  },
+  {
+   "id": "nfl-2027-01-10-houston-texans",
+   "sport": "nfl",
+   "date": "2027-01-10",
+   "ko": "2027-01-10T05:00:00Z",
+   "home": "Houston Texans",
+   "away": "Tennessee Titans",
+   "comp": "NFL",
+   "state": "pre",
+   "vid": "",
+   "season": "2026",
+   "week": 18,
+   "story": "Tennessee Titans visit Reliant Stadium.",
+   "vids": []
+  },
+  {
+   "id": "nba-2026-12-23-atlanta-hawks",
+   "sport": "nba",
+   "date": "2026-12-23",
+   "ko": "2026-12-24T00:00:00Z",
+   "home": "Atlanta Hawks",
+   "away": "Detroit Pistons",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "Detroit Pistons visit State Farm Arena.",
+   "vids": []
+  },
+  {
+   "id": "nba-2026-12-23-orlando-magic",
+   "sport": "nba",
+   "date": "2026-12-23",
+   "ko": "2026-12-24T00:00:00Z",
+   "home": "Orlando Magic",
+   "away": "Charlotte Hornets",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "Charlotte Hornets visit Kia Center.",
+   "vids": []
+  },
+  {
+   "id": "nba-2026-12-23-washington-wizards",
+   "sport": "nba",
+   "date": "2026-12-23",
+   "ko": "2026-12-24T00:00:00Z",
+   "home": "Washington Wizards",
+   "away": "Cleveland Cavaliers",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "Cleveland Cavaliers visit Capital One Arena.",
+   "vids": []
+  },
+  {
+   "id": "nba-2026-12-23-boston-celtics",
+   "sport": "nba",
+   "date": "2026-12-23",
+   "ko": "2026-12-24T00:30:00Z",
+   "home": "Boston Celtics",
+   "away": "Portland Trail Blazers",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "Portland Trail Blazers visit TD Garden.",
+   "vids": []
+  },
+  {
+   "id": "nba-2026-12-23-brooklyn-nets",
+   "sport": "nba",
+   "date": "2026-12-23",
+   "ko": "2026-12-24T00:30:00Z",
+   "home": "Brooklyn Nets",
+   "away": "San Antonio Spurs",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "San Antonio Spurs visit Barclays Center.",
+   "vids": []
+  },
+  {
+   "id": "nba-2026-12-23-miami-heat",
+   "sport": "nba",
+   "date": "2026-12-23",
+   "ko": "2026-12-24T00:30:00Z",
+   "home": "Miami Heat",
+   "away": "Chicago Bulls",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "Chicago Bulls visit Kaseya Center.",
+   "vids": []
+  },
+  {
+   "id": "nba-2026-12-23-new-york-knicks",
+   "sport": "nba",
+   "date": "2026-12-23",
+   "ko": "2026-12-24T00:30:00Z",
+   "home": "New York Knicks",
+   "away": "Utah Jazz",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "Utah Jazz visit Madison Square Garden.",
+   "vids": []
+  },
+  {
+   "id": "nba-2026-12-23-philadelphia-76ers",
+   "sport": "nba",
+   "date": "2026-12-23",
+   "ko": "2026-12-24T00:30:00Z",
+   "home": "Philadelphia 76ers",
+   "away": "Houston Rockets",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "Houston Rockets visit Xfinity Mobile Arena.",
+   "vids": []
+  },
+  {
+   "id": "nba-2026-12-23-memphis-grizzlies",
+   "sport": "nba",
+   "date": "2026-12-23",
+   "ko": "2026-12-24T01:00:00Z",
+   "home": "Memphis Grizzlies",
+   "away": "Toronto Raptors",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "Toronto Raptors visit FedExForum.",
+   "vids": []
+  },
+  {
+   "id": "nba-2026-12-23-milwaukee-bucks",
+   "sport": "nba",
+   "date": "2026-12-23",
+   "ko": "2026-12-24T01:00:00Z",
+   "home": "Milwaukee Bucks",
+   "away": "Minnesota Timberwolves",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "Minnesota Timberwolves visit Fiserv Forum.",
+   "vids": []
+  },
+  {
+   "id": "nba-2026-12-23-new-orleans-pelicans",
+   "sport": "nba",
+   "date": "2026-12-23",
+   "ko": "2026-12-24T01:00:00Z",
+   "home": "New Orleans Pelicans",
+   "away": "Oklahoma City Thunder",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "Oklahoma City Thunder visit Smoothie King Center.",
+   "vids": []
+  },
+  {
+   "id": "nba-2026-12-23-phoenix-suns",
+   "sport": "nba",
+   "date": "2026-12-23",
+   "ko": "2026-12-24T02:00:00Z",
+   "home": "Phoenix Suns",
+   "away": "Indiana Pacers",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "Indiana Pacers visit Mortgage Matchup Center.",
+   "vids": []
+  },
+  {
+   "id": "nba-2026-12-23-los-angeles-lakers",
+   "sport": "nba",
+   "date": "2026-12-23",
+   "ko": "2026-12-24T03:00:00Z",
+   "home": "Los Angeles Lakers",
+   "away": "Denver Nuggets",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "Denver Nuggets visit crypto.com Arena.",
+   "vids": []
+  },
+  {
+   "id": "nba-2026-12-23-sacramento-kings",
+   "sport": "nba",
+   "date": "2026-12-23",
+   "ko": "2026-12-24T03:00:00Z",
+   "home": "Sacramento Kings",
+   "away": "Dallas Mavericks",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "Dallas Mavericks visit Golden 1 Center.",
+   "vids": []
+  },
+  {
+   "id": "nba-2026-12-23-la-clippers",
+   "sport": "nba",
+   "date": "2026-12-23",
+   "ko": "2026-12-24T03:30:00Z",
+   "home": "LA Clippers",
+   "away": "Golden State Warriors",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "Golden State Warriors visit Intuit Dome.",
+   "vids": []
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-19",
+   "home": "Atlanta Hawks",
+   "away": "Orlando Magic",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "nmfjkK6CsjM",
+   "id": "nba-2026-12-19-atlanta-hawks",
+   "season": "2026-27",
+   "story": "Orlando Magic visit Atlanta Hawks. Records before tip-off: Atlanta Hawks 16-10 and Orlando Magic 14-12. Head-to-head: Second meeting of the season.",
+   "vids": [
+    {
+     "id": "nmfjkK6CsjM",
+     "src": "Gametime Highlights",
+     "len": 531
+    }
+   ],
+   "rating": 3,
+   "score": 6.5
   }
  ],
  "teams": {
