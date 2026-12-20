@@ -1,0 +1,150 @@
+<!doctype html><html lang="en-GB" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Player opening animations: mock-ups</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4eee3;--card:#fbf7ef;--raise:#fffdf8;--ink:#1d1712;--mute:#574c3d;--faint:#7d7161;--line:rgba(70,48,24,.24);--gold:#94702a;--lg:#c8102e;--h:#a50044;--ease:cubic-bezier(.2,.8,.2,1);--spring:cubic-bezier(.34,1.5,.64,1)}
+[data-theme=dark]{--bg:#1c1c1e;--card:#2c2c2e;--raise:#3a3a3c;--ink:#fff;--mute:#d1d1d6;--faint:#aeaeb2;--line:rgba(255,255,255,.22);--gold:#e3bf6a}
+*{box-sizing:border-box}body{margin:0;background:#8a8378;font:14px/1.4 "Space Mono",monospace;color:var(--ink)}
+header.pg{padding:22px 24px 6px;color:#fff;font-family:"Space Grotesk";display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+header.pg h1{margin:0 auto 0 0;font-size:22px;font-weight:500}
+header.pg button,.rp{font:700 12px "Space Mono";padding:8px 14px;border-radius:99px;border:1px solid #fff;background:none;color:#fff;cursor:pointer;transition:background .2s,color .2s}
+header.pg button:hover,.rp:hover{background:#fff;color:#2a241c}
+.lead{margin:0;padding:0 24px;color:#f1ece3;font-size:12px;max-width:760px}
+.row{display:flex;gap:26px;padding:18px 24px 40px;overflow-x:auto;align-items:flex-start}
+.opt{flex:none;width:390px}.opt>h2{margin:0 0 4px;color:#fff;font:600 17px "Space Grotesk"}.opt>p{margin:0 0 10px;color:#f1ece3;font-size:12px;min-height:66px}
+.bar{display:flex;gap:10px;align-items:center;margin-bottom:10px}.bar small{color:#f1ece3;font-size:11px}
+.ph{width:390px;height:640px;background:var(--bg);border-radius:34px;overflow:hidden;position:relative;box-shadow:0 20px 50px rgba(0,0,0,.35);cursor:pointer;display:flex;flex-direction:column}
+.eb{font:700 10.5px "Space Mono";letter-spacing:.16em;text-transform:uppercase}
+.x{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--mute);flex:none;background:var(--bg)}.x svg{width:15px;height:15px}
+.ar{color:var(--mute);display:grid;place-items:center}.ar svg{width:15px;height:15px}
+.crs{display:flex;gap:5px}.crs i{width:34px;height:34px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 1px 3px rgba(0,0,0,.25)}.crs img{width:24px;height:24px;object-fit:contain}
+
+/* pinned player F. The wrapper grows, so the list is pushed down and nothing overlaps */
+.pw{display:grid;grid-template-rows:1fr;flex:none;position:relative;z-index:2}
+.pin{min-height:0;overflow:hidden;background:var(--bg);box-shadow:0 8px 18px rgba(0,0,0,.18)}
+.pin .in{padding-bottom:12px}
+.hd{padding:12px 16px 0;display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.hd .t{border-left:4px solid var(--lg);padding-left:10px}.hd .eb{color:var(--gold)}
+.hd h3{margin:4px 0 0;font:500 22px/1.1 "Space Grotesk";letter-spacing:-.01em}
+.rule{border-bottom:1px solid var(--ink);margin:10px 16px 0;transform-origin:left}
+.vwrap{margin-top:12px}
+.vid{position:relative;aspect-ratio:16/9;background:var(--h);color:#fff;overflow:hidden}
+.vid::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,rgba(255,255,255,.05) 0 2px,transparent 2px 14px)}
+.vid .crs{position:absolute;left:12px;top:12px}
+.vid .rdy{position:absolute;left:12px;bottom:10px;font:700 10px "Space Mono";letter-spacing:.14em;text-transform:uppercase;opacity:.9}
+.pb{position:absolute;left:50%;top:50%;translate:-50% -50%;width:64px;height:64px;border-radius:50%;background:rgba(255,255,255,.16);display:grid;place-items:center}
+.pb svg.p{width:30px;fill:#fff;transform:translateX(1px)}
+.pb svg.ring{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:#fff;stroke-width:1.5;stroke-dasharray:189;transform:rotate(-90deg)}
+.seg{display:flex;border:1px solid var(--line);border-radius:6px;padding:3px;gap:3px;margin:12px 16px 0}
+.seg div{flex:1;text-align:center;padding:8px 4px;border-radius:4px;font:700 12px "Space Mono"}.seg div span{font-weight:400;font-size:11px;color:var(--mute)}
+.seg .on{background:var(--raise);box-shadow:inset 0 0 0 1px rgba(196,160,82,.5);transform-origin:left}
+.seg .ex{flex:none;width:40px;display:grid;place-items:center}
+
+/* list underneath */
+.lstw{flex:1;overflow:hidden;padding:0 16px}
+.gh{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--ink);padding:14px 0 8px}.gh b{font:500 19px "Space Grotesk"}.gh span{color:var(--mute)}
+.tg{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.tt{border-radius:14px;background:var(--card);box-shadow:0 1px 0 var(--line),0 5px 12px rgba(0,0,0,.14);overflow:hidden}
+.tt .u{height:112px;background:var(--c);color:#fff;padding:8px;display:flex;flex-direction:column;justify-content:space-between;position:relative}
+.tt .u .crs i{width:26px;height:26px}.tt .u .crs img{width:18px;height:18px}
+.tt .u b{font:600 13px/1.15 "Space Grotesk"}
+.tt .u .p{position:absolute;right:8px;bottom:8px;width:38px;height:38px;border-radius:50%;border:1.5px solid #fff;display:grid;place-items:center;background:rgba(255,255,255,.14)}.tt .u .p svg{width:50%;fill:#fff}
+.tt .s{border-top:2px dashed var(--line);margin:0 10px;padding:8px 0 10px;font-size:10px;color:var(--mute)}
+.tt.now{outline:2px solid var(--gold);outline-offset:2px}
+
+/* ---- animations. They only run under .go, so reduced motion shows the finished state ---- */
+@media(prefers-reduced-motion:no-preference){
+.go .pw,.go .pin .in>*,.go .vid,.go .pb,.go .seg,.go .seg .on,.go .rule,.go .vid .crs,.go .ring,.go .hd .t{animation-fill-mode:both}
+@keyframes grow{from{grid-template-rows:0fr}to{grid-template-rows:1fr}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes draw{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes pop{0%{opacity:0;scale:.5}100%{opacity:1;scale:1}}
+@keyframes ringdraw{from{stroke-dashoffset:189}to{stroke-dashoffset:0}}
+@keyframes iris{from{clip-path:circle(0% at 50% 50%)}to{clip-path:circle(75% at 50% 50%)}}
+@keyframes wipe{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes sweep{from{translate:-101% 0}to{translate:0 0}}
+@keyframes drop{0%{transform:translateY(-40px);opacity:0}100%{transform:none;opacity:1}}
+@keyframes thumb{from{transform:scaleX(.001)}to{transform:scaleX(1)}}
+@keyframes tick{0%{outline-offset:2px}50%{outline-offset:6px}100%{outline-offset:2px}}
+
+/* 1 Unfold */
+.a1.go .pw{animation:grow .55s var(--ease)}
+.a1.go .hd{animation:fadeUp .45s .15s var(--ease)}
+.a1.go .rule{animation:draw .5s .25s var(--ease)}
+.a1.go .vwrap{animation:fade .4s .3s var(--ease)}
+.a1.go .pb{animation:pop .45s .5s var(--spring)}
+.a1.go .seg{animation:fadeUp .4s .55s var(--ease)}
+.a1.go .tt.now{animation:tick .6s var(--ease)}
+
+/* 2 Curtain: team colour sweeps across, then stripes, crests and play button arrive */
+.a2.go .pw{animation:grow .35s var(--ease)}
+.a2.go .hd{animation:fade .3s .1s}
+.a2.go .vid{animation:sweep .55s .15s var(--ease)}
+.a2.go .vid::before{animation:fade .5s .55s}
+.a2.go .vid .crs{animation:fadeUp .35s .6s var(--ease)}
+.a2.go .vid .rdy{animation:fade .35s .75s}
+.a2.go .pb{animation:pop .45s .7s var(--spring)}
+.a2.go .seg{animation:fadeUp .35s .7s var(--ease)}
+
+/* 3 Rise in order */
+.a3.go .pw{animation:grow .4s var(--ease)}
+.a3.go .hd .eb{animation:fadeUp .45s .1s var(--ease)}
+.a3.go .hd h3{animation:fadeUp .45s .17s var(--ease)}
+.a3.go .rule{animation:draw .45s .24s var(--ease)}
+.a3.go .vwrap{animation:fadeUp .5s .31s var(--ease)}
+.a3.go .seg{animation:fadeUp .45s .42s var(--ease)}
+.a3.go .pb{animation:pop .4s .55s var(--spring)}
+
+/* 4 Aperture: the picture opens from the centre, play ring draws itself */
+.a4.go .pw{animation:grow .4s var(--ease)}
+.a4.go .hd .t{animation:wipe .5s .15s var(--ease)}
+.a4.go .vid{animation:iris .7s .2s var(--ease)}
+.a4.go .ring{animation:ringdraw .6s .6s var(--ease)}
+.a4.go .pb svg.p{animation:fade .3s .95s}
+.a4.go .seg{animation:fadeUp .4s .65s var(--ease)}
+
+/* 5 Ticket drop: the pinned ticket drops in with a little bounce, the source switch fills in */
+.a5.go .pw{animation:grow .5s var(--spring)}
+.a5.go .pin .in{animation:drop .55s var(--spring)}
+.a5.go .seg .on{animation:thumb .5s .5s var(--ease)}
+.a5.go .seg div:not(.on){animation:fade .4s .7s}
+.a5.go .pb{animation:pop .45s .45s var(--spring)}
+.a5.go .tt.now{animation:tick .7s var(--spring)}
+}
+.note{margin:0;padding:0 24px 30px;color:#f1ece3;font-size:12px}
+@media(max-width:860px){.row{flex-direction:column;align-items:center}}
+@media(max-width:440px){.row{padding:12px 0 30px}.opt{width:100%}.ph{width:100%;border-radius:0}.opt>h2,.opt>p,.bar{padding:0 16px}}
+</style></head><body>
+<header class="pg"><h1>Player opening animations</h1><button id="all">Replay all</button><button id="th">Light / dark</button></header>
+<p class="lead">Five ways for the pinned player (style F) to appear. Tap a phone, or press Replay, to see it again. Each one pushes the games down rather than covering them. The video stays fully covered, with no title shown. If your phone is set to reduce motion, you will see only the finished state.</p>
+<div class="row" id="row"></div>
+<p class="note">Mock-ups only. Nothing in the app has changed.</p>
+<script>
+const X='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>';
+const AR='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></svg>';
+const P='<svg viewBox="0 0 24 24" class="p"><path d="M8 5.2v13.6a1 1 0 0 0 1.5.86l11-6.8a1 1 0 0 0 0-1.72l-11-6.8A1 1 0 0 0 8 5.2z"/></svg>';
+const L=n=>`<i><img src="../logos/teams/laliga-${n}.png" alt=""></i>`;
+const TK=(c,a,b,cl,x,y)=>`<div class="tt ${cl}" style="--c:${c}"><div class="u"><div class="crs">${L(x)}${L(y)}</div><b>${a}<br>v ${b}</b><span class="p"><svg viewBox="0 0 24 24"><path d="M8 5.2v13.6a1 1 0 0 0 1.5.86l11-6.8a1 1 0 0 0 0-1.72l-11-6.8A1 1 0 0 0 8 5.2z"/></svg></span></div><div class="s">WATCH SCORE · hidden</div></div>`;
+const PIN=`<div class="pw"><div class="pin"><div class="in">
+<div class="hd"><div class="t"><span class="eb">La Liga · Matchday 17 · Sat 19 Dec</span><h3>Barcelona v Real Sociedad</h3></div><span class="x">${X}</span></div>
+<div class="rule"></div>
+<div class="vwrap"><div class="vid"><div class="crs">${L('barcelona')}${L('real-sociedad')}</div><div class="pb"><svg class="ring" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30"/></svg>${P}</div><div class="rdy">Ready · 11 min</div></div></div>
+<div class="seg"><div class="on">ESPN UK <span>11 min</span></div><div>LALIGA <span>4 min</span></div><div class="ex"><span class="ar">${AR}</span></div></div>
+</div></div></div>`;
+const LIST=`<div class="lstw"><div class="gh"><b>Sat 19 December</b><span class="eb">4 games</span></div><div class="tg">${TK('#a50044','Barcelona','Real Sociedad','now','barcelona','real-sociedad')}${TK('#c63d2f','Osasuna','Villarreal','','osasuna','villarreal')}${TK('#b8860b','Rayo','Málaga','','rayo-vallecano','malaga')}${TK('#2a4b8d','Getafe','Celta','','getafe','celta-vigo')}</div></div>`;
+const O=[
+['1. Unfold','The player slides open under the header. The headline, rule, video and sources arrive one after another, and the play button pops last. The ticket you tapped gives a small pulse.'],
+['2. Curtain','The ticket colour sweeps across the video area from the left. Then the stripes, crests and play button arrive. Quick and bold.'],
+['3. Rise in order','Kicker, headline, rule, video and sources each rise into place a beat apart, like a magazine page being set. The most calm of the five.'],
+['4. Aperture','The picture opens from the centre like a camera iris, the headline is wiped in, and the play button draws its own ring.'],
+['5. Ticket drop','The ticket drops in with a gentle bounce and the games settle below. The selected source slides out to fill its place in the switch.']];
+row.innerHTML=O.map(([h,p],i)=>`<section class="opt"><h2>${h}</h2><p>${p}</p><div class="bar"><button class="rp">Replay</button><small>or tap the phone</small></div><div class="ph a${i+1}">${PIN}${LIST}</div></section>`).join('');
+function play(ph){ph.classList.remove('go');void ph.offsetWidth;ph.classList.add('go')}
+const phs=[...document.querySelectorAll('.ph')];
+phs.forEach(ph=>{ph.addEventListener('click',()=>play(ph));ph.closest('.opt').querySelector('.rp').addEventListener('click',()=>play(ph))});
+all.onclick=()=>phs.forEach(play);
+th.onclick=()=>{const d=document.documentElement;d.dataset.theme=d.dataset.theme=='dark'?'light':'dark'};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!e.target.dataset.seen){e.target.dataset.seen=1;play(e.target)}}),{threshold:.6});
+phs.forEach(p=>io.observe(p));
+</script></body></html>
