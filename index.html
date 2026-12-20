@@ -11,7 +11,7 @@
 <link rel="apple-touch-icon" href="brand/apple-touch-icon.png">
 <meta name="theme-color" content="#14100d" id="tc">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Score">
-<script>try{const t=JSON.parse(localStorage.getItem("sfh-theme")||"null");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>try{const t=JSON.parse(localStorage.getItem("sfh-theme")||"null");document.documentElement.dataset.theme=t||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark")}catch(e){}</script>
 <meta name="claude:search" content="Don't Tell Me the Score: a personal app-style page for watching La Liga and NBA highlights without seeing scores. Grouped fixture lists by day, team crests, a built-in player that hides titles and thumbnails, warm dark editorial look with serif headlines and brass accents.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://www.youtube.com" crossorigin><link rel="preconnect" href="https://i.ytimg.com"><link rel="preconnect" href="https://www.google.com"><link rel="dns-prefetch" href="https://googlevideo.com"><link rel="preload" href="https://www.youtube.com/iframe_api" as="script" crossorigin>
@@ -715,7 +715,7 @@ nav.tabs .ic .fl{width:18px;height:12px;margin:0}body.menu nav.tabs .ic .fl{widt
 <main id="out"></main>
 </div>
 <footer>
-<details id="chg"><summary>Version <span id="ver">1.23.1</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.23.2</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
@@ -958,10 +958,13 @@ const pos={};let lastR=location.hash;addEventListener('scroll',()=>{pos[lastR]=s
 /* each league is its own space: switching closes and stops the video pane, clears team filters and search, and starts at the top */
 addEventListener('hashchange',()=>{if(cur||$('pl').classList.contains('on'))closeP();opts.teams={};saveOpts();$('q').value='';for(const k in pos)delete pos[k];lastR=location.hash;render();scrollTo(0,0);cur=null});
 addEventListener('resize',segs);
-/* light or dark: dark is the default; the choice is remembered on this device */
-const setMode=t=>{document.documentElement.dataset.theme=t;LS('sfh-theme',t);$('tc').content=t==='light'?'#f4eee3':'#14100d';
+/* light or dark: follows the device setting until you choose; the choice is remembered on this device */
+const setMode=(t,keep)=>{document.documentElement.dataset.theme=t;if(!keep)LS('sfh-theme',t);$('tc').content=t==='light'?'#f4eee3':'#14100d';
  $('mode').setAttribute('aria-label',t==='light'?'Switch to dark mode':'Switch to light mode')};
-setMode(LS('sfh-theme')||'dark');
+const mq=matchMedia('(prefers-color-scheme: light)');
+setMode(LS('sfh-theme')||(mq.matches?'light':'dark'),!LS('sfh-theme'));
+/* with no saved choice, follow the device setting live */
+mq.addEventListener('change',e=>{if(!LS('sfh-theme'))setMode(e.matches?'light':'dark',true)});
 $('mode').addEventListener('click',()=>setMode(document.documentElement.dataset.theme==='light'?'dark':'light'));
 {let qt;$('q').addEventListener('input',()=>{clearTimeout(qt);qt=setTimeout(render,120)})}
 $('showR').addEventListener('change',()=>{opts.showR=$('showR').checked;saveOpts();render()});
