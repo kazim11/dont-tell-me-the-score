@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:56:24Z",
+ "updated": "2026-12-20T18:29:23Z",
  "sports": [
   {
    "key": "laliga",
@@ -1680,8 +1680,8 @@
    "week": 15,
    "story": "AFC Bournemouth visit Emirates Stadium. Table: Arsenal are 1st on 31 points and AFC Bournemouth are 8th on 22. Head-to-head: Last 5 meetings, Arsenal won 2, AFC Bournemouth won 3. Most recent, April 2026: AFC Bournemouth won.",
    "num": 5,
-   "rating": 5,
-   "score": 9.0,
+   "rating": 4,
+   "score": 8.9,
    "vids": [
     {
      "id": "33rDDQhGNB8",
@@ -1742,8 +1742,8 @@
    "week": 15,
    "story": "Nottingham Forest visit Stadium of Light. Table: Sunderland are 17th on 12 points and Nottingham Forest are 15th on 14. Head-to-head: Last 5 meetings, Sunderland won 2, Nottingham Forest won 2, 1 draw. Most recent, April 2026: Nottingham Forest won.",
    "num": 7,
-   "rating": 2,
-   "score": 5.9,
+   "rating": 3,
+   "score": 6.0,
    "vids": [
     {
      "id": "cv8KIaaxmHk",
@@ -1805,7 +1805,7 @@
    "story": "Manchester United visit Selhurst Park. Table: Crystal Palace are 20th on 8 points and Manchester United are 19th on 11. Points matter at the wrong end of the table. Head-to-head: Last 5 meetings, Crystal Palace won 2, Manchester United won 2, 1 draw. Most recent, March 2026: Manchester United won.",
    "num": 9,
    "rating": 3,
-   "score": 7.1,
+   "score": 6.9,
    "vids": [
     {
      "id": "Vb5cnBk47A4",
@@ -1874,7 +1874,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.8,
+   "score": 6.7,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -1967,7 +1967,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.6,
+   "score": 6.3,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -2077,7 +2077,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.9
+   "score": 8.7
   },
   {
    "id": "epl-2026-12-20-arsenal",
@@ -2087,12 +2087,15 @@
    "home": "Arsenal",
    "away": "Manchester United",
    "comp": "Premier League",
-   "state": "pre",
+   "state": "done",
    "vid": "",
    "season": "2026-27",
    "week": 16,
    "story": "Manchester United visit Emirates Stadium. This is a rivalry that defined the Premier League era. Table: Arsenal are 1st on 34 points and Manchester United are 19th on 11. Points matter at the wrong end of the table. Head-to-head: Last 5 meetings, Arsenal won 2, Manchester United won 2, 1 draw. Most recent, January 2026: Manchester United won.",
-   "num": 9
+   "num": 9,
+   "vids": [],
+   "rating": 5,
+   "score": 9.0
   },
   {
    "id": "epl-2026-12-21-chelsea",
@@ -2418,7 +2421,7 @@
    "story": "Crystal Palace visit Stamford Bridge. This is a London derby. Table: Chelsea are 11th on 16 points and Crystal Palace are 20th on 7. Head-to-head: Last 5 meetings, Chelsea won 2, 3 drawn. Most recent, January 2026: Chelsea won.",
    "num": 2,
    "rating": 4,
-   "score": 8.2,
+   "score": 8.0,
    "vids": [
     {
      "id": "KiKsF7pZyp0",
@@ -2476,7 +2479,7 @@
    "story": "Sunderland visit Anfield. Table: Liverpool are 4th on 22 points and Sunderland are 18th on 9. Head-to-head: Last 5 meetings, Liverpool won 3, 2 drawn. Most recent, July 2026: Liverpool won.",
    "num": 4,
    "rating": 3,
-   "score": 7.5,
+   "score": 7.4,
    "vids": [
     {
      "id": "hRdVoQOVDlg",
@@ -2548,7 +2551,7 @@
    "story": "Everton visit Villa Park. Table: Aston Villa are 13th on 15 points and Everton are 10th on 17. Head-to-head: Last 5 meetings, Aston Villa won 2, Everton won 1, 2 drawn. Most recent, January 2026: Everton won.",
    "num": 7,
    "rating": 3,
-   "score": 7.0,
+   "score": 7.2,
    "vids": [
     {
      "id": "TyaZREYiOas",
@@ -2571,8 +2574,8 @@
    "week": 13,
    "story": "Arsenal visit Gtech Community Stadium. This is a London derby. Table: Brentford are 6th on 20 points and Arsenal are 1st on 29. Head-to-head: Last 5 meetings, Arsenal won 3, 2 drawn. Most recent, February 2026: a draw.",
    "num": 8,
-   "rating": 4,
-   "score": 8.0,
+   "rating": 3,
+   "score": 7.9,
    "vids": [
     {
      "id": "l1sh5Wbc97U",
@@ -2595,8 +2598,8 @@
    "week": 13,
    "story": "Manchester United visit St. James' Park. Table: Newcastle United are 12th on 16 points and Manchester United are 19th on 8. Head-to-head: Last 5 meetings, Newcastle United won 3, Manchester United won 2. Most recent, March 2026: Newcastle United won.",
    "num": 9,
-   "rating": 3,
-   "score": 6.0,
+   "rating": 2,
+   "score": 5.9,
    "vids": [
     {
      "id": "ByF7wk7r4pc",
@@ -2644,7 +2647,7 @@
    "story": "Liverpool visit Stamford Bridge. Table: Chelsea are 9th on 19 points and Liverpool are 3rd on 25. Head-to-head: Last 5 meetings, Chelsea won 2, Liverpool won 2, 1 draw. Most recent, October 2026: Liverpool won.",
    "num": 1,
    "rating": 3,
-   "score": 7.3,
+   "score": 7.0,
    "vids": [
     {
      "id": "8iuPVFsovyw",
@@ -2721,7 +2724,7 @@
    "story": "Ipswich Town visit Elland Road. Table: Leeds United are 7th on 20 points and Ipswich Town are 17th on 12. Head-to-head: Last 5 meetings, Leeds United won 3, Ipswich Town won 2. Most recent, December 2023: Leeds United won.",
    "num": 4,
    "rating": 3,
-   "score": 6.4,
+   "score": 6.5,
    "vids": [
     {
      "id": "nx5jTxjOFgQ",
@@ -2798,7 +2801,7 @@
    "story": "Manchester City visit Gtech Community Stadium. Table: Brentford are 6th on 21 points and Manchester City are 2nd on 26. Head-to-head: Last 5 meetings, Manchester City won 4, 1 draw. Most recent, May 2026: Manchester City won.",
    "num": 7,
    "rating": 4,
-   "score": 8.7,
+   "score": 8.4,
    "vids": [
     {
      "id": "yhukQhrH0Qc",
@@ -2822,7 +2825,7 @@
    "story": "Fulham visit Hill Dickinson Stadium. Table: Everton are 13th on 17 points and Fulham are 16th on 12. Head-to-head: Last 5 meetings, Everton won 3, 2 drawn. Most recent, February 2026: Everton won.",
    "num": 8,
    "rating": 4,
-   "score": 8.4,
+   "score": 8.2,
    "vids": [
     {
      "id": "PAmpOJ7VRMA",
@@ -2870,7 +2873,7 @@
    "story": "Arsenal visit Tottenham Hotspur Stadium. This is the North London derby. Table: Tottenham Hotspur are 8th on 19 points and Arsenal are 1st on 30. Head-to-head: Last 5 meetings, Tottenham Hotspur won 1, Arsenal won 4. Most recent, February 2026: Arsenal won.",
    "num": 10,
    "rating": 3,
-   "score": 7.9,
+   "score": 7.6,
    "vids": [
     {
      "id": "duFn_kbPavM",
