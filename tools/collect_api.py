@@ -5,7 +5,7 @@ Rules: a video is kept only if public, embeddable and not region-blocked for GB 
 short ones sit below long ones; fixtures[].vid = the first. No fallback to other channels."""
 import sys, os, json, datetime, re
 here = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, here)
-from ytapi import playlist_ids, details, uk_ok
+from ytapi import playlist_ids, details, uk_ok, embed_ok
 try: BLOCKED = set(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'uk_blocked.json'))))
 except Exception: BLOCKED = set()  # IDs that failed (error 100/101/150) on Kazim's UK device, from uk-check.html
 import find as F
@@ -81,7 +81,7 @@ if __name__ == '__main__':
         if not hits: hits = one_team_fallback(f, pools[f['sport']], d['fixtures'])
         keep = []
         for i, v in hits:
-            if uk_ok(v): keep.append({'id': i, 'src': NICE.get(v['ch'], v['ch']), 'len': v['len']})
+            if uk_ok(v) and (not SRC[f['sport']].get('check_embed') or embed_ok(i)): keep.append({'id': i, 'src': NICE.get(v['ch'], v['ch']), 'len': v['len']})
             else: dropped.setdefault(f['id'], []).append(i)
         keep.sort(key=lambda e: (e['id'] in BLOCKED, -e['len']))  # known-blocked go last; no bypass, they stay listed
         f['vids'] = keep; f['vid'] = keep[0]['id'] if keep else ''

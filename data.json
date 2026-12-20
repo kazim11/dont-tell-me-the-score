@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T00:20:29Z",
+ "updated": "2026-12-20T07:19:58Z",
  "sports": [
   {
    "key": "laliga",
@@ -5044,17 +5044,11 @@
    "away": "Minnesota Vikings",
    "comp": "NFL",
    "state": "done",
-   "vid": "79_H9Smw_rM",
+   "vid": "",
    "season": "2026",
    "week": 14,
    "story": "Minnesota Vikings visit Gillette Stadium. Records before kick-off: New England Patriots 7-5 and Minnesota Vikings 9-3.",
-   "vids": [
-    {
-     "id": "79_H9Smw_rM",
-     "src": "NFL",
-     "len": 722
-    }
-   ],
+   "vids": [],
    "rating": 4,
    "score": 8.9
   },
@@ -5067,17 +5061,11 @@
    "away": "Kansas City Chiefs",
    "comp": "NFL",
    "state": "done",
-   "vid": "iV5xpvlL5TA",
+   "vid": "",
    "season": "2026",
    "week": 14,
    "story": "Kansas City Chiefs visit Paycor Stadium. Records before kick-off: Cincinnati Bengals 8-4 and Kansas City Chiefs 9-3.",
-   "vids": [
-    {
-     "id": "iV5xpvlL5TA",
-     "src": "NFL",
-     "len": 932
-    }
-   ],
+   "vids": [],
    "rating": 4,
    "score": 8.0
   },
@@ -5090,17 +5078,11 @@
    "away": "Atlanta Falcons",
    "comp": "NFL",
    "state": "done",
-   "vid": "cQYWD4QweFY",
+   "vid": "",
    "season": "2026",
    "week": 14,
    "story": "Atlanta Falcons visit Huntington Bank Field. Records before kick-off: Cleveland Browns 7-5 and Atlanta Falcons 3-9.",
-   "vids": [
-    {
-     "id": "cQYWD4QweFY",
-     "src": "NFL",
-     "len": 783
-    }
-   ],
+   "vids": [],
    "rating": 1,
    "score": 2.0
   },
@@ -5113,17 +5095,11 @@
    "away": "Tennessee Titans",
    "comp": "NFL",
    "state": "done",
-   "vid": "RgB7X4e9k64",
+   "vid": "",
    "season": "2026",
    "week": 14,
    "story": "Tennessee Titans visit Ford Field. Records before kick-off: Detroit Lions 9-3 and Tennessee Titans 2-10.",
-   "vids": [
-    {
-     "id": "RgB7X4e9k64",
-     "src": "NFL",
-     "len": 845
-    }
-   ],
+   "vids": [],
    "rating": 2,
    "score": 5.9
   },
@@ -5136,17 +5112,11 @@
    "away": "Chicago Bears",
    "comp": "NFL",
    "state": "done",
-   "vid": "zYtbvkhUhps",
+   "vid": "",
    "season": "2026",
    "week": 14,
    "story": "Chicago Bears visit Hard Rock Stadium. Records before kick-off: Miami Dolphins 1-11 and Chicago Bears 10-2.",
-   "vids": [
-    {
-     "id": "zYtbvkhUhps",
-     "src": "NFL",
-     "len": 919
-    }
-   ],
+   "vids": [],
    "rating": 2,
    "score": 5.4
   },
@@ -5159,17 +5129,11 @@
    "away": "Denver Broncos",
    "comp": "NFL",
    "state": "done",
-   "vid": "jQQeI2wZGxA",
+   "vid": "",
    "season": "2026",
    "week": 14,
    "story": "Denver Broncos visit MetLife Stadium. Records before kick-off: New York Jets 4-8 and Denver Broncos 9-3.",
-   "vids": [
-    {
-     "id": "jQQeI2wZGxA",
-     "src": "NFL",
-     "len": 1087
-    }
-   ],
+   "vids": [],
    "rating": 3,
    "score": 7.9
   },
@@ -5182,17 +5146,11 @@
    "away": "Indianapolis Colts",
    "comp": "NFL",
    "state": "done",
-   "vid": "G7zDEdu1aeo",
+   "vid": "",
    "season": "2026",
    "week": 14,
    "story": "Indianapolis Colts visit Lincoln Financial Field. Records before kick-off: Philadelphia Eagles 4-8 and Indianapolis Colts 3-9.",
-   "vids": [
-    {
-     "id": "G7zDEdu1aeo",
-     "src": "NFL",
-     "len": 764
-    }
-   ],
+   "vids": [],
    "rating": 1,
    "score": 3.0
   },
@@ -5205,17 +5163,11 @@
    "away": "Houston Texans",
    "comp": "NFL",
    "state": "done",
-   "vid": "VXcRodg7YOE",
+   "vid": "",
    "season": "2026",
    "week": 14,
    "story": "Houston Texans visit Northwest Stadium. Records before kick-off: Washington Commanders 5-6-1 and Houston Texans 5-7.",
-   "vids": [
-    {
-     "id": "VXcRodg7YOE",
-     "src": "NFL",
-     "len": 993
-    }
-   ],
+   "vids": [],
    "rating": 3,
    "score": 6.0
   },
@@ -5228,17 +5180,11 @@
    "away": "New Orleans Saints",
    "comp": "NFL",
    "state": "done",
-   "vid": "VaFE-c6bhEA",
+   "vid": "",
    "season": "2026",
    "week": 14,
    "story": "New Orleans Saints visit Bank of America Stadium. Records before kick-off: Carolina Panthers 6-6 and New Orleans Saints 3-9.",
-   "vids": [
-    {
-     "id": "VaFE-c6bhEA",
-     "src": "NFL",
-     "len": 971
-    }
-   ],
+   "vids": [],
    "rating": 2,
    "score": 4.5
   },
@@ -5251,17 +5197,11 @@
    "away": "Tampa Bay Buccaneers",
    "comp": "NFL",
    "state": "done",
-   "vid": "AMUhLubvI1o",
+   "vid": "",
    "season": "2026",
    "week": 14,
    "story": "Tampa Bay Buccaneers visit M&T Bank Stadium. Records before kick-off: Baltimore Ravens 4-8 and Tampa Bay Buccaneers 4-8.",
-   "vids": [
-    {
-     "id": "AMUhLubvI1o",
-     "src": "NFL",
-     "len": 895
-    }
-   ],
+   "vids": [],
    "rating": 3,
    "score": 7.0
   },
@@ -5274,17 +5214,11 @@
    "away": "Los Angeles Chargers",
    "comp": "NFL",
    "state": "done",
-   "vid": "nE0Zjrwqof4",
+   "vid": "",
    "season": "2026",
    "week": 14,
    "story": "Los Angeles Chargers visit Allegiant Stadium. Records before kick-off: Las Vegas Raiders 5-7 and Los Angeles Chargers 1-11.",
-   "vids": [
-    {
-     "id": "nE0Zjrwqof4",
-     "src": "NFL",
-     "len": 896
-    }
-   ],
+   "vids": [],
    "rating": 2,
    "score": 4.0
   },
@@ -5297,17 +5231,11 @@
    "away": "Los Angeles Rams",
    "comp": "NFL",
    "state": "done",
-   "vid": "zxG1F_ojnfU",
+   "vid": "",
    "season": "2026",
    "week": 14,
    "story": "Los Angeles Rams visit Levi's Stadium. Records before kick-off: San Francisco 49ers 11-1 and Los Angeles Rams 7-5.",
-   "vids": [
-    {
-     "id": "zxG1F_ojnfU",
-     "src": "NFL",
-     "len": 780
-    }
-   ],
+   "vids": [],
    "rating": 2,
    "score": 5.0
   },
@@ -5320,17 +5248,11 @@
    "away": "New York Giants",
    "comp": "NFL",
    "state": "done",
-   "vid": "KFD5SqnV2Aw",
+   "vid": "",
    "season": "2026",
    "week": 14,
    "story": "New York Giants visit Lumen Field. Records before kick-off: Seattle Seahawks 7-5 and New York Giants 7-4-1.",
-   "vids": [
-    {
-     "id": "KFD5SqnV2Aw",
-     "src": "NFL",
-     "len": 746
-    }
-   ],
+   "vids": [],
    "rating": 1,
    "score": 3.9
   },
@@ -5360,17 +5282,11 @@
    "away": "Pittsburgh Steelers",
    "comp": "NFL",
    "state": "done",
-   "vid": "6G8pZ_RmFJI",
+   "vid": "",
    "season": "2026",
    "week": 14,
    "story": "Pittsburgh Steelers visit EverBank Stadium. Records before kick-off: Jacksonville Jaguars 8-4 and Pittsburgh Steelers 8-4.",
-   "vids": [
-    {
-     "id": "6G8pZ_RmFJI",
-     "src": "NFL",
-     "len": 694
-    }
-   ],
+   "vids": [],
    "rating": 3,
    "score": 7.4
   },
@@ -5383,17 +5299,11 @@
    "away": "San Francisco 49ers",
    "comp": "NFL",
    "state": "done",
-   "vid": "I7XjR4jjWFE",
+   "vid": "",
    "season": "2026",
    "week": 15,
    "story": "San Francisco 49ers visit SoFi Stadium. Records before kick-off: Los Angeles Chargers 2-11 and San Francisco 49ers 12-1.",
-   "vids": [
-    {
-     "id": "I7XjR4jjWFE",
-     "src": "NFL",
-     "len": 908
-    }
-   ],
+   "vids": [],
    "rating": 3,
    "score": 6.5
   },

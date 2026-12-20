@@ -46,3 +46,16 @@ def uk_ok(v):
     if v['allowed'] is not None and 'GB' not in v['allowed']: return False
     if v['blocked'] and 'GB' in v['blocked']: return False
     return True
+
+_emb = {}
+def embed_ok(vid):
+    """True when YouTube's own embed page says the video can play in an embedded player. The API's 'embeddable' flag is not enough:
+    some owners (the NFL channel) allow it in the API but the player still answers Error 150. Unknown (network error) counts as not ok."""
+    if vid not in _emb:
+        try:
+            req = urllib.request.Request('https://www.youtube-nocookie.com/embed/' + vid, headers={'User-Agent': 'Mozilla/5.0', 'Referer': 'https://kazim11.github.io/'})
+            page = urllib.request.urlopen(req, timeout=30).read().decode('utf-8', 'ignore')
+            _emb[vid] = 'playableInEmbed' in page and 'PlayabilityStatus\\":{\\"status\\":\\"OK' in page
+        except Exception:
+            _emb[vid] = False
+    return _emb[vid]
