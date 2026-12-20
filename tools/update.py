@@ -41,17 +41,19 @@ for f in d['fixtures']:
         t = e['status']['type']
         if t.get('completed'): f['state'] = 'done'; flipped['done'] += 1
         elif t.get('name') == 'STATUS_POSTPONED': f['state'] = 'postponed'; flipped['postponed'] += 1
-# 1b. new football fixtures for the next 3 weeks
+# 1b. upcoming fixtures: football for the next 60 days, NBA for the next 3 days (full runs only)
 sys.path.insert(0, here); import football
 added = {}
 for sp in (() if FAST else ('epl', 'laliga', 'ucl')):
-    new = football.build(d['fixtures'], sp, datetime.date.today(), datetime.date.today() + datetime.timedelta(days=21))
+    new = football.build(d['fixtures'], sp, datetime.date.today(), datetime.date.today() + datetime.timedelta(days=60))
     d['fixtures'] += new; added[sp] = len(new)
 import nfl  # NFL: new fixtures for the next 3 weeks (US Eastern dates) and 'records before kick-off' once earlier weeks are final
 if not FAST:
     et0 = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=5)).date()
     new = nfl.build(d['fixtures'], et0, et0 + datetime.timedelta(days=21)); d['fixtures'] += new; added['nfl'] = len(new)
     added['nfl stories'] = nfl.refresh_stories(d['fixtures'])
+json.dump(d, open(data, 'w'), ensure_ascii=False, indent=1)
+if not FAST: n = football.build_nba_upcoming(d['fixtures']); d['fixtures'] += n; added['nba'] = len(n)
 json.dump(d, open(data, 'w'), ensure_ascii=False, indent=1)
 print('finished', flipped['done'], 'postponed', flipped['postponed'], 'kick-off times filled', kos, 'new football fixtures', added)
 

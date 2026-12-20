@@ -14,12 +14,13 @@
 <script>try{const t=JSON.parse(localStorage.getItem("sfh-theme")||"null");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <meta name="claude:search" content="Don't Tell Me the Score: a personal app-style page for watching La Liga and NBA highlights without seeing scores. Grouped fixture lists by day, team crests, a built-in player that hides titles and thumbnails, warm dark editorial look with serif headlines and brass accents.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://www.youtube.com" crossorigin><link rel="preconnect" href="https://i.ytimg.com"><link rel="preconnect" href="https://www.google.com"><link rel="dns-prefetch" href="https://googlevideo.com"><link rel="preload" href="https://www.youtube.com/iframe_api" as="script" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=Newsreader:ital,wght@1,500&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;
---bg:#14100d;--card:#1c1714;--raise:#231d18;--ink:#eee4d3;--mute:#a3957f;--faint:#6f6354;
---line:rgba(214,190,150,.12);--fill:rgba(214,190,150,.07);--hover:rgba(214,190,150,.04);
---glass:rgba(20,16,13,.82);--gold:#c4a052;--brass:#b08d47;--ox:#7a2a26;--ok:#7f9a6a;--focus:#c4a052;
+--bg:#2b2825;--card:#37332f;--raise:#413c37;--ink:#f7f0e3;--mute:#d2c6b1;--faint:#a89d8a;
+--line:rgba(236,214,176,.22);--fill:rgba(236,214,176,.11);--hover:rgba(236,214,176,.07);
+--glass:rgba(43,40,37,.86);--gold:#d6b160;--brass:#b08d47;--ox:#7a2a26;--ok:#7f9a6a;--focus:#c4a052;
 --r:6px;--ease:cubic-bezier(.25,.6,.3,1);--c:var(--gold)}
 :root[data-theme=light]{color-scheme:light;
 --bg:#f4eee3;--card:#fbf7ef;--raise:#fffdf8;--ink:#1d1712;--mute:#6b5f50;--faint:#968a78;
@@ -970,7 +971,7 @@ $('out').addEventListener('click',e=>{const fb=e.target.closest('[data-fold]');i
  const p=e.target.closest('[data-play]');if(p){openPlayer(p.dataset.play);return}
  const t=e.target.closest('.tick');if(t){const id=t.dataset.t;setW(id,!watched.has(id));return}
  const v=e.target.closest('[data-rv]');if(v){showT.add(v.dataset.rv);render()}});
-let refocus=false;setTimeout(()=>{try{api()}catch(e){}},300);let lastLoad=Date.now();const reload=()=>{if(document.hidden||Date.now()-lastLoad<60e3)return;lastLoad=Date.now();load()};addEventListener('focus',()=>{if(!refocus)reload()});document.addEventListener('visibilitychange',reload);setInterval(reload,15*60e3);render();load();
+let refocus=false;try{api()}catch(e){}let lastLoad=Date.now();const reload=()=>{if(document.hidden||Date.now()-lastLoad<60e3)return;lastLoad=Date.now();load()};addEventListener('focus',()=>{if(!refocus)reload()});document.addEventListener('visibilitychange',reload);setInterval(reload,15*60e3);render();load();
 
 /* ---- player: YouTube's own controls, title and suggestions are always hidden ---- */
 let player=null,apiReady=null,cur=null,playing=false,curVid=null;

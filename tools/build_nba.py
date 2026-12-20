@@ -24,6 +24,8 @@ while day <= b:
             tail = 'First meeting of the season.' if m == 0 else ('Second meeting of the season.' if m == 1 else f'Meeting number {m + 1} this season.')
             story = f"{wn} visit {hn}. Records before tip-off: {hn} {r(hn)} and {wn} {r(wn)}. Head-to-head: {tail}"
             fid = f"nba-{day.isoformat()}-{slug_of(h['team'])}"
+            ex = next((f for f in d['fixtures'] if f['id'] == fid), None)
+            if ex is not None and 'Records before tip-off' not in ex.get('story', ''): ex['story'] = story  # fill in the records story
             if fid not in have:
                 out.append({'sport': 'nba', 'date': day.isoformat(), 'home': hn, 'away': wn, 'comp': 'NBA', 'state': 'done', 'vid': '',
                             'id': fid, 'season': '2026-27', 'story': story, 'vids': []})
