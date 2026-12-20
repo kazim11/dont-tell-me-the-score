@@ -2,10 +2,10 @@
 import sys, json, re
 old, new = (json.load(open(p)) for p in sys.argv[1:3])
 bad = []
-if set(old) - set(new) or set(new) - set(old) - {'motd'}: bad.append('top-level keys changed')
+if set(old) - set(new) or set(new) - set(old) - {'motd', 'hl'}: bad.append('top-level keys changed')
 for x in new.get('motd', []):
     if not ({'url', 'len', 'date', 'expires'} <= set(x) <= {'url', 'len', 'date', 'expires', 'live'}) or not x['url'].startswith('https://www.bbc.co.uk/iplayer/episode/'): bad.append('bad Match of the Day entry')
-keys = set().union(*[set(f) for f in old['fixtures']]) | {'ext'}
+keys = set().union(*[set(f) for f in old['fixtures']]) | {'ext', 'big'}
 oldf = {f['id']: f for f in old['fixtures']}; newf = {f['id']: f for f in new['fixtures']}
 if any(oldf[i]['state'] != 'pre' for i in set(oldf) - set(newf)): bad.append('a played game was removed')  # moved or cancelled upcoming games may go
 if old.get('sports') != new.get('sports') or old.get('teams') != new.get('teams'): bad.append('sports or teams changed')
@@ -14,7 +14,9 @@ for i, f in newf.items():
     for x in f.get('ext', []):
         if not re.fullmatch(r'https://www\.bbc\.co\.uk/iplayer/episode/\w+|https://www\.youtube\.com/watch\?v=[\w-]{11}', str(x.get('url', ''))) or not set(x) <= {'src', 'url', 'len'}: bad.append('bad external link')
     if set(f) - keys: bad.append('unknown field in a fixture')
+    if any(not set(x) <= {'id', 'src', 'len', 'pub'} or ('pub' in x and not re.fullmatch(r'\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ', str(x['pub']))) for x in f.get('vids', [])): bad.append('bad video entry')
     if f['state'] not in ('pre', 'done', 'postponed'): bad.append('bad state')
+    if 'big' in f and f['big'] != 1: bad.append('bad big mark')
     o = oldf.get(i)
     if o is None or o.get('story') != f.get('story'):
         if WORDS.search(f.get('story', '')): bad.append('result wording in a story')

@@ -1,0 +1,102 @@
+"""Spoiler-free 'big game' mark for games not yet played or in progress. Usage: python3 -I tools/hype.py data.json
+Uses only information known before kick-off: league table, recent form string, goals for and against per game,
+derbies, club prestige, national TV (the stakes number from score.py). Never reads a score, clock or event.
+Sets fixture field big=1 on roughly the top 12% of the next 14 days of games per league, at most 2 per matchweek.
+Prints counts only."""
+import json, sys, os, datetime
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import score as S
+
+SHARE, CAP, WINDOW_DAYS, MIN_STAKES = .12, 2, 14, 50
+FOOT = {"laliga": "esp.1", "epl": "eng.1", "ucl": "uefa.champions"}
+
+def pct(v):
+    n = len(v)
+    return [100.0 * (sum(1 for y in v if y < x) + .5 * sum(1 for y in v if y == x)) / n for x in v]
+
+def stands(code):
+    d = S.get(f"{S.STAND}/soccer/{code}/standings")
+    return {e["team"]["id"]: {s["name"]: s.get("value") for s in e["stats"]}
+            for ch in d.get("children", [d]) for e in ch["standings"]["entries"]}
+
+def form_ppg(c):
+    f = c.get("form") or ""
+    return sum({"W": 3, "D": 1}.get(ch, 0) for ch in f) / max(len(f), 1)
+
+def day(s): return datetime.date.fromisoformat(s)
+
+def candidates(data, today):
+    end = today + datetime.timedelta(days=WINDOW_DAYS)
+    out = {}
+    for f in data["fixtures"]:
+        if f["state"] == "pre" and not f.get("vid") and today - datetime.timedelta(days=1) <= day(f["date"]) <= end:
+            out.setdefault(f["sport"], []).append(f)
+    return out
+
+def football(sport, fx, today):
+    code = FOOT[sport]; table = S.league_table(code); st = stands(code)
+    events = []
+    for date in sorted({f['date'] for f in fx}):
+        events += S.get(f"{S.API}/soccer/{code}/scoreboard?dates={date.replace('-', '')}").get('events', [])
+    by = {}
+    for f in fx: by.setdefault(f["id"].split("-", 4)[4], []).append(f)
+    rows = []
+    for ev in events:
+        comp = ev["competitions"][0]
+        h, a = sorted(comp["competitors"], key=lambda c: c["homeAway"] != "home")
+        d = datetime.datetime.fromisoformat(ev["date"].replace("Z", "+00:00")).date()
+        f = next((x for x in by.get(S.team_slug(h["team"]), []) if abs((day(x["date"]) - d).days) <= 1), None)
+        sh, sa = st.get(h["id"]), st.get(a["id"])
+        if not f or not sh or not sa: continue
+        stakes, _ = S.soccer_score(dict(comp, details=[]), table, sport)
+        g = lambda s: (s["pointsFor"] + s["pointsAgainst"]) / max(s["gamesPlayed"], 1)
+        rows.append((f, stakes, g(sh) + g(sa), form_ppg(h) + form_ppg(a)))
+    return rows
+
+def pick(rows):
+    """rows: (fixture, stakes, goal expectancy, form). Returns ids marked big."""
+    if not rows: return set()
+    G, F = pct([r[2] for r in rows]), pct([r[3] for r in rows])
+    H = [(.5 * r[1] + .35 * g + .15 * f, r[0], r[1]) for r, g, f in zip(rows, G, F)]
+    H.sort(key=lambda x: -x[0])
+    n = max(1, round(len(H) * SHARE)); per = {}; out = set()
+    for h, f, stakes in H:
+        if len(out) >= n: break
+        if stakes < MIN_STAKES: continue
+        k = (f.get("week") or f["date"])
+        if per.get(k, 0) >= CAP: continue
+        per[k] = per.get(k, 0) + 1; out.add(f["id"])
+    return out
+
+def stakes_only(sport, fx):
+    """NBA and NFL: stakes only (records, rivalries, marquee teams, national TV, playoffs)."""
+    rows = []
+    if sport == "nba":
+        for date in sorted({f["date"] for f in fx}):
+            for ev in S.get(f"{S.API}/basketball/nba/scoreboard?dates={date.replace('-', '')}").get("events", []):
+                h = next(c for c in ev["competitions"][0]["competitors"] if c["homeAway"] == "home")
+                f = next((x for x in fx if x["id"] == f"nba-{date}-{S.team_slug(h['team'])}"), None)
+                if f: rows.append((f, S.nba_score(ev, stakes_only=True)[0], 0, 0))
+    return rows
+
+def main():
+    path = sys.argv[1]; data = json.load(open(path)); today = datetime.date.today()
+    cand = candidates(data, today); big = set(); counts = {}
+    for sport, fx in cand.items():
+        try:
+            rows = football(sport, fx, today) if sport in FOOT else stakes_only(sport, fx)
+        except Exception as e:
+            print("hype skipped for", sport, type(e).__name__); continue
+        if sport not in FOOT:
+            ids = pick([(r[0], r[1], r[1], r[1]) for r in rows])
+        else: ids = pick(rows)
+        big |= ids; counts[sport] = (len(rows), len(ids))
+    for f in data["fixtures"]:
+        if f["id"] in big: f["big"] = 1
+        elif f["state"] != "pre" or f.get("vid") or day(f["date"]) < today - datetime.timedelta(days=1): f.pop("big", None)
+        elif f["sport"] in cand and f["id"] in {x["id"] for x in cand[f["sport"]]} and f["sport"] in counts: f.pop("big", None)
+    json.dump(data, open(path, "w"), ensure_ascii=False, indent=1)
+    print("big game marks (games considered, marked):", counts)
+
+if __name__ == "__main__":
+    main()

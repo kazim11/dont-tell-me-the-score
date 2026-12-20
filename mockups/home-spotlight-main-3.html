@@ -1,0 +1,1346 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head><base href="../">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<script>if(Math.min(screen.width,screen.height)<=500)document.querySelector('meta[name=viewport]').content="width=device-width,initial-scale=.9,viewport-fit=cover"</script>
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Don't Tell Me the Score</title>
+<link rel="icon" type="image/png" sizes="32x32" href="brand/favicon-32.png">
+<link rel="apple-touch-icon" href="brand/apple-touch-icon.png">
+<meta name="theme-color" content="#1c1c1e" id="tc">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Score">
+<script>try{const t=JSON.parse(localStorage.getItem("sfh-theme")||"null");document.documentElement.dataset.theme=t||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark")}catch(e){}</script>
+<meta name="claude:search" content="Don't Tell Me the Score: a personal app-style page for watching La Liga and NBA highlights without seeing scores. Grouped fixture lists by day, team crests, a built-in player that hides titles and thumbnails, warm dark editorial look with serif headlines and brass accents.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://www.youtube.com">
+<link rel="dns-prefetch" href="https://i.ytimg.com">
+<link rel="preload" href="https://www.youtube.com/iframe_api" as="script">
+
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=Newsreader:ital,wght@1,500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;
+--bg:#1c1c1e;--card:#2c2c2e;--raise:#3a3a3c;--ink:#ffffff;--mute:#d1d1d6;--faint:#aeaeb2;
+--line:rgba(255,255,255,.22);--fill:rgba(255,255,255,.12);--hover:rgba(255,255,255,.07);
+--glass:rgba(28,28,30,.86);--gold:#e3bf6a;--brass:#b08d47;--ox:#7a2a26;--ok:#7f9a6a;--focus:#c4a052;
+--r:6px;--ease:cubic-bezier(.25,.6,.3,1);--c:var(--gold)}
+:root[data-theme=light]{color-scheme:light;
+--bg:#f4eee3;--card:#fbf7ef;--raise:#fffdf8;--ink:#1d1712;--mute:#6b5f50;--faint:#968a78;
+--line:rgba(70,48,24,.14);--fill:rgba(70,48,24,.06);--hover:rgba(70,48,24,.035);
+--glass:rgba(244,238,227,.86);--gold:#94702a;--brass:#a8843e;--ok:#4f7a3c;--focus:#94702a}
+:root[data-theme=light] .seg .thumb{box-shadow:inset 0 0 0 1px rgba(148,112,42,.45),0 1px 2px rgba(70,48,24,.08)}
+:root[data-theme=light] .sw input::after{background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.2)}
+:root[data-theme=light] .sw input:checked::after{background:var(--gold)}
+:root[data-theme=light] .watch{color:#fbf7ef}
+:root[data-theme=light] .fire.r5{color:#1d6785;background:rgba(29,103,133,.09)}
+:root[data-theme=light] .fire.r4{color:#a8402c;background:rgba(168,64,44,.08)}
+:root[data-theme=light] .fire.r3{color:#94702a}
+:root[data-theme=light] .fire.r2{color:#5d6d38}
+:root[data-theme=light] .fire.r1{color:#7d7262}
+:root[data-theme=light] .lg{background:#fff}
+.mode{flex:none;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:none;color:var(--mute);display:grid;place-items:center;cursor:pointer;transition:color .3s var(--ease),border-color .3s var(--ease)}
+.mode svg{width:16px;height:16px}
+.mode .sun{display:none}:root[data-theme=light] .mode .sun{display:block}:root[data-theme=light] .mode .moon{display:none}
+@media(hover:hover){.mode:hover{color:var(--gold);border-color:var(--gold)}}
+.right{display:flex;align-items:center;gap:22px}
+body{transition:background-color .4s var(--ease),color .4s var(--ease)}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Space Mono",ui-monospace,Menlo,monospace;-webkit-font-smoothing:antialiased;overflow-x:clip;
+ background-image:radial-gradient(1200px 500px at 50% -200px,rgba(176,141,71,.10),transparent 70%)}
+h1,h2,.t b,.lr .tx b,#pl .top b{font-family:"Space Grotesk",system-ui,sans-serif}
+button,input{font:inherit;color:inherit}a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--focus);outline-offset:3px;border-radius:4px}
+::selection{background:var(--brass);color:#14100d}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px}
+
+/* masthead */
+.bar{position:sticky;top:0;z-index:5;background:var(--glass);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:60px}
+.brand{display:flex;align-items:center;gap:11px}
+.appicon{width:38px;height:38px;flex:none;border-radius:10px;background:var(--ink);display:grid;place-items:center;box-shadow:0 1px 2px rgba(0,0,0,.25),inset 0 0 0 .5px rgba(255,255,255,.08)}
+.appicon .mark{width:28px;height:auto;color:var(--bg)}
+.appicon .mark circle{fill:#c9a227}
+.brand span{white-space:nowrap}
+.brand span{font:500 18px/1 "Space Grotesk",system-ui,sans-serif;letter-spacing:.01em}.brand em{color:var(--em,var(--gold))}:root[data-theme=light]{--em:#7a5a1a}
+.mini{display:block;flex:0 1 auto;min-width:0;max-width:42vw;text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font:500 16px "Space Grotesk",system-ui,sans-serif;font-style:italic;color:var(--mute);opacity:0;transition:opacity .3s var(--ease)}
+.bar.lt .mini{opacity:1}
+@media(max-width:640px){.bar.lt .brand span:not(.appicon){display:none}.mini{font-size:15px;max-width:60vw}}
+nav.top{display:flex;gap:22px}
+.brand{flex:none}nav.top a{white-space:nowrap;flex:none}
+nav.top a{position:relative;padding:6px 0;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);transition:color .3s var(--ease)}
+nav.top a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--gold);transform:scaleX(0);transition:transform .35s var(--ease)}
+nav.top a[aria-current=page]{color:var(--ink)}nav.top a[aria-current=page]::after{transform:none}
+nav.top a:not([aria-current]):hover{color:var(--ink)}
+nav.tabs{display:none}
+@media(max-width:640px){
+ nav.top{display:none}
+ nav.tabs{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--glass);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-top:1px solid var(--line);padding:8px 8px calc(8px + env(safe-area-inset-bottom))}
+ nav.tabs a{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;font-size:10px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+ nav.tabs a[aria-current=page]{color:var(--gold)}
+ nav.tabs .ic{width:24px;height:24px;display:grid;place-items:center}
+ nav.tabs .ic img{width:20px;height:20px;object-fit:contain;filter:grayscale(1) brightness(1.6);opacity:.45}
+ nav.tabs a[aria-current=page] .ic img{filter:none;opacity:1}
+ nav.tabs .ic svg{width:21px;height:21px}
+ body{padding-bottom:84px}
+ .brand span{font-size:16px}
+ 
+}
+@media(max-width:360px){.brand span{font-size:14px}.wrap{padding:0 16px}}
+
+/* large title, editorial */
+.head{padding:40px 0 14px;border-bottom:1px solid var(--line)}
+.eyebrow{font-size:11px;font-weight:600;color:var(--gold);letter-spacing:.18em;text-transform:uppercase}
+h1{display:flex;align-items:center;gap:14px;font-size:clamp(38px,7vw,54px);line-height:1.02;font-weight:500;letter-spacing:-.015em;margin:10px 0 10px}
+h1 .lg{width:46px;height:46px;flex:none}
+.sub{color:var(--mute);font-size:15px;margin:0}
+.sub b{color:var(--ink);font-weight:600}
+
+/* toolbar */
+.tools{display:grid;gap:12px;margin:20px 0 0}
+.row1{display:flex;gap:12px;align-items:center}
+.seg{display:flex;flex:1;border:1px solid var(--line);border-radius:var(--r);padding:3px;position:relative}
+.seg button{flex:1;border:0;background:none;padding:7px 8px;border-radius:4px;font-size:13px;font-weight:600;letter-spacing:.02em;color:var(--mute);cursor:pointer;position:relative;z-index:1;transition:color .3s var(--ease)}
+.seg button[aria-pressed=true]{color:var(--ink)}
+.seg button:not([aria-pressed=true]):hover{color:var(--ink)}
+.seg .thumb{position:absolute;top:3px;bottom:3px;left:3px;border-radius:4px;background:var(--raise);box-shadow:inset 0 0 0 1px rgba(196,160,82,.35);transition:transform .4s var(--ease),width .4s var(--ease)}
+.search{position:relative;flex:1}
+.search input{width:100%;height:38px;border:1px solid var(--line);border-radius:var(--r);background:transparent;padding:0 12px 0 34px;font-size:15px;transition:border-color .3s}
+.search input:focus{border-color:rgba(196,160,82,.5);outline:none}
+.search input::placeholder{color:var(--faint)}
+.search svg{position:absolute;left:11px;top:50%;translate:0 -50%;width:15px;height:15px;color:var(--faint)}
+.sw{display:flex;align-items:center;gap:9px;font-size:13px;font-weight:600;color:var(--mute);cursor:pointer;white-space:nowrap;user-select:none}
+.sw input{appearance:none;margin:0;width:38px;height:22px;border-radius:99px;background:var(--fill);position:relative;cursor:pointer;transition:background .3s var(--ease);box-shadow:inset 0 0 0 1px var(--line)}
+.sw input::after{content:"";position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:var(--mute);transition:transform .3s var(--ease),background .3s}
+.sw input:checked{background:rgba(196,160,82,.25)}.sw input:checked::after{transform:translateX(16px);background:var(--gold)}
+.sw:has(:checked){color:var(--ink)}
+.sort{display:flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--faint)}
+.sort .seg{flex:none}.sort .seg button{padding:4px 14px;font-size:12px;text-transform:none;letter-spacing:.02em}
+.sort[hidden]{display:none}
+
+/* sections: newspaper-style kicker over a hairline */
+.grp{margin-top:34px}
+.gh{display:flex;justify-content:space-between;align-items:baseline;padding:0 0 10px;border-bottom:1px solid var(--ink);margin-bottom:0}
+.gh h2{font-size:22px;font-weight:500;margin:0;letter-spacing:-.005em}
+.gh small{font-size:11px;color:var(--mute);font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+.list{border-bottom:1px solid var(--line)}
+
+/* fixture row */
+.m{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;align-items:center;padding:18px 4px;transition:background .4s var(--ease)}
+.m+.m,.lr+.lr{border-top:1px solid var(--line)}
+.t{display:grid;gap:6px}
+.t div{display:flex;align-items:center;gap:11px}
+.t b{font-size:20px;font-weight:500;letter-spacing:-.005em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cr{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font:600 9px "Space Mono",ui-monospace,Menlo,monospace;font-style:normal;background:var(--fill);color:var(--mute);overflow:hidden;letter-spacing:.04em}
+.cr img{width:100%;height:100%;object-fit:contain}
+.cr.img{background:none}
+.meta{grid-column:1;display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);margin-top:6px}
+.meta .dot::before{content:"";display:inline-block;width:3px;height:3px;border-radius:50%;background:var(--faint);vertical-align:middle;margin:-2px 10px 0 0}
+.meta .lgm{display:inline-flex;align-items:center;gap:6px;color:var(--gold)}
+.meta .lgm img{width:13px;height:13px;object-fit:contain}
+.acts{grid-row:1/3;grid-column:2;display:flex;align-items:center;gap:10px}
+.m.w .t b{color:var(--faint)}
+.when{text-align:right;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);line-height:1.4}
+.when b{display:block;font:500 20px "Space Grotesk",system-ui,sans-serif;letter-spacing:0;color:var(--ink);font-variant-numeric:tabular-nums}
+.state{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);white-space:nowrap}
+
+.watch{display:inline-flex;align-items:center;gap:8px;height:38px;padding:0 18px 0 15px;border:1px solid var(--gold);border-radius:99px;background:var(--gold);color:#17120e;font-weight:600;font-size:13px;letter-spacing:.04em;cursor:pointer;transition:background .35s var(--ease),color .35s var(--ease),border-color .35s var(--ease)}
+.watch svg{width:10px;height:10px;fill:currentColor}
+.tick{height:38px;padding:0 14px 0 12px;border-radius:99px;border:1px solid var(--line);background:none;color:var(--mute);display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:600;letter-spacing:.04em;white-space:nowrap;cursor:pointer;transition:border-color .35s var(--ease),color .35s var(--ease),background .35s var(--ease)}
+.tick[aria-pressed=true]{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 18%,transparent);color:var(--ok)}
+.tick .box{width:18px;height:18px;border-radius:5px;border:1.5px solid currentColor;display:grid;place-items:center;flex:none}
+.tick .box svg{width:12px;height:12px;opacity:0;transition:opacity .25s;stroke-dasharray:24;stroke-dashoffset:24}
+.tick[aria-pressed=true] .box svg{stroke-dashoffset:0;transition:opacity .25s,stroke-dashoffset .35s var(--ease) .08s}
+.tick[aria-pressed=true] .box{background:var(--ok);border-color:var(--ok);color:var(--bg)}.tick[aria-pressed=true] .box svg{opacity:1}
+@media(max-width:560px){
+ .m{grid-template-columns:minmax(0,1fr)}
+ .t{grid-row:1}.meta{grid-row:2}.acts{grid-row:3;grid-column:1;margin-top:12px;flex-wrap:wrap}.story{grid-row:4}
+ .acts .watch{width:auto;padding:0 18px 0 15px}.acts .watch span{position:static;width:auto;height:auto;clip:auto}
+ .acts .watch,.acts .tick{flex:1;justify-content:center;height:42px}
+ .acts .state{flex:none}
+ .when{text-align:left}.when b{display:inline;margin-right:8px}
+}
+.m.w{opacity:.45;transition:opacity .4s var(--ease),background .4s var(--ease)}
+.m.w .cr{filter:grayscale(1)}
+.m.w .fire{filter:grayscale(1)}
+.m.w .tick{opacity:1}
+.m.w .watch{background:transparent;color:var(--mute);border-color:var(--line)}
+@media(max-width:480px){.watch{width:38px;padding:0;justify-content:center}.watch span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.t b{font-size:18px}}
+
+/* rating: quiet engraved tags */
+.fire{display:inline-flex;align-items:center;gap:5px;padding:2px 8px 2px 6px;border-radius:3px;border:1px solid;transition:background .35s var(--ease),color .35s var(--ease),border-color .35s var(--ease)}
+.fire.r1{color:#8f8576;border-color:rgba(143,133,118,.35)}
+.fire.r2{color:#a9b27d;border-color:rgba(169,178,125,.4)}
+.fire.r3{color:#c4a052;border-color:rgba(196,160,82,.4)}
+.fire.r4{color:#d2826c;border-color:rgba(210,130,108,.5);background:rgba(122,42,38,.25)}
+.fire.r5{color:#8fd0e6;border-color:rgba(143,208,230,.55);background:rgba(40,110,140,.28)}
+
+
+.fire .sc{font-weight:700;letter-spacing:.02em;font-variant-numeric:tabular-nums;padding-right:6px;margin-right:2px;border-right:1px solid currentColor;border-right-color:color-mix(in srgb,currentColor 35%,transparent)}
+.homesw{justify-content:flex-end;margin-top:16px}
+.ghl{display:inline-flex;align-items:center;gap:10px}.ghl img{width:24px;height:24px;object-fit:contain}
+.more{display:inline-flex;align-items:center;gap:8px;margin-top:12px;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.more .chev{width:6px;height:10px;color:var(--gold)}
+.none{margin:0;padding:22px 4px;color:var(--faint);font:italic 16px "Space Grotesk",system-ui,sans-serif}
+.cr.img{background:#f3ece0;padding:3px}
+@media(hover:hover){.more:hover .chev{transform:translateX(3px)}.ghl:hover{color:var(--gold)}}
+.story .h2h{font-size:10px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-right:4px}
+.meta .when2{line-height:1.6}.meta .when2 i{font-style:normal;margin:0 5px;color:var(--faint)}
+.lg b{font:700 12px "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.02em;color:var(--c);white-space:nowrap}
+.mono{display:inline-grid;place-items:center;min-width:24px;height:24px;padding:0 4px;border-radius:6px;background:var(--c);color:#fff;font:700 8.5px/1 "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.04em;font-style:normal}
+nav.tabs .mono{min-width:22px;height:20px;font-size:8px}
+nav.top .sh{display:none}
+body.ns nav.top .full{display:none}body.ns nav.top .sh{display:inline}body.ns nav.top{gap:18px}
+body.nt nav.top{display:none}body.nt{padding-bottom:84px}
+body.nt nav.tabs{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--glass);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-top:1px solid var(--line);padding:8px 8px calc(8px + env(safe-area-inset-bottom))}
+body.nt nav.tabs a{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;font-size:10px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+body.nt nav.tabs a[aria-current=page]{color:var(--gold)}body.nt nav.tabs .ic{width:24px;height:24px;display:grid;place-items:center}
+body.nt nav.tabs .ic img{width:20px;height:20px;object-fit:contain;filter:grayscale(1) brightness(1.6);opacity:.45}body.nt nav.tabs a[aria-current=page] .ic img{filter:none;opacity:1}body.nt nav.tabs .ic svg{width:21px;height:21px}
+/* story: an editorial standfirst under each fixture */
+.story{grid-column:1/-1;margin-top:10px;padding-left:14px;border-left:2px solid var(--brass);max-width:62ch}
+.story .kick{display:block;font-size:10px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:3px}
+.story p{margin:0;font:italic 400 16px/1.55 "Space Grotesk",system-ui,sans-serif;color:var(--mute)}
+.story .tb{font:500 13px/1.5 "Space Mono",ui-monospace,Menlo,monospace;color:var(--ink);margin-top:5px}
+.story .locked{color:var(--faint);font-weight:400}
+.reveal{border:0;background:none;padding:0;color:var(--gold);font-weight:600;cursor:pointer;text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(196,160,82,.4)}
+.m.w .story p{color:var(--faint)}
+
+/* league rows */
+.lr{position:relative;display:flex;align-items:center;gap:16px;padding:18px 4px;transition:background .4s var(--ease)}
+.lg{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:#efe6d6;padding:8px;flex:none;box-shadow:0 0 0 1px rgba(196,160,82,.4),0 0 0 4px var(--bg),0 0 0 5px rgba(196,160,82,.2)}
+.lg{overflow:hidden;display:flex;align-items:center;justify-content:center}
+.lg img{width:100%;height:100%;min-width:0;min-height:0;object-fit:contain;display:block}
+.lg b{font:600 18px "Space Grotesk",system-ui,sans-serif;color:var(--c)}
+.lr .tx{flex:1;display:grid;gap:3px}
+.lr .tx b{font-size:22px;font-weight:500}
+.lr .tx span{font-size:13px;color:var(--mute);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.badge{font:500 15px "Space Grotesk",system-ui,sans-serif;color:var(--gold);white-space:nowrap}
+.chev{width:8px;height:13px;color:var(--faint);transition:transform .4s var(--ease),color .4s}
+
+.empty{padding:48px 20px;text-align:center;color:var(--mute);font:italic 18px "Space Grotesk",system-ui,sans-serif;border-bottom:1px solid var(--line);margin-top:34px}
+.done{text-align:center;padding:44px 20px;border-top:1px solid var(--ink);border-bottom:1px solid var(--line);margin-top:34px}
+.done svg{width:44px;height:44px}.done h2{margin:12px 0 4px;font-size:28px;font-weight:500}.done p{margin:0;color:var(--mute)}
+
+footer{max-width:760px;margin:56px auto 0;padding:22px 22px 52px;font-size:13px;color:var(--faint);border-top:1px solid var(--line)}
+footer details{margin-bottom:10px}footer summary{cursor:pointer;font:italic 500 15px "Space Grotesk",system-ui,sans-serif;color:var(--mute)}
+footer p{margin:6px 0}.vtag{display:block;font:500 11px/1 "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.06em;color:var(--faint);opacity:.75;margin:0 0 8px;width:max-content;transition:opacity .2s}.tbadge{margin-left:8px;padding:2px 6px;border-radius:99px;background:#e0a21b;color:#17120e;font-weight:700;font-size:10px;letter-spacing:.1em;text-transform:uppercase}.vtag:hover{opacity:1;color:var(--mute)}#chgB h4{margin:12px 0 4px;font:600 13px "Space Grotesk",system-ui,sans-serif;color:var(--mute)}#chgB h4 small{font-weight:400;color:var(--faint)}#chgB ul{margin:0;padding-left:18px}
+
+/* motion: slow, quiet, no bounce */
+.rv{opacity:0;transform:translateY(8px);transition:opacity .7s var(--ease),transform .8s var(--ease);transition-delay:var(--d,0ms)}
+.rv.in{opacity:1;transform:none}
+.tick.pop{animation:pop .5s var(--ease)}
+@keyframes pop{50%{box-shadow:0 0 0 6px rgba(127,154,106,.18)}}
+
+@media(hover:hover){
+ .m:hover,.lr:hover{background:var(--hover)}
+ .lr:hover .chev{transform:translateX(3px);color:var(--gold)}
+ .watch:hover{background:transparent;color:var(--gold)}
+ .m.w:hover{opacity:.85}
+ .m.w .watch:hover{color:var(--ink);border-color:var(--mute)}
+ .tick:hover{border-color:rgba(127,154,106,.6);color:var(--ok)}
+ .tick[aria-pressed=true]:hover{border-color:var(--line);color:var(--faint)}
+ .fire.r1:hover{border-color:#8f8576}
+ .fire.r2:hover{background:rgba(169,178,125,.12)}
+ .fire.r3:hover{background:rgba(196,160,82,.12)}
+ .fire.r4:hover{background:rgba(122,42,38,.45)}
+ .fire.r5:hover{background:rgba(40,110,140,.45)}
+ .reveal:hover{text-decoration-color:var(--gold)}
+ footer summary:hover{color:var(--ink)}
+}
+
+
+.m.now{background:var(--fill);box-shadow:inset 3px 0 0 var(--gold)}
+.m.now .watch{background:transparent;color:var(--gold)}
+/* desktop: the player docks on the right (60%) beside the list (40%) */
+#pinfo{display:none}
+@media(min-width:1100px){
+ body.dock>.wrap,body.dock>footer{width:var(--lw,40%);max-width:none;margin-left:0;margin-right:0;padding-left:32px;padding-right:28px}
+ body.dock #pl.on{display:block;position:fixed;inset:61px 0 0 var(--lw,40%);overflow-y:auto;background:var(--bg);border-left:1px solid var(--line);z-index:4}
+ body.dock #pl .top{padding:8px 32px}
+ body.dock #pl .top b{font-size:16px;line-height:1.25;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+ body.dock #pl .top b small{display:none}
+ body.dock #pl .top button{min-height:44px;min-width:44px;padding:0;font-size:22px;line-height:1;border-color:var(--gold);color:var(--gold)}
+ body.dock #stage{display:block;padding:0 32px}
+ body.dock #box{width:100%}
+ body.dock #keys{padding:14px 32px;justify-content:flex-start}
+ body.dock #src{display:flex;max-width:none;padding:8px 32px 0}
+ body.dock #src[hidden]{display:none}
+ body.dock #src .lab{text-align:left;margin:6px 0 10px;color:var(--gold)}
+ body.dock #src .srow{border-radius:10px}
+ body.dock #src button{flex:none;flex-direction:row;align-items:center;padding:10px 6px 10px 16px;gap:16px}
+ body.dock #src button b,body.dock #src .xt b{font-size:14px}
+ body.dock #src button span{font:400 16px "Space Grotesk",system-ui,sans-serif;color:var(--ink);white-space:nowrap}
+ body.dock #src .xt{padding:10px 16px}body.dock #src .xtx{flex-direction:row;align-items:baseline;flex-wrap:wrap;gap:2px 16px}body.dock #src .xt span{font:400 16px "Space Grotesk",system-ui,sans-serif;color:var(--ink)}
+ body.dock #pinfo{display:block;padding:10px 32px 40px}
+ #split{display:none}
+ body.dock #split{display:block;position:fixed;top:61px;bottom:0;left:var(--lw,40%);width:16px;margin-left:-8px;z-index:5;cursor:col-resize;touch-action:none}
+ #split::after{content:"";position:absolute;left:50%;top:50%;width:4px;height:56px;margin:-28px 0 0 -2px;border-radius:4px;background:var(--faint);opacity:.55;transition:opacity .3s,background .3s}
+ #split:hover::after,#split:focus-visible::after,#split.drag::after{opacity:1;background:var(--gold)}
+ #split:focus-visible{outline:none}
+ body.dragging{user-select:none;cursor:col-resize}body.dragging iframe{pointer-events:none}
+ body.dock .m{grid-template-columns:minmax(0,1fr)}
+ body.dock .m .t{grid-row:1}body.dock .m .meta{grid-row:2}body.dock .m .acts{grid-row:3;grid-column:1;margin-top:12px;flex-wrap:wrap}body.dock .m .story{grid-row:4}
+ #pinfo .story{max-width:none;margin:14px 0 22px}
+ #pinfo .pfoot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding-top:18px}
+ #pinfo .upn{background:none;border:0;color:var(--mute);font:500 13px "Space Mono",ui-monospace,Menlo,monospace;cursor:pointer;padding:8px 0;text-align:right}
+ #pinfo .upn b{color:var(--ink);font-weight:600}#pinfo .upn:hover b{color:var(--gold)}
+}
+
+/* game number + matchday headings (Champions League) */
+.m.num{grid-template-columns:64px minmax(0,1fr) auto}
+.m.num .gn{grid-column:1;grid-row:1/3;align-self:center;display:flex;flex-direction:column;align-items:center;justify-content:center;width:52px;height:56px;border-right:1px solid var(--line);padding-right:12px}
+.gn small{font:600 9px "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--faint)}
+.gn b{font:500 34px/1 "Space Grotesk",system-ui,sans-serif;color:var(--gold);margin-top:2px}
+.m.num:hover .gn b{color:var(--brass)}.m.w .gn b{color:var(--faint)}
+.m.num .t,.m.num .meta{grid-column:2}.m.num .acts{grid-column:3}.m.num .story{grid-column:2/-1}
+.gh.mdh{align-items:flex-end}.mdh h2{display:flex;align-items:center;gap:12px;font-size:32px;line-height:1}
+.mdh h2::before{content:"";width:5px;height:28px;border-radius:2px;background:var(--c);flex:none}
+.mdh .eb{display:block;font:600 10px "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+.mdh small i{font-style:normal;margin:0 4px}
+body[data-sport=ucl] .gh.mdh{border-bottom-color:#2f5bc4}
+body[data-sport=ucl]{--c:#2f5bc4}
+body[data-sport=ucl] .head{position:relative;margin:0 -22px;padding:30px 22px 8px;border-bottom:1px solid var(--line);background:radial-gradient(120% 140% at 85% 0%,rgba(27,60,140,.5),transparent 60%),linear-gradient(180deg,rgba(27,60,140,.16),transparent)}
+[data-theme=light] body[data-sport=ucl] .head{background:radial-gradient(120% 140% at 85% 0%,rgba(27,60,140,.18),transparent 60%),linear-gradient(180deg,rgba(27,60,140,.06),transparent)}
+body[data-sport=ucl]::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:repeating-linear-gradient(115deg,transparent 0 46px,rgba(201,162,39,.035) 46px 47px)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0}
+.chips button{padding:8px 15px;border:1px solid var(--line);border-radius:99px;background:none;color:var(--mute);font:600 12px "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.06em;cursor:pointer;transition:border-color .3s,color .3s}
+.chips button:hover,.chips button:focus-visible{border-color:var(--gold);color:var(--gold);outline:none}
+@media(max-width:360px){body[data-sport=ucl] .head{margin:0 -16px;padding:30px 16px 8px}}
+@media(max-width:560px){
+ .m.num{grid-template-columns:48px minmax(0,1fr)}
+ .m.num .gn{width:40px;height:46px;padding-right:8px}.gn b{font-size:28px}
+ .m.num .t{grid-row:1}.m.num .meta{grid-row:2}.m.num .acts{grid-column:1/-1;grid-row:3}.m.num .story{grid-column:1/-1;grid-row:4}
+ .gh.mdh{flex-direction:column;align-items:flex-start;gap:8px}.mdh h2{font-size:30px}
+}
+body.dock .m.num{grid-template-columns:48px minmax(0,1fr)}
+body.dock .m.num .gn{width:40px;height:46px;padding-right:8px}body.dock .m.num .gn b{font-size:28px}
+body.dock .m.num .t{grid-row:1}body.dock .m.num .meta{grid-row:2}body.dock .m.num .acts{grid-column:2;grid-row:3}body.dock .m.num .story{grid-column:1/-1;grid-row:4}
+/* player */
+#pl{position:fixed;inset:0;background:#0d0a08;z-index:10;display:flex;visibility:hidden;pointer-events:none;flex-direction:column;color:var(--ink)}
+#pl.on{visibility:visible;pointer-events:auto}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes boxOpen{from{opacity:0;transform:scale(.97)}to{opacity:1;transform:none}}
+@keyframes ruleIn{from{transform:scaleX(0);opacity:1}to{transform:scaleX(1);opacity:.35}}
+@keyframes drawLineX{0%{transform:scaleX(0);opacity:1}55%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}
+@keyframes drawLine{0%{transform:scaleY(0);opacity:1}55%{transform:scaleY(1);opacity:1}100%{transform:scaleY(1);opacity:0}}
+#pl.on .top{animation:rise .6s var(--ease) .12s both}
+#pl .top{position:relative}
+#pl.on .top::after{content:"";position:absolute;left:20px;right:20px;bottom:0;height:2px;background:var(--gold);transform-origin:left;pointer-events:none;animation:ruleIn .9s var(--ease) .1s both}
+body.dock #pl.on .top::after{left:32px;right:32px}
+#pl.on #src{animation:rise .6s var(--ease) .34s both}
+#pl.on #keys{animation:rise .6s var(--ease) .42s both}
+#pl.on #pinfo{animation:rise .6s var(--ease) .5s both}
+body.dock #pl.on::before{content:"";position:absolute;left:-1px;top:0;bottom:0;width:2px;background:var(--gold);transform-origin:top;pointer-events:none;animation:drawLine 1s var(--ease) both}
+/* loading: one brass shape turns circle, square, triangle inside a turning ring */
+#cover .ld{display:none;position:relative;width:64px;height:64px;margin-bottom:8px}
+#cover.busy .ld{display:block}
+#cover.busy .pb{display:none}
+#cover .ld::before{content:"";position:absolute;inset:0;border:2px solid rgba(196,160,82,.25);border-top-color:var(--gold);border-radius:50%;animation:spin 1.6s linear infinite}
+#cover .ld b{position:absolute;inset:20px;background:var(--gold);animation:shape 3.6s var(--ease) infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes shape{0%,100%{border-radius:50%;clip-path:none;transform:scale(1)}30%,33%{border-radius:2px;transform:scale(.9) rotate(90deg)}66%{border-radius:2px;clip-path:polygon(50% 0,100% 100%,0 100%);transform:scale(1.15) rotate(180deg)}90%{border-radius:50%;clip-path:none}}
+@keyframes sweep{from{transform:translateX(-100%)}to{transform:translateX(300%)}}
+@keyframes fadein{from{opacity:0}}
+#tm{position:fixed;left:8px;bottom:8px;z-index:60;max-width:min(92vw,340px);padding:10px 12px;border-radius:8px;background:rgba(0,0,0,.82);color:#e8d9b5;font:11px/1.45 ui-monospace,Menlo,monospace;white-space:pre-wrap;pointer-events:none}
+#adnote{position:absolute;left:50%;bottom:10px;transform:translateX(-50%);z-index:5;background:rgba(0,0,0,.8);color:#e8d9b5;padding:6px 12px;border-radius:99px;font:600 12px "Space Mono",ui-monospace,Menlo,monospace;white-space:nowrap;pointer-events:none}
+#pl .top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:16px 20px}
+#pl .top b{font-size:22px;font-weight:500}
+#stage{position:relative;flex:1;display:flex;align-items:center;justify-content:center;padding:0 12px}
+#box{--band:124px;position:relative;width:min(100%,calc((100vh - 250px - 2*var(--band))*16/9));aspect-ratio:auto;height:calc(var(--bw,640px)*9/16 + 2*var(--band));border-radius:6px;overflow:hidden;background:#000;box-shadow:0 0 0 1px var(--line)}
+#yt,#yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+#shield{position:absolute;left:0;right:0;top:0;height:66px;background:#0d0a08;z-index:2;display:flex;align-items:center;padding:0 14px;cursor:default}
+#shield span{font:600 10px "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--faint);opacity:.7}
+#tailc{position:absolute;left:0;right:0;top:0;bottom:var(--band);z-index:2;background:#0d0a08;display:none;align-items:center;justify-content:center;text-align:center;padding:16px;font:italic 15px "Space Grotesk",system-ui,sans-serif;color:var(--mute)}
+#box.tail #tailc{display:flex}
+#botc,#timec{position:absolute;left:0;right:0;z-index:2;background:#000;pointer-events:auto}
+#botc{bottom:0;height:58px}
+#timec{bottom:88px;height:34px;display:flex;align-items:center;padding:0 22px;font:500 13px "Space Mono",ui-monospace,Menlo,monospace;color:#ddd;font-variant-numeric:tabular-nums}
+#timec span{color:#999}
+#snd{position:absolute;right:10px;top:8px;z-index:3;background:var(--gold);color:#14100d;border:0;border-radius:999px;padding:10px 18px;font:600 14px "Space Mono",ui-monospace,Menlo,monospace;cursor:pointer}
+#cover{position:absolute;inset:0;z-index:4;background:radial-gradient(circle at 50% 40%,#231c16,#0d0a08);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;cursor:pointer;text-align:center;padding:16px}
+#cover{transition:opacity .3s var(--ease),visibility 0s}
+#cover{inset:-3px} /* reach past the video's edges, so no anti-aliased edge pixels of the video can show at the rounded or clipped border */
+#cover.thru{pointer-events:none} /* Safari: the tap passes through the cover to YouTube's own play button, which starts at full speed */
+#cover.off{opacity:0;visibility:hidden;pointer-events:none;transition:opacity .3s var(--ease),visibility 0s .3s}
+#cover.err .pb{display:none}#cover.err{cursor:default}
+#cover .wm{position:absolute;right:4%;bottom:6%;height:20%;opacity:.18;filter:grayscale(1)}
+#cover .pb{width:112px;height:112px;border-radius:50%;border:2px solid var(--gold);display:grid;place-items:center;transition:background .4s var(--ease)}
+#cover .pb svg{width:38px;height:38px;margin-left:6px;fill:var(--gold);transition:fill .4s}
+@media(max-width:480px){#cover .pb{width:96px;height:96px}#cover .pb svg{width:34px;height:34px}}
+#cover:hover .pb{background:var(--gold)}#cover:hover .pb svg{fill:#14100d}
+#nxt{margin-top:4px;min-height:42px;padding:0 20px;border-radius:99px;border:1px solid var(--gold);background:none;color:var(--gold);font:600 13px "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.04em;cursor:pointer;position:relative;z-index:5}
+#nxt:hover{background:var(--gold);color:#14100d}
+#coverMsg{font:italic 17px "Space Grotesk",system-ui,sans-serif;color:var(--mute);max-width:min(90%,520px);overflow-wrap:anywhere}
+#keys{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 22px;padding:14px 16px calc(14px + env(safe-area-inset-bottom));font:500 12px/1.6 "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.03em;color:var(--faint)}
+#keys kbd{font:inherit;color:var(--mute);border:1px solid var(--line);border-radius:5px;padding:1px 7px;margin-right:2px}
+@media(hover:none){#keys{display:none}}
+#pl .top button{min-height:42px;min-width:56px;padding:0 16px;border-radius:99px;border:1px solid var(--line);background:none;color:var(--ink);cursor:pointer;font-size:13px;font-weight:600;letter-spacing:.04em;transition:border-color .3s,color .3s,background .3s}
+#pl .top button:hover{border-color:var(--gold);color:var(--gold)}
+#src{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:8px;padding:14px 16px 0;max-width:900px;margin:0 auto;width:100%}
+#src[hidden]{display:none}
+#src .lab{flex-basis:100%;text-align:left;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--faint)}
+#src .srow{display:flex;align-items:stretch;border-radius:12px;border:1px solid var(--line);transition:border-color .3s,background .3s}
+#src .srow:hover,#src .srow:focus-within{border-color:var(--gold)}
+#src .srow.on{border-color:var(--gold);background:var(--fill)}
+#src button{flex:1;min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:1px;min-height:44px;padding:6px 8px 6px 14px;border-radius:12px;border:0;background:none;color:var(--ink);cursor:pointer;text-align:left;transition:color .3s}
+#src .xt{flex:1;display:flex;flex-direction:column;gap:2px;padding:10px 14px;color:inherit;text-decoration:none;border-radius:12px}
+#src .xl{flex:none;display:grid;place-items:center;width:40px;color:var(--faint);border-radius:0 12px 12px 0;transition:color .3s}
+#src .xl svg,#src .xt>svg{width:15px;height:15px}#src .xt>svg{flex:none;align-self:center;color:var(--faint)}#src .xt{flex-direction:row;align-items:center;gap:10px}#src .xtx{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}#src .xt:hover>svg,#src .xt:focus-visible>svg{color:var(--gold)}
+#src .xl:hover,#src .xl:focus-visible{color:var(--gold)}
+#src button b,#src .xt b{font-size:13px;font-weight:600}
+#src button span,#src .xt span{font-size:11.5px;color:var(--mute)}
+#src button[aria-checked=true] b{color:var(--gold)}
+#toast{position:fixed;left:50%;bottom:24px;translate:-50% 12px;opacity:0;display:flex;align-items:center;gap:14px;background:var(--raise);color:var(--ink);border:1px solid var(--line);padding:6px 6px 6px 18px;border-radius:99px;font-size:14px;z-index:20;transition:opacity .35s var(--ease),translate .45s var(--ease);pointer-events:none;box-shadow:0 12px 30px rgba(0,0,0,.4)}
+#toast.on{opacity:1;translate:-50% 0;pointer-events:auto}
+@media(max-width:640px){#toast{bottom:96px}}
+#toast button{height:32px;padding:0 14px;border-radius:99px;border:0;background:var(--gold);color:#14100d;font-weight:600;cursor:pointer}
+#toast button[hidden]{display:none}
+/* Scroll effects: run on the compositor (transform and opacity only), only where the browser supports scroll-driven animation and the viewer has not asked for reduced motion */
+@media (prefers-reduced-motion:no-preference){@supports (animation-timeline:view()){
+ /* 1. tickets and rows rise in, in a gentle stagger across each row */
+ .rv{opacity:1;transform:none;transition:none;animation:rvIn linear both;animation-timeline:view();animation-range:entry 0% entry 55%}
+ .tl-grid>.rv:nth-child(4n+2),.list>.rv:nth-child(4n+2){animation-range:entry 6% entry 61%}
+ .tl-grid>.rv:nth-child(4n+3){animation-range:entry 12% entry 67%}
+ .tl-grid>.rv:nth-child(4n+4){animation-range:entry 18% entry 73%}
+ @keyframes rvIn{from{opacity:0;transform:translateY(16px)}}
+ /* 2. week and day headings stick under the top bar and shrink a little as their section scrolls away */
+ .grp{view-timeline:--g block}
+ .gh{position:sticky;top:61px;z-index:3;background:var(--bg);padding-top:8px}
+ .gh>div:first-child{transform-origin:left center}
+ /* 3. a thin line in the league colour grows across the top as you scroll */
+ /* 5. the Spotlight eases up to full size as it reaches the middle of the screen */
+ .spot{animation:spotIn linear both;animation-timeline:view();animation-range:entry 10% cover 45%}
+ @keyframes spotIn{from{transform:scale(.96)}}
+}}
+/* Small touches (transform and opacity only; the video player is never touched) */
+@media (prefers-reduced-motion:no-preference){
+ /* 1. the watched tick draws itself and pops */
+ @keyframes tkPop{0%{transform:scale(.7)}60%{transform:scale(1.14)}100%{transform:none}}
+ .tick.pop .box{animation:tkPop .42s var(--ease)}
+ /* 2. buttons dip when pressed */
+ .watch,.tick,.tl-pb,.lcard,.mode{transition-property:background,color,border-color,transform;transition-duration:.3s,.3s,.3s,.16s}
+ .watch:active,.tick:active,.tl-pb:active,.lcard:active,.mode:active{transform:scale(.94)}
+ /* 3. tickets lift on hover (mouse only) */
+ .tl{transition:opacity .3s var(--ease),transform .3s var(--ease),box-shadow .3s var(--ease)}
+ @media(hover:hover){.tl:hover{transform:translateY(-3px);box-shadow:0 1px 0 var(--line),0 12px 24px rgba(0,0,0,.28)}}
+ /* 4. folded weeks and days ease open */
+ @keyframes foldIn{from{opacity:0;transform:translateY(-8px)}}
+ .fo{animation:foldIn .35s var(--ease)}
+ /* 5. the rating emoji settles in */
+ @keyframes emIn{from{opacity:0;transform:scale(.55)}60%{transform:scale(1.16)}}
+ .fire>span[aria-hidden]{animation:emIn .5s var(--ease) backwards;animation-delay:calc(var(--d,0ms) + 120ms)}
+ /* 6. moving between leagues fades the new page in */
+ @keyframes pgIn{from{opacity:0}}
+ .pg{animation:pgIn .25s var(--ease)}
+ /* 7. the live dot breathes (opacity and size only) */
+ .lvd i{box-shadow:0 0 7px 1px rgba(229,37,42,.5);animation:lvb 2.6s ease-in-out infinite}
+ .lvd.aw i{animation:none;box-shadow:none}
+ @keyframes lvb{50%{opacity:.45;transform:scale(.82)}}
+}
+/* The video pane is always dark, whatever the page theme */
+body:not(.dock):not(.pin) #pl{--ink:#eee4d3;--mute:#a3957f;--faint:#6f6354;--line:rgba(214,190,150,.14);--gold:#c4a052;--fill:rgba(214,190,150,.07)}
+/* Pinned video on phones and tablets: the video stays at the top (fixed, never moving) and the game list scrolls underneath */
+#pc{display:none}
+@media(max-width:1099px){
+ body.pin{padding-top:var(--plh,0px)}
+ body.pin #pl{inset:0 0 auto 0;border-bottom:1px solid var(--line)}
+ body.pin .bar{top:var(--plh,0px)}
+ body.pin .gh{top:calc(var(--plh,0px) + 61px)}
+ body.pin #pl .top{padding:8px 12px}
+ body.pin #pl .top b{font-size:16px;line-height:1.25;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+ body.pin #pl .top b small{display:none}
+ body.pin #pl .top button{min-height:44px;min-width:44px;padding:0;font-size:22px;line-height:1;border-color:var(--gold);color:var(--gold)}
+ body.pin #stage{flex:none;padding:0;display:block;overflow:hidden;height:calc(100vw*9/16 + 74px)}
+ /* same frame as everywhere else (title strip, bottom covers, black bands); the top 58px of black band is cropped to save room, the title strip still covers the rest of the top band */
+ body.pin #box{width:100%;margin:-116px 0 0;border-radius:0}
+ body.pin #keys,body.pin #pinfo{display:none}
+ #pc button{min-width:44px;min-height:44px;border-radius:99px;border:1px solid var(--line);background:none;color:var(--ink);font:600 13px "Space Mono",ui-monospace,Menlo,monospace;cursor:pointer;display:grid;place-items:center;padding:0 10px;flex:none}
+ #pc button:active{transform:scale(.94)}
+ #pcPlay{background:var(--gold)!important;border-color:var(--gold)!important;color:#14100d!important}
+ #pcPlay svg{width:20px;height:20px;fill:currentColor}#pcPlay .i-pause{display:none}#pcPlay.pl .i-pause{display:block}#pcPlay.pl .i-play{display:none}
+ #pcSeek{flex:1;min-width:0;height:44px;accent-color:var(--gold);background:none;touch-action:none}
+ #pcT{flex:none;font:500 12px "Space Mono",ui-monospace,Menlo,monospace;color:var(--mute);font-variant-numeric:tabular-nums;min-width:74px;text-align:right}
+ body.pin #pc{display:none}
+ body.pin #src{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;padding:6px 12px 10px;max-width:none;margin:0;scrollbar-width:none}
+ body.pin #src::-webkit-scrollbar{display:none}
+ body.pin #src .lab{display:none}
+ body.pin #src .srow{flex:none}
+ body.pin #src .srow:has(.xt){max-width:min(78vw,300px)}
+ body.pin #src button{min-height:40px;padding:4px 14px}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+
+/* NBA tickets */
+.tl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px;margin-top:16px}
+.tl{position:relative;display:flex;flex-direction:column;border-radius:16px;background:var(--card);box-shadow:0 1px 0 var(--line),0 6px 16px rgba(0,0,0,.18);transition:opacity .3s var(--ease),filter .3s var(--ease)}
+.tl-up{position:relative;flex:none;height:176px;padding:10px 10px 10px;border-radius:16px 16px 0 0;background:var(--h);color:#fff;display:flex;flex-direction:column;justify-content:space-between;gap:12px}
+.tl.lt .tl-up{color:#1d1712}
+.tl-top{display:flex;justify-content:space-between;align-items:flex-start;gap:6px}
+.tl-cr{display:flex;gap:4px}
+.tlc{width:30px;height:30px;border-radius:50%;background:#fffdf8;display:grid;place-items:center;font:700 10px "Space Mono",ui-monospace,Menlo,monospace;color:#1d1712;overflow:hidden;flex:none}
+.tlc img{width:24px;height:24px;object-fit:contain}
+.tl .tl-chk{height:22px;width:22px;padding:0;gap:0;justify-content:center;border:1.5px solid currentColor;border-radius:5px;background:transparent;color:inherit}
+.tl .tl-chk .box{width:100%;height:100%;border:0;border-radius:3px}
+.tl .tl-chk[aria-pressed=true]{background:#fffdf8;border-color:#fffdf8;color:var(--ok)}
+.tl .tl-chk[aria-pressed=true] .box{background:transparent;color:#2f5a22}
+.tl .tl-chk[aria-pressed=true] .box svg{opacity:1}
+.tl{container-type:inline-size}
+.tl-nm{display:grid;gap:1px;padding-right:58px;font:600 16px/1.15 "Space Grotesk",system-ui,sans-serif;white-space:nowrap}
+@supports(width:1cqw){.tl-nm{font-size:clamp(10.5px,calc((100cqw - 76px)/7.5),16px)}}
+.tl-nm b{font-weight:600}
+.tl-pb{position:absolute;right:10px;bottom:10px;width:50px;height:50px;border-radius:50%;border:1.5px solid currentColor;background:rgba(255,255,255,.14);color:inherit;display:grid;place-items:center;padding:0;cursor:pointer;transition:background .3s var(--ease)}
+.tl-ext{text-decoration:none}.xn{display:block;font-size:11px;line-height:1.35;color:var(--faint);margin-top:6px}.tl-pb svg{width:55%;height:55%;fill:currentColor;display:block;transform:translateX(-.5px)}
+.tl-pb:hover,.tl-pb:focus-visible{background:rgba(255,255,255,.28);outline:none}.tl-pb:focus-visible{box-shadow:0 0 0 3px var(--focus)}
+.tl-perf{position:relative;border-top:2px dashed var(--line);margin:0 14px}
+.tl-perf::before,.tl-perf::after{content:"";position:absolute;top:-9px;width:16px;height:16px;border-radius:50%;background:var(--bg)}
+.tl-perf::before{left:-22px}.tl-perf::after{right:-22px}
+.tl-stub{padding:10px 12px 12px;display:grid;gap:10px;align-content:start;min-height:120px;color:var(--ink)}
+.tl-rt{display:grid;gap:2px}
+.tl-wl{font:600 10px "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+.tl-sc{display:flex;align-items:center;gap:8px}.tl-sc b{font:500 30px/1 "Space Grotesk",system-ui,sans-serif;letter-spacing:-.01em}.tl-sc i{font-style:normal;font-size:18px}
+.tl-vd{font:italic 400 14px "Space Grotesk",system-ui,sans-serif;color:var(--mute)}
+.tl-when{font:500 11px/1.5 ui-monospace,"SF Mono",Menlo,monospace;color:var(--mute)}
+.tl.w{opacity:.5;filter:grayscale(1)}
+.m.up,.tl.up{opacity:.55;filter:grayscale(1)}
+.lvd{display:inline-flex;align-items:center;gap:7px;font:600 11px/1 "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
+.lvd.aw{letter-spacing:.08em;color:var(--mute)}.lvd.aw.no{color:var(--faint)}.lvd.aw.no i{background:var(--faint)}
+.lvd.aw i{background:#d9a441;animation:none;box-shadow:none}
+.lvd i{width:9px;height:9px;border-radius:50%;background:#e5252a;box-shadow:0 0 0 0 rgba(229,37,42,.6);animation:lvp 1.8s ease-out infinite}
+.when b .lvd{font-size:13px}
+@keyframes lvp{70%{box-shadow:0 0 0 8px rgba(229,37,42,0)}100%{box-shadow:0 0 0 0 rgba(229,37,42,0)}}
+.tl.now{outline:2px solid var(--gold);outline-offset:0}
+.tl.now .tl-perf::before,.tl.now .tl-perf::after{box-sizing:border-box;border:2px solid var(--gold)}.tl.now .tl-perf::before{clip-path:inset(0 0 0 50%)}.tl.now .tl-perf::after{clip-path:inset(0 50% 0 0)}
+:root[data-theme=light] .tl.now .tl-perf::before,:root[data-theme=light] .tl.now .tl-perf::after{border-color:var(--em)}
+.tl.now::after{content:"NOW PLAYING";position:absolute;left:50%;top:-3px;transform:translate(-50%,-50%);background:var(--gold);color:#14100d;font:700 10px/1 "Space Mono",ui-monospace,monospace;letter-spacing:.12em;padding:6px 10px;border-radius:99px;white-space:nowrap;z-index:3;pointer-events:none}
+:root[data-theme=light] .tl.now{outline-color:var(--em)}:root[data-theme=light] .tl.now::after{background:var(--em);color:#fff}
+@media(max-width:360px){.tl-grid{grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:14px}.tl-nm{padding-right:44px}.tl-pb{width:40px;height:40px;right:8px;bottom:8px}}
+#plT small{display:block;font:600 11px "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}.tpick{width:100%;height:44px;padding:0 38px 0 14px;border:1px solid var(--line);border-radius:var(--r);background:var(--fill) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23a3957f' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 12px center/16px;color:var(--ink);font:500 14px "Space Mono",ui-monospace,Menlo,monospace;appearance:none;-webkit-appearance:none;cursor:pointer;text-overflow:ellipsis}
+.tpick:focus-visible{outline:2px solid var(--focus);outline-offset:2px}.tpick option{background:var(--card);color:var(--ink)}
+.tchips{display:flex;flex-wrap:wrap;gap:8px}.tchips:empty{display:none}
+.tchip{display:inline-flex;align-items:center;gap:8px;max-width:100%;padding:7px 8px 7px 14px;border:1px solid var(--gold);border-radius:99px;background:color-mix(in srgb,var(--gold) 14%,transparent);color:var(--ink);font:600 12px "Space Mono",ui-monospace,Menlo,monospace;cursor:pointer}
+.tchip i{font-style:normal;font-size:16px;line-height:1;color:var(--gold);width:16px;text-align:center}.tchip.clr{border-color:var(--line);background:none;color:var(--mute);padding-right:14px}
+.tchip:hover,.tchip:focus-visible{background:color-mix(in srgb,var(--gold) 24%,transparent);outline:none}
+.tl-sc b.tbc{font:500 22px/1.4 "Space Grotesk",system-ui,sans-serif;color:var(--mute);letter-spacing:.04em}.dayh{display:flex;justify-content:space-between;align-items:baseline;margin:28px 0 0;padding-bottom:8px;border-bottom:1px solid var(--line)}.dayh h3{font:500 22px "Space Grotesk",system-ui,sans-serif;margin:0}.dayh small{font-size:11px;color:var(--mute);font-weight:600;letter-spacing:.14em;text-transform:uppercase}.dayh+.tl-grid{margin-top:14px}
+.tl-up{box-shadow:inset 0 0 0 100vmax rgba(20,16,13,.0)}.lmenu{display:grid;grid-template-columns:1fr;gap:12px;margin-top:26px}
+@media(min-width:640px){.lmenu{grid-template-columns:1fr 1fr}}
+.lcard{display:flex;align-items:center;gap:16px;min-width:0;padding:18px 18px 18px 20px;border:1px solid var(--line);border-left:4px solid var(--c);border-radius:var(--r);background:var(--fill);color:var(--ink);text-decoration:none;transition:background .3s var(--ease),border-color .3s var(--ease)}
+.lcard:hover,.lcard:focus-visible{background:var(--hover);border-color:var(--c);outline:none}.lcard:focus-visible{box-shadow:0 0 0 2px var(--focus)}
+.lc-logo{flex:none;display:grid;place-items:center}.lc-logo .lg{width:48px;height:48px}
+.lc-t{display:grid;gap:3px;min-width:0;flex:1}.lc-t b{font:500 24px/1.15 "Space Grotesk",system-ui,sans-serif;overflow-wrap:break-word}.lc-t small{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.lc-go{flex:none;color:var(--mute);display:grid;place-items:center}.lc-go svg{width:18px;height:18px}
+@media(hover:hover){.lcard:hover .lc-go{color:var(--gold);transform:translateX(3px)}.lc-go{transition:transform .3s var(--ease),color .3s}}
+.spot{margin-top:26px;padding:20px 20px 22px;border:1px solid var(--line);border-top:3px solid var(--c);border-radius:var(--r);background:var(--fill);display:grid;gap:14px}
+.spot .eb{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}.spot .eb i{font-style:normal;color:var(--faint)}
+.sp-t{display:grid;gap:4px;justify-items:start;font:500 26px/1.15 "Space Grotesk",system-ui,sans-serif}.sp-t em{font:italic 400 18px "Space Grotesk",system-ui,sans-serif;color:var(--mute)}.sp-t b{font-weight:500;min-width:0;overflow-wrap:break-word}
+.sp-m{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;font-size:12px;color:var(--mute);letter-spacing:.04em}.sp-m i{font-style:normal;color:var(--faint)}
+.sp-w{justify-self:start;min-width:160px;justify-content:center}
+.sp-tm{display:flex;align-items:center;gap:12px;min-width:0}.sp-tm .cr{width:30px;height:30px}.sp-tm b{min-width:0}.sp-t em{margin-left:42px}.sp-w{width:auto!important;padding:0 22px 0 18px!important}.sp-w span{position:static!important;width:auto!important;height:auto!important;clip:auto!important;overflow:visible!important}
+.fh{display:inline-flex;align-items:center;gap:10px;max-width:100%;padding:4px 6px 4px 0;margin:-4px 0;border:0;background:none;color:inherit;font:inherit;letter-spacing:inherit;text-align:left;cursor:pointer;border-radius:4px}
+.fh:focus-visible{outline:2px solid var(--focus);outline-offset:3px}
+.fc{display:inline-grid;place-items:center;width:20px;height:20px;flex:none;color:var(--mute);transition:transform .3s var(--ease),color .3s}.fc svg{width:16px;height:16px}
+.fh[aria-expanded=true] .fc{transform:rotate(90deg)}@media(hover:hover){.fh:hover .fc{color:var(--gold)}}
+.fb[hidden],.tl-grid[hidden]{display:none}
+.dayh h3{margin:0}.dayh h3 .fh{font:500 22px "Space Grotesk",system-ui,sans-serif}.mdh h2 .fh{font:inherit}
+.tl.fbl .tl-nm{white-space:normal;overflow-wrap:break-word;hyphens:auto;-webkit-hyphens:auto}.tl.fbl .tl-nm b{font-weight:600}
+@supports(width:1cqw){.tl.fbl .tl-nm{font-size:clamp(11px,calc((100cqw - 76px)/7.2),15px)}}
+.top3{margin-top:22px;border:1px solid var(--line);border-radius:var(--r);background:var(--fill)}
+.top3 summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:13px 16px;font:600 12px "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.top3 summary::-webkit-details-marker{display:none}.top3 summary::after{content:"";width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin-top:-3px;transition:transform .3s var(--ease)}
+.top3[open] summary::after{transform:rotate(-135deg);margin-top:3px}.top3 summary:focus-visible{outline:2px solid var(--focus);outline-offset:-2px}
+.top3 ol{list-style:none;margin:0;padding:0 16px 8px}.top3 li{display:flex;align-items:center;gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.t3n{font:500 26px "Space Grotesk",system-ui,sans-serif;color:var(--faint);width:22px;flex:none}.t3t{display:grid;gap:6px;min-width:0;flex:1;justify-items:start}.t3t b{font:500 18px/1.2 "Space Grotesk",system-ui,sans-serif;overflow-wrap:break-word}.t3t em{font-style:italic;color:var(--mute);font-size:15px}
+.top3 .watch{flex:none}
+/* Liquid Glass (iOS style): small fixed surfaces only (top bar, tab bar). Never on tickets or the video frame. */
+.bar{-webkit-backdrop-filter:blur(20px) saturate(1.7);backdrop-filter:blur(20px) saturate(1.7);box-shadow:inset 0 -1px 0 rgba(255,255,255,.06)}
+/* League menu: no bottom bar. A button in the top bar opens a frosted menu, so nothing takes vertical space. */
+#lgBtn{display:none;margin-right:10px;place-items:center;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:none;color:var(--ink);cursor:pointer;flex:none}
+#lgBtn svg{width:18px;height:18px}
+@media(max-width:640px){#lgBtn{display:grid}body{padding-bottom:24px}}
+@media(max-width:360px){#lgBtn{width:34px;height:34px}.bar .right{gap:6px}.bar .mode{width:34px;height:34px}#lgBtn{margin-right:6px}}
+@media(max-width:640px){.bar .wrap{justify-content:flex-start}.bar .wrap .right{margin-left:auto}}
+body.nt .bar .wrap{justify-content:flex-start}body.nt .bar .wrap .right{margin-left:auto}
+body.nt #lgBtn{display:grid}body.nt{padding-bottom:24px}
+nav.tabs,body.nt nav.tabs{display:none}
+body.menu nav.tabs,body.menu.nt nav.tabs{display:flex;flex-direction:column;position:fixed;top:calc(var(--plh,0px) + 60px);bottom:auto;left:12px;right:auto;width:min(250px,calc(100vw - 24px));padding:6px;gap:2px;border:1px solid rgba(255,255,255,.16);border-radius:22px;-webkit-backdrop-filter:blur(22px) saturate(1.8);backdrop-filter:blur(22px) saturate(1.8);box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 12px 32px rgba(0,0,0,.32);z-index:9}
+body.menu nav.tabs a,body.menu.nt nav.tabs a{flex:none;flex-direction:row;justify-content:flex-start;gap:12px;padding:8px 12px;border-radius:16px;font-size:12px;transition:background .25s var(--ease)}
+body.menu nav.tabs a[aria-current=page],body.menu.nt nav.tabs a[aria-current=page]{background:rgba(196,160,82,.18)}
+body.menu nav.tabs .ic{width:24px;height:24px;display:grid;place-items:center;flex:none}body.menu nav.tabs .ic svg{width:21px;height:21px}body.menu nav.tabs .ic img{width:20px;height:20px;object-fit:contain}
+body.menu nav.tabs a[style]:hover,body.menu nav.tabs a[style][aria-current=page]{background:var(--c);color:#fff}body.menu nav.tabs a[style]:hover .mono,body.menu nav.tabs a[style][aria-current=page] .mono{outline:0}
+#pl .top #snd{position:static;flex:none;display:grid;place-items:center;min-width:44px;min-height:44px;padding:0;margin-right:8px;border-radius:99px;background:none;border:1px solid var(--gold);color:var(--gold);box-shadow:none}
+#pl .top #snd[hidden]{display:none}
+#pl .top #snd{position:relative;top:auto;right:auto;inset:auto}
+#pl .top #close{display:grid;place-items:center}
+#pl .top #snd.hint::before{content:"";position:absolute;inset:-1px;border-radius:50%;border:2px solid var(--gold);opacity:0;animation:sndPulse 1.4s ease-out infinite;pointer-events:none}
+#pl .top #snd.hint::after{content:"Tap to unmute";position:absolute;top:calc(100% + 8px);right:0;white-space:nowrap;padding:8px 12px;border-radius:12px;background:var(--gold);color:#14100d;font:600 13px "Space Mono",ui-monospace,Menlo,monospace;pointer-events:none;z-index:8;box-shadow:0 4px 14px rgba(0,0,0,.4)}
+@keyframes sndPulse{0%{transform:scale(1);opacity:.9}100%{transform:scale(1.55);opacity:0}}
+@media(prefers-reduced-motion:reduce){#pl .top #snd.hint::before{animation:none;opacity:.9}}
+
+body:not(.dock) .gh{margin-inline:calc(50% - 50vw);padding-inline:calc(50vw - 50%)}
+@media(min-width:1100px){body.dock .gh{margin-inline:-32px -28px;padding-inline:32px 28px}}
+@media(max-width:1099px){.gh{background:var(--glass);-webkit-backdrop-filter:blur(20px) saturate(1.7);backdrop-filter:blur(20px) saturate(1.7);box-shadow:0 1px 0 rgba(255,255,255,.06)}}
+body.pin #pl .top::after,body.dock #pl .top::after,#pl .top #snd.hint::after{display:none}
+.tl-pb{top:10px;bottom:auto;right:10px}.tl-nm{padding-right:0}
+@supports(width:1cqw){.tl-nm{font-size:clamp(10.5px,calc((100cqw - 28px)/7.5),16px)}}
+
+/* v1.15 soft inset crests, raised play button, score holes */
+.tl-cr{gap:8px;padding:3px 0 0 3px}
+.tlc{box-shadow:0 0 0 3px rgba(0,0,0,.16),0 -1px 0 3px rgba(0,0,0,.2),0 1px 0 3px rgba(255,255,255,.2)}
+.tl-pb{border:0;background:linear-gradient(150deg,rgba(255,255,255,.3),rgba(255,255,255,.1));box-shadow:0 3px 6px rgba(0,0,0,.4),0 1px 2px rgba(0,0,0,.3),inset 0 1px 1px rgba(255,255,255,.5),inset 0 -2px 2px rgba(0,0,0,.15)}
+.tl-pb:hover,.tl-pb:focus-visible{background:linear-gradient(150deg,rgba(255,255,255,.4),rgba(255,255,255,.16))}
+.tl-pb:focus-visible{box-shadow:0 0 0 3px var(--focus),0 3px 6px rgba(0,0,0,.4)}
+.tl-stub{min-height:124px;padding:8px 12px 10px;gap:5px}
+.tl-rt{gap:0}.tl-sc b{font-size:26px}.tl-vd{font-size:13px;line-height:1.25}
+.tl-hl{margin-top:6px;gap:4px}.tl-hl i{max-width:11px}
+.tl-when{font-size:10px;line-height:1.3}
+@media(max-width:340px){.brand{gap:8px}.brand span{font-size:13.5px;white-space:nowrap}.bar .wrap{gap:6px}}
+.tl-hl{display:flex;gap:5px;margin-top:9px}.tl-hl i{flex:1;max-width:12px;aspect-ratio:1;border-radius:50%;display:block;background:rgba(120,100,70,.16);box-shadow:inset 0 1px 2px rgba(0,0,0,.35),0 1px 0 rgba(255,255,255,.12)}
+.tl-hl i.on{background:#2a2118;box-shadow:inset 0 2px 3px rgba(0,0,0,.7),0 1px 0 rgba(255,255,255,.18)}
+.tl-hl i.pt{background:linear-gradient(90deg,#2a2118 50%,rgba(120,100,70,.16) 50%)}
+:root:not([data-theme=light]) .tl-hl i{background:rgba(255,255,255,.08)}
+:root:not([data-theme=light]) .tl-hl i.on{background:#000}
+:root:not([data-theme=light]) .tl-hl i.pt{background:linear-gradient(90deg,#000 50%,rgba(255,255,255,.08) 50%)}
+/* Dark mode: tickets stand out from the page */
+:root:not([data-theme=light]) .tl{background:#4a4a4e;--mute:#e4e4e8;--faint:#c4c4ca;box-shadow:0 0 0 1px rgba(255,255,255,.24),0 12px 26px rgba(0,0,0,.7)}
+:root:not([data-theme=light]) .tl-up{background:color-mix(in srgb,var(--h) 90%,#fff);background:oklch(from var(--h) calc(l + .04) calc(c * 1.2) h)}
+:root:not([data-theme=light]) .tl-perf{border-top-color:rgba(255,255,255,.4)}
+:root:not([data-theme=light]) .tl .tl-hl i{background:rgba(255,255,255,.18)}
+:root:not([data-theme=light]) .tl .tl-hl i.on{background:#000}
+/* League pages: the header is a solid band in the league's brand colour, no initials badge */
+body[data-sport]:not([data-sport=""]) .head{margin:0;padding:30px 0 18px;border-bottom:0;background:var(--c);box-shadow:0 0 0 100vmax var(--c);clip-path:inset(0 -100vmax)}
+body[data-sport]:not([data-sport=""]) h1 .lg{display:none}
+body[data-sport]:not([data-sport=""]) .head h1,body[data-sport]:not([data-sport=""]) .head .sub,body[data-sport]:not([data-sport=""]) .head .sub b{color:#fff}
+body[data-sport]:not([data-sport=""]) .head .eyebrow{color:rgba(255,255,255,.82)}
+body[data-sport]:not([data-sport=""]) .head .sub{opacity:.92}
+body[data-sport]:not([data-sport=""]) .head .vtag{color:rgba(255,255,255,.7)}
+body[data-sport]:not([data-sport=""]) .tools{margin-top:18px}
+/* Home page: tag line, league menu in each league's header colour, coming soon */
+body:not([data-sport]) h1,body[data-sport=""] h1{font-size:clamp(22px,8.8vw,56px);line-height:1.04;margin:12px 0 12px}
+.tg{display:block;flex:1;min-width:0}.tg1,.tg2{display:block}.tg1{font:italic 500 1.1em/1 "Newsreader",Georgia,serif;letter-spacing:0}.tg2{margin-top:.04em;font:700 .94em/1.02 "Space Grotesk",system-ui,sans-serif;letter-spacing:-.02em;color:var(--em,var(--gold))}
+.lm-h{display:flex;justify-content:space-between;margin:26px 0 10px;font:700 10px "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+.lmenu{margin-top:0}
+.lcard{border:0;border-left:0;background:var(--c);color:#fff;box-shadow:0 6px 14px rgba(0,0,0,.22)}
+.lcard:hover,.lcard:focus-visible{background:var(--c);filter:brightness(1.12);border-color:transparent}
+.lc-t b{font-size:22px}.lcard .lc-t small{color:rgba(255,255,255,.82)}.lcard .lc-go{color:rgba(255,255,255,.85)}
+@media(hover:hover){.lcard:hover .lc-go{color:#fff}}
+.lsoon{gap:12px}
+/* every league card is the same size, whatever the name */
+.lcard,.lcs{box-sizing:border-box;height:104px;min-width:0}.lcard .lc-t b,.lcs .lc-t b{font-size:22px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.lcs{display:flex;align-items:center;justify-content:space-between;gap:12px;min-width:0;padding:14px 18px;border:1.5px dashed var(--line);border-left:6px solid var(--c);border-radius:var(--r);color:var(--ink)}
+.lcs-tag{flex:none;font:700 9px "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--line);border-radius:99px;padding:5px 9px;color:var(--mute)}
+/* Week and matchday headers: sticky milky frosted glass, square corners, full width. Mostly opaque so the tickets underneath only show as soft colour. Blur is on the header strip only. */
+.gh{position:sticky;top:61px;z-index:3;padding-top:8px;--gv:1;background:rgba(58,58,60,.93);-webkit-backdrop-filter:blur(40px) saturate(1.6);backdrop-filter:blur(40px) saturate(1.6);border-bottom:0;box-shadow:inset 0 1px 0 rgba(255,255,255,.3)}
+:root[data-theme=light] .gh{background:rgba(255,252,246,.94);box-shadow:inset 0 1px 0 #fff}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.gh{background:var(--bg)}}
+@media(prefers-reduced-transparency:reduce){.gh{-webkit-backdrop-filter:none;backdrop-filter:none;background:var(--bg)}}
+/* Top bar: the league colour leaks in on scroll; league links use their header colour on hover and when selected */
+#bk{position:absolute;inset:0;z-index:-1;background:var(--c);opacity:0;pointer-events:none;will-change:opacity}
+.bar.cv .brand span,.bar.cv .mini{color:var(--bt)}.bar.cv .brand em{color:var(--be)}.bar.cv nav.top a:not([aria-current]):not(:hover):not(:focus-visible){color:var(--bt)}.bar.cv .mode,.bar.cv #lgBtn{color:var(--bt);border-color:color-mix(in srgb,var(--bt) 40%,transparent)}
+nav.top{gap:8px}nav.top a[style]{padding:6px 10px;border-radius:99px;transition:color .3s var(--ease),background .3s var(--ease)}
+nav.top a[style]::after{display:none}
+nav.top a[style]:not([aria-current]):hover,nav.top a[style]:focus-visible{background:var(--c);color:#fff;outline:none}
+nav.top a[style][aria-current=page]{background:var(--c);color:#fff}
+.bar.lk nav.top a[style][aria-current=page],.bar.lk nav.top a[style]:not([aria-current]):hover{background:#fff;color:var(--c)}
+nav.tabs a[style][aria-current=page]{color:var(--ink)}nav.tabs a[style][aria-current=page] .mono{outline:2px solid var(--c);outline-offset:2px}
+/* Video pane: mute sits right next to close at every width */
+#pl .top{justify-content:flex-start}
+#pl .top #plT{flex:1;min-width:0}
+#pl .top #snd{margin-right:0}
+/* Desktop full screen: our own, on the whole picture box, so the title covers stay on. YouTube's own full screen is off on desktop (fs=0) because it shows the video title. Phones keep YouTube's own full screen, as before. */
+#fsb{display:none}
+@media(max-width:1099px){body.pin #timec{right:56px}}
+@media(min-width:1100px){body.fsok #box{position:relative}body.fsok #timec{right:56px}}
+@media(min-width:1100px){body.fsok #fsb{display:grid;position:absolute;right:14px;bottom:88px;z-index:6;place-items:center;width:36px;height:36px;border:0;background:none;color:#fff;cursor:pointer;opacity:.9}body.fsok #fsb:hover,body.fsok #fsb:focus-visible{opacity:1;outline:none;color:var(--gold)}}
+#stage:fullscreen,#stage:-webkit-full-screen,body.pfs #stage{--fw:min(100vw,calc(100vh*16/9));padding:0;background:#000;width:100vw;height:100vh;display:flex;align-items:center;justify-content:center}
+body.dock #stage:fullscreen,body.dock #stage:-webkit-full-screen,body.dock.pfs #stage{padding:0;display:flex}
+body.pfs #stage{position:fixed;inset:0;z-index:2147483000;height:100dvh}
+/* the picture box is exactly 16:9 and clips the video frame, which is taller, so YouTube's title strip and bottom bar fall outside it */
+#stage:fullscreen #box,#stage:-webkit-full-screen #box,body.pfs #stage #box{--band:0px;width:var(--fw);height:calc(var(--fw)*9/16);margin:0;border-radius:0;box-shadow:none;overflow:hidden}
+#stage:fullscreen #yt,#stage:fullscreen #yt iframe,#stage:-webkit-full-screen #yt,#stage:-webkit-full-screen #yt iframe,body.pfs #stage #yt,body.pfs #stage #yt iframe{top:-200px;bottom:auto;height:calc(100% + 400px)}
+#stage:fullscreen #shield,#stage:fullscreen #timec,#stage:fullscreen #botc,body.pfs #stage #shield,body.pfs #stage #timec,body.pfs #stage #botc{display:none}
+.fl{width:16px;height:10.7px;flex:none;border-radius:2px;outline:1px solid rgba(128,128,128,.55);outline-offset:0;margin-right:8px;vertical-align:-1px}
+h1 .fl{width:34px;height:22.7px;border-radius:3px;margin-right:12px;vertical-align:baseline;align-self:center}
+nav.top .fl{margin-right:6px}nav.top a{display:inline-flex;align-items:center}
+nav.tabs .ic .fl{width:18px;height:12px;margin:0}body.menu nav.tabs .ic .fl{width:18px;height:12px}
+.lcs .fl{margin-right:9px}
+#pl .top #sndPill{flex:none;min-width:0;min-height:36px;padding:0 14px;border:0;border-radius:99px;background:var(--gold);color:#14100d;font:700 12px/1 "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.02em;white-space:nowrap;cursor:pointer;box-shadow:0 0 0 3px rgba(196,160,82,.25)}#pl .top #sndPill[hidden]{display:none}
+@media(prefers-reduced-motion:no-preference){#pl .top #sndPill{animation:pillPulse 1.6s ease-in-out infinite}@keyframes pillPulse{50%{transform:scale(1.07)}}}
+@media(max-width:360px){#pl .top #sndPill{padding:0 10px;font-size:11px}}
+/* Light mode: more contrast */
+:root[data-theme=light] .tl{background:#fffefb;box-shadow:0 0 0 1px rgba(60,40,15,.28),0 10px 22px rgba(60,40,10,.26)}
+:root[data-theme=light] .tl-up{background:color-mix(in srgb,var(--h) 100%,#000 0%);background:oklch(from var(--h) calc(l - .02) calc(c * 1.25) h)}
+:root[data-theme=light] .tl-stub{--mute:#4f4538}
+:root[data-theme=light] .tl-perf{border-top-color:rgba(60,40,15,.35)}
+:root[data-theme=light]{--mute:#574c3d;--faint:#7d7161;--line:rgba(70,48,24,.24)}
+@media(prefers-reduced-transparency:reduce){.gh{-webkit-backdrop-filter:none;backdrop-filter:none;background:var(--bg)}}
+@media(max-width:640px){.gh.mdh{flex-direction:row;flex-wrap:nowrap;align-items:baseline;gap:8px}.gh.mdh>div{min-width:0;flex:none}.mdh h2{font-size:22px;gap:6px;white-space:nowrap}.gh.mdh small{font-size:10px;letter-spacing:.03em;white-space:nowrap;text-align:right;min-width:0;overflow:hidden;text-overflow:ellipsis}}
+@media(max-width:470px){.gh.mdh small .sp,.gh.mdh small .sp+i{display:none}}
+/* Video open on a phone: hide the app header, the video takes its place */
+@media(max-width:1099px){body.pin .bar{display:none}body.pin .gh{top:var(--plh,0px)}}
+@media(prefers-reduced-transparency:reduce){.bar,body.menu nav.tabs,body.menu.nt nav.tabs{-webkit-backdrop-filter:none;backdrop-filter:none;background:var(--bg,#14100d)}}
+
+.motd{display:flex;align-items:center;gap:12px;margin:14px 0 4px;padding:0 16px;min-height:48px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;transition:border-color .2s var(--ease),background .2s var(--ease)}
+.motd:hover,.motd:focus-visible{border-color:var(--gold)}
+.motd .mk{font:600 10px/1 "Space Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--em,var(--gold));white-space:nowrap}
+.motd b{font:600 15px "Space Grotesk",system-ui,sans-serif;white-space:nowrap}
+.motd .md{flex:1;min-width:0;font-size:13px;opacity:.75;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.motd .md i{font-style:normal;opacity:.6}
+.motd svg{width:16px;height:16px;flex:none;opacity:.7}
+@media(max-width:560px){.motd{flex-wrap:wrap;gap:2px 10px;padding:10px 14px}.motd .mk{flex:0 0 100%}.motd .md{flex:1 1 auto;max-width:100%}}
+.motd .liv{display:inline-flex;align-items:center;gap:6px;font:700 10px/1 "Space Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:#d4262c;border-radius:99px;padding:5px 9px;white-space:nowrap}
+.motd .liv u{width:6px;height:6px;border-radius:50%;background:#fff;animation:lvp 1.4s ease-in-out infinite}
+.motd.lv{border-color:#d4262c}
+@keyframes lvp{50%{opacity:.3}}
+@media(prefers-reduced-motion:reduce){.motd .liv u{animation:none}}
+#pl .eq{display:none;flex:none;align-items:flex-end;gap:2px;width:16px;height:16px;margin-right:-2px}
+#pl.isp .eq{display:inline-flex}
+#pl .eq u{flex:1;height:100%;background:var(--gold);border-radius:1px;transform-origin:bottom;animation:eqb 1s ease-in-out infinite}
+#pl .eq u:nth-child(2){animation-delay:-.4s}#pl .eq u:nth-child(3){animation-delay:-.75s}
+@keyframes eqb{0%,100%{transform:scaleY(.3)}50%{transform:scaleY(1)}}
+@media(prefers-reduced-motion:reduce){#pl .eq u{animation:none}#pl .eq u:nth-child(1){transform:scaleY(.5)}#pl .eq u:nth-child(2){transform:scaleY(1)}#pl .eq u:nth-child(3){transform:scaleY(.7)}}
+dialog#ytw{max-width:min(420px,calc(100vw - 32px));padding:22px 22px 18px;border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--ink);box-shadow:0 18px 50px rgba(0,0,0,.45)}dialog#ytw::backdrop{background:rgba(0,0,0,.6)}
+#ytw h2{margin:0 0 8px;font:500 22px/1.2 Newsreader,Georgia,serif}#ytw p{margin:0 0 16px;color:var(--mute);font-size:15px;line-height:1.5}#ytw .yb{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end}
+#ytw button{min-height:44px;padding:0 20px;border-radius:99px;border:1px solid var(--gold);background:none;color:var(--ink);font:600 14px Inter,system-ui,sans-serif;cursor:pointer}#ytw button.go{background:var(--gold);color:#14100d}#ytw button:focus-visible{outline:none;box-shadow:0 0 0 3px var(--focus)}
+.xcta{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin-top:14px;padding:0 22px;border-radius:99px;background:var(--gold);color:#14100d;font:600 14px Inter,system-ui,sans-serif;text-decoration:none}.xcta[hidden]{display:none}.xcta:focus-visible{outline:none;box-shadow:0 0 0 3px var(--focus)}
+#cover:has(#coverX:not([hidden])) #coverMsg{color:#eee4d3;font-style:normal;max-width:34ch;margin-inline:auto}.xt span{white-space:normal!important}
+
+body.pin #pl.on::before{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--gold);transform-origin:left;pointer-events:none;z-index:2;animation:drawLineX 1s var(--ease) both}
+/* Phone and tablet player, option F (Kazim chose 20 Dec): editorial header with a league colour bar, video edge to edge, team colour cover, segmented sources */
+body.pin #pl{background:var(--bg);color:var(--ink);border-bottom:1px solid var(--line);box-shadow:0 10px 24px rgba(0,0,0,.16)}
+body.pin #pl .top{padding:12px 16px 10px;align-items:flex-start;gap:10px}
+body.pin #pl .top::after{display:block!important;content:"";position:absolute;left:16px;right:16px;bottom:0;height:1px;background:var(--ink);animation:none;transform:none}
+body.pin #pl .top #plT{border-left:4px solid var(--lc,var(--gold));padding-left:10px;white-space:normal;font:500 21px/1.12 "Space Grotesk",system-ui,sans-serif;letter-spacing:-.005em;overflow:visible;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+body.pin #pl .top #plT small{display:block;margin:0 0 4px;font:700 10.5px/1.3 "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.16em;color:var(--gold)}
+body.pin #pl .top #close{flex:none;min-width:36px;min-height:36px;width:36px;height:36px;border:1px solid var(--line);background:none;color:var(--mute);border-radius:50%}
+body.pin #pl .top #close svg{width:15px;height:15px}
+@media(hover:hover){body.pin #pl .top #close:hover{color:var(--gold);border-color:var(--gold)}}
+body.pin #pl .top #snd{border-color:var(--gold);color:var(--gold)}
+body.pin #stage{margin:12px 0 0;width:100%;border-radius:0;height:calc(100vw*9/16 + 74px);background:#000;isolation:isolate}
+body.pin #stage::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 2px #000;z-index:9;pointer-events:none}
+body.pin #cover{background:repeating-linear-gradient(135deg,rgba(255,255,255,.06) 0 2px,transparent 2px 14px),var(--h,#4a4a4e);color:#fff}
+/* the play button sits exactly on the centre of the video, where YouTube's own button is (Safari needs the tap there) */
+body.pin #cover:not(.err) #coverMsg{position:absolute;left:0;right:0;top:calc(50% + 52px);margin:0 auto}
+body.pin #stage:has(#cover:not(.off))::after{display:none}
+body.pin #cover.err{background:#1c1c1e}
+body.pin #cover .pb{width:76px;height:76px;border:1.5px solid #fff;background:rgba(255,255,255,.16)}
+body.pin #cover .pb svg{width:30px;height:30px;margin-left:4px;fill:#fff}
+body.pin #cover:hover .pb{background:rgba(255,255,255,.3)}
+body.pin #cover.ready .pb{border-color:#fff;animation-name:readyPulseW}
+@keyframes readyPulseW{0%{box-shadow:0 0 0 0 rgba(255,255,255,.5)}70%{box-shadow:0 0 0 16px rgba(255,255,255,0)}100%{box-shadow:0 0 0 0 rgba(255,255,255,0)}}
+body.pin #cover .ld::before{border-color:rgba(255,255,255,.3);border-top-color:#fff}body.pin #cover .ld b{background:#fff}
+body.pin #coverMsg,body.pin #cover.ready #coverMsg{color:#fff;font:700 11px/1.4 "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase}
+body.pin #cover.ready #coverMsg::after{letter-spacing:.06em;text-transform:none;font-weight:400;font-size:12px;opacity:.85}
+body.pin #cover.err #coverMsg{text-transform:none;letter-spacing:0;font:400 14px/1.45 "Space Mono",ui-monospace,Menlo,monospace}
+body.pin #cover .wm{display:none}
+/* the two crests sit in white discs at the top left of the picture, as on the tickets */
+body.pin #cover .crc{top:128px;width:34px;height:34px;padding:5px;border-radius:50%;background:#fff;transform:none;opacity:1;filter:none;box-shadow:0 1px 3px rgba(0,0,0,.25)}
+body.pin #crL{left:15px}body.pin #crR{left:55px;right:auto}
+/* sources: one segmented switch, like the app's other switches */
+body.pin #src{margin:12px 16px;width:calc(100% - 32px);box-sizing:border-box;padding:3px;gap:3px;border:1px solid var(--line);border-radius:var(--r);overflow-x:auto}
+body.pin #src .srow{flex:1 0 auto;border:0;border-radius:4px;background:none;color:var(--ink)}
+body.pin #src .srow.on{background:var(--ink);border:0;box-shadow:0 1px 3px rgba(0,0,0,.2)}
+body.pin #src .srow.on button,body.pin #src .srow.on b,body.pin #src .srow.on span,body.pin #src .srow.on .xl{color:var(--bg)!important}
+body.pin #src .srow:not(.on) b{color:var(--mute)}
+body.pin #src button{min-height:40px;padding:4px 10px;color:var(--ink)}
+body.pin #src .srow b{font:700 12px "Space Mono",ui-monospace,Menlo,monospace}
+body.pin #src .srow span{color:var(--mute)}
+body.pin #src .xl{width:34px;color:var(--mute)}
+@media(min-width:1100px){
+body.dock #pl .top{align-items:flex-start;gap:10px;padding:12px 32px 10px}
+body.dock #pl .top::after{display:block!important;content:"";position:absolute;left:32px;right:32px;bottom:0;height:1px;background:var(--ink);animation:none;transform:none}
+body.dock #pl .top #plT{border-left:4px solid var(--lc,var(--gold));padding-left:10px;white-space:normal;font:500 21px/1.12 "Space Grotesk",system-ui,sans-serif;letter-spacing:-.005em;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+body.dock #pl .top #plT small{display:block;margin:0 0 4px;font:700 10.5px/1.3 "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.16em;color:var(--gold)}
+body.dock #pl .top #close{flex:none;min-width:36px;min-height:36px;width:36px;height:36px;border:1px solid var(--line);background:none;color:var(--mute);border-radius:50%}
+body.dock #pl .top #close svg{width:15px;height:15px}
+body.dock #pl .top #close:hover{color:var(--gold);border-color:var(--gold)}
+body.dock #src .srow.on{background:var(--ink);border-color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.2)}
+body.dock #src .srow.on button,body.dock #src .srow.on b,body.dock #src .srow.on span,body.dock #src .srow.on .xl{color:var(--bg)!important}
+}
+@media(min-width:1100px){
+body.dock #cover{background:repeating-linear-gradient(135deg,rgba(255,255,255,.06) 0 2px,transparent 2px 14px),var(--h,#4a4a4e);color:#fff}
+body.dock #cover:not(.err) #coverMsg{position:absolute;left:0;right:0;top:calc(50% + 52px);margin:0 auto}
+body.dock #stage:has(#cover:not(.off))::after{display:none}
+body.dock #cover.err{background:#1c1c1e}
+body.dock #cover .pb{width:76px;height:76px;border:1.5px solid #fff;background:rgba(255,255,255,.16)}
+body.dock #cover .pb svg{width:30px;height:30px;margin-left:4px;fill:#fff}
+body.dock #cover:hover .pb{background:rgba(255,255,255,.3)}
+body.dock #cover.ready .pb{border-color:#fff;animation-name:readyPulseW}
+body.dock #cover .ld::before{border-color:rgba(255,255,255,.3);border-top-color:#fff}body.dock #cover .ld b{background:#fff}
+body.dock #coverMsg,body.dock #cover.ready #coverMsg{color:#fff;font:700 11px/1.4 "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase}
+body.dock #cover.ready #coverMsg::after{letter-spacing:.06em;text-transform:none;font-weight:400;font-size:12px;opacity:.85}
+body.dock #cover.err #coverMsg{text-transform:none;letter-spacing:0;font:400 14px/1.45 "Space Mono",ui-monospace,Menlo,monospace}
+body.dock #cover .wm{display:none}
+body.dock #cover .crc{top:136px;width:34px;height:34px;padding:5px;border-radius:50%;background:#fff;transform:none;opacity:1;filter:none;box-shadow:0 1px 3px rgba(0,0,0,.25)}
+body.dock #crL{left:15px}body.dock #crR{left:55px;right:auto}
+}
+@media(min-width:1100px){
+body.dock #cover{background:#14100d;box-shadow:inset 0 0 0 4px var(--h,#4a4a4e)}
+body.dock #cover .crc{top:calc(50% - 150px);width:64px;height:64px;padding:9px}
+body.dock #cover #crL.crc{left:calc(50% - 74px);right:auto}
+body.dock #cover #crR.crc{left:calc(50% + 10px);right:auto}
+body.dock #cover .pb{background:transparent;border-color:#eee4d3}
+body.dock #cover:not(.err) #coverMsg{top:calc(50% + 70px)}
+}
+/* Faint club crests behind the glass while a game waits to play (only the two teams' crests: nothing about the result) */
+#cover .crc{position:absolute;top:50%;width:min(30%,130px);aspect-ratio:1;object-fit:contain;transform:translateY(-62%);opacity:.22;filter:blur(1.5px) grayscale(.2);pointer-events:none}
+#crL{left:5%}#crR{right:5%}
+#cover.err .crc{display:none}
+/* Ready: the video is queued underneath and plays the moment you tap */
+#cover.ready .pb{border-color:var(--gold);animation:readyPulse 2.2s ease-out infinite}
+#cover.ready #coverMsg{color:#efe6d6;font-style:normal;font-weight:600;letter-spacing:.02em}
+#cover.ready #coverMsg::after{content:attr(data-sub);display:block;font-weight:400;font-size:13px;opacity:.7;margin-top:2px}
+@keyframes readyPulse{0%{box-shadow:0 0 0 0 rgba(214,179,90,.55)}70%{box-shadow:0 0 0 16px rgba(214,179,90,0)}100%{box-shadow:0 0 0 0 rgba(214,179,90,0)}}
+@media(prefers-reduced-motion:reduce){#cover.ready .pb{animation:none}}
+/* expected highlights timeline (kick-off, full time, highlights); built from kick-off time only */
+.hlt{grid-column:1/-1;margin-top:12px}
+.hlt .rail{position:relative;height:3px;background:var(--fill);border-radius:3px;margin:6px 6px 10px}
+.hlt .fill{position:absolute;left:0;top:0;bottom:0;background:#e5252a;border-radius:3px}
+.hlt .dot{position:absolute;top:50%;width:9px;height:9px;margin:-4.5px 0 0 -4.5px;border-radius:50%;background:var(--bg);border:2px solid var(--faint)}
+.hlt .k{left:0}.hlt .h{left:100%;border-color:var(--gold);background:var(--gold)}
+.hlt .lab{display:grid;grid-template-columns:1fr 1fr 1fr;font:600 10px "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--faint)}
+.hlt .lab b{display:block;font:500 15px "Space Grotesk",system-ui,sans-serif;letter-spacing:0;color:var(--ink);margin-top:2px;font-variant-numeric:tabular-nums}
+.hlt .lab span:nth-child(2){text-align:center}.hlt .lab span:nth-child(3){text-align:right}.hlt .lab .hl b{color:var(--gold)}
+/* inside a ticket tile the stub is only about 130px wide, so the labels shrink */
+.tl .hlt{margin-top:2px}.tl .hlt .lab{display:flex;justify-content:space-between;align-items:flex-start;gap:3px;font-size:7.5px;letter-spacing:.01em;white-space:nowrap}.tl .hlt .lab b{font-size:13px}
+.tl .hlt .lab span:nth-child(2){text-align:center}
+@media(max-width:560px){.hlt{grid-row:5}}
+body.dock .m .hlt{grid-row:5}
+
+.hs{position:relative;margin-top:26px;border-radius:20px;overflow:hidden;display:grid;gap:18px;padding:22px 22px 24px;color:#fff;isolation:isolate}
+.hs-eb{display:inline-flex;align-items:center;gap:8px;font:700 11px "Space Mono",ui-monospace,monospace;letter-spacing:.18em;text-transform:uppercase}.hs-eb i{font-style:normal;opacity:.6}
+.hs-eb u{width:8px;height:8px;border-radius:50%;background:#f3c969;box-shadow:0 0 0 4px rgba(243,201,105,.3);animation:hsP 2.4s ease-in-out infinite}
+@keyframes hsP{50%{box-shadow:0 0 0 8px rgba(243,201,105,0)}}
+.hs-m{display:grid;grid-template-columns:1fr auto 1fr;align-items:start;gap:14px}
+.hs-tm{display:grid;justify-items:center;gap:10px;text-align:center;min-width:0}.hs-tm b{font:500 clamp(18px,2.6vw,30px)/1.1 "Space Grotesk",system-ui,sans-serif;overflow-wrap:anywhere}
+.bc{width:clamp(56px,9vw,84px);height:clamp(56px,9vw,84px);border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.35);font:600 20px "Space Grotesk",sans-serif;color:#222}.bc img{width:72%;height:72%;object-fit:contain}
+.hs-v{padding-top:calc(clamp(56px,9vw,84px)/2 - 14px);font:italic 500 28px "Newsreader",Georgia,serif;opacity:.8}
+.hs-f{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.hs-lg{font:700 11px "Space Mono",ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;opacity:.85}.hs-lg i{font-style:normal;opacity:.6}
+.hs-rt{display:grid;grid-template-columns:auto auto;align-items:center;column-gap:10px;row-gap:4px}.hs-wl{grid-column:1/-1;font:700 9.5px "Space Mono",monospace;letter-spacing:.16em;text-transform:uppercase;opacity:.8}
+.hs-sc{display:flex;align-items:center;gap:8px}.hs-sc b{font:500 40px/1 "Space Grotesk",sans-serif}.hs-sc i{font-style:normal;font-size:24px}.hs-vd{font:italic 500 17px "Newsreader",Georgia,serif}
+.hs .tl-hl{grid-column:1/-1;display:flex;gap:5px}.hs .tl-hl i{width:11px;height:11px;border-radius:50%;background:rgba(255,255,255,.25)}.hs .tl-hl i.on{background:#f3c969}.hs .tl-hl i.pt{background:linear-gradient(90deg,#f3c969 50%,rgba(255,255,255,.25) 50%)}
+.hs-go{display:inline-flex;align-items:center;gap:10px;height:56px;padding:0 26px 0 18px;border:0;border-radius:99px;background:#f3c969;color:#1d1712;font:600 17px "Space Grotesk",sans-serif;cursor:pointer;box-shadow:0 8px 20px rgba(0,0,0,.35);transition:transform .2s var(--ease),filter .2s}.hs-go svg{width:26px;height:26px;fill:currentColor}
+@media(hover:hover){.hs-go:hover{transform:translateY(-2px) scale(1.03);filter:brightness(1.06)}}
+.hs-go:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media(max-width:560px){.hs{padding:18px 16px 20px}.hs-m{gap:8px}.hs-f{flex-direction:column;align-items:stretch}.hs-go{justify-content:center}.hs-sc b{font-size:34px}}
+@media(prefers-reduced-motion:reduce){.hs *,.hs{animation:none!important}}
+
+.hs3{background:#0e0c0a;text-align:center;justify-items:center;padding:26px 22px 28px;box-shadow:0 0 0 1px rgba(243,201,105,.35),0 24px 60px rgba(0,0,0,.5)}
+.hs3::before{content:"";position:absolute;left:50%;top:-30%;width:140%;height:150%;transform:translateX(-50%);z-index:-2;background:conic-gradient(from 180deg at 50% 0,transparent 160deg,color-mix(in srgb,var(--c) 70%,#fff) 180deg,transparent 200deg);opacity:.55;filter:blur(22px);animation:hsB 9s ease-in-out infinite alternate}
+@keyframes hsB{from{transform:translateX(-56%)}to{transform:translateX(-44%)}}
+.hs3::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(70% 60% at 50% 100%,color-mix(in srgb,var(--c) 55%,transparent),transparent 70%)}
+.hs3 .hs-eb{color:#f3c969}.hs3 .hs-m{width:100%;max-width:640px}
+.hs3 .hs-tm b{font-family:"Newsreader",Georgia,serif;font-style:italic;font-weight:500;font-size:clamp(22px,3.2vw,36px)}
+.hs3 .bc{box-shadow:0 0 0 3px rgba(243,201,105,.55),0 0 40px color-mix(in srgb,var(--c) 70%,transparent)}
+.hs3 .hs-f{flex-direction:column;gap:16px;justify-content:center}.hs3 .hs-rt{justify-items:center;grid-template-columns:auto}.hs3 .hs-sc,.hs3 .tl-hl{justify-content:center}
+.hs3 .hs-lg{order:3}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="f-en" viewBox="0 0 30 20"><rect width="30" height="20" fill="#fff"/><rect x="12.5" width="5" height="20" fill="#ce1124"/><rect y="7.5" width="30" height="5" fill="#ce1124"/></symbol><symbol id="f-es" viewBox="0 0 30 20"><rect width="30" height="20" fill="#aa151b"/><rect y="5" width="30" height="10" fill="#f1bf00"/></symbol><symbol id="f-us" viewBox="0 0 30 20"><rect width="30" height="20" fill="#fff"/><rect y="0.00" width="30" height="1.54" fill="#b22234"/><rect y="3.08" width="30" height="1.54" fill="#b22234"/><rect y="6.15" width="30" height="1.54" fill="#b22234"/><rect y="9.23" width="30" height="1.54" fill="#b22234"/><rect y="12.31" width="30" height="1.54" fill="#b22234"/><rect y="15.38" width="30" height="1.54" fill="#b22234"/><rect y="18.46" width="30" height="1.54" fill="#b22234"/><rect width="13" height="10.8" fill="#3c3b6e"/><circle cx="2.0" cy="1.2" r=".5" fill="#fff"/><circle cx="4.8" cy="1.2" r=".5" fill="#fff"/><circle cx="7.6" cy="1.2" r=".5" fill="#fff"/><circle cx="10.4" cy="1.2" r=".5" fill="#fff"/><circle cx="3.4" cy="2.8" r=".5" fill="#fff"/><circle cx="6.2" cy="2.8" r=".5" fill="#fff"/><circle cx="9.0" cy="2.8" r=".5" fill="#fff"/><circle cx="11.8" cy="2.8" r=".5" fill="#fff"/><circle cx="2.0" cy="4.4" r=".5" fill="#fff"/><circle cx="4.8" cy="4.4" r=".5" fill="#fff"/><circle cx="7.6" cy="4.4" r=".5" fill="#fff"/><circle cx="10.4" cy="4.4" r=".5" fill="#fff"/><circle cx="3.4" cy="6.0" r=".5" fill="#fff"/><circle cx="6.2" cy="6.0" r=".5" fill="#fff"/><circle cx="9.0" cy="6.0" r=".5" fill="#fff"/><circle cx="11.8" cy="6.0" r=".5" fill="#fff"/><circle cx="2.0" cy="7.6" r=".5" fill="#fff"/><circle cx="4.8" cy="7.6" r=".5" fill="#fff"/><circle cx="7.6" cy="7.6" r=".5" fill="#fff"/><circle cx="10.4" cy="7.6" r=".5" fill="#fff"/></symbol><symbol id="f-eu" viewBox="0 0 30 20"><rect width="30" height="20" fill="#039"/><circle cx="15.00" cy="4.00" r=".95" fill="#fc0"/><circle cx="18.00" cy="4.80" r=".95" fill="#fc0"/><circle cx="20.20" cy="7.00" r=".95" fill="#fc0"/><circle cx="21.00" cy="10.00" r=".95" fill="#fc0"/><circle cx="20.20" cy="13.00" r=".95" fill="#fc0"/><circle cx="18.00" cy="15.20" r=".95" fill="#fc0"/><circle cx="15.00" cy="16.00" r=".95" fill="#fc0"/><circle cx="12.00" cy="15.20" r=".95" fill="#fc0"/><circle cx="9.80" cy="13.00" r=".95" fill="#fc0"/><circle cx="9.00" cy="10.00" r=".95" fill="#fc0"/><circle cx="9.80" cy="7.00" r=".95" fill="#fc0"/><circle cx="12.00" cy="4.80" r=".95" fill="#fc0"/></symbol></defs></svg><header class="bar" id="bar"><i id="bk" aria-hidden="true"></i><div class="wrap">
+<button id="lgBtn" type="button" aria-label="Leagues" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg></button>
+<a class="brand" href="#" aria-label="Don't Tell Me the Score, home"><span class="appicon" aria-hidden="true"><svg class="mark" viewBox="22.123046875 44 165.75390625 100" aria-hidden="true"><g fill="currentColor" transform="translate(28.123046875 124)"><path transform="translate(0.00 0) scale(0.03516 -0.03516)" d="M572 -22Q370 -22 238.5 64.0Q107 150 78 306L357 354Q400 198 581 198Q667 198 716.5 230.5Q766 263 766 313Q766 398 622 428L429 468Q107 534 107 785Q107 946 236.0 1039.0Q365 1132 577 1132Q776 1132 894.0 1051.0Q1012 970 1043 834L777 787Q759 844 711.0 880.5Q663 917 581 917Q507 917 457.0 885.5Q407 854 407 804Q407 762 439.5 732.5Q472 703 551 687L752 647Q1072 582 1072 345Q1072 235 1008.0 152.5Q944 70 831.0 24.0Q718 -22 572 -22Z"/><path transform="translate(38.92 0) scale(0.03516 -0.03516)" d="M428 647V0H128V1490H422V904Q471 1013 555.0 1072.5Q639 1132 763 1132Q937 1132 1042.5 1020.0Q1148 908 1148 711V0H847V659Q847 763 793.5 822.0Q740 881 645 881Q549 881 488.5 819.5Q428 758 428 647Z"/><path transform="translate(82.34 0) scale(0.03516 -0.03516)" d="M428 647V0H128V1490H422V904Q471 1013 555.0 1072.5Q639 1132 763 1132Q937 1132 1042.5 1020.0Q1148 908 1148 711V0H847V659Q847 763 793.5 822.0Q740 881 645 881Q549 881 488.5 819.5Q428 758 428 647Z"/></g><circle cx="163.876953125" cy="117" r="8" fill="var(--gold)"/></svg></span><span>Don't Tell Me <em>the Score</em></span></a>
+<div class="right"><nav class="top" id="nav" aria-label="Sections"></nav><span class="mini" id="mini" aria-hidden="true"></span>
+<button class="mode" id="mode" aria-label="Switch to light mode" title="Light or dark"><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg></button></div>
+</div></header>
+
+<div class="wrap">
+<div class="head">
+<a class="vtag" id="vtag" href="#chg" aria-label="App version, see what's new"></a>
+<div class="eyebrow" id="eyebrow"></div>
+<h1 id="h1">Leagues</h1>
+<p class="sub" id="sub">Loading fixtures…</p>
+</div>
+<div class="tools" id="tools" hidden>
+<div class="row1">
+<label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" id="q" placeholder="Search teams" aria-label="Search teams"></label>
+<label class="sw"><input type="checkbox" id="showR" role="switch">Ratings</label>
+</div>
+</div>
+<main id="out"></main>
+</div>
+<footer>
+<details id="chg"><summary>Version <span id="ver">1.29.1</span> · What's new</summary><div id="chgB"></div></details>
+<details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
+<p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
+</footer>
+<nav class="tabs" id="tabs" aria-label="Sections"></nav>
+
+<div id="pl" role="dialog" aria-modal="true" aria-label="Highlights player">
+<div class="top"><i class="eq" aria-hidden="true"><u></u><u></u><u></u></i><b id="plT"></b><button id="sndPill" type="button" hidden aria-label="Unmute, tap for sound"><span>Tap for sound</span></button><button id="snd" type="button" hidden aria-label="Unmute"></button><button id="close" type="button" aria-label="Close video"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+<div id="stage"><div id="box"><button id="fsb" type="button" aria-label="Full screen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button><div id="yt"></div><div id="shield" aria-hidden="true"><span>shh. title hidden</span></div><div id="timec" aria-hidden="true"></div><div id="botc" aria-hidden="true"></div><div id="tailc" aria-hidden="true">Last seconds hidden, so no other games show</div>
+<div id="adnote" hidden>Advert, your highlight starts next</div><div id="cover"><img class="wm" id="wm" alt="" hidden><img class="crc" id="crL" alt="" hidden><img class="crc" id="crR" alt="" hidden><div class="pb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg></div><div class="ld" aria-hidden="true"><b></b></div><div id="coverMsg">Tap to play</div><a id="coverX" class="xcta" data-yt="1" target="_blank" rel="noopener" hidden>Open on YouTube</a><button id="nxt" type="button" hidden>Try the next source</button></div></div></div>
+<div id="pc" aria-label="Video controls"><button id="pcBack" type="button" aria-label="Back 10 seconds">-10</button><button id="pcPlay" type="button" aria-label="Play or pause"><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg></button><button id="pcFwd" type="button" aria-label="Forward 10 seconds">+10</button><input id="pcSeek" type="range" min="0" max="1000" value="0" aria-label="Position in the video"><span id="pcT"></span></div>
+<div id="src" role="radiogroup" aria-label="Choose highlights" hidden></div>
+<div id="keys" aria-label="Keyboard shortcuts"><span><kbd>Space</kbd> pause</span><span><kbd>←</kbd> <kbd>→</kbd> or <kbd>J</kbd> <kbd>L</kbd> back and forward 10 seconds</span><span><kbd>F</kbd> full screen</span></div>
+<div id="pinfo"></div>
+</div>
+<div id="split" role="separator" aria-orientation="vertical" aria-label="Video width: drag, or use the left and right arrow keys. Double-click to reset" tabindex="0"></div>
+<div id="toast" role="status"><span id="tmsg"></span><button id="undo" hidden>Undo</button></div>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let sports=[],fx=[],motd=[],teams={},updated=null,loaded=false,nowId=null;
+const LS=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem(k)||'null');localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}};
+const watched=new Set(); /* the watched feature was removed (Kazim, 19 Dec): nothing is ever marked */
+const o=LS('sfh-opts')||{};
+const opts={showR:o.r2??true,teams:(o.teams&&typeof o.teams==='object')?o.teams:{}};
+const saveOpts=()=>LS('sfh-opts',{r2:opts.showR,teams:opts.teams});
+$('showR').checked=opts.showR;
+
+const ICON={play:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg>',
+ tick:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
+ chev:'<svg class="chev" viewBox="0 0 9 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1.5 1.5 7 7l-5.5 5.5"/></svg>',
+ tri:'<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 0l7 5-7 5z" fill="currentColor"/></svg>',
+ home:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 10.5 12 4l8.5 6.5V20h-5.5v-6h-6v6H3.5z"/></svg>'};
+
+const route=()=>{const h=location.hash.slice(1);return sports.some(s=>s.key===h)?h:''};
+const pad=n=>String(n).padStart(2,'0');
+const today=()=>{const d=new Date();return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())};
+const toDate=d=>{const [y,m,dd]=d.split('-').map(Number);return new Date(y,m-1,dd)};
+const fmtDay=d=>{const dt=toDate(d),t=new Date();t.setHours(0,0,0,0);const n=Math.round((dt-t)/864e5);
+ if(n===0)return'Today';if(n===-1)return'Yesterday';if(n===1)return'Tomorrow';return dt.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'})};
+const shortDay=d=>toDate(d).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'});
+const ukDay=iso=>new Date(iso).toLocaleDateString('en-GB',{weekday:'short',timeZone:'Europe/London'});
+const ukClock=iso=>new Date(iso).toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/London'});
+const dur=f=>(f.sport==='nfl'?3.5:2)*36e5; /* a game's length: NFL games run longer */
+const liveNow=f=>f.state!=='done'&&f.state!=='postponed'&&f.ko&&(()=>{const d=Date.now()-Date.parse(f.ko);return d>=0&&d<dur(f)})();
+const notYet=f=>!f.vid&&f.state!=='done'&&f.state!=='postponed'&&f.ko&&Date.parse(f.ko)>Date.now();
+const awaitHl=f=>!f.vid&&!f.ext?.length&&f.state!=='postponed'&&(f.state==='done'||(f.ko&&Date.now()-Date.parse(f.ko)>=dur(f)));
+const ageMs=f=>Date.now()-(f.ko?Date.parse(f.ko):Date.parse(f.date)+24*36e5);
+const noHl=f=>awaitHl(f)&&ageMs(f)>24*36e5;
+const NOHL='<span class="lvd aw no" role="img" aria-label="No highlights available"><i></i>No highlights available</span>';
+const AWAIT='<span class="lvd aw" role="img" aria-label="Finished, awaiting highlights"><i></i>Awaiting highlights</span>';
+const LIVE='<span class="lvd" role="img" aria-label="Live now"><i></i>Live</span>';
+/* Expected highlights time: kick-off + game length + the league's measured median upload delay (data.json "hl", worked out by
+   tools/hl_delay.py from real upload times). A league with fewer than HLN measured games shows no timeline. */
+const HLG={epl:115,laliga:115,ucl:115,nba:155,nfl:200},HLN=8;let hlStat={};
+const r5=ms=>Math.round(ms/3e5)*3e5;
+const hlEst=f=>!hlStat[f.sport]||hlStat[f.sport].est||!(hlStat[f.sport].n>=HLN);
+const hlMin=f=>hlEst(f)?60:hlStat[f.sport].min; /* fewer than HLN measured games: a one hour holding estimate */
+const hlOk=f=>Number.isFinite(hlMin(f));
+const hlAt=f=>{const ko=Date.parse(f.ko),ft=r5(ko+(HLG[f.sport]||115)*6e4);return{ko,ft,hl:r5(ft+hlMin(f)*6e4)}};
+const showHlt=f=>!!f.ko&&hlOk(f)&&!f.vid&&!f.ext?.length&&f.state!=='done'&&f.state!=='postponed'&&Date.now()<hlAt(f).hl;
+const hlClock=ms=>ukClock(new Date(ms).toISOString());
+const hltBox=f=>{if(!showHlt(f))return'';const t=hlAt(f),sp=t.hl-t.ko,pc=Math.max(0,Math.min(1,(Date.now()-t.ko)/sp))*100,fp=(t.ft-t.ko)/sp*100;
+ return`<div class="hlt" aria-label="Highlights usually appear around ${hlClock(t.hl)} UK${hlEst(f)?" (estimate)":""}"><div class="rail"><i class="fill" style="width:${pc.toFixed(1)}%"></i><i class="dot k"></i><i class="dot" style="left:${fp.toFixed(1)}%"></i><i class="dot h"></i></div><div class="lab"><span>Kick-off<b>${hlClock(t.ko)}</b></span><span>Full time<b>${hlClock(t.ft)}</b></span><span class="hl">Highlights${hlEst(f)?' (est.)':''}<b>${hlClock(t.hl)}</b></span></div></div>`};
+const whenRow=f=>liveNow(f)?`<b>${LIVE}</b>`:`<b>${esc(ukClock(f.ko))}</b>${esc(ukDay(f.ko))} UK`;
+const YTX='<span class="lvd aw" role="img" aria-label="Embedding is not allowed by the channel, so the link opens YouTube and may show spoilers"><i></i>Opens YouTube, may spoil</span>';
+/* US sports (NBA, NFL) name the visiting team first: 'Bills v Packers'. Data keeps home and away as ESPN has them. */
+const NFLW=w=>({19:'Wild Card round',20:'Divisional round',21:'Conference championships',22:'Super Bowl'})[w]||'Week '+w;
+const vs=f=>f.sport==='nba'||f.sport==='nfl'?[f.away,f.home]:[f.home,f.away];
+const ytExt=f=>f.ext?.find(x=>x.src==='YouTube'),isYT=f=>!f.vid&&!!ytExt(f),isExt=f=>!f.vid&&!!f.ext?.length;
+const whenTile=f=>liveNow(f)?LIVE:isYT(f)?YTX:noHl(f)?NOHL:awaitHl(f)?AWAIT:f.ko?(ageMs(f)>48*36e5?'':esc(ukClock(f.ko))+' UK'):'Time TBC';
+const played=f=>f.state==='done'||(f.state!=='postponed'&&f.ko&&Date.now()-new Date(f.ko)>dur(f)+36e5);
+const ready=f=>f.vid&&!watched.has(f.id);
+const season=f=>{if(f.season)return f.season;const [y,m]=f.date.split('-').map(Number),a=m>=(f.sport==='nba'?10:8)?y:y-1;return a+'-'+String(a+1).slice(2)};
+const initials=n=>{const w=String(n).replace(/[^\p{L}\p{N} ]/gu,'').split(/\s+/).filter(Boolean);return(w.length>1?w.slice(0,2).map(x=>x[0]).join(''):(w[0]||'?').slice(0,3)).toUpperCase()};
+const crest=(sp,t)=>{const u=teams[sp]?.[t];return u?`<i class="cr img"><img src="${esc(u)}" alt="" width="24" height="24" loading="lazy" decoding="async" onerror="const i=this.parentNode;i.className='cr';i.textContent='${esc(initials(t))}'"></i>`:`<i class="cr">${esc(initials(t))}</i>`};
+const FLAG={epl:'en',laliga:'es',ucl:'eu',nba:'us',nfl:'us'},fl=k=>k?`<svg class="fl" viewBox="0 0 30 20" aria-hidden="true"><use href="#f-${k}"/></svg>`:'';
+const logo=s=>`<span class="lg" style="--c:${esc(s.colour)}">${s.logo?`<img src="${esc(s.logo)}" alt="">`:`<b>${esc(s.mono||s.name[0])}</b>`}</span>`;
+const RL=['Skip','Casual watch','Worth a watch','Must watch',"Don't miss"],RE=['😴','🙂','🍿','🔥','💎'];
+const rating=f=>{if(!opts.showR||!f.rating)return'';const r=Math.max(1,Math.min(5,f.rating|0));const sc=Number.isFinite(f.score)?`<b class="sc">${Math.max(0,Math.min(10,f.score)).toFixed(1)}</b>`:'';return`<span class="fire r${r}" title="${RL[r-1]}"><span aria-hidden="true">${RE[r-1]}</span>${sc}${RL[r-1]}</span>`};
+const nextGame=k=>{const t=today();return fx.filter(x=>x.sport===k&&!played(x)&&x.state!=='postponed'&&x.date>=t&&x.ko).sort((a,b)=>a.ko.localeCompare(b.ko))[0]};
+
+function navs(){const r=route();
+ $('nav').innerHTML=`<a href="#" ${r?'':'aria-current="page"'}>Leagues</a>`+sports.map(s=>`<a href="#${esc(s.key)}" style="--c:${esc(brandC(s))}" ${r===s.key?'aria-current="page"':''}>${fl(FLAG[s.key])}<span class="full">${esc(s.name)}</span><span class="sh">${esc(s.short||s.name)}</span></a>`).join('');
+ $('tabs').innerHTML=`<a href="#" ${r?'':'aria-current="page"'}><span class="ic">${ICON.home}</span>Leagues</a>`+sports.map(s=>`<a href="#${esc(s.key)}" style="--c:${esc(brandC(s))}" ${r===s.key?'aria-current="page"':''}><span class="ic">${FLAG[s.key]?fl(FLAG[s.key]):s.logo?`<img src="${esc(s.logo)}" alt="">`:`<i class="mono" style="--c:${esc(s.colour)}">${esc(s.mono||(s.short||s.name).slice(0,4))}</i>`}</span>${esc(s.short||s.name)}</a>`).join('');fitNav()}
+
+// Header fit: full names, then short names, then the bottom tab bar, so the nav never touches the wordmark at any width or zoom
+function fitNav(){const b=document.body,n=$('nav'),br=document.querySelector('.brand');b.classList.remove('ns','nt');
+ const clash=()=>{if(getComputedStyle(n).display==='none')return false;const a=br.getBoundingClientRect(),c=n.getBoundingClientRect(),w=$('bar').querySelector('.wrap');return a.right+24>c.left||n.scrollWidth>n.clientWidth+1||w.scrollWidth>w.clientWidth+1};
+ if(clash()){b.classList.add('ns');if(clash())b.classList.add('nt')}}
+addEventListener('resize',fitNav);document.fonts?.ready.then(fitNav);
+const tickB=(id,w)=>''&&`<button class="tick" data-t="${esc(id)}" aria-pressed="${w}" title="${w?'Watched. Click to undo':'Mark as watched'}"><i class="box">${ICON.tick}</i><span>${w?'Watched':'Mark as watched'}</span></button>`;
+function row(f,s,showLeague,numbered){const w=watched.has(f.id),p=played(f);let act;
+ if(f.vid)act=`<button class="watch" data-play="${esc(f.id)}" aria-label="Watch ${esc(vs(f)[0])} v ${esc(vs(f)[1])}">${ICON.play}<span>${nowId===f.id?'Playing':w?'Again':'Watch'}</span></button>`+tickB(f.id,w);
+ else if(isExt(f))act=`<button class="watch" data-play="${esc(f.id)}" aria-label="Open ${esc(vs(f)[0])} v ${esc(vs(f)[1])}">${ICON.play}<span>Watch</span></button>`+tickB(f.id,w);
+ else if(f.ext?.length)act=`<a class="watch" href="${esc(f.ext[0].url)}" target="_blank" rel="noopener" aria-label="Open ${esc(vs(f)[0])} v ${esc(vs(f)[1])} on ${esc(f.ext[0].src)}"><span>${esc(f.ext[0].src)}${f.ext[0].len?' '+Math.round(f.ext[0].len/60)+' min':''}</span></a>`+(isYT(f)?`<small class="xn">Embedding not allowed by the channel. Opens YouTube, may show spoilers.</small>`:'')+tickB(f.id,w);
+ else if(f.state==='postponed')act=`<span class="state">Postponed</span>`;
+ else if(awaitHl(f))act=`<span class="state">${noHl(f)?NOHL:AWAIT}</span>`+(p?tickB(f.id,w):'');
+ else act=f.ko?`<div class="when">${whenRow(f)}</div>`:`<span class="state">Time TBC</span>`;
+ const bits=numbered&&f.num?[shortDay(f.date)]:[f.week?({epl:'Matchweek ',laliga:'Matchday ',ucl:'Matchday '}[f.sport]||'Week ')+f.week:season(f),f.num?'Game '+f.num:'',shortDay(f.date)].filter(Boolean);
+ const lead=showLeague&&s?`<span class="lgm">${s.logo?`<img src="${esc(s.logo)}" alt="">`:''}${esc(s.name)}</span>`:'';
+ const meta=[rating(f),lead,`<span class="when2">${bits.map(esc).join(' <i>·</i> ')}</span>`].filter(Boolean).join('');
+ return`<article data-id="${esc(f.id)}" class="m rv${w?' w':''}${notYet(f)?' up':''}${nowId===f.id?' now':''}${numbered&&f.num?' num':''}" style="--c:${esc(s?.colour||'#151515')}">${numbered&&f.num?`<div class="gn" aria-label="Game ${f.num}"><small>Game</small><b>${f.num}</b></div>`:''}
+ <div class="t"><div>${crest(f.sport,vs(f)[0])}<b>${esc(vs(f)[0])}</b></div><div>${crest(f.sport,vs(f)[1])}<b>${esc(vs(f)[1])}</b></div></div>
+ <div class="acts">${act}</div><div class="meta">${meta}</div>
+ ${story(f)}${hltBox(f)}</article>`}
+/* pre-game story. The table line can give away an earlier result, so it stays hidden
+   while either team has an earlier game here that you haven't watched yet */
+const showT=new Set();
+function story(f){if(!f.story)return'';const m=f.story.match(/^(.*?)\s*((?:Table:|Records before tip-off|Records on).*)$/s),bg=m?m[1]:f.story,tb=m?m[2]:'';
+ const blk=tb&&!showT.has(f.id)&&fx.filter(g=>g.id!==f.id&&g.sport===f.sport&&(g.ko||g.date)<(f.ko||f.date)&&played(g)&&!watched.has(g.id)&&[g.home,g.away].some(t=>t===f.home||t===f.away)).sort((a,b)=>(b.ko||b.date).localeCompare(a.ko||a.date))[0];
+ return`<div class="story"><span class="kick">${f.sport==='nba'?'Before tip-off':'Before kick-off'}</span><p>${esc(bg)}</p>${tb?blk?`<p class="tb locked">${f.sport==='nba'?'Records':'Table'} and head-to-head hidden until you watch ${esc(vs(blk)[0])} v ${esc(vs(blk)[1])}. <button class="reveal" data-rv="${esc(f.id)}">Show anyway</button></p>`:`<p class="tb">${esc(tb).replace(/\s*Head-to-head:\s*/,'</p><p class="tb"><span class="h2h">Head-to-head</span> ')}</p>`:''}</div>`}
+
+
+const MQ=new URLSearchParams(location.search);if(MQ.get('r')==='0'){opts.showR=false;$('showR').checked=false}
+function footSpot(){ /* best rated football game (never NBA or NFL) with a video in the latest seven days of played games */
+  const g=fx.filter(f=>['epl','laliga','ucl'].includes(f.sport)&&f.vid&&played(f)&&f.rating&&Number.isFinite(f.score));if(!g.length)return null;
+  const last=g.map(f=>f.date).sort().pop(),d=toDate(last);d.setDate(d.getDate()-6);const from=d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+  const w=g.filter(f=>f.date>=from),pool=w.filter(f=>!watched.has(f.id)).length?w.filter(f=>!watched.has(f.id)):w;
+  return pool.sort((a,b)=>b.score-a.score||(b.ko||b.date).localeCompare(a.ko||a.date))[0]}
+const bigCrest=(sp,t)=>{const u=teams[sp]?.[t];return u?`<span class="bc"><img src="${esc(u)}" alt="" width="72" height="72" decoding="async"></span>`:`<span class="bc">${esc(initials(t))}</span>`};
+const spotlight=()=>{const f=footSpot();if(!f)return'';const s=sports.find(x=>x.key===f.sport),[h,a]=vs(f),r=Math.max(1,Math.min(5,f.rating|0)),sc=Math.max(0,Math.min(10,f.score));
+ const pill=`<div class="hs-rt"><span class="hs-wl">Watch score</span><span class="hs-sc"><b>${sc.toFixed(1)}</b><i aria-hidden="true">${RE[r-1]}</i></span><span class="hs-vd">${RL[r-1]}</span>${holes(sc)}</div>`;
+ const btn=`<button class="hs-go" data-play="${esc(f.id)}" aria-label="Watch ${esc(h)} v ${esc(a)}">${TLPLAY}<span>Watch</span></button>`;
+ const lg=`${esc(dn(s))} <i>·</i> ${esc(shortDay(f.date))}`;
+ return`<section class="hs hs3" style="--c:${esc(brandC(s))}" aria-label="Spotlight"><span class="hs-eb"><u></u>Spotlight <i>·</i> best this week</span>
+  <div class="hs-m"><div class="hs-tm">${bigCrest(f.sport,h)}<b>${esc(h)}</b></div><em class="hs-v">v</em><div class="hs-tm">${bigCrest(f.sport,a)}<b>${esc(a)}</b></div></div>
+  <div class="hs-f"><span class="hs-lg">${lg}</span>${pill}${btn}</div></section>`};
+const DN={ucl:'UEFA Champions League'},dn=s=>DN[s.key]||s.name,brandC=s=>s.key==='ucl'?'#2f5bc4':s.colour;
+const REGION={epl:'England',laliga:'Spain',ucl:'Europe',nba:'United States',nfl:'United States'};
+const SOON=[{n:'FA Cup',d:'England',c:'#9b1b30',f:'en'},{n:'UEFA Nations League',d:'International',c:'#0d6b8a',f:'eu'}];
+function home(){
+ /* home: a menu of leagues, available now and coming soon. Counts only say how many highlights are waiting, never anything about a result */
+ $('out').innerHTML=(opts.showR?spotlight():'')+`<h2 class="lm-h"><span>Available now</span><span>${sports.length} leagues</span></h2><nav class="lmenu" aria-label="Leagues">`+[...sports].sort((a,b)=>(['epl','laliga','ucl','nba','nfl'].indexOf(a.key)+1||9)-(['epl','laliga','ucl','nba','nfl'].indexOf(b.key)+1||9)).map(s=>{const n=fx.filter(f=>f.sport===s.key&&ready(f)).length;
+  return`<a class="lcard" href="#${esc(s.key)}" style="--c:${esc(brandC(s))}"><span class="lc-t"><b>${fl(FLAG[s.key])}${esc(dn(s))}</b><small>${esc(REGION[s.key]||'')}</small></span><span class="lc-go" aria-hidden="true">${ICON.chev}</span></a>`}).join('')+`</nav>`
+ +`<h2 class="lm-h"><span>Coming soon</span><span>${SOON.length} more</span></h2><div class="lmenu lsoon">`+SOON.map(x=>`<div class="lcs" style="--c:${x.c}"><span class="lc-t"><b>${fl(x.f)}${esc(x.n)}</b><small>${esc(x.d)}</small></span><span class="lcs-tag">Soon</span></div>`).join('')+`</div>`}
+
+
+/* NBA page: weeks run Monday to Sunday, Week 1 = 19 Oct 2026 (US dates). Each game is a ticket in its home team's colour */
+const fold=new Set((()=>{const v=LS('sfh-fold');return Array.isArray(v)?v:[]})());
+const foldBtn=(k,id,label,tag)=>{const c=fold.has(k);return`<${tag}><button type="button" class="fh" data-fold="${k}" aria-expanded="${!c}" aria-controls="${id}"><i class="fc" aria-hidden="true">${ICON.chev}</i>${label}</button></${tag}>`};
+function setFold(k,c){c?fold.add(k):fold.delete(k);LS('sfh-fold',[...fold]);document.querySelectorAll(`[data-fold="${k}"]`).forEach(b=>{b.setAttribute('aria-expanded',!c);const t=document.getElementById(b.getAttribute('aria-controls'));if(t){t.hidden=c;if(!c){t.classList.remove('fo');void t.offsetWidth;t.classList.add('fo');setTimeout(()=>t.classList.remove('fo'),400)}}})}
+const NBAC={"Arizona Cardinals":"#a40227","Atlanta Falcons":"#a71930","Baltimore Ravens":"#29126f","Buffalo Bills":"#00338d","Carolina Panthers":"#0085ca","Chicago Bears":"#0b1c3a","Cincinnati Bengals":"#fb4f14","Cleveland Browns":"#472a08","Dallas Cowboys":"#002a5c","Denver Broncos":"#0a2343","Detroit Lions":"#0076b6","Green Bay Packers":"#204e32","Houston Texans":"#021018","Indianapolis Colts":"#003b75","Jacksonville Jaguars":"#007487","Kansas City Chiefs":"#e31837","Las Vegas Raiders":"#000000","Los Angeles Chargers":"#0080c6","Los Angeles Rams":"#003594","Miami Dolphins":"#008e97","Minnesota Vikings":"#4f2683","New England Patriots":"#002a5c","New Orleans Saints":"#d3bc8d","New York Giants":"#003c7f","New York Jets":"#115740","Philadelphia Eagles":"#06424d","Pittsburgh Steelers":"#000000","San Francisco 49ers":"#aa0000","Seattle Seahawks":"#002a5c","Tampa Bay Buccaneers":"#bd1c36","Tennessee Titans":"#4495d2","Washington Commanders":"#5a1414","Atlanta Hawks":"#c8102e","Boston Celtics":"#008348","Brooklyn Nets":"#000000","Charlotte Hornets":"#008ca8","Chicago Bulls":"#ce1141","Cleveland Cavaliers":"#860038","Dallas Mavericks":"#0064b1","Denver Nuggets":"#0e2240","Detroit Pistons":"#1d428a","Golden State Warriors":"#fdb927","Houston Rockets":"#ce0e2d","Indiana Pacers":"#0c2340","LA Clippers":"#12173f","Los Angeles Lakers":"#552583","Memphis Grizzlies":"#5d76a9","Miami Heat":"#98002e","Milwaukee Bucks":"#00471b","Minnesota Timberwolves":"#266092","New Orleans Pelicans":"#0a2240","New York Knicks":"#1d428a","Oklahoma City Thunder":"#007ac1","Orlando Magic":"#0150b5","Philadelphia 76ers":"#1d428a","Phoenix Suns":"#29127a","Portland Trail Blazers":"#e03a3e","Sacramento Kings":"#5a2d81","San Antonio Spurs":"#000000","Toronto Raptors":"#d91244","Utah Jazz":"#4e008e","Washington Wizards":"#e31837"},NBAW0=Date.UTC(2026,9,19);
+const nbaWk=d=>{const[y,m,dd]=d.split('-').map(Number);return Math.floor((Date.UTC(y,m-1,dd)-NBAW0)/6048e5)+1};
+const ukDate=f=>f.ko?new Date(f.ko).toLocaleDateString('en-CA',{timeZone:'Europe/London'}):f.date;
+const muteC=h=>{const a=[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)),b=[0x4a,0x42,0x38];return'#'+a.map((x,i)=>Math.round(x*.58+b[i]*.42).toString(16).padStart(2,'0')).join('')};
+const nbaTeam=n=>n.replace(/^(Golden State|New Orleans|Oklahoma City|San Antonio|New York|Los Angeles|Green Bay|New England|Kansas City|Las Vegas|Tampa Bay|San Francisco|\S+)\s+/,'');
+const lumOf=h=>{const n=parseInt(h.slice(1),16),f=v=>{v/=255;return v<=.03928?v/12.92:Math.pow((v+.055)/1.055,2.4)};return .2126*f(n>>16)+.7152*f(n>>8&255)+.0722*f(n&255)};
+const tlWhen=f=>(f.ko?new Date(f.ko).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'long',timeZone:'Europe/London'}):toDate(f.date).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'long'})).replace(',','');
+const tlCrest=(sp,t)=>{const u=teams[sp]?.[t],i=esc(initials(t));return u?`<span class="tlc"><img src="${esc(u)}" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('${i}'))"></span>`:`<span class="tlc">${i}</span>`};
+const TLPLAY='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6a1 1 0 0 0 1.5.86l11-6.8a1 1 0 0 0 0-1.72l-11-6.8A1 1 0 0 0 8 5.2z"/></svg>';
+const teamCol=LS('sfh-tc')||{};
+function domCol(src){return new Promise(res=>{const im=new Image();im.onload=()=>{try{const c=document.createElement('canvas');c.width=c.height=32;const x=c.getContext('2d');x.drawImage(im,0,0,32,32);const d=x.getImageData(0,0,32,32).data,bins={};for(let i=0;i<d.length;i+=4){if(d[i+3]<200)continue;const r=d[i],g=d[i+1],b=d[i+2],mx=Math.max(r,g,b),mn=Math.min(r,g,b),l=(mx+mn)/510,sat=mx?(mx-mn)/mx:0;if(sat<.3||l<.15||l>.88)continue;const k=(r>>5)+','+(g>>5)+','+(b>>5),o=bins[k]??=[0,0,0,0];o[0]+=r;o[1]+=g;o[2]+=b;o[3]++}let best=null;for(const k in bins)if(!best||bins[k][3]>best[3])best=bins[k];res(best&&best[3]>6?'#'+[0,1,2].map(i=>Math.round(best[i]/best[3]).toString(16).padStart(2,'0')).join(''):'')}catch(e){res('')}};im.onerror=()=>res('');im.src=src})}
+async function paintTiles(){let dirty=false;for(const t of document.querySelectorAll('.tl[data-hc]')){const n=t.dataset.hc;if(!n)continue;const sp=t.dataset.id.split('-')[0];if(teamCol[n]===undefined){const u=teams[sp]?.[n];teamCol[n]=u?await domCol(u):'';dirty=true}const c=teamCol[n];if(c){const m=muteC(c);t.style.setProperty('--h',m);t.classList.toggle('lt',lumOf(m)>.5)}}if(dirty)LS('sfh-tc',teamCol)}
+const holes=v=>{let h='';for(let k=0;k<10;k++){const p=Math.max(0,Math.min(1,v-k));h+=`<i${p>=1?' class="on"':p>0?' class="pt"':''}></i>`}return`<span class="tl-hl" aria-hidden="true">${h}</span>`};
+function tile(f){const w=watched.has(f.id),p=played(f),sp=sports.find(x=>x.key===f.sport),nb=f.sport==='nba'||f.sport==='nfl',c=muteC(nb?(NBAC[f.home]||'#1d428a'):(teamCol[f.home]||sp?.colour||'#4a4238')),lt=lumOf(c)>.5;
+ const r=opts.showR&&f.rating?Math.max(1,Math.min(5,f.rating|0)):0,sc=r&&Number.isFinite(f.score)?Math.max(0,Math.min(10,f.score)).toFixed(1):'';
+ const rt=r?`<div class="tl-rt"><span class="tl-wl">Watch score</span><span class="tl-sc">${sc?`<b>${sc}</b>`:''}<i aria-hidden="true">${RE[r-1]}</i></span><span class="tl-vd">${RL[r-1]}</span>${sc?holes(+sc):''}</div>`:opts.showR?`<div class="tl-rt"><span class="tl-wl">Watch score</span><span class="tl-sc"><b class="tbc">TBC</b></span></div>`:'';
+ const tick=false?`<button class="tick tl-chk" data-t="${esc(f.id)}" aria-pressed="${w}" aria-label="${w?'Watched. Press to undo':'Mark as watched'}" title="${w?'Watched. Click to undo':'Mark as watched'}"><i class="box">${ICON.tick}</i></button>`:'';
+ const play=f.vid?`<button class="tl-pb" data-play="${esc(f.id)}" aria-label="Watch ${esc(vs(f)[0])} v ${esc(vs(f)[1])}">${TLPLAY}</button>`:isExt(f)?`<button class="tl-pb" data-play="${esc(f.id)}" aria-label="Watch ${esc(vs(f)[0])} v ${esc(vs(f)[1])}">${TLPLAY}</button>`:f.ext?.length?`<a class="tl-pb tl-ext" data-yt="1" href="${esc(f.ext[0].url)}" target="_blank" rel="noopener" aria-label="Open ${esc(vs(f)[0])} v ${esc(vs(f)[1])} on ${esc(f.ext[0].src)} (opens in a new tab)" title="Open on ${esc(f.ext[0].src)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>`:'';
+ return`<article data-id="${esc(f.id)}" class="tl rv${w?' w':''}${notYet(f)?' up':''}${nowId===f.id?' now':''}${lt?' lt':''}${nb?'':' fbl'}" data-hc="${nb?'':esc(f.home)}" style="--h:${c}"><div class="tl-up"><div class="tl-top"><span class="tl-cr">${tlCrest(f.sport,vs(f)[0])}${tlCrest(f.sport,vs(f)[1])}</span>${tick}</div><div class="tl-nm" aria-label="${esc(vs(f)[0])} v ${esc(vs(f)[1])}"><b>${esc(nb?nbaTeam(vs(f)[0]):vs(f)[0])}</b><b>v ${esc(nb?nbaTeam(vs(f)[1]):vs(f)[1])}</b></div>${play}</div><div class="tl-perf" aria-hidden="true"></div><div class="tl-stub">${rt}<div class="tl-when">${whenTile(f)}</div>${hltBox(f)}</div></article>`}
+const LBL={epl:'Matchweek',laliga:'Matchday',ucl:'Matchday',nfl:'Week'};
+function top3(){ /* three best-rated played games with a video from the last 30 days (NBA) */
+ if(!opts.showR)return'';const d=new Date();d.setDate(d.getDate()-30);const from=d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+ const g=fx.filter(f=>f.sport==='nba'&&f.vid&&played(f)&&f.rating&&Number.isFinite(f.score)&&ukDate(f)>=from).sort((a,b)=>b.score-a.score||(b.ko||b.date).localeCompare(a.ko||a.date)).slice(0,3);if(!g.length)return'';
+ return`<details class="top3"><summary>Top 3 rated games this month</summary><ol>${g.map((f,i)=>`<li><span class="t3n">${i+1}</span><span class="t3t"><b>${esc(vs(f)[0])} <em>v</em> ${esc(vs(f)[1])}</b>${rating(f)}</span><button class="watch" data-play="${esc(f.id)}" aria-label="Watch ${esc(vs(f)[0])} v ${esc(vs(f)[1])}">${ICON.play}<span>Watch</span></button></li>`).join('')}</ol></details>`}
+function motdBar(k,ds,d){if(k!=='epl'||!motd.length)return'';const a=ds[0],b=new Date(toDate(ds[ds.length-1]).getTime()+864e5).toISOString().slice(0,10),asc=[...ds].sort();
+ const own=m=>asc.filter(x=>x<=m.date).pop()||asc[0];
+ const ep=motd.filter(m=>m.date>=a&&m.date<=b&&own(m)===d).sort((x,y)=>x.date.localeCompare(y.date));
+ return ep.map(m=>{const dt=toDate(m.date).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',timeZone:'UTC'}),ex=m.expires&&!m.live?'<i> · </i>until '+toDate(m.expires).toLocaleDateString('en-GB',{day:'numeric',month:'short',timeZone:'UTC'}):'';
+  return`<a class="motd${m.live?' lv':''}" href="${esc(m.url)}" target="_blank" rel="noopener" aria-label="Match of the Day${m.live?', live now':''}, ${esc(dt)}, opens BBC iPlayer in a new tab"><span class="mk">BBC iPlayer</span><b>Match of the Day</b>${m.live?'<span class="liv"><u></u>Live now</span>':''}<span class="md">${esc(dt)}${m.len?'<i> · </i>'+Math.round(m.len/60)+' min':''}${ex}</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></svg></a>`}).join('')}
+function leaguePage(k,rows){const nb=k==='nba',wkOf=f=>nb?nbaWk(ukDate(f)):(f.week||0),mds={};rows.forEach(f=>(mds[wkOf(f)]??=[]).push(f));
+ const past=w=>mds[w].some(f=>played(f)),ws=Object.keys(mds).map(Number).sort((a,b)=>past(a)!==past(b)?(past(a)?-1:1):past(a)?b-a:a-b);
+ const lab=w=>nb?'Week '+w:k==='nfl'&&w?NFLW(w):w?(LBL[k]||'Week')+' '+w:'Fixtures';
+ const fm=x=>x.toLocaleDateString('en-GB',{day:'numeric',month:'short',timeZone:'UTC'});
+ const span=w=>{if(nb){const a=new Date(NBAW0+(w-1)*6048e5);return fm(a)+' to '+fm(new Date(+a+6*864e5))}const ds=mds[w].map(ukDate).sort();return ds[0]===ds[ds.length-1]?fm(toDate(ds[0])):fm(toDate(ds[0]))+' to '+fm(toDate(ds[ds.length-1]))};
+ const dh=d=>toDate(d).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'long'}).replace(',','');
+ $('out').innerHTML=(nb?top3():'')+(ws.length>1?`<div class="chips" role="group" aria-label="Jump to a section">`+ws.map(w=>`<button data-md="${w}">${esc(lab(w))}</button>`).join('')+`</div>`:'')+ws.map(w=>{const g=mds[w],n=g.filter(ready).length,days={};g.forEach(f=>(days[ukDate(f)]??=[]).push(f));
+  const dp=d=>days[d].some(played),dk=Object.keys(days).sort((a,b)=>dp(a)!==dp(b)?(dp(a)?-1:1):dp(a)?b.localeCompare(a):a.localeCompare(b)),wk=k+':w'+w;
+  return`<section class="grp" id="md-${w}"><div class="gh mdh"><div>${foldBtn(wk,'fb-'+k+'-w'+w,esc(lab(w)),'h2')}</div><small><span class="sp">${esc(span(w))}</span> <i>·</i> ${g.length+' '+(g.length===1?'game':'games')+(past(w)?'':', coming up')}</small></div><div class="fb" id="fb-${k}-w${w}"${fold.has(wk)?' hidden':''}>`+dk.map(d=>{const x=days[d].sort((a,b)=>(dp(d)?-1:1)*((a.ko||a.date).localeCompare(b.ko||b.date))||a.home.localeCompare(b.home)),dk2=k+':d'+d;
+   return`<div class="dayh">${foldBtn(dk2,'fb-'+k+'-d'+d,esc(dh(d)),'h3')}<small>${x.length} ${x.length===1?'game':'games'}</small></div><div class="tl-grid" id="fb-${k}-d${d}"${fold.has(dk2)?' hidden':''}>${x.map(tile).join('')}</div>`+motdBar(k,Object.keys(days),d)}).join('')+`</div></section>`}).join('')}
+
+function sportPage(k){const s=sports.find(x=>x.key===k),q=$('q').value.trim().toLowerCase();
+ const sel=[],rows=fx.filter(f=>f.sport===k&&(!q||(f.home+' '+f.away).toLowerCase().includes(q))&&(!sel.length||sel.includes(f.home)||sel.includes(f.away)));
+ if(!rows.length){$('out').innerHTML=`<div class="empty">${q||sel.length?'No games match those teams.':'No fixtures yet. The next update will add them.'}</div>`;return}
+  {leaguePage(k,rows);return}
+ if(false){const t=today(),mds={};rows.forEach(f=>(mds[f.week]??=[]).push(f));
+  const past=w=>mds[w].some(f=>played(f)),ws=Object.keys(mds).map(Number).sort((a,b)=>past(a)!==past(b)?(past(a)?-1:1):past(a)?b-a:a-b);
+  const span=g=>{const ds=[...new Set(g.map(f=>f.date))].sort(),fm=d=>toDate(d).toLocaleDateString('en-GB',{day:'numeric',month:'short'});return fm(ds[0])+(ds.length>1?' to '+fm(ds[ds.length-1]):'')};
+  $('out').innerHTML=(ws.length>1?`<div class="chips" role="group" aria-label="Jump to a matchday">`+ws.map(w=>`<button data-md="${w}">Matchday ${w}</button>`).join('')+`</div>`:'')+ws.map(w=>{const g=mds[w].sort((a,b)=>(a.num||99)-(b.num||99)||(a.ko||'').localeCompare(b.ko||'')),n=g.filter(ready).length;
+   return`<section class="grp" id="md-${w}"><div class="gh mdh"><div>${w<=8?'<span class="eb">League phase</span>':''}<h2>Matchday ${w}</h2></div><small><span class="sp">${esc(span(g))}</span> <i>·</i> ${g.length+' '+(g.length===1?'game':'games')+(past(w)?'':', coming up')}</small></div><div class="list">${g.map(f=>row(f,s,false,true)).join('')}</div></section>`}).join('');return}
+ if(k==='nba'){nbaPage(rows);return}
+ const t=today(),days={};rows.forEach(f=>(days[f.date]??=[]).push(f));
+ const keys=Object.keys(days).sort((a,b)=>{const pa=a<=t,pb=b<=t;return pa!==pb?(pa?-1:1):pa?b.localeCompare(a):a.localeCompare(b)});
+ $('out').innerHTML=keys.map(d=>{const g=days[d],n=g.filter(ready).length;
+  return`<section class="grp"><div class="gh"><h2>${esc(fmtDay(d))}</h2><small>${g.length+' '+(g.length===1?'game':'games')}</small></div><div class="list">${g.sort((a,b)=>(a.ko||'').localeCompare(b.ko||'')||a.home.localeCompare(b.home)).map(f=>row(f,s)).join('')}</div></section>`}).join('')}
+
+function segs(){const k=route(),pk=$('tpick'),ch=$('tchips');if(!k||!pk)return;
+ const all=[...new Set(fx.filter(f=>f.sport===k).flatMap(f=>[f.home,f.away]))].sort((a,b)=>a.localeCompare(b)),sel=(opts.teams[k]||[]).filter(t=>all.includes(t));
+ pk.innerHTML='<option value="">'+(sel.length?'Add another team':'All teams')+'</option>'+all.filter(t=>!sel.includes(t)).map(t=>`<option>${esc(t)}</option>`).join('');pk.value='';
+ ch.innerHTML=sel.length?sel.map(t=>`<button type="button" class="tchip" data-x="${esc(t)}" aria-label="Remove ${esc(t)}">${esc(t)}<i aria-hidden="true">×</i></button>`).join('')+(sel.length>1?'<button type="button" class="tchip clr" data-x="">Clear all</button>':''):''}
+
+let lastRoute=null;
+function render(){const k=route(),s=sports.find(x=>x.key===k);navs();
+ if(lastRoute!==null&&lastRoute!==k){const o=$('out');o.classList.remove('pg');void o.offsetWidth;o.classList.add('pg');setTimeout(()=>o.classList.remove('pg'),320)}lastRoute=k;
+ document.documentElement.style.setProperty('--c',s?s.colour:'#c4a052');
+ $('eyebrow').textContent=s?(fx.find(f=>f.sport===k)?season(fx.find(f=>f.sport===k))+' season':''):new Date().toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'});
+ document.body.dataset.sport=s?s.key:'';$('h1').innerHTML=s?fl(FLAG[s.key])+esc(dn(s)):'<span class="tg"><span class="tg1">The drama of sport.</span><span class="tg2">No spoilers.</span></span>';$('mini').textContent=s?s.name:'';
+ $('tools').hidden=!s;
+ const n=fx.filter(f=>(!s||f.sport===k)&&ready(f)).length;
+ 
+ $('sub').textContent=!loaded?'Loading fixtures…':'';$('sub').hidden=loaded;
+ if(!loaded)return;s?sportPage(k):home();segs();reveal();paintTiles();if(nowId)drawInfo()}
+
+/* one calm entrance per row, staggered; rows already seen stay put */
+const seen=new Set(),io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');seen.add(e.target.dataset.id);io.unobserve(e.target)}}),{rootMargin:'0px 0px -6% 0px'});
+function reveal(){let n=0;document.querySelectorAll('.rv').forEach(el=>{if(seen.has(el.dataset.id)){el.classList.add('in');return}el.style.setProperty('--d',Math.min(n++,10)*40+'ms');io.observe(el)})}
+addEventListener('scroll',()=>{const b=$('bar'),hh=$('h1').getBoundingClientRect().bottom;b.classList.toggle('edge',scrollY>40);b.classList.toggle('lt',!!document.body.dataset.sport&&hh<b.offsetHeight)},{passive:true});
+/* The league colour leaks into the top bar as the league header scrolls away. One opacity-only layer, updated once per frame; the distance is measured on load and resize, never while scrolling */
+{const bar=$('bar'),bk=$('bk');let end=0,last=-1,q=0,B,C,I,G;
+ const rgb=x=>{x=(x||'').trim();if(x[0]==='#'){const n=x.length===4?x.slice(1).replace(/./g,'$&$&'):x.slice(1);return[0,2,4].map(i=>parseInt(n.substr(i,2),16))}return(x.match(/[\d.]+/g)||[0,0,0]).slice(0,3).map(Number)};
+ const lum=c=>{const f=v=>{v/=255;return v<=.03928?v/12.92:((v+.055)/1.055)**2.4};return .2126*f(c[0])+.7152*f(c[1])+.0722*f(c[2])};
+ const cr=(a,b)=>{const x=lum(a),y=lum(b);return(Math.max(x,y)+.05)/(Math.min(x,y)+.05)};
+ const hex=c=>'#'+c.map(v=>Math.round(v).toString(16).padStart(2,'0')).join('');
+ // text colour that keeps at least 4.5:1 against the bar as the league colour fades in
+ const colours=()=>{const cs=getComputedStyle(document.documentElement);B=rgb(getComputedStyle(document.body).backgroundColor);C=rgb(getComputedStyle(bk).backgroundColor);I=rgb(cs.getPropertyValue('--ink'));G=rgb(cs.getPropertyValue('--em')||cs.getPropertyValue('--gold'))};
+ const upd=()=>{q=0;const p=end>0?Math.min(1,Math.max(0,scrollY/end)):0,v=Math.round(p*100)/100;if(v===last)return;last=v;bk.style.opacity=v;bar.classList.toggle('lk',v>.55);
+  if(!B)colours();bar.classList.toggle('cv',v>0);if(v>0){const bg=B.map((x,i)=>x*(1-v)+C[i]*v),W=[255,255,255],K=[0,0,0];
+   const tx=[I,W,K].find(c=>cr(c,bg)>=4.5)||(cr(W,bg)>=cr(K,bg)?W:K),em=cr(G,bg)>=4.5?G:tx;
+   bar.style.setProperty('--bt',hex(tx));bar.style.setProperty('--be',hex(em))}};
+ const meas=()=>{colours();const h=document.querySelector('.head');end=route()&&h?Math.max(0,h.getBoundingClientRect().bottom+scrollY-bar.offsetHeight):0;last=-1;upd()};
+ new MutationObserver(()=>requestAnimationFrame(meas)).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+ addEventListener('scroll',()=>{if(!q){q=1;requestAnimationFrame(upd)}},{passive:true});addEventListener('resize',meas);addEventListener('hashchange',()=>requestAnimationFrame(meas));document.fonts?.ready.then(meas);
+ window.__measBar=meas;new MutationObserver(()=>requestAnimationFrame(meas)).observe($('out'),{childList:true})}
+
+// Week and day headers: once stuck under the top bar they shrink as their section scrolls away. Plain scroll + rAF so it works in every browser.
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){let q=0,prev=new Map();
+ const run=()=>{q=0;const gs=document.querySelectorAll('.grp>.gh');if(!gs.length)return;const top=parseFloat(getComputedStyle(gs[0]).top)||0,vh=innerHeight,rd=[];
+  for(const g of gs){const r=g.getBoundingClientRect(),b=g.parentElement.getBoundingClientRect().bottom;if(b<top-40||r.top>vh)continue;const rem=b-(top+r.height);rd.push([g,r.top<=top+1?Math.min(1,Math.max(0,1-rem/110)):0,Math.min(1,Math.max(0,(top+10-r.top)/10))])}
+  for(const [g,v,sv] of rd){const k=Math.round(v*50)/50,gv=Math.round(sv*10)/10,key=k+'|'+gv;if(prev.get(g)===key)continue;prev.set(g,key);const d=g.firstElementChild;d.style.transform=k?'scale('+(1-.16*k).toFixed(3)+')':'';g.classList.toggle('st',gv>0);g.style.setProperty('--gv',gv)}};
+ const go=()=>{if(!q){q=1;requestAnimationFrame(run)}};
+ addEventListener('scroll',go,{passive:true});addEventListener('resize',go);new MutationObserver(()=>{prev=new Map();go()}).observe($('out'),{childList:true,subtree:true})}
+
+let tt,undoFn=null;const toast=(m,u)=>{$('tmsg').textContent=m;undoFn=u||null;$('undo').hidden=!u;$('toast').classList.add('on');clearTimeout(tt);tt=setTimeout(()=>$('toast').classList.remove('on'),u?5000:2200)};
+$('undo').addEventListener('click',()=>{const f=undoFn;undoFn=null;$('toast').classList.remove('on');f?.()});
+// Ticking updates just that ticket, the week count and the open pane, instead of redrawing the whole page. Anything unusual falls back to a full redraw.
+function patchW(id,on){const k=route();if(!k||!loaded)return false;
+ const arts=[...document.querySelectorAll(`#out article[data-id="${CSS.escape(id)}"]`)];if(!arts.length||!arts.every(a=>a.classList.contains('tl')))return false;
+ const f=fx.find(x=>x.id===id);if(!f)return false;const sm=[];
+ for(const g of new Set(arts.map(a=>a.closest('.grp')))){if(!g)continue;const h=g.querySelector('.gh small');if(!h||!f.vid)continue;const m=/(\d+) to watch/i.exec(h.textContent);const nn=(m?+m[1]:0)+(on?-1:1);if(!m||nn<=0)return false;sm.push([h,nn])}
+ arts.forEach(a=>{a.classList.toggle('w',on);a.querySelectorAll('.tick').forEach(t=>{t.setAttribute('aria-pressed',on);t.title=on?'Watched. Click to undo':'Mark as watched';if(t.hasAttribute('aria-label'))t.setAttribute('aria-label',on?'Watched. Press to undo':'Mark as watched');const l=t.querySelector('span');if(l)l.textContent=on?'Watched':'Mark as watched'})});
+ sm.forEach(([h,nn])=>{h.innerHTML=h.innerHTML.replace(/\d+( to watch)/i,nn+'$1')});
+ const n=fx.filter(x=>x.sport===k&&ready(x)).length,b=$('sub').querySelector('b');if(b)b.textContent=n+' '+(n===1?'highlight':'highlights');
+ if(nowId)drawInfo();return true}
+function setW(id,on,quiet){return;on?watched.add(id):watched.delete(id);LS('sfh-watched',[...watched]);if(!patchW(id,on))render();
+ document.querySelector(`.tick[data-t="${CSS.escape(id)}"]`)?.classList.add('pop');
+ if(!quiet)toast(on?'Marked as watched':'Moved back to unwatched',()=>setW(id,!on,true))}
+let lastRaw='';
+async function load(){try{const r=await fetch('data.json',{cache:'no-cache'});const raw=await r.text();if(raw===lastRaw&&loaded)return;lastRaw=raw;const d=JSON.parse(raw);
+ sports=(d.sports||[]).filter(s=>s&&s.key&&s.name);{const lim=Date.now()+22*36e5,dl=new Date(lim+2*36e5).toISOString().slice(0,10);fx=(d.fixtures||[]).filter(f=>f.sport&&f.home&&f.away&&f.date&&(f.state==='done'||(f.ko?Date.parse(f.ko)<=lim:f.date<=dl)));}updated=d.updated||null;hlStat=d.hl||{};motd=Array.isArray(d.motd)?d.motd.filter(m=>m&&/^https:\/\/www\.bbc\.co\.uk\//.test(m.url||'')&&m.date):[];teams=d.teams||{};loaded=true;render()}
+ catch(e){$('sub').textContent='Could not load fixtures. Try reloading.'}}
+const pos={};let lastR=location.hash;addEventListener('scroll',()=>{pos[lastR]=scrollY},{passive:true});
+/* each league is its own space: switching closes and stops the video pane, clears team filters and search, and starts at the top */
+addEventListener('hashchange',()=>{if(cur||$('pl').classList.contains('on'))closeP();opts.teams={};saveOpts();$('q').value='';for(const k in pos)delete pos[k];lastR=location.hash;render();scrollTo(0,0);cur=null});
+addEventListener('resize',segs);
+/* light or dark: follows the device setting until you choose; the choice is remembered on this device */
+const setMode=(t,keep)=>{document.documentElement.dataset.theme=t;if(!keep)LS('sfh-theme',t);$('tc').content=t==='light'?'#f4eee3':'#1c1c1e';
+ $('mode').setAttribute('aria-label',t==='light'?'Switch to dark mode':'Switch to light mode')};
+const mq=matchMedia('(prefers-color-scheme: light)');
+setMode(LS('sfh-theme')||(mq.matches?'light':'dark'),!LS('sfh-theme'));
+/* with no saved choice, follow the device setting live */
+mq.addEventListener('change',e=>{if(!LS('sfh-theme'))setMode(e.matches?'light':'dark',true)});
+$('mode').addEventListener('click',()=>setMode(document.documentElement.dataset.theme==='light'?'dark':'light'));
+{let qt;$('q').addEventListener('input',()=>{clearTimeout(qt);qt=setTimeout(render,120)})}
+$('showR').addEventListener('change',()=>{opts.showR=$('showR').checked;saveOpts();render()});
+$('out').addEventListener('change',e=>{if(e.target.matches('[data-r]')){opts.showR=e.target.checked;$('showR').checked=opts.showR;saveOpts();render()}});
+$('out').addEventListener('click',e=>{const fb=e.target.closest('[data-fold]');if(fb){setFold(fb.dataset.fold,fb.getAttribute('aria-expanded')==='true');return}
+ const c=e.target.closest('[data-md]');if(c){setFold(route()+':w'+c.dataset.md,false);document.getElementById('md-'+c.dataset.md)?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'});return}
+ const p=e.target.closest('[data-play]');if(p){openPlayer(p.dataset.play);return}
+ const t=e.target.closest('.tick');if(t){const id=t.dataset.t;setW(id,!watched.has(id));return}
+ const v=e.target.closest('[data-rv]');if(v){showT.add(v.dataset.rv);render()}});
+let refocus=false;try{api()}catch(e){}let lastLoad=Date.now();const reload=()=>{if(document.hidden||Date.now()-lastLoad<60e3)return;lastLoad=Date.now();load()};addEventListener('focus',()=>{if(!refocus)reload()});document.addEventListener('visibilitychange',reload);setInterval(reload,15*60e3);render();load();
+
+/* ---- player: YouTube's own controls, title and suggestions are always hidden ---- */
+/* Test switches for video start-up, set once with ?opt=embed,cue,soft,prog (or all). ?opt=0 clears them. Saved in this browser. */
+const OPT=(()=>{try{const q=new URLSearchParams(location.search).get('opt');if(q!==null){if(q==='0')localStorage.setItem('sfh-opt','none');else if(q==='default')localStorage.removeItem('sfh-opt');else localStorage.setItem('sfh-opt',q==='all'?'embed,cue,soft':q)}const v=(localStorage.getItem('sfh-opt')||'none').split(',');return{embed:v.includes('embed'),cue:v.includes('cue'),soft:v.includes('soft'),tap:v.includes('tap'),notap:v.includes('notap'),list:v.filter(x=>x&&x!=='none').join(',')||'none'}}catch(e){return{list:'none'}}})();
+let cuedId=null,cueFresh=false;
+/* Safari is slow (7-20 s) when the page starts a video, but fast (under 1 s) when your own tap starts it inside YouTube's player.
+   So in Safari the video is only queued, and the cover lets the tap through to YouTube's play button. The cover stays until the video plays. */
+const TAP=(/^((?!chrome|android|crios|fxios|edgios|opios).)*safari/i.test(navigator.userAgent)&&!OPT.notap)||!!OPT.tap;
+function armTap(){if(!player||!pReady)return;want=false;clearTimeout(kick);try{player.cueVideoById(curVid);player.unMute()}catch(e){}hasVid=true;cuedId=curVid;cueFresh=true;muted=false;soundOn=true;cover(true,'Loading…');$('cover').classList.add('thru');tm.m('Queued, waiting for your tap')}
+let player=null,apiReady=null,cur=null,playing=false,curVid=null;
+const vidsOf=f=>f.vids?.length?[...f.vids].sort((a,b)=>(b.len||0)-(a.len||0)):[{id:f.vid,src:'',len:0}];
+const srcPref=LS('sfh-src')||{};
+const XI='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></svg>';
+const pickVid=f=>{const v=vidsOf(f);return(v.find(e=>e.src&&e.src===srcPref[f.sport])||v[0]).id};
+function drawSrc(){const v=vidsOf(cur).filter(e=>e.id),el=$('src'),ext=cur.ext||[];el.hidden=(!v.length||!v[0].id)&&!ext.length;el.classList.toggle('one',v.length<2);
+ el.innerHTML='<div class="lab">Choose highlights</div>'+v.map(e=>{const m=e.len?Math.round(e.len/60)+' min':'';const meta=[m,e.lang==='es'?'Spanish':''].filter(Boolean).join(' · ');
+  const url='https://www.youtube.com/watch?v='+encodeURIComponent(e.id);
+  return `<div class="srow${e.id===curVid?' on':''}" role="presentation"><button role="radio" aria-checked="${e.id===curVid}" data-v="${esc(e.id)}"><b>${esc(e.src||'Highlights')}</b>${meta?`<span>${meta}</span>`:''}</button><a class="xl" data-yt="open" href="${url}" target="_blank" rel="noopener" aria-label="Open on YouTube" title="Open on YouTube. May show spoilers">${XI}</a></div>`}).join('')+ext.map(x=>{const yt=x.src==='YouTube';return `<div class="srow"><a class="xt" data-yt="${yt?'1':'x'}" data-site="${esc(x.src)}" href="${esc(x.url)}" target="_blank" rel="noopener" aria-label="Open ${esc(x.src)}" title="Opens ${esc(x.src)} in a new tab. May show spoilers"><span class="xtx"><b>${esc(x.src)}</b><span>${x.len?Math.round(x.len/60)+' min · ':''}${yt?'The channel does not allow embedding, so this opens YouTube in a new tab. It may show spoilers':'Opens in a new tab. Not played here'}</span></span>${XI}</a></div>`}).join('')}
+$('src').addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(!b||b.dataset.v===curVid)return;curVid=b.dataset.v;hasVid=false;
+ blocked=false;const e2=vidsOf(cur).find(x=>x.id===curVid);if(e2?.src){srcPref[cur.sport]=e2.src;LS('sfh-src',srcPref)}
+ drawSrc();if(pReady){if(TAP)armTap();else go(true)}else cover(true,'Tap to play')});
+const api=()=>apiReady??=new Promise(res=>{window.onYouTubeIframeAPIReady=()=>{tm.api=performance.now();res()};const s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';document.head.appendChild(s)});
+const cover=(on,msg)=>{$('cover').classList.remove('thru','ready');$('coverX').hidden=true;$('cover').classList.toggle('off',!on);$('cover').classList.remove('err');if(msg){$('coverMsg').textContent=msg;$('nxt').hidden=true;$('cover').classList.toggle('busy',/^(Loading|Starting)/.test(msg))}};
+// Once the page is idle, load YouTube's player script (as bare.html does). The player itself is built when Watch is pressed, with the pane already visible.
+(window.requestIdleCallback||(f=>setTimeout(f,1500)))(()=>{api()},{timeout:4000});
+// Timings (switched off on the live site). Records stages from pressing Watch to the video playing. No titles, scores or results.
+const tm={lvl:(()=>{try{return +(localStorage.getItem('sfh-debug')||0)}catch(e){return 0}})(),smp:null,api:0,run:null,runs:[],t0:0,on:(()=>{try{const q=new URLSearchParams(location.search).get('debug');localStorage.removeItem('sfh-debug');return q==='1'}catch(e){return false}})(),
+ start(pre,rdy){this.t0=performance.now();this.run={n:this.runs.length+1,pre,rdy,st:[],lg:[],done:false};clearInterval(this.smp);{const r=this.run;this.smp=setInterval(()=>{if(performance.now()-this.t0>180000||this.run!==r||!document.getElementById('pl').classList.contains('on')){clearInterval(this.smp);this.adCheck(false);return}if(this.on)this.l('tick',true);else this.adCheck(Math.round(player?.getDuration?.()||0))},500)}this.adCheck(false);this.runs.unshift(this.run);this.runs.length=Math.min(this.runs.length,4)},
+ l(label,quiet){const r=this.run;if(!r||!this.on||!player?.getPlayerState)return;try{const d=Math.round(player.getDuration?.()||0),c=Math.round(player.getCurrentTime?.()||0),st=player.getPlayerState(),k=label+' st'+st+' dur'+d+' at'+c,last=r.lg[r.lg.length-1];if(quiet&&last&&last.slice(last.indexOf(' ')+1)===k.slice(k.indexOf(' ')+1))return;r.lg.push(Math.round(performance.now()-this.t0)+' '+k);this.adCheck(d)}catch(e){}this.draw()},
+ // Suspected ad: the player is running (or loading) but its length is not the highlight's length
+ adCheck(d){const n=document.getElementById('adnote');const want=(vidsOf(cur||{}).find(e=>e.id===curVid)||{}).len;const st=player?.getPlayerState?.();const ad=!!(d&&want>=120&&d<want-30&&d<=180&&(st===1||st===3)); /* a short video loaded in place of a long highlight is an advert: show it (nothing about the game), cover again before the highlight */if(n)n.hidden=!ad;if(ad)document.getElementById('cover')?.classList.add('off');else if(this.ad&&!playing)cover(true,'Starting…');this.ad=ad},
+ m(label){const r=this.run;if(!r||r.done)return;r.st.push([label,Math.round(performance.now()-this.t0)]);this.draw()},
+ s(code){const r=this.run;if(!r||r.done)return;if(code===3&&!r.buf){r.buf=1;this.m('Buffering')}if(code===1){r.done=true;r.st.push(['Playing',Math.round(performance.now()-this.t0)]);r.muted=muted;r.pre2=this.pre||'not preloaded';this.pre=null;this.draw()}},
+ draw(){if(!this.on)return;let el=document.getElementById('tm');if(!el){el=document.createElement('div');el.id='tm';el.setAttribute('aria-hidden','true');document.body.appendChild(el)}
+  el.textContent='Switches: '+OPT.list+' (none is the default; ?opt=embed, cue or soft turn one on, ?opt=0 or ?opt=default turns all off) | the box only shows when the address has ?debug=1\n\n'+this.runs.map(r=>'Run '+r.n+(r.pre?' | player ready before click':' | player built on click')+(r.done?(r.muted?' | muted':' | sound')+' | '+r.pre2:' | waiting')+'\n'+(this.api&&this.api<this.t0?'script ready before click\n':'')+r.st.map(x=>x[0]+': '+x[1]+' ms').join('\n')+(r.lg.length?'\n--\n'+r.lg.slice(-9).join('\n'):'')).join('\n\n')}};
+// The player uses youtube.com.
+const ytHost=()=>'https://www.youtube.com';
+let pReady=false,want=false,kick=null,rk=null,rk2=null,rkI=null,stateAt=0,rebuilt=false,muted=false,tried=false,tick=null,soundOn=false,hasVid=false;
+const ERR={2:'the video link is broken',5:'this browser cannot play it',100:'it was removed or made private',101:'it is blocked here (owner setting or not available in your country)',150:'it is blocked here (owner setting or not available in your country)',152:'it is blocked here',153:'YouTube could not check which site is playing it'};
+// desktop: dock beside the list; phones and tablets keep the full-screen player
+const dockMQ=matchMedia('(min-width:1100px)');
+function markNow(){document.querySelectorAll('#out article.m,#out article.tl').forEach(a=>{const on=a.dataset.id===nowId,sp=a.querySelector('.watch span');a.classList.toggle('now',on);const t=on?'Playing':watched.has(a.dataset.id)?'Again':'Watch';if(sp&&sp.textContent!==t)sp.textContent=t})}
+function dockSet(){const open=$('pl').classList.contains('on'),d=open&&dockMQ.matches,pin=open&&!d,B=document.body;
+ // the games slide aside as the video pane comes up (and back when it closes): sideways beside the docked player, down under the pinned one. Same 600ms curve on both.
+ const chg=d!==B.classList.contains('dock')||pin!==B.classList.contains('pin');
+ const els=chg&&!matchMedia('(prefers-reduced-motion:reduce)').matches?[...document.querySelectorAll('body>.wrap,body>footer')]:[];
+ const before=els.map(e=>e.getBoundingClientRect());
+ B.classList.toggle('dock',d);B.classList.toggle('pin',pin);B.style.overflow='';plh();
+ els.forEach((e,i)=>{const r=e.getBoundingClientRect(),dx=before[i].left-r.left,dy=pin||B.classList.contains('pin')?before[i].top-r.top:0;if(Math.abs(dx)>1||Math.abs(dy)>1)e.animate([{transform:`translate(${dx}px,${dy}px)`},{transform:'none'}],{duration:600,easing:'cubic-bezier(.22,.7,.2,1)'})})}
+dockMQ.addEventListener('change',dockSet);
+// pinned mode: the page below the video gets room for it, and sticky bars sit under it
+function plh(){const pl=$('pl');document.body.style.setProperty('--plh',document.body.classList.contains('pin')?pl.offsetHeight+'px':'0px')}
+if(window.ResizeObserver)new ResizeObserver(plh).observe($('pl'));
+// draggable divider: the list never gets narrower than 400px, nor the video than 480px; the choice is remembered
+const sp=$('split'),LW=()=>{const w=innerWidth,lo=400/w*100,hi=100-480/w*100;return[Math.min(lo,hi),Math.max(lo,hi)]};
+let lw=LS('sfh-lw')||40;
+function setLW(v,save){const[lo,hi]=LW();lw=Math.round(Math.min(hi,Math.max(lo,v))*10)/10;document.documentElement.style.setProperty('--lw',lw+'%');sizeBox();
+ sp.setAttribute('aria-valuenow',Math.round(100-lw));sp.setAttribute('aria-valuemin',Math.round(100-hi));sp.setAttribute('aria-valuemax',Math.round(100-lo));sp.setAttribute('aria-valuetext','Video takes '+Math.round(100-lw)+' percent');if(save)LS('sfh-lw',lw)}
+setLW(lw);addEventListener('resize',()=>setLW(lw));
+sp.addEventListener('pointerdown',e=>{sp.setPointerCapture(e.pointerId);sp.classList.add('drag');document.body.classList.add('dragging')});
+sp.addEventListener('pointermove',e=>{if(sp.classList.contains('drag'))setLW(e.clientX/innerWidth*100)});
+const endDrag=()=>{if(!sp.classList.contains('drag'))return;sp.classList.remove('drag');document.body.classList.remove('dragging');LS('sfh-lw',lw)};
+sp.addEventListener('pointerup',endDrag);sp.addEventListener('pointercancel',endDrag);
+sp.addEventListener('dblclick',()=>setLW(40,true));
+sp.addEventListener('keydown',e=>{const k={ArrowLeft:-2,ArrowRight:2}[e.key];if(k){e.preventDefault();setLW(lw+k,true)}else if(e.key==='Home'){e.preventDefault();setLW(100,true)}else if(e.key==='End'){e.preventDefault();setLW(0,true)}});
+
+function upNext(){const ids=[...new Set([...document.querySelectorAll('#out [data-play]')].map(b=>b.dataset.play))].filter(i=>!watched.has(i)||i===cur.id),i=ids.indexOf(cur.id);
+ const n=ids.find((x,j)=>j>i&&x!==cur.id)||ids.find(x=>x!==cur.id);return n?fx.find(f=>f.id===n):null}
+function drawInfo(){if(!cur)return;const n=upNext();
+ $('pinfo').innerHTML=story(cur)+`<div class="pfoot">${tickB(cur.id,watched.has(cur.id))}${n?`<button class="upn" data-play="${esc(n.id)}">Up next: <b>${esc(vs(n)[0])} v ${esc(vs(n)[1])}</b> ›</button>`:''}</div>`}
+$('pinfo').addEventListener('click',e=>{const p=e.target.closest('[data-play]');if(p){openPlayer(p.dataset.play);return}
+ const t=e.target.closest('.tick');if(t){const id=t.dataset.t;setW(id,!watched.has(id));return}
+ const v=e.target.closest('[data-rv]');if(v){showT.add(v.dataset.rv);render()}});
+function nextSrc(){const v=vidsOf(cur),i=v.findIndex(e=>e.id===curVid);return v[i+1]?.id||null}
+let blocked=false;
+function failed(code){if(!cur||!$('pl').classList.contains('on')){cuedId=null;cueFresh=false;hasVid=false;return}  /* error from the hidden warm-up player: forget the cued video, load on tap instead */
+ clearTimeout(kick);want=false;blocked=true;const n=nextSrc(),why=ERR[code]||'YouTube refused it';console.warn('YouTube error',code,curVid);
+ cover(true,`This video can't be played here: ${why} (error ${code}). ${code===150||code===101?'The channel does not allow embedding. Use the arrow icon beside the source below to open it on YouTube (it may show spoilers).':''}${vidsOf(cur).length>1?' You can also choose another source below'+(n?', or try the next one':'')+'.':''}`);
+ $('cover').classList.add('err');$('nxt').hidden=!n}
+// The title is never shown: a full cover until the video plays and at the end, a strip over YouTube's title bar,
+// a cover over its bottom band (chapter names, 'More videos'), and a cover over the last seconds (end-screen suggestions).
+// A pause is just a pause: the picture stays, with those same strips.
+// Frame sizing: the iframe is taller than 16:9 by two black bands, so YouTube letterboxes the picture: its title bar sits in the top band
+// and its whole control stack in the bottom band. Covers hide the title, the chapter names and the 'More videos' row; the scrub bar stays usable.
+function sizeBox(){const b=$('box');if(b)b.style.setProperty('--bw',b.clientWidth+'px')}
+const mmss=t=>{t=Math.max(0,Math.floor(t||0));return Math.floor(t/60)+':'+String(t%60).padStart(2,'0')}
+addEventListener('resize',sizeBox);
+// Captions off: YouTube may switch them on from the viewer's own settings
+const noCC=()=>{try{player.unloadModule('captions');player.unloadModule('cc');player.setOption('captions','track',{})}catch(e){}};
+let lastT='';
+function watchTail(){clearInterval(tick);tick=setInterval(()=>{if(document.hidden||!player?.getDuration||!$('pl').classList.contains('on'))return;const d=player.getDuration(),t=player.getCurrentTime();{const h=d?mmss(t)+' <span>/ '+mmss(d)+'</span>':'';if(h!==lastT){lastT=h;$('timec').innerHTML=h}}
+ const tail=d>30&&d-t<=12;$('box').classList.toggle('tail',tail&&playing);
+ if(document.body.classList.contains('pin')){const sk=$('pcSeek');if(!sk.matches(':active')&&!seekDrag&&d)sk.value=Math.round(t/d*1000);$('pcT').textContent=d?mmss(t)+' / '+mmss(d):'';$('pcPlay').classList.toggle('pl',playing)}},400)}
+async function openPlayer(id){cur=fx.find(f=>f.id===id);if(!cur)return;tm.start(!!player,pReady);
+ {const wl=cur.sport==='nba'?'Week '+nbaWk(ukDate(cur)):cur.sport==='nfl'&&cur.week?NFLW(cur.week):cur.week?({epl:'Matchweek ',laliga:'Matchday ',ucl:'Matchday '}[cur.sport]||'Week ')+cur.week:'';const pt=$('plT');pt.textContent='';const k=document.createElement('small');const spn=sports.find(x=>x.key===cur.sport);k.textContent=[spn?.short||spn?.name,wl,cur.sport==='nba'?tlWhen(cur):shortDay(cur.date)].filter(Boolean).join(' · ');pt.append(k,vs(cur)[0]+' v '+vs(cur)[1]);const pl=$('pl'),tk=document.querySelector(`.tl[data-id="${CSS.escape(cur.id)}"] .tl-up`);pl.style.setProperty('--h',tk?getComputedStyle(tk).backgroundColor:(spn?.colour||'#4a4a4e'));pl.style.setProperty('--lc',spn?brandC(spn):'var(--gold)')}{const sp=sports.find(x=>x.key===cur.sport);$('wm').hidden=!sp?.logo;if(sp?.logo)$('wm').src=sp.logo}
+ {const [l,rt]=vs(cur);[['crL',l],['crR',rt]].forEach(([id,t])=>{const im=$(id),u=teams[cur.sport]?.[t];im.hidden=!u;if(u){im.onerror=()=>{im.hidden=true};im.src=u}else im.removeAttribute('src')})}
+ curVid=pickVid(cur);drawSrc();
+ $('pl').classList.add('on');nowId=cur.id;dockSet();markNow();segs();drawInfo();sizeBox();requestAnimationFrame(sizeBox);want=true;tried=false;blocked=false;rebuilt=false;$('box').classList.remove('tail');
+ if(isExt(cur)){want=false;try{player?.pauseVideo()}catch(e){}  /* only source is an external link: show it here instead of a failing player */
+  const e0=cur.ext[0],yt=e0.src==='YouTube';
+  cover(true,yt?'The channel does not allow this video to play here. It opens on YouTube instead, which may show spoilers.':`This one is not played here. It opens on ${e0.src} in a new tab.`);$('cover').classList.add('err');$('nxt').hidden=true;const x=$('coverX');x.href=e0.url;x.textContent='Open on '+e0.src;if(yt)x.dataset.yt='1';else delete x.dataset.yt;x.hidden=false;return}
+ if(player&&ctlMode!==wantCtl()){try{player.destroy()}catch(e){}player=null;pReady=false;hasVid=false;if(!$('yt')){const d=document.createElement('div');d.id='yt';$('box').prepend(d)}}
+ if(player){if(pReady)requestAnimationFrame(()=>requestAnimationFrame(()=>TAP?armTap():go(!(cueFresh&&hasVid&&cuedId===curVid))));else{cover(true,'Loading the player…');watchBuild()}return}
+ cover(true,'Loading the player…');
+ const ok=await Promise.race([api().then(()=>1),new Promise(r=>setTimeout(()=>r(0),8000))]);
+ if(!ok){cover(true,location.protocol==='https:'&&!/claude/.test(location.host)?"YouTube didn't load. Check your connection or any content blocker, then reopen this game.":"Videos can't play in this preview. They will once the app is live.");return}
+ mkPlayer(OPT.embed?curVid:undefined);watchBuild(20000)}
+// If the player never gets ready (for example it was built early and the browser held it back), rebuild it once, visibly
+/* Warm start: build the empty player a few seconds after the page loads, while the player screen is still hidden, so the heavy YouTube player code is already running when Watch is tapped. Turn off with ?warm=0 */
+(function(){const q=new URLSearchParams(location.search).get('warm'),sv=navigator.connection&&navigator.connection.saveData;if(q==='0'||sv||OPT.embed)return;
+ const go=()=>{if(player||!document.getElementById('yt'))return;api().then(()=>{if(player||typeof YT==='undefined'||!YT.Player)return;let v;if(OPT.cue){try{const a=[...document.querySelectorAll('#out article[data-id]')].find(x=>x.querySelector('button.watch,button.tl-pb'));const f=a&&fx.find(x=>x.id===a.dataset.id);if(f&&!isExt(f)){const e=pickVid(f);if(e)v=e}}catch(e){}}mkPlayer(v)}).catch(()=>{})};
+ addEventListener('load',()=>setTimeout(()=>(window.requestIdleCallback||(f=>f()))(go,{timeout:3000}),2500),{once:true})})();
+function watchBuild(ms){setTimeout(()=>{if(pReady||!$('pl').classList.contains('on')||!player)return;try{player.destroy()}catch(e){}player=null;hasVid=false;if(!$('yt')){const d=document.createElement('div');d.id='yt';$('box').prepend(d)}mkPlayer()},ms||6000)}
+const wantCtl=()=>1;let ctlMode=1;
+function mkPlayer(vid){if(player)return;ctlMode=wantCtl();muted=!soundOn;hasVid=!!vid;cuedId=vid||null;cueFresh=!!vid;player=new YT.Player('yt',{host:ytHost(),...(vid?{videoId:vid}:{}),
+  playerVars:{autoplay:OPT.embed&&vid?1:0,mute:soundOn?0:1,controls:wantCtl(),fs:innerWidth<1100?1:0,rel:0,iv_load_policy:3,modestbranding:1,playsinline:1,cc_load_policy:0,origin:location.origin,widget_referrer:location.href},
+  events:{onReady:()=>{pReady=true;tm.m('Player ready');noCC();watchTail();if(TAP&&curVid&&$('pl').classList.contains('on')&&!isExt(cur)){armTap();return}if(want)go();else{if(OPT.embed&&hasVid){try{player.stopVideo()}catch(e){}hasVid=false;cuedId=null;cueFresh=false}if(curVid)cover(true,'Tap to play')}},
+   onAutoplayBlocked:()=>{if(want||tried)muteStart()},
+   onError:e=>failed(e.data),
+   onStateChange:e=>{const S=YT.PlayerState;
+   playing=e.data===S.PLAYING;stateAt=performance.now();if(e.data!==S.BUFFERING)$('pl').classList.toggle('isp',playing);tm.m('state '+e.data);tm.l('state '+e.data);tm.s(e.data);
+   if(e.data===S.BUFFERING&&$('cover').classList.contains('thru'))cover(true,'Starting…');
+   if(e.data===S.CUED&&$('cover').classList.contains('thru')){const c=$('cover'),ln=(vidsOf(cur||{}).find(x=>x.id===curVid)||{}).len;c.classList.remove('busy');c.classList.add('ready');$('coverMsg').textContent='Ready'+(ln?' · '+Math.round(ln/60)+' min':'');$('coverMsg').dataset.sub='Tap to play'}
+   if(e.data===S.PLAYING){noCC();want=false;tried=true;clearTimeout(kick);cover(false);$('snd').hidden=false;drawSnd()}
+   else if(e.data===S.ENDED){cover(true,'Finished');setW(cur.id,true)}}}})}
+
+// Some phones refuse to start sound from outside YouTube's frame: if nothing starts, begin muted and offer a sound button
+// Start muted straight away (browsers always allow that) and offer "Tap for sound". Once you have tapped for sound, later videos start with sound,
+// and fall back to muted if the browser refuses. One player is reused: a new game only swaps the video.
+function go(load){if(!pReady){want=true;cover(true,'Loading the player…');return}
+ tried=true;cover(true,'Starting…');clearTimeout(kick);if(tm.on){const c=getComputedStyle($('pl')),b=$('box').getBoundingClientRect();tm.m('Frame at play: '+c.visibility+', opacity '+c.opacity+', '+Math.round(b.width)+'x'+Math.round(b.height))}setTimeout(()=>{if(!playing&&player.getPlayerState?.()===2&&$('pl').classList.contains('on'))player.playVideo()},700);tm.m(load||!hasVid?'Video requested':'Play requested');
+ if(soundOn){if(muted){player.unMute();muted=false}}else if(!muted){player.mute();muted=true}
+ $('snd').hidden=true;
+ clearTimeout(rk);clearTimeout(rk2);clearInterval(rkI);{const t=performance.now();let n=0,ld=t;stateAt=t;
+  /* Watchdog: if the player sits unstarted for 2s, ask for the video again (up to 4 times). Never rebuild while it is buffering; rebuild once after 20s of nothing. */
+  rkI=setInterval(()=>{if(playing||!$('pl').classList.contains('on')||!player?.getPlayerState){clearInterval(rkI);return}
+   const st=player.getPlayerState(),now=performance.now(),idle=(st===-1||st===5)&&!(player.getCurrentTime?.()>0);
+   if(idle&&n<(OPT.soft?1:4)&&now-Math.max(stateAt,ld)>=(OPT.soft?6000:2000)){n++;ld=now;tm.m('Not started: asking again #'+n);player.loadVideoById(curVid);return}
+   if(idle&&!rebuilt&&now-t>(OPT.soft?25000:20000)){rebuilt=true;clearInterval(rkI);tm.m('Still not started: rebuilding the player');try{player.destroy()}catch(e){}player=null;pReady=false;hasVid=false;want=true;if(!$('yt')){const d=document.createElement('div');d.id='yt';$('box').prepend(d)}cover(true,'Loading the player…');mkPlayer()}},500)}
+ if(load||!hasVid||cuedId!==curVid){hasVid=true;cueFresh=false;cuedId=curVid;tm.m('Fresh load of video');player.loadVideoById(curVid)}else{cueFresh=false;tm.m(cuedId===curVid?'Play only':'Play only (cued)');player.playVideo()}
+ kick=setTimeout(()=>{if(playing)return;if(player.getPlayerState?.()===3){kick=setTimeout(()=>{if(!playing)muteStart()},6000);return}muteStart()},soundOn?2500:6000)}
+function muteStart(){clearTimeout(kick);if(playing)return;if(!muted){muted=true;player.mute();player.playVideo()}
+ kick=setTimeout(()=>{if(!playing)cover(true,"It won't start. Tap to try again")},6000)}
+function toggle(){if(!player||blocked)return;if(playing)player.pauseVideo();else if(pReady&&player.getPlayerState?.()===2)player.playVideo();else go()}
+$('cover').addEventListener('click',toggle);
+$('nxt').addEventListener('click',e=>{e.stopPropagation();const n=nextSrc();if(!n)return;blocked=false;curVid=n;hasVid=false;drawSrc();if(pReady){if(TAP)armTap();else go(true)}else cover(true,'Tap to play')});
+let hintT=0;const SPH='<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/>',SP_ON=SPH+'<path d="M15.5 9a4 4 0 0 1 0 6"/></svg>',SP_OFF=SPH+'<path d="M16 9.5l5 5M21 9.5l-5 5"/></svg>';
+function drawSnd(){const b=$('snd');b.innerHTML=muted?SP_OFF:SP_ON;b.setAttribute('aria-label',muted?'Unmute':'Mute');b.classList.toggle('on',!muted);b.setAttribute('aria-pressed',String(!muted));clearTimeout(hintT);b.classList.toggle('hint',muted);$('sndPill').hidden=!muted;if(muted)hintT=setTimeout(()=>b.classList.remove('hint'),7000)}
+$('sndPill').addEventListener('click',()=>$('snd').click());
+$('snd').addEventListener('click',()=>{if(!player)return;if(muted){player.unMute();player.setVolume(100);muted=false;soundOn=true}else{player.mute();muted=true;soundOn=false}drawSnd()});
+let seekDrag=false;
+// League menu (replaces the bottom bar)
+{const m=on=>{document.body.classList.toggle('menu',on);$('lgBtn').setAttribute('aria-expanded',String(on))};
+$('lgBtn').addEventListener('click',e=>{e.stopPropagation();m(!document.body.classList.contains('menu'))});
+document.addEventListener('click',e=>{if(document.body.classList.contains('menu')&&!e.target.closest('#tabs'))m(false)});
+$('tabs').addEventListener('click',e=>{if(e.target.closest('a'))m(false)});
+addEventListener('hashchange',()=>m(false));addEventListener('keydown',e=>{if(e.key==='Escape')m(false)})}
+function closeP(){try{player?.stopVideo()}catch(e){}$('pl').classList.remove('on','isp');document.body.style.overflow='';document.body.classList.remove('dock','pin');plh();nowId=null;markNow();segs();cover(true,'Tap to play')}
+$('close').addEventListener('click',closeP);
+// Keyboard: works wherever focus is in the page. Focus is pulled back out of YouTube's frame after a click on it,
+// so the same keys behave the same either way.
+$('pcBack').addEventListener('click',()=>skip(-10));$('pcFwd').addEventListener('click',()=>skip(10));$('pcPlay').addEventListener('click',()=>toggle());
+// The picture follows your finger while you drag the slider: a seek is sent about every 120 ms, and a final exact one when you let go
+{let busy=false;const seekTo=(v,exact)=>{if(!(player?.seekTo&&pReady))return;const d=player.getDuration()||0;if(d)player.seekTo(d*v/1000,exact)};
+ const sd=on=>()=>{seekDrag=on};
+ {const sk=$('pcSeek');sk.addEventListener('pointerdown',sd(true));sk.addEventListener('touchstart',sd(true),{passive:true});['pointerup','pointercancel','touchend','touchcancel','change'].forEach(n=>sk.addEventListener(n,sd(false)))}
+ $('pcSeek').addEventListener('input',e=>{const v=e.target.value,d=player?.getDuration?.()||0;if(d)$('pcT').textContent=mmss(d*v/1000)+' / '+mmss(d);if(busy)return;busy=true;seekTo(v,false);setTimeout(()=>{busy=false},120)});
+ $('pcSeek').addEventListener('change',e=>seekTo(e.target.value,true))}
+const skip=d=>{if(player?.seekTo&&pReady)player.seekTo(Math.max(0,player.getCurrentTime()+d),true)};
+const fsOK=!!(document.fullscreenEnabled||document.webkitFullscreenEnabled);document.body.classList.toggle('fsok',fsOK);
+const fullscreen=()=>{if(!fsOK||innerWidth<1100)return;const el=$('stage'),d=document,fe=d.fullscreenElement||d.webkitFullscreenElement,b=d.body;
+ if(fe||b.classList.contains('pfs')){b.classList.remove('pfs');fe&&(d.exitFullscreen||d.webkitExitFullscreen).call(d);return}
+ const rq=el.requestFullscreen||el.webkitRequestFullscreen,fb=()=>b.classList.add('pfs');
+ if(!rq)return fb();let r;try{r=rq.call(el,{navigationUI:'hide'})}catch(e){return fb()}r&&r.catch&&r.catch(fb)};
+$('fsb').addEventListener('click',fullscreen);
+addEventListener('keydown',e=>{if(e.key==='Escape'&&document.body.classList.contains('pfs'))document.body.classList.remove('pfs')});
+addEventListener('blur',()=>setTimeout(()=>{const a=document.activeElement;if(a&&a.tagName==='IFRAME'&&$('pl').classList.contains('on')){refocus=true;a.blur();window.focus();setTimeout(()=>{refocus=false},400)}},60));
+addEventListener('keydown',e=>{if(!$('pl').classList.contains('on')||e.ctrlKey||e.metaKey||e.altKey)return;
+ const t=e.target,tag=t&&t.tagName;if(tag==='INPUT'||tag==='TEXTAREA'||tag==='SELECT'||t?.isContentEditable||t?.getAttribute?.('role')==='separator')return;
+ const k=e.key;
+ if(k==='Escape'){closeP();return}
+ if(k===' '||k==='k'||k==='K'){e.preventDefault();toggle()}
+ else if(k==='ArrowLeft'||k==='j'||k==='J'){e.preventDefault();skip(-10)}
+ else if(k==='ArrowRight'||k==='l'||k==='L'){e.preventDefault();skip(10)}
+ else if(k==='f'||k==='F'){e.preventDefault();fullscreen()}});
+}
+document.getElementById('chg').addEventListener('toggle',function(e){const b=document.getElementById('chgB');if(!e.target.open||b.dataset.l)return;b.dataset.l=1;fetch('changelog.json').then(r=>r.json()).then(d=>{b.textContent='';d.releases.forEach(r=>{const h=document.createElement('h4');h.textContent='Version '+r.v+' ';const m=document.createElement('small');m.textContent=r.date;h.append(m);const u=document.createElement('ul');r.notes.forEach(n=>{const l=document.createElement('li');l.textContent=n;u.append(l)});b.append(h,u)})}).catch(()=>{b.textContent='Change notes are unavailable.'})});
+(function(){const t=document.getElementById('vtag');t.textContent='v'+document.getElementById('ver').textContent;if(/\/test(\/|$)/.test(location.pathname)){const b=document.createElement('span');b.className='tbadge';b.textContent='Test site';t.append(b);const f=document.getElementById('ver');f.after(' (test site)')}t.addEventListener('click',e=>{e.preventDefault();const d=document.getElementById('chg');d.open=true;d.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'center'})})})();
+(function(){const paint=()=>{if(!loaded)return;const m=new Map(fx.map(f=>[f.id,f]));document.querySelectorAll('#out article[data-id]').forEach(a=>{const f=m.get(a.dataset.id);if(!f||f.vid)return;const lv=liveNow(f),aw=awaitHl(f),k=lv?'l':noHl(f)?'n':aw?'a':'p';a.classList.toggle('up',!!notYet(f));{const b=a.querySelector('.hlt'),n=hltBox(f);if(b&&!n)b.remove();else if(b){const fl=b.querySelector('.fill'),m=n.match(/class="fill" style="width:([\d.]+%)/);if(fl&&m)fl.style.width=m[1]}}if(a.dataset.lv===k)return;a.dataset.lv=k;const w=a.querySelector('.tl-when');if(w){w.innerHTML=whenTile(f);return}const r=a.querySelector('.when');if(r){r.innerHTML=whenRow(f);return}const st=a.querySelector('.state');if(st&&aw)st.innerHTML=noHl(f)?NOHL:AWAIT})};setInterval(()=>{if(!document.hidden)paint()},60e3);document.addEventListener('visibilitychange',()=>{if(!document.hidden)paint()})})();
+
+/* Warning before any external YouTube link: embedding was not allowed, and YouTube's page may show spoilers */
+addEventListener('DOMContentLoaded',()=>{let ytUrl='';const w=document.getElementById('ytw');
+document.addEventListener('click',e=>{const a=e.target.closest('a[data-yt]');if(!a)return;e.preventDefault();ytUrl=a.href;document.getElementById('ytwP').textContent=(a.dataset.yt==='x'?'This opens '+(a.dataset.site||'another site')+' in a new tab. ':a.dataset.yt==='1'?'The channel does not allow this video to play inside the app, so it opens on YouTube in a new tab. ':'This opens YouTube in a new tab. ')+(a.dataset.yt==='x'?'That page can show titles, scores and other videos, which may give away the result.':"YouTube's page can show the title, comments and other videos, which may give away the result.");if(w.showModal)w.showModal();else if(confirm('Embedding is not allowed by the channel. This opens YouTube, which may show spoilers. Continue?'))window.open(ytUrl,'_blank','noopener')});
+document.getElementById('ytc').addEventListener('click',()=>w.close());
+document.getElementById('ytg').addEventListener('click',()=>{w.close();window.open(ytUrl,'_blank','noopener')});
+w.addEventListener('click',e=>{if(e.target===w)w.close()})});
+</script>
+<dialog id="ytw" aria-labelledby="ytwT"><h2 id="ytwT">Opens another site, may show spoilers</h2><p id="ytwP"></p><div class="yb"><button type="button" id="ytc">Cancel</button><button type="button" class="go" id="ytg">Continue to YouTube</button></div></dialog>
+</body>
+</html>

@@ -91,6 +91,7 @@ def audit(d):
     for f in d['fixtures']:
         vids = f.get('vids') or []
         keep = [e for e in vids if e['id'] in info and (f['sport'] not in SINGLE or info[e['id']]['chid'] in SRC[f['sport']]['ids']) and real_highlight(info[e['id']]['title']) and info[e['id']]['len'] >= FLOOR.get(f['sport'], 120)]
+        for e in keep: e['pub'] = info[e['id']]['pub'].replace('+00:00', 'Z')  # upload time (UTC), used for the app's 'New' flag; no extra quota
         if len(keep) != len(vids):
             out[f['sport']] = out.get(f['sport'], 0) + len(vids) - len(keep)
             f['vids'] = keep; f['vid'] = keep[0]['id'] if keep else ''
@@ -126,7 +127,7 @@ def second_pass(d, only, depth, everything=False):
                     if not match(v, f) or not uk_ok(v) or i in BLOCKED or v['ch'] in NO_EMBED: continue
                     if best is None or v['len'] > best[1]['len']: best = (i, v)
                 if best and embed_ok(best[0]):
-                    vids.append({'id': best[0], 'src': NICE.get(best[1]['ch'], best[1]['ch']), 'len': best[1]['len']}); got[label] = got.get(label, 0) + 1
+                    vids.append({'id': best[0], 'src': NICE.get(best[1]['ch'], best[1]['ch']), 'len': best[1]['len'], 'pub': best[1]['pub'].replace('+00:00', 'Z')}); got[label] = got.get(label, 0) + 1
         F.d_sport = sp
         add(SRC[sp].get('extra_ids', []), 'universal', 150)
         if len({e['src'] for e in vids}) < 2:
@@ -156,11 +157,11 @@ if __name__ == '__main__':
         if not hits: hits = one_team_fallback(f, pools[f['sport']], d['fixtures'])
         keep = []
         for i, v in hits:
-            if uk_ok(v) and v['ch'] not in NO_EMBED and i not in BLOCKED and (not SRC[f['sport']].get('check_embed') or embed_ok(i)): keep.append({'id': i, 'src': NICE.get(v['ch'], v['ch']), 'len': v['len']})
+            if uk_ok(v) and v['ch'] not in NO_EMBED and i not in BLOCKED and (not SRC[f['sport']].get('check_embed') or embed_ok(i)): keep.append({'id': i, 'src': NICE.get(v['ch'], v['ch']), 'len': v['len'], 'pub': v['pub'].replace('+00:00', 'Z')})
             else: dropped.setdefault(f['id'], []).append(i)
         for mid in MANUAL.get(f['id'], []):  # videos Kazim supplied for this game: public and viewable in the UK is enough
             v = man.get(mid)
-            if v and uk_ok(v) and not any(e['id'] == mid for e in keep) and (not SRC[f['sport']].get('check_embed') or embed_ok(mid)): keep.append({'id': mid, 'src': NICE.get(v['ch'], v['ch']), 'len': v['len']})
+            if v and uk_ok(v) and not any(e['id'] == mid for e in keep) and (not SRC[f['sport']].get('check_embed') or embed_ok(mid)): keep.append({'id': mid, 'src': NICE.get(v['ch'], v['ch']), 'len': v['len'], 'pub': v['pub'].replace('+00:00', 'Z')})
         # No video can be played in the app: link the longest official one that is public and viewable in the UK as an external YouTube link
         # (the channel does not allow embedding, so YouTube's own page opens in a new tab and may show spoilers). BBC links are kept.
         ext = [x for x in (f.get('ext') or []) if x.get('src') != 'YouTube']

@@ -29,7 +29,7 @@ def vids(j):
         if v.get('contentType') not in (None, 'LOCKUP_CONTENT_TYPE_VIDEO'): continue
         md = v.get('metadata', {}).get('lockupMetadataViewModel', {})
         title = md.get('title', {}).get('content', '')
-        badges = [b['thumbnailBadgeViewModel']['text'] for b in walk(v, 'badges') for b in b if 'thumbnailBadgeViewModel' in b]
+        badges = [b['thumbnailBadgeViewModel'].get('text', '') for b in walk(v, 'badges') for b in b if 'thumbnailBadgeViewModel' in b]
         parts = [p.get('text', {}).get('content', '') for p in walk(md, 'metadataParts') for p in p]
         out.append(dict(id=v.get('contentId'), title=title, len=badges[0] if badges else '', ago=' / '.join(parts), ch=''))
     return out
