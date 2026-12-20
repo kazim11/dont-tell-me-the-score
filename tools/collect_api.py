@@ -13,6 +13,17 @@ import find as F
 MAX_LEN = 30 * 60  # Kazim 20 Dec: raised from 20 minutes to 30; full games and longer shows stay out
 BAD = ['u19', 'u21', 'u18', 'academy', 'women', 'classic', 'full show', 'react', 'preview', 'analy', 'press conference',
        'interview', 'match cam', 'live', 'watchalong', 'tactical', 'breakdown', 'reaction', 'podcast', 'all goals', 'mic', 'presser', '#shorts']
+
+# Kazim 20 Dec: only real match highlights. A title must say it is a highlights video, and must not be talk, reaction, press
+# conference, behind-the-scenes or a goals-only reel. Titles are read here in memory only, never stored or printed.
+YES = re.compile(r'highlight|extended|full game|resumen|resum[eé]|resum |sintesi|samenvatting|melhores momentos|özet|ozet|zusammenfassung')
+NOT = re.compile(r'press conf|presser|rueda de prensa|roda de premsa|bas[iı]n toplant|post[- ]?(match|game|partido|partit)|postpartit|reaction|reacci|declaraci|interview|entrevista|'
+                 r'\binside\b|pitchside|warm[- ]?up|aftermovie|behind the scenes|celebraci|\btunnel\b|preview|previa|analysis|an[aá]lisis|'
+                 r'all (the )?(\w+ )?goals|every goal|goals (from|of)|\btop \d+|best of|goal of the|player ratings|'
+                 r'\b(debate|podcast|show|studio|talk|verdict|reacts?|live|stream|mic.?d|vlog|training|lineup|line-up|team news)\b')
+def real_highlight(title):
+    t = title.lower()
+    return bool(YES.search(t)) and not NOT.search(t)
 MONTHS = ['january','february','march','april','may','june','july','august','september','october','november','december']
 _SRCJ = json.load(open(os.path.join(here, 'sources.json')))
 SRC = {k: v for k, v in _SRCJ.items() if not k.startswith('_')}
@@ -37,7 +48,7 @@ def date_ok(title, f):
 
 def match(v, f, names=True):
     t = v['title'].lower()
-    if v['len'] < 45 or v['len'] > MAX_LEN or any(re.search(r'(?<![a-z0-9])' + re.escape(b), t) and not (b in ('live', 'mic') and re.search(b + r'[a-z]', t)) for b in BAD) or v['live'] != 'none': return False
+    if not real_highlight(v['title']) or v['len'] < 90 or v['len'] > MAX_LEN or any(re.search(r'(?<![a-z0-9])' + re.escape(b), t) and not (b in ('live', 'mic') and re.search(b + r'[a-z]', t)) for b in BAD) or v['live'] != 'none': return False
     d0 = datetime.date.fromisoformat(f['date']); pub = datetime.date.fromisoformat(v['pub'][:10])
     if not (d0 <= pub <= d0 + datetime.timedelta(days=10)): return False
     if not date_ok(v['title'], f): return False
@@ -68,6 +79,18 @@ def one_team_fallback(f, pool, fixtures):
                   and abs((datetime.date.fromisoformat(g['date']) - d0).days) <= 3]
         if others: continue
         out.append((i, v))
+    return out
+
+def audit(d):
+    """Remove every linked video whose title is not a real match-highlights video. Returns {sport: removed}. Never prints titles."""
+    ids = list({e['id'] for f in d['fixtures'] for e in f.get('vids') or []})
+    info = details(ids); out = {}
+    for f in d['fixtures']:
+        vids = f.get('vids') or []
+        keep = [e for e in vids if e['id'] in info and real_highlight(info[e['id']]['title']) and info[e['id']]['len'] >= 90]
+        if len(keep) != len(vids):
+            out[f['sport']] = out.get(f['sport'], 0) + len(vids) - len(keep)
+            f['vids'] = keep; f['vid'] = keep[0]['id'] if keep else ''
     return out
 
 def second_pass(d, only, depth, everything=False):
@@ -117,7 +140,7 @@ if __name__ == '__main__':
     only = args[0].split(',') if args else list(SRC)
     depth = next((int(a.split('=')[1]) for a in sys.argv if a.startswith('--depth=')), 400)  # fast lane reads only the newest uploads
     F.learn_espn_names()
-    d = json.load(open(data)); pools = {s: load_pool(s, depth) for s in only}
+    d = json.load(open(data)); print('removed (not real highlights):', audit(d)) if '--no-audit' not in sys.argv else None; pools = {s: load_pool(s, depth) for s in only}
     man = details(sorted({i for l in MANUAL.values() for i in l})) if MANUAL else {}
     dropped = {}
     cutoff = (datetime.date.today() - datetime.timedelta(days=14)).isoformat()  # older games with a video are left alone
