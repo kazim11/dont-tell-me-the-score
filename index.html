@@ -798,7 +798,7 @@ body.dock #cover:not(.err) #coverMsg{top:calc(50% + 70px)}
 @keyframes readyPulse{0%{box-shadow:0 0 0 0 rgba(214,179,90,.55)}70%{box-shadow:0 0 0 16px rgba(214,179,90,0)}100%{box-shadow:0 0 0 0 rgba(214,179,90,0)}}
 @media(prefers-reduced-motion:reduce){#cover.ready .pb{animation:none}}
 /* "New" flag: a highlight uploaded in the last 12 hours (upload time only) */
-.tl-stub{position:relative}.nwp{position:absolute;top:10px;right:12px;background:var(--gold);color:#14100d;font:700 9px/1 "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;padding:5px 7px;border-radius:99px}
+.tl-stub{position:relative}.nwp{position:absolute;top:10px;right:12px;background:var(--gold);color:#000;font:700 9px/1 "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;padding:5px 7px;border-radius:99px}
 .bg{display:inline-flex;align-items:center;gap:5px;color:var(--gold);font:700 11px/1 "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.06em;text-transform:uppercase}.bg svg{width:13px;height:13px;fill:currentColor;flex:none}.tl-stub>.bg{margin:8px 0 2px}
 .m .nwp{position:static;display:inline-block}
 /* expected highlights timeline (kick-off, full time, highlights); built from kick-off time only */
@@ -846,7 +846,7 @@ body.dock .m .hlt{grid-row:5}
 .lb .sa .fire,.lb .fire{background:#fffdf8;white-space:nowrap;font-size:12px;padding:6px 10px}.lb .fire.r5{color:#1d6785}.lb .fire.r4{color:#a8402c}.lb .fire.r3{color:#94702a}.lb .fire.r2{color:#5d6d38}.lb .fire.r1{color:#7d7262}
 .lb .sa-pb{width:50px;height:50px}
 }
-:root[data-theme=light] .spot .eb{color:#7a5a1a}:root[data-theme=light] .spot .eb i,:root[data-theme=light] .sp-m i{color:var(--mute)}
+:root[data-theme=light] .nwp{background:#e3bf6a}:root[data-theme=light] .spot .eb{color:#7a5a1a}:root[data-theme=light] .spot .eb i,:root[data-theme=light] .sp-m i{color:var(--mute)}
 /* v1.32.1 watch score pills on coloured cards: solid pill with dark text so the contrast never depends on the card colour (all above 6:1) */
 html:root .sa .sa-row .fire,html:root .lb .sa-row .fire{background:#fffdf8;border-color:rgba(29,23,18,.22);box-shadow:none}
 html:root .sa .sa-row .fire.r5,html:root .lb .sa-row .fire.r5{color:#14566e}html:root .sa .sa-row .fire.r4,html:root .lb .sa-row .fire.r4{color:#8f3320}html:root .sa .sa-row .fire.r3,html:root .lb .sa-row .fire.r3{color:#7a5a14}html:root .sa .sa-row .fire.r2,html:root .lb .sa-row .fire.r2{color:#46562a}html:root .sa .sa-row .fire.r1,html:root .lb .sa-row .fire.r1{color:#5f5648}
@@ -882,7 +882,7 @@ if(window.animOn)document.querySelectorAll('style').forEach(t=>{t.textContent=t.
 </div>
 <footer>
 <details><summary>Animations</summary><p><label class="sw"><input type="checkbox" id="animOn" role="switch">Always play animations</label></p><p id="animNote"></p></details>
-<details id="chg"><summary>Version <span id="ver">1.34.0</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.34.1</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
