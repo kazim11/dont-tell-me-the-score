@@ -1,0 +1,102 @@
+<!doctype html><html lang="en-GB" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Player mock-ups: match the app</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4eee3;--card:#fbf7ef;--raise:#fffdf8;--ink:#1d1712;--mute:#574c3d;--faint:#7d7161;--line:rgba(70,48,24,.24);--fill:rgba(70,48,24,.06);--gold:#94702a;--lg:#c8102e;--h:#a50044;--h2:#0067b1}
+[data-theme=dark]{--bg:#1c1c1e;--card:#2c2c2e;--raise:#3a3a3c;--ink:#fff;--mute:#d1d1d6;--faint:#aeaeb2;--line:rgba(255,255,255,.22);--fill:rgba(255,255,255,.12);--gold:#e3bf6a}
+*{box-sizing:border-box}body{margin:0;background:#8a8378;font:14px/1.4 "Space Mono",monospace;color:var(--ink)}
+header.pg{padding:22px 24px 6px;color:#fff;font-family:"Space Grotesk";display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+header.pg h1{margin:0;font-size:22px;font-weight:500}header.pg button{font:600 12px "Space Mono";padding:7px 12px;border-radius:99px;border:1px solid #fff;background:none;color:#fff;cursor:pointer}
+.row{display:flex;gap:26px;padding:18px 24px 40px;overflow-x:auto;align-items:flex-start}
+.opt{flex:none;width:390px}.opt>h2{margin:0 0 4px;color:#fff;font:600 17px "Space Grotesk"}.opt>p{margin:0 0 12px;color:#f1ece3;font-size:12px;min-height:50px}
+.ph{width:390px;height:760px;background:var(--bg);border-radius:34px;overflow:hidden;position:relative;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.eb{font:700 10.5px "Space Mono";letter-spacing:.16em;text-transform:uppercase}
+.gt{font-family:"Space Grotesk"}
+.x{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--mute);flex:none;background:var(--bg)}
+.x svg,.ar svg{width:15px;height:15px}
+.crs{display:flex;gap:5px}.crs i{width:34px;height:34px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 1px 3px rgba(0,0,0,.25)}.crs img{width:24px;height:24px;object-fit:contain}
+.pb{width:64px;height:64px;border-radius:50%;border:1.5px solid currentColor;background:rgba(255,255,255,.16);display:grid;place-items:center}.pb svg{width:52%;fill:currentColor;transform:translateX(1px)}
+.vid{position:relative;aspect-ratio:16/9;background:var(--h);color:#fff;overflow:hidden}
+.vid .pb{position:absolute;left:50%;top:50%;translate:-50% -50%}
+.vid .crs{position:absolute;left:12px;top:12px}
+.vid .rdy{position:absolute;left:12px;bottom:10px;font:700 10px "Space Mono";letter-spacing:.14em;text-transform:uppercase;opacity:.9}
+.ar{color:var(--mute);display:grid;place-items:center}
+/* list behind */
+.bk{padding:0 22px}.bk .gh{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--ink);padding:16px 0 8px}.bk .gh b{font:500 20px "Space Grotesk"}
+.mini-t{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}.mini-t div{height:150px;border-radius:14px;background:var(--card);box-shadow:0 1px 0 var(--line);overflow:hidden}.mini-t div::before{content:"";display:block;height:88px;background:#7d7a75}
+/* A ticket */
+.A .sheet{position:absolute;inset:auto 0 0 0;top:54px;background:var(--bg);border-radius:22px 22px 0 0;box-shadow:0 -10px 30px rgba(0,0,0,.25);padding:14px 14px 0}
+.A .grab{width:38px;height:5px;border-radius:9px;background:var(--line);margin:0 auto 12px}
+.A .tk{border-radius:18px;background:var(--card);box-shadow:0 1px 0 var(--line),0 8px 20px rgba(0,0,0,.16)}
+.A .up{background:var(--h);color:#fff;border-radius:18px 18px 0 0;padding:12px 12px 12px}
+.A .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.A .top .x{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.6);color:#fff}
+.A .nm{font:600 19px/1.15 "Space Grotesk";margin:0 0 12px}
+.A .vid{border-radius:10px;background:#000;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.35)}
+.A .vid{background:color-mix(in srgb,var(--h) 55%,#000)}
+.perf{position:relative;border-top:2px dashed var(--line);margin:0 16px}.perf::before,.perf::after{content:"";position:absolute;top:-10px;width:18px;height:18px;border-radius:50%;background:var(--bg)}.perf::before{left:-26px}.perf::after{right:-26px}
+.A .stub{padding:12px 14px 14px;display:grid;gap:10px}
+.A .src{display:flex;align-items:center;justify-content:space-between;padding:10px 0;border-top:1px solid var(--line)}
+.A .src:first-of-type{border-top:0}
+.A .src b{font:600 15px "Space Grotesk"}.A .src small{color:var(--mute);margin-left:8px}
+.A .src.on b::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--gold);margin-right:8px;vertical-align:1px}
+/* B editorial */
+.B .sheet{position:absolute;inset:0;background:var(--bg)}
+.B .hd{padding:18px 20px 0;display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.B .eb{color:var(--gold)}.B h3{margin:8px 0 0;font:500 30px/1.05 "Space Grotesk";letter-spacing:-.01em}
+.B .rule{border-bottom:1px solid var(--ink);margin:14px 20px 16px}
+.B .vid{margin:0 20px;border-radius:6px;box-shadow:0 0 0 1px var(--line)}
+.B .meta{display:flex;justify-content:space-between;margin:10px 20px 0;color:var(--mute)}
+.B .chips{display:flex;flex-wrap:wrap;gap:10px;padding:18px 20px 0}
+.B .chip{display:flex;align-items:center;gap:10px;padding:8px 10px 8px 14px;border:1px solid var(--line);border-radius:99px;font:700 12px "Space Mono"}
+.B .chip.on{border-color:var(--ink);background:var(--ink);color:var(--bg)}.B .chip.on .ar{color:var(--bg)}
+.B .chip span{opacity:.7;font-weight:400}
+/* C league band */
+.C .band{background:var(--lg);color:#fff;padding:16px 18px 16px}
+.C .band .t{display:flex;justify-content:space-between;align-items:center}
+.C .band .x{background:transparent;border-color:rgba(255,255,255,.55);color:#fff}
+.C .band .eb{opacity:.85}.C .band h3{margin:8px 0 0;font:500 26px/1.08 "Space Grotesk"}
+.C .vid{border-radius:0}
+.C .lst{padding:6px 18px}.C .lh{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--ink);padding:12px 0 8px}.C .lh b{font:500 19px "Space Grotesk"}.C .lh small{color:var(--mute)}
+.C .src{display:grid;grid-template-columns:22px 1fr auto auto;gap:12px;align-items:center;padding:14px 2px;border-bottom:1px solid var(--line)}
+.C .rd{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--faint)}.C .on .rd{border:5px solid var(--gold)}
+.C .src b{font:600 16px "Space Grotesk"}.C .src small{color:var(--mute)}
+/* D ticket grows */
+.D .sheet{position:absolute;inset:0;background:var(--bg)}
+.D .card{margin:14px 14px 0;border-radius:18px;overflow:hidden;background:var(--card);box-shadow:0 1px 0 var(--line),0 10px 24px rgba(0,0,0,.18)}
+.D .face{background:var(--h);color:#fff;padding:12px;display:grid;gap:10px}
+.D .face .t{display:flex;justify-content:space-between;align-items:flex-start}
+.D .face .x{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.6);color:#fff}
+.D .vid{margin:0 -12px;background:var(--h);border-top:1px solid rgba(255,255,255,.25);border-bottom:1px solid rgba(255,255,255,.25)}
+.D .vid::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,rgba(255,255,255,.05) 0 2px,transparent 2px 14px)}
+.D .nm{font:600 18px/1.15 "Space Grotesk"}
+.D .stub{padding:12px 14px 14px}
+.D .seg{display:flex;border:1px solid var(--line);border-radius:6px;padding:3px;gap:3px;margin-top:8px}
+.D .seg div{flex:1;text-align:center;padding:8px 4px;border-radius:4px;font:700 12px "Space Mono"}.D .seg div span{display:block;font-weight:400;font-size:11px;color:var(--mute)}
+.D .seg .on{background:var(--raise);box-shadow:inset 0 0 0 1px rgba(196,160,82,.5)}
+.D .ext{display:flex;justify-content:space-between;align-items:center;margin-top:12px;color:var(--mute);font-size:12px}
+@media(max-width:860px){.row{flex-direction:column;align-items:center}}@media(max-width:440px){.row{padding:12px 0 30px}.opt{width:100%}.ph{width:100%;border-radius:0}.opt>h2,.opt>p{padding:0 16px}}
+.note{margin:10px 0 0;color:#f1ece3;font-size:12px}
+</style></head><body>
+<header class="pg"><h1>Player mock-ups: match the app</h1><button onclick="document.documentElement.dataset.theme=document.documentElement.dataset.theme=='dark'?'light':'dark'">Light / dark</button></header>
+<div class="row" id="row"></div>
+<script>
+const X='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>';
+const AR='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></svg>';
+const P='<svg viewBox="0 0 24 24"><path d="M8 5.2v13.6a1 1 0 0 0 1.5.86l11-6.8a1 1 0 0 0 0-1.72l-11-6.8A1 1 0 0 0 8 5.2z"/></svg>';
+const CR='<div class="crs"><i><img src="../logos/teams/laliga-barcelona.png" alt=""></i><i><img src="../logos/teams/laliga-real-sociedad.png" alt=""></i></div>';
+const V=(c='')=>`<div class="vid">${c}<div class="pb">${P}</div><div class="rdy">Ready · 11 min</div></div>`;
+const BK='<div class="bk"><div class="gh"><b>Sat 19 December</b><span class="eb" style="color:var(--mute)">4 games</span></div><div class="mini-t"><div></div><div></div></div></div>';
+const O=[
+['A. Ticket','The player is a big match ticket, like the ones in the list: team colour top with crests, perforation, and the sources on the stub. Slides up as a sheet.',
+`${BK}<div class="sheet"><div class="grab"></div><div class="tk"><div class="up"><div class="top">${CR}<span class="x">${X}</span></div><div class="nm">Barcelona<br>v Real Sociedad</div>${V()}</div><div class="perf"></div><div class="stub"><span class="eb" style="color:var(--mute)">Sources</span><div class="src on"><span><b>ESPN UK</b><small>11 min</small></span><span class="ar">${AR}</span></div><div class="src"><span><b>LALIGA</b><small>4 min</small></span><span class="ar">${AR}</span></div></div></div></div>`],
+['B. Editorial page','Reads like the league pages: gold kicker, big headline, black rule, then the video. Sources are the same outlined pills as the matchday filters.',
+`<div class="sheet"><div class="hd"><div><span class="eb">La Liga · Matchday 17</span><h3>Barcelona<br>v Real Sociedad</h3></div><span class="x">${X}</span></div><div class="rule"></div>${V(CR)}<div class="meta"><span class="eb">Sat 19 Dec</span><span class="eb">Highlights</span></div><div class="chips"><span class="chip on">ESPN UK <span>11 min</span><span class="ar">${AR}</span></span><span class="chip">LALIGA <span>4 min</span><span class="ar">${AR}</span></span></div></div>`],
+['C. League band','The league colour band from the top of each page carries the title. Video runs edge to edge, sources are a plain list under a section rule.',
+`<div class="sheet" style="position:absolute;inset:0;background:var(--bg)"><div class="band"><div class="t"><span class="eb">La Liga · Sat 19 Dec</span><span class="x">${X}</span></div><h3>Barcelona v Real Sociedad</h3></div>${V(CR)}<div class="lst"><div class="lh"><b>Sources</b><small class="eb">2 videos</small></div><div class="src on"><span class="rd"></span><b>ESPN UK</b><small>11 min</small><span class="ar">${AR}</span></div><div class="src"><span class="rd"></span><b>LALIGA</b><small>4 min</small><span class="ar">${AR}</span></div></div></div>`],
+['D. Ticket grows','The ticket you tapped grows into the player: same team colour face, crests and play button, so it feels like one object. Sources sit in the segmented switch used for sorting.',
+`<div class="sheet"><div class="card"><div class="face"><div class="t">${CR}<span class="x">${X}</span></div>${V()}<div class="nm">Barcelona<br>v Real Sociedad</div></div><div class="perf"></div><div class="stub"><span class="eb" style="color:var(--mute)">Choose highlights</span><div class="seg"><div class="on">ESPN UK<span>11 min</span></div><div>LALIGA<span>4 min</span></div></div><div class="ext"><span>Open on YouTube (may show spoilers)</span><span class="ar">${AR}</span></div></div></div></div>`]];
+row.innerHTML=O.map(([h,p,b])=>`<section class="opt ${h[0]}"><h2>${h}</h2><p>${p}</p><div class="ph">${b}</div></section>`).join('');
+</script>
+<p class="note" style="padding:0 24px 30px">In every option the play button sits in the centre of the video, because in Safari that is where the tap must land. The video stays fully covered until it plays.</p>
+</body></html>
