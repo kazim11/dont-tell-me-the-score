@@ -18,6 +18,8 @@ _SRCJ = json.load(open(os.path.join(here, 'sources.json')))
 SRC = {k: v for k, v in _SRCJ.items() if not k.startswith('_')}
 NO_EMBED = set(_SRCJ.get('_no_embed', {}).get('channels', []))  # channels that answer Error 150 on Kazim's device: external link only
 NICE = {'GAMETIME HIGHLIGHTS': 'Gametime Highlights'}
+try: MANUAL = json.load(open(os.path.join(here, 'manual_vids.json')))  # {fixture id: [video ids Kazim gave us]}; kept even a little over the length cap
+except Exception: MANUAL = {}
 
 def load_pool(sport, depth=400):
     ids = []
@@ -74,6 +76,7 @@ if __name__ == '__main__':
     depth = next((int(a.split('=')[1]) for a in sys.argv if a.startswith('--depth=')), 400)  # fast lane reads only the newest uploads
     F.learn_espn_names()
     d = json.load(open(data)); pools = {s: load_pool(s, depth) for s in only}
+    man = details(sorted({i for l in MANUAL.values() for i in l})) if MANUAL else {}
     dropped = {}
     cutoff = (datetime.date.today() - datetime.timedelta(days=14)).isoformat()  # older games with a video are left alone
     for f in d['fixtures']:
@@ -85,6 +88,9 @@ if __name__ == '__main__':
         for i, v in hits:
             if uk_ok(v) and v['ch'] not in NO_EMBED and i not in BLOCKED and (not SRC[f['sport']].get('check_embed') or embed_ok(i)): keep.append({'id': i, 'src': NICE.get(v['ch'], v['ch']), 'len': v['len']})
             else: dropped.setdefault(f['id'], []).append(i)
+        for mid in MANUAL.get(f['id'], []):  # videos Kazim supplied for this game: public and viewable in the UK is enough
+            v = man.get(mid)
+            if v and uk_ok(v) and not any(e['id'] == mid for e in keep): keep.append({'id': mid, 'src': NICE.get(v['ch'], v['ch']), 'len': v['len']})
         # No video can be played in the app: link the longest official one that is public and viewable in the UK as an external YouTube link
         # (the channel does not allow embedding, so YouTube's own page opens in a new tab and may show spoilers). BBC links are kept.
         ext = [x for x in (f.get('ext') or []) if x.get('src') != 'YouTube']
