@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T23:00:23Z",
+ "updated": "2026-12-20T23:15:22Z",
  "sports": [
   {
    "key": "laliga",
@@ -634,7 +634,7 @@
    "season": "2026-27",
    "rating": 3,
    "story": "Dallas head to Barclays Center. Records before tip-off: Brooklyn 9-16 and Dallas 14-10, in the thick of the West playoff race. Head-to-head: Season series Mavericks lead 1-0 before tip-off; Mavericks won the last meeting in November 2026.",
-   "score": 6.6,
+   "score": 6.5,
    "vids": [
     {
      "id": "3XkpDlJQ1XM",
@@ -965,7 +965,7 @@
    ],
    "vid": "JzvfqvC2iMs",
    "rating": 3,
-   "score": 7.3
+   "score": 7.2
   },
   {
    "sport": "nba",
@@ -1011,7 +1011,7 @@
    ],
    "vid": "S-bAAt7FE9g",
    "rating": 4,
-   "score": 8.7
+   "score": 8.6
   },
   {
    "sport": "nba",
@@ -1080,7 +1080,7 @@
    ],
    "vid": "02c6FGAsr1E",
    "rating": 3,
-   "score": 6.4
+   "score": 6.3
   },
   {
    "sport": "nba",
@@ -1103,7 +1103,7 @@
    ],
    "vid": "1EvZTtmrXlQ",
    "rating": 2,
-   "score": 4.8
+   "score": 4.7
   },
   {
    "sport": "nba",
@@ -1195,7 +1195,7 @@
    ],
    "vid": "k_BdNV96iy0",
    "rating": 4,
-   "score": 8.1
+   "score": 8.0
   },
   {
    "sport": "nba",
@@ -1241,7 +1241,7 @@
    ],
    "vid": "_FPzkUgGnHw",
    "rating": 3,
-   "score": 7.5
+   "score": 7.4
   },
   {
    "sport": "nba",
@@ -2374,8 +2374,8 @@
    "ext": [
     {
      "src": "BBC iPlayer",
-     "url": "https://www.bbc.co.uk/iplayer/episode/m00362mj",
-     "len": 600
+     "url": "https://www.bbc.co.uk/iplayer/episode/m0035xqv",
+     "len": 3840
     }
    ]
   },
@@ -3209,7 +3209,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.3,
+   "score": 8.2,
    "ko": "2026-12-04T00:30:00Z"
   },
   {
@@ -3324,7 +3324,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.6,
+   "score": 8.8,
    "ko": "2026-12-06T00:30:00Z"
   },
   {
@@ -3347,7 +3347,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.9,
+   "score": 7.0,
    "ko": "2026-12-06T03:00:00Z"
   },
   {
@@ -3370,7 +3370,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.7,
+   "score": 4.8,
    "ko": "2026-12-06T20:30:00Z"
   },
   {
@@ -3462,7 +3462,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.8,
+   "score": 7.7,
    "ko": "2026-12-07T00:00:00Z"
   },
   {
@@ -3600,7 +3600,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.9,
+   "score": 7.8,
    "ko": "2026-12-08T01:00:00Z"
   },
   {
@@ -3616,7 +3616,7 @@
    "story": "Boston Celtics visit Atlanta Hawks. Records before tip-off: Atlanta Hawks 14-8 and Boston Celtics 15-8. Head-to-head: Second meeting of the season.",
    "vids": [],
    "rating": 3,
-   "score": 7.1,
+   "score": 7.0,
    "ko": "2026-12-09T00:00:00Z"
   },
   {
@@ -3678,7 +3678,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.8,
+   "score": 6.7,
    "ko": "2026-12-11T00:00:00Z"
   },
   {
@@ -3701,7 +3701,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.7,
+   "score": 7.6,
    "ko": "2026-12-11T00:00:00Z"
   },
   {
@@ -3746,8 +3746,8 @@
      "pub": "2026-12-11T04:26:18Z"
     }
    ],
-   "rating": 4,
-   "score": 8.0,
+   "rating": 3,
+   "score": 7.9,
    "ko": "2026-12-11T00:30:00Z"
   },
   {
@@ -3885,7 +3885,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.9,
+   "score": 8.7,
    "ko": "2026-12-11T03:00:00Z"
   },
   {
@@ -4123,8 +4123,8 @@
      "pub": "2026-12-13T06:31:06Z"
     }
    ],
-   "rating": 5,
-   "score": 9.0,
+   "rating": 4,
+   "score": 8.9,
    "ko": "2026-12-13T03:00:00Z"
   },
   {
@@ -4238,8 +4238,8 @@
      "pub": "2026-12-14T03:16:16Z"
     }
    ],
-   "rating": 4,
-   "score": 8.8,
+   "rating": 5,
+   "score": 9.0,
    "ko": "2026-12-14T00:00:00Z"
   },
   {
@@ -4308,7 +4308,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.4,
+   "score": 8.3,
    "ko": "2026-12-15T00:00:00Z"
   },
   {
@@ -4446,7 +4446,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.1,
+   "score": 7.2,
    "ko": "2026-12-15T01:30:00Z"
   },
   {
@@ -4515,7 +4515,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.0,
+   "score": 6.9,
    "ko": "2026-12-15T03:00:00Z"
   },
   {
@@ -8509,7 +8509,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.2
+   "score": 8.1
   },
   {
    "id": "nba-2026-12-20-brooklyn-nets",
@@ -8525,7 +8525,7 @@
    "story": "Washington Wizards visit Barclays Center.",
    "vids": [],
    "rating": 3,
-   "score": 7.2
+   "score": 7.1
   },
   {
    "id": "nba-2026-12-20-toronto-raptors",
@@ -8535,11 +8535,13 @@
    "home": "Toronto Raptors",
    "away": "Houston Rockets",
    "comp": "NBA",
-   "state": "pre",
+   "state": "done",
    "vid": "",
    "season": "2026-27",
    "story": "Houston Rockets visit Scotiabank Arena.",
-   "vids": []
+   "vids": [],
+   "rating": 4,
+   "score": 8.4
   },
   {
    "id": "nba-2026-12-20-memphis-grizzlies",
@@ -14017,8 +14019,7 @@
    "url": "https://www.bbc.co.uk/iplayer/episode/m0035xqv",
    "len": 3840,
    "date": "2026-12-20",
-   "expires": "2026-12-20",
-   "live": true
+   "expires": "2027-01-19"
   },
   {
    "url": "https://www.bbc.co.uk/iplayer/episode/m0035znn",
