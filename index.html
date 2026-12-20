@@ -837,15 +837,21 @@ body.dock .m .hlt{grid-row:5}
 .sa-pb{position:static;flex:none;width:44px;height:44px}.sa-soon{flex:none;font:700 10px "Space Mono",ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:#fff}
 }
 /* v1.32 league page banner: the same strip as the home cards, larger */
-.lb{display:none}
-@media(min-width:1100px){
-.lb{display:block;margin:22px 0 4px;border-radius:16px;overflow:hidden;background:var(--c);box-shadow:0 10px 26px rgba(0,0,0,.24)}
-.lb .sa-strip{display:grid;gap:12px;padding:18px 22px 20px;border-top:0;background:rgba(0,0,0,.28)}
-.lb .sa-eb{font-size:10.5px}
-.lb .sa-row{gap:16px}
-.lb .sa-cr .tlc{width:44px;height:44px}.lb .sa-cr .tlc img{width:100%;height:100%}
-.lb .sa-nm{font-size:22px;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px}.lb .sa-nm em{font:italic 500 18px "Newsreader",Georgia,serif}
-.lb .sa .fire,.lb .fire{background:#fffdf8;white-space:nowrap;font-size:12px;padding:6px 10px}.lb .fire.r5{color:#1d6785}.lb .fire.r4{color:#a8402c}.lb .fire.r3{color:#94702a}.lb .fire.r2{color:#5d6d38}.lb .fire.r1{color:#7d7262}
+.lb{display:block;margin:18px 0 4px;border-radius:16px;overflow:hidden;background:var(--c);box-shadow:0 10px 26px rgba(0,0,0,.24)}
+.lb .sa-strip{display:grid;gap:12px;padding:16px 16px 18px;border-top:0;background:rgba(0,0,0,.28);color:#fff}
+.lb .sa-eb{font:700 10.5px "Space Mono",ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.9)}
+.lb .sa-row{display:grid;grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:"cr nm pb" "fr fr fr";align-items:center;gap:12px 12px}
+.lb .sa-cr{grid-area:cr}.lb .sa-nm{grid-area:nm}.lb .sa-pb{grid-area:pb}.lb .fire{grid-area:fr;justify-self:start}
+.lb .sa-cr{display:flex;gap:6px}.lb .sa-cr .tlc{width:40px;height:40px}.lb .sa-cr .tlc img{width:100%;height:100%}
+.lb .sa-nm{font-size:18px;display:grid;gap:0}.lb .sa-nm b{font-weight:600;overflow-wrap:anywhere}.lb .sa-nm em{font:italic 500 15px "Newsreader",Georgia,serif;opacity:.85}
+.lb .fire{background:#fffdf8;white-space:nowrap;font-size:12px;padding:6px 10px}.lb .fire.r5{color:#1d6785}.lb .fire.r4{color:#a8402c}.lb .fire.r3{color:#94702a}.lb .fire.r2{color:#5d6d38}.lb .fire.r1{color:#7d7262}
+.lb .sa-pb{position:static;width:46px;height:46px}
+.lb .sa-soon{grid-area:pb}
+@media(min-width:600px){
+.lb{margin-top:22px}.lb .sa-strip{padding:18px 22px 20px}
+.lb .sa-row{grid-template-columns:auto minmax(0,1fr) auto auto;grid-template-areas:"cr nm fr pb";gap:16px}
+.lb .fire{justify-self:auto}.lb .sa-cr .tlc{width:44px;height:44px}
+.lb .sa-nm{font-size:22px;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px}.lb .sa-nm em{font-size:18px}
 .lb .sa-pb{width:50px;height:50px}
 }
 :root[data-theme=light] .nwp{background:#e3bf6a}:root[data-theme=light] .spot .eb{color:#7a5a1a}:root[data-theme=light] .spot .eb i,:root[data-theme=light] .sp-m i{color:var(--mute)}
@@ -928,7 +934,7 @@ if(window.animOn)document.querySelectorAll('style').forEach(t=>{t.textContent=t.
 </div>
 <footer>
 <details><summary>Animations</summary><p><label class="sw"><input type="checkbox" id="animOn" role="switch">Always play animations</label></p><p id="animNote"></p></details>
-<details id="chg"><summary>Version <span id="ver">1.34.8</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.34.9</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
