@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T19:00:23Z",
+ "updated": "2026-12-20T19:18:57Z",
  "sports": [
   {
    "key": "laliga",
@@ -76,8 +76,14 @@
    "story": "Friday night at the Martínez Valero opens Matchday 16. Table: Elche are 19th on 11 points and need a lift, while Sevilla sit 5th on 25, pushing for Europe. Head-to-head: Last 5 meetings, Sevilla won 2, 3 drawn. Most recent, January 2026: a draw.",
    "score": 3.0,
    "ko": "2026-12-11T20:00:00Z",
-   "vids": [],
-   "vid": ""
+   "vids": [
+    {
+     "id": "ouh7mESGu9Q",
+     "src": "Sevilla FC",
+     "len": 186
+    }
+   ],
+   "vid": "ouh7mESGu9Q"
   },
   {
    "sport": "laliga",
@@ -128,6 +134,11 @@
      "id": "HsNS4223-gg",
      "src": "Premier Sports",
      "len": 497
+    },
+    {
+     "id": "VWg4BDO53Ss",
+     "src": "Málaga CF",
+     "len": 180
     }
    ],
    "ko": "2026-12-12T17:30:00Z"
@@ -152,6 +163,11 @@
      "id": "EmHkSM6SlKk",
      "src": "ESPN UK",
      "len": 511
+    },
+    {
+     "id": "Gtnic6q3s4E",
+     "src": "Real Betis Balompié",
+     "len": 189
     }
    ],
    "vid": "EmHkSM6SlKk"
@@ -176,6 +192,11 @@
      "id": "xsM-clkyf8c",
      "src": "Premier Sports",
      "len": 365
+    },
+    {
+     "id": "TCAFltcNWKM",
+     "src": "Villarreal CF",
+     "len": 120
     }
    ],
    "ko": "2026-12-12T15:15:00Z"
@@ -200,6 +221,11 @@
      "id": "xp3-4_XX6Wg",
      "src": "Premier Sports",
      "len": 329
+    },
+    {
+     "id": "maSaUo9JiEc",
+     "src": "Atlético de Madrid",
+     "len": 181
     }
    ],
    "ko": "2026-12-13T13:00:00Z"
@@ -224,6 +250,11 @@
      "id": "Y29cR5vm5Co",
      "src": "Premier Sports",
      "len": 365
+    },
+    {
+     "id": "SMFVsNt_24Q",
+     "src": "RC Deportivo",
+     "len": 179
     }
    ],
    "ko": "2026-12-13T15:15:00Z"
@@ -248,6 +279,11 @@
      "id": "eFlzdKct01o",
      "src": "Premier Sports",
      "len": 484
+    },
+    {
+     "id": "an9PI50Rtns",
+     "src": "Real Madrid",
+     "len": 187
     }
    ],
    "ko": "2026-12-13T20:00:00Z"
@@ -272,6 +308,11 @@
      "id": "G6bmjjHR6Uc",
      "src": "Premier Sports",
      "len": 338
+    },
+    {
+     "id": "2MguxYv3zc0",
+     "src": "Getafe C.F.",
+     "len": 180
     }
    ],
    "ko": "2026-12-13T17:30:00Z"
@@ -291,8 +332,19 @@
    "story": "Monday night closes Matchday 16 in Barcelona. Table: Espanyol are 14th on 17 points and Celta 16th on 13, so both want breathing space above the bottom three. Head-to-head: Last 5 meetings, Espanyol won 3, Celta Vigo won 1, 1 draw. Most recent, February 2026: a draw.",
    "score": 5.9,
    "ko": "2026-12-14T20:00:00Z",
-   "vids": [],
-   "vid": ""
+   "vids": [
+    {
+     "id": "n4eZg3Lkfag",
+     "src": "RC Celta",
+     "len": 191
+    },
+    {
+     "id": "u2_SUlAAYms",
+     "src": "RCD Espanyol de Barcelona",
+     "len": 180
+    }
+   ],
+   "vid": "n4eZg3Lkfag"
   },
   {
    "sport": "laliga",
@@ -1376,6 +1428,11 @@
      "id": "jgLh6rg-Tc0",
      "src": "TNT Sports Football",
      "len": 228
+    },
+    {
+     "id": "bqxGxhXFkfo",
+     "src": "Real Betis Balompié",
+     "len": 181
     }
    ]
   },
@@ -1586,6 +1643,11 @@
      "id": "VHh5iRImTiw",
      "src": "Sky Sports Premier League",
      "len": 191
+    },
+    {
+     "id": "y7L6g-urAhA",
+     "src": "Brentford Football Club",
+     "len": 127
     }
    ]
   },
@@ -1634,6 +1696,11 @@
      "id": "HPXkPNdYqPU",
      "src": "Sky Sports Premier League",
      "len": 194
+    },
+    {
+     "id": "HIbQHWbTdYI",
+     "src": "Liverpool FC",
+     "len": 120
     }
    ]
   },
@@ -1675,7 +1742,7 @@
    "away": "AFC Bournemouth",
    "comp": "Premier League",
    "state": "done",
-   "vid": "33rDDQhGNB8",
+   "vid": "a6osL0MxhjE",
    "season": "2026-27",
    "week": 15,
    "story": "AFC Bournemouth visit Emirates Stadium. Table: Arsenal are 1st on 31 points and AFC Bournemouth are 8th on 22. Head-to-head: Last 5 meetings, Arsenal won 2, AFC Bournemouth won 3. Most recent, April 2026: AFC Bournemouth won.",
@@ -1683,6 +1750,11 @@
    "rating": 4,
    "score": 8.9,
    "vids": [
+    {
+     "id": "a6osL0MxhjE",
+     "src": "Arsenal",
+     "len": 600
+    },
     {
      "id": "33rDDQhGNB8",
      "src": "Sky Sports Premier League",
@@ -1737,7 +1809,7 @@
    "away": "Nottingham Forest",
    "comp": "Premier League",
    "state": "done",
-   "vid": "cv8KIaaxmHk",
+   "vid": "S5YThjAXWDg",
    "season": "2026-27",
    "week": 15,
    "story": "Nottingham Forest visit Stadium of Light. Table: Sunderland are 17th on 12 points and Nottingham Forest are 15th on 14. Head-to-head: Last 5 meetings, Sunderland won 2, Nottingham Forest won 2, 1 draw. Most recent, April 2026: Nottingham Forest won.",
@@ -1745,6 +1817,11 @@
    "rating": 3,
    "score": 6.0,
    "vids": [
+    {
+     "id": "S5YThjAXWDg",
+     "src": "Sunderland AFC",
+     "len": 646
+    },
     {
      "id": "cv8KIaaxmHk",
      "src": "Sky Sports Premier League",
@@ -1780,6 +1857,11 @@
      "id": "ABDt8BrBzow",
      "src": "Sky Sports Premier League",
      "len": 205
+    },
+    {
+     "id": "TwVZKb6l3XU",
+     "src": "Aston Villa Football Club",
+     "len": 169
     }
    ],
    "ext": [
@@ -1799,7 +1881,7 @@
    "away": "Manchester United",
    "comp": "Premier League",
    "state": "done",
-   "vid": "Vb5cnBk47A4",
+   "vid": "mGJKlDdIks8",
    "season": "2026-27",
    "week": 15,
    "story": "Manchester United visit Selhurst Park. Table: Crystal Palace are 20th on 8 points and Manchester United are 19th on 11. Points matter at the wrong end of the table. Head-to-head: Last 5 meetings, Crystal Palace won 2, Manchester United won 2, 1 draw. Most recent, March 2026: Manchester United won.",
@@ -1807,6 +1889,11 @@
    "rating": 3,
    "score": 6.9,
    "vids": [
+    {
+     "id": "mGJKlDdIks8",
+     "src": "Crystal Palace FC",
+     "len": 667
+    },
     {
      "id": "Vb5cnBk47A4",
      "src": "Sky Sports Premier League",
@@ -1842,6 +1929,11 @@
      "id": "tDR5SoVwB_U",
      "src": "Sky Sports Premier League",
      "len": 182
+    },
+    {
+     "id": "T_Ge1iCc_9M",
+     "src": "Hull City",
+     "len": 124
     }
    ],
    "ext": [
@@ -5156,14 +5248,7 @@
    "story": "Kansas City Chiefs visit Paycor Stadium. Records before kick-off: Cincinnati Bengals 8-4 and Kansas City Chiefs 9-3.",
    "vids": [],
    "rating": 3,
-   "score": 7.9,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=iV5xpvlL5TA",
-     "len": 932
-    }
-   ]
+   "score": 7.9
   },
   {
    "id": "nfl-2026-12-13-cleveland-browns",
@@ -5180,14 +5265,7 @@
    "story": "Atlanta Falcons visit Huntington Bank Field. Records before kick-off: Cleveland Browns 7-5 and Atlanta Falcons 3-9.",
    "vids": [],
    "rating": 1,
-   "score": 2.0,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=cQYWD4QweFY",
-     "len": 783
-    }
-   ]
+   "score": 2.0
   },
   {
    "id": "nfl-2026-12-13-detroit-lions",
@@ -5228,14 +5306,7 @@
    "story": "Chicago Bears visit Hard Rock Stadium. Records before kick-off: Miami Dolphins 1-11 and Chicago Bears 10-2.",
    "vids": [],
    "rating": 2,
-   "score": 5.4,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=zYtbvkhUhps",
-     "len": 919
-    }
-   ]
+   "score": 5.4
   },
   {
    "id": "nfl-2026-12-13-new-york-jets",
@@ -5252,14 +5323,7 @@
    "story": "Denver Broncos visit MetLife Stadium. Records before kick-off: New York Jets 4-8 and Denver Broncos 9-3.",
    "vids": [],
    "rating": 4,
-   "score": 8.0,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=jQQeI2wZGxA",
-     "len": 1087
-    }
-   ]
+   "score": 8.0
   },
   {
    "id": "nfl-2026-12-13-philadelphia-eagles",
@@ -5293,14 +5357,7 @@
    "story": "Houston Texans visit Northwest Stadium. Records before kick-off: Washington Commanders 5-6-1 and Houston Texans 5-7.",
    "vids": [],
    "rating": 3,
-   "score": 6.5,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=VXcRodg7YOE",
-     "len": 993
-    }
-   ]
+   "score": 6.5
   },
   {
    "id": "nfl-2026-12-13-carolina-panthers",
