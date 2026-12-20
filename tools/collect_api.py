@@ -83,13 +83,14 @@ def one_team_fallback(f, pool, fixtures):
         out.append((i, v))
     return out
 
+SINGLE = ('nba', 'nfl')  # NBA = Gametime Highlights only, NFL = official NFL channel only (Kazim, 20 Dec)
 def audit(d):
     """Remove every linked video whose title is not a real match-highlights video. Returns {sport: removed}. Never prints titles."""
     ids = list({e['id'] for f in d['fixtures'] for e in f.get('vids') or []})
     info = details(ids); out = {}
     for f in d['fixtures']:
         vids = f.get('vids') or []
-        keep = [e for e in vids if e['id'] in info and real_highlight(info[e['id']]['title']) and info[e['id']]['len'] >= FLOOR.get(f['sport'], 120)]
+        keep = [e for e in vids if e['id'] in info and (f['sport'] not in SINGLE or info[e['id']]['chid'] in SRC[f['sport']]['ids']) and real_highlight(info[e['id']]['title']) and info[e['id']]['len'] >= FLOOR.get(f['sport'], 120)]
         if len(keep) != len(vids):
             out[f['sport']] = out.get(f['sport'], 0) + len(vids) - len(keep)
             f['vids'] = keep; f['vid'] = keep[0]['id'] if keep else ''
