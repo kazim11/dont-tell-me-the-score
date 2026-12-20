@@ -13,6 +13,10 @@ on:
     - cron: '45 23 * * *'
     - cron: '*/20 * * * *'   # fast lane: only does work when a game is waiting for its highlights (see tools/gate.py)
   workflow_dispatch:
+    inputs:
+      mode:
+        description: 'fast = only act if a game is waiting for highlights (used by the Cloudflare timer); full = everything'
+        default: 'full'
   push:
     branches: [test]
     paths: ['.github/workflows/update-data.yml', 'tools/**']
@@ -37,7 +41,7 @@ jobs:
       - name: Fast lane or full run?
         id: mode
         run: |
-          if [ "${{ github.event.schedule }}" = "*/20 * * * *" ]; then
+          if [ "${{ github.event.schedule }}" = "*/20 * * * *" ] || [ "${{ github.event.inputs.mode }}" = "fast" ]; then
             echo "fast=--fast" >> "$GITHUB_OUTPUT"
             python3 -I tools/gate.py data.json
           else
