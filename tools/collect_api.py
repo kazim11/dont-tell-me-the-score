@@ -48,6 +48,19 @@ def date_ok(title, f):
     m = re.search(r'(' + '|'.join(MONTHS) + r') (\d{1,2}),? (20\d\d)', title.lower())
     return True if not m else f"{m.group(3)}-{MONTHS.index(m.group(1)) + 1:02d}-{int(m.group(2)):02d}" == f['date']
 
+# Kazim 20 Dec: a League Cup tie against another club was linked to a league game. A title must name this game's two sides and no cup.
+CUP = re.compile(r'carabao|league cup|\befl\b|fa cup|copa del rey|supercopa|community shield|europa league|conference league|nations league|\bquarter|\bsemi|\bfinal\b|\bcup\b|\bpokal\b|\bcoupe\b|friendly|pre-season|preseason')
+SIDES = re.compile(r'\s(?:v|vs\.?|-|\u2013)\s|\d+\s*[-\u2013:]\s*\d+')
+def sides_ok(title, f):
+    """True when the title is about this fixture: no cup or other competition word (unless the fixture's own competition has it), and
+    if the title reads 'A v B' or 'A 2-1 B', the two sides are this game's two clubs, one each side."""
+    t = title.lower()
+    if CUP.search(t) and not CUP.search(f.get('comp', '').lower()): return False
+    m = SIDES.search(t)
+    if not m: return True
+    left, right = re.split(r'[|:]', t[:m.start()])[-1], re.split(r'[|:(]|\s[-\u2013]\s', t[m.end():])[0]  # the club name on each side only, not trailing words
+    return (F.has(left, f['home']) and F.has(right, f['away'])) or (F.has(left, f['away']) and F.has(right, f['home']))
+
 def match(v, f, names=True):
     t = v['title'].lower()
     if not real_highlight(v['title']) or v['len'] < FLOOR.get(f['sport'], 120) or v['len'] > MAX_LEN or any(re.search(r'(?<![a-z0-9])' + re.escape(b), t) and not (b in ('live', 'mic') and re.search(b + r'[a-z]', t)) for b in BAD) or v['live'] != 'none': return False
@@ -55,7 +68,8 @@ def match(v, f, names=True):
     if not (d0 <= pub <= d0 + datetime.timedelta(days=10)): return False
     if not date_ok(v['title'], f): return False
     F.d_sport = f['sport']
-    if names and not (F.has(v['title'], f['home']) and F.has(v['title'], f['away'])): return False
+    if names and not (F.has(v['title'], f['home']) and F.has(v['title'], f['away']) and sides_ok(v['title'], f)): return False
+    if not names and CUP.search(v['title'].lower()) and not CUP.search(f.get('comp', '').lower()): return False
     if f['sport'] == 'nba' and 'full game' not in t and not ('highlight' in t and v['len'] >= 300): return False  # other channels (team, ESPN) may word it 'game highlights'; player clips are under 5 minutes
     if f['sport'] == 'nfl':  # only the official 'Game Highlights' for this week (titles hold week numbers, never results)
         if 'highlights' not in t or 'full game' in t: return False
@@ -89,8 +103,9 @@ def audit(d):
     ids = list({e['id'] for f in d['fixtures'] for e in f.get('vids') or []})
     info = details(ids); out = {}
     for f in d['fixtures']:
+        F.d_sport = f['sport']
         vids = f.get('vids') or []
-        keep = [e for e in vids if e['id'] in info and (f['sport'] not in SINGLE or info[e['id']]['chid'] in SRC[f['sport']]['ids']) and real_highlight(info[e['id']]['title']) and info[e['id']]['len'] >= FLOOR.get(f['sport'], 120)]
+        keep = [e for e in vids if e['id'] in info and (f['sport'] not in SINGLE or info[e['id']]['chid'] in SRC[f['sport']]['ids']) and real_highlight(info[e['id']]['title']) and info[e['id']]['len'] >= FLOOR.get(f['sport'], 120) and (f['sport'] in SINGLE or sides_ok(info[e['id']]['title'], f))]
         for e in keep: e['pub'] = info[e['id']]['pub'].replace('+00:00', 'Z')  # upload time (UTC), used for the app's 'New' flag; no extra quota
         if len(keep) != len(vids):
             out[f['sport']] = out.get(f['sport'], 0) + len(vids) - len(keep)
