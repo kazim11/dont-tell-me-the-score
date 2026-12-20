@@ -1,5 +1,5 @@
 <!doctype html><html lang="en-GB" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Player mock-ups: match the app</title>
+<title>Player mock-ups: pinned, match the app</title>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#f4eee3;--card:#fbf7ef;--raise:#fffdf8;--ink:#1d1712;--mute:#574c3d;--faint:#7d7161;--line:rgba(70,48,24,.24);--fill:rgba(70,48,24,.06);--gold:#94702a;--lg:#c8102e;--h:#a50044;--h2:#0067b1}
@@ -76,9 +76,24 @@ header.pg h1{margin:0;font-size:22px;font-weight:500}header.pg button{font:600 1
 .D .seg .on{background:var(--raise);box-shadow:inset 0 0 0 1px rgba(196,160,82,.5)}
 .D .ext{display:flex;justify-content:space-between;align-items:center;margin-top:12px;color:var(--mute);font-size:12px}
 @media(max-width:860px){.row{flex-direction:column;align-items:center}}@media(max-width:440px){.row{padding:12px 0 30px}.opt{width:100%}.ph{width:100%;border-radius:0}.opt>h2,.opt>p{padding:0 16px}}
+
+/* pinned layout */
+.ph{display:flex;flex-direction:column}
+.pin{flex:none;position:relative;z-index:2;box-shadow:0 8px 18px rgba(0,0,0,.18)}
+.lstw{flex:1;overflow:hidden;padding:0 16px}
+.lstw .gh{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--ink);padding:14px 0 8px}.lstw .gh b{font:500 19px "Space Grotesk"}.lstw .gh span{color:var(--mute)}
+.tg{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.tt{border-radius:14px;background:var(--card);box-shadow:0 1px 0 var(--line),0 5px 12px rgba(0,0,0,.14);overflow:hidden}
+.tt .u{height:118px;background:var(--c);color:#fff;padding:8px;display:flex;flex-direction:column;justify-content:space-between;position:relative}
+.tt .u .crs i{width:26px;height:26px}.tt .u .crs img{width:18px;height:18px}
+.tt .u b{font:600 13px/1.15 "Space Grotesk"}
+.tt .u .p{position:absolute;right:8px;bottom:8px;width:38px;height:38px;border-radius:50%;border:1.5px solid #fff;display:grid;place-items:center;background:rgba(255,255,255,.14)}.tt .u .p svg{width:50%;fill:#fff}
+.tt .s{border-top:2px dashed var(--line);margin:0 10px;padding:8px 0 10px;font-size:10px;color:var(--mute)}.tt .s em{display:block;font:normal 700 18px "Space Mono";color:var(--ink)}
+.tt.now{outline:2px solid var(--gold);outline-offset:2px}
+.row1{display:flex;gap:8px;overflow:hidden;white-space:nowrap}
 .note{margin:10px 0 0;color:#f1ece3;font-size:12px}
 </style></head><body>
-<header class="pg"><h1>Player mock-ups: match the app</h1><button onclick="document.documentElement.dataset.theme=document.documentElement.dataset.theme=='dark'?'light':'dark'">Light / dark</button></header>
+<header class="pg"><h1>Player mock-ups: pinned, games underneath</h1><button onclick="document.documentElement.dataset.theme=document.documentElement.dataset.theme=='dark'?'light':'dark'">Light / dark</button></header>
 <div class="row" id="row"></div>
 <script>
 const X='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>';
@@ -87,15 +102,18 @@ const P='<svg viewBox="0 0 24 24"><path d="M8 5.2v13.6a1 1 0 0 0 1.5.86l11-6.8a1
 const CR='<div class="crs"><i><img src="../logos/teams/laliga-barcelona.png" alt=""></i><i><img src="../logos/teams/laliga-real-sociedad.png" alt=""></i></div>';
 const V=(c='')=>`<div class="vid">${c}<div class="pb">${P}</div><div class="rdy">Ready · 11 min</div></div>`;
 const BK='<div class="bk"><div class="gh"><b>Sat 19 December</b><span class="eb" style="color:var(--mute)">4 games</span></div><div class="mini-t"><div></div><div></div></div></div>';
+const L=n=>`<i><img src="../logos/teams/laliga-${n}.png" alt=""></i>`;
+const TK=(c,a,b,cl='',sc='7.4',x='',y='')=>`<div class="tt ${cl}" style="--c:${c}"><div class="u"><div class="crs">${L(x)}${L(y)}</div><b>${a}<br>v ${b}</b><span class="p">${P}</span></div><div class="s">WATCH SCORE<em>${sc}</em></div></div>`;
+const LIST=`<div class="lstw"><div class="gh"><b>Sat 19 December</b><span class="eb">4 games</span></div><div class="tg">${TK('#a50044','Barcelona','Real Sociedad','now','8.1','barcelona','real-sociedad')}${TK('#c63d2f','Osasuna','Villarreal','','6.3','osasuna','villarreal')}${TK('#b8860b','Rayo','Málaga','','5.2','rayo-vallecano','malaga')}${TK('#2a4b8d','Getafe','Celta','','6.8','getafe','celta-vigo')}</div></div>`;
 const O=[
-['A. Ticket','The player is a big match ticket, like the ones in the list: team colour top with crests, perforation, and the sources on the stub. Slides up as a sheet.',
-`${BK}<div class="sheet"><div class="grab"></div><div class="tk"><div class="up"><div class="top">${CR}<span class="x">${X}</span></div><div class="nm">Barcelona<br>v Real Sociedad</div>${V()}</div><div class="perf"></div><div class="stub"><span class="eb" style="color:var(--mute)">Sources</span><div class="src on"><span><b>ESPN UK</b><small>11 min</small></span><span class="ar">${AR}</span></div><div class="src"><span><b>LALIGA</b><small>4 min</small></span><span class="ar">${AR}</span></div></div></div></div>`],
-['B. Editorial page','Reads like the league pages: gold kicker, big headline, black rule, then the video. Sources are the same outlined pills as the matchday filters.',
-`<div class="sheet"><div class="hd"><div><span class="eb">La Liga · Matchday 17</span><h3>Barcelona<br>v Real Sociedad</h3></div><span class="x">${X}</span></div><div class="rule"></div>${V(CR)}<div class="meta"><span class="eb">Sat 19 Dec</span><span class="eb">Highlights</span></div><div class="chips"><span class="chip on">ESPN UK <span>11 min</span><span class="ar">${AR}</span></span><span class="chip">LALIGA <span>4 min</span><span class="ar">${AR}</span></span></div></div>`],
-['C. League band','The league colour band from the top of each page carries the title. Video runs edge to edge, sources are a plain list under a section rule.',
-`<div class="sheet" style="position:absolute;inset:0;background:var(--bg)"><div class="band"><div class="t"><span class="eb">La Liga · Sat 19 Dec</span><span class="x">${X}</span></div><h3>Barcelona v Real Sociedad</h3></div>${V(CR)}<div class="lst"><div class="lh"><b>Sources</b><small class="eb">2 videos</small></div><div class="src on"><span class="rd"></span><b>ESPN UK</b><small>11 min</small><span class="ar">${AR}</span></div><div class="src"><span class="rd"></span><b>LALIGA</b><small>4 min</small><span class="ar">${AR}</span></div></div></div>`],
-['D. Ticket grows','The ticket you tapped grows into the player: same team colour face, crests and play button, so it feels like one object. Sources sit in the segmented switch used for sorting.',
-`<div class="sheet"><div class="card"><div class="face"><div class="t">${CR}<span class="x">${X}</span></div>${V()}<div class="nm">Barcelona<br>v Real Sociedad</div></div><div class="perf"></div><div class="stub"><span class="eb" style="color:var(--mute)">Choose highlights</span><div class="seg"><div class="on">ESPN UK<span>11 min</span></div><div>LALIGA<span>4 min</span></div></div><div class="ext"><span>Open on YouTube (may show spoilers)</span><span class="ar">${AR}</span></div></div></div></div>`]];
+['A. Ticket','Pinned at the top as a match ticket: team colour top with crests and the video, then a stub with the sources in one row. The games keep scrolling underneath.',
+`<div class="pin A" style="background:var(--bg);padding:10px 12px 12px"><div class="tk"><div class="up" style="padding:10px"><div class="top" style="margin-bottom:8px">${CR}<span class="gt" style="font:600 15px 'Space Grotesk';flex:1;margin-left:10px">Barcelona v Real Sociedad</span><span class="x">${X}</span></div>${V()}</div><div class="perf"></div><div class="stub" style="padding:8px 12px 10px"><div class="row1"><span class="src on" style="padding:0;border:0"><span><b>ESPN UK</b><small>11 min</small></span></span><span class="ar">${AR}</span><span style="width:14px"></span><span class="src" style="padding:0;border:0"><span><b style="color:var(--mute)">LALIGA</b><small>4 min</small></span></span><span class="ar">${AR}</span></div></div></div></div>${LIST}`],
+['B. Editorial','Pinned with a gold kicker, the game as a headline and a black rule, like the league pages. Sources are the outlined pills used for the matchday filters.',
+`<div class="pin B" style="background:var(--bg);padding-bottom:12px"><div class="hd" style="padding:12px 16px 0"><div><span class="eb">La Liga · Sat 19 Dec</span><h3 style="font-size:21px;margin-top:4px">Barcelona v Real Sociedad</h3></div><span class="x">${X}</span></div><div class="rule" style="margin:10px 16px 12px"></div><div style="margin:0 16px">${V(CR).replace('class="vid"','class="vid" style="border-radius:6px"')}</div><div class="chips" style="padding:12px 16px 0;flex-wrap:nowrap"><span class="chip on">ESPN UK <span>11 min</span><span class="ar">${AR}</span></span><span class="chip">LALIGA <span>4 min</span><span class="ar">${AR}</span></span></div></div>${LIST}`],
+['C. League band','A slim league colour band carries the game name. The video runs edge to edge, then one row of sources with a gold dot for the one playing.',
+`<div class="pin C" style="background:var(--bg)"><div class="band" style="padding:10px 14px"><div class="t"><span><span class="eb" style="opacity:.85">La Liga · Sat 19 Dec</span><br><b class="gt" style="font:500 18px 'Space Grotesk'">Barcelona v Real Sociedad</b></span><span class="x">${X}</span></div></div>${V(CR)}<div class="row1" style="padding:10px 14px;border-bottom:1px solid var(--line);gap:16px;align-items:center"><span class="src on" style="display:flex;gap:8px;align-items:center;border:0;padding:0"><span class="rd"></span><b>ESPN UK</b><small>11 min</small><span class="ar">${AR}</span></span><span class="src" style="display:flex;gap:8px;align-items:center;border:0;padding:0"><span class="rd"></span><b>LALIGA</b><small>4 min</small><span class="ar">${AR}</span></span></div></div>${LIST}`],
+['D. Ticket grows','The ticket you tapped grows into the pinned player, with the same team colour face and play button. Sources sit in the segmented switch, and the ticket in the list is marked as playing.',
+`<div class="pin D" style="background:var(--bg);padding:10px 12px 12px"><div class="card" style="margin:0"><div class="face" style="padding:10px;gap:8px"><div class="t" style="align-items:center">${CR}<span class="nm" style="flex:1;margin-left:10px;font-size:15px">Barcelona v Real Sociedad</span><span class="x">${X}</span></div>${V()}</div><div class="stub" style="padding:8px 10px 10px"><div class="seg" style="margin:0"><div class="on">ESPN UK <span style="display:inline">11 min</span></div><div>LALIGA <span style="display:inline">4 min</span></div><div style="flex:none;width:40px;display:grid;place-items:center"><span class="ar">${AR}</span></div></div></div></div></div>${LIST}`]];
 row.innerHTML=O.map(([h,p,b])=>`<section class="opt ${h[0]}"><h2>${h}</h2><p>${p}</p><div class="ph">${b}</div></section>`).join('');
 </script>
 <p class="note" style="padding:0 24px 30px">In every option the play button sits in the centre of the video, because in Safari that is where the tap must land. The video stays fully covered until it plays.</p>
