@@ -9056,5 +9056,157 @@
    "date": "2026-11-21",
    "expires": "2026-12-22"
   }
- ]
+ ],
+ "hl": {
+  "games": {
+   "laliga-2026-12-19-osasuna": [
+    59,
+    "Premier Sports"
+   ],
+   "laliga-2026-12-19-barcelona": [
+    16,
+    "ESPN UK"
+   ],
+   "laliga-2026-12-20-rayo-vallecano": [
+    43,
+    "Premier Sports"
+   ],
+   "laliga-2026-12-20-celta-vigo": [
+    15,
+    "Premier Sports"
+   ],
+   "nba-2026-12-18-toronto-raptors": [
+    19,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-18-washington-wizards": [
+    45,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-18-boston-celtics": [
+    43,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-18-brooklyn-nets": [
+    59,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-18-detroit-pistons": [
+    37,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-18-memphis-grizzlies": [
+    20,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-18-miami-heat": [
+    44,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-18-milwaukee-bucks": [
+    24,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-18-minnesota-timberwolves": [
+    1,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-18-new-orleans-pelicans": [
+    49,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-18-san-antonio-spurs": [
+    40,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-19-charlotte-hornets": [
+    60,
+    "Gametime Highlights"
+   ],
+   "epl-2026-12-19-brentford": [
+    171,
+    "Sky Sports Premier League"
+   ],
+   "epl-2026-12-19-afc-bournemouth": [
+    27,
+    "Sky Sports Premier League"
+   ],
+   "epl-2026-12-19-leeds-united": [
+    80,
+    "Sky Sports Premier League"
+   ],
+   "epl-2026-12-19-manchester-city": [
+    44,
+    "Sky Sports Premier League"
+   ],
+   "epl-2026-12-19-liverpool": [
+    23,
+    "Sky Sports Premier League"
+   ],
+   "epl-2026-12-20-brighton-hove-albion": [
+    20,
+    "Sky Sports Premier League"
+   ],
+   "epl-2026-12-20-nottingham-forest": [
+    38,
+    "Sky Sports Premier League"
+   ],
+   "epl-2026-12-20-sunderland": [
+    36,
+    "Sky Sports Premier League"
+   ],
+   "nba-2026-12-19-dallas-mavericks": [
+    46,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-19-denver-nuggets": [
+    7,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-19-atlanta-hawks": [
+    46,
+    "Gametime Highlights"
+   ]
+  },
+  "epl": {
+   "min": 37,
+   "p25": 27,
+   "p75": 80,
+   "n": 8,
+   "src": {
+    "Sky Sports Premier League": {
+     "min": 37,
+     "n": 8
+    }
+   }
+  },
+  "laliga": {
+   "min": 30,
+   "p25": 16,
+   "p75": 59,
+   "n": 4,
+   "src": {
+    "Premier Sports": {
+     "min": 43,
+     "n": 3
+    },
+    "ESPN UK": {
+     "min": 16,
+     "n": 1
+    }
+   }
+  },
+  "nba": {
+   "min": 43,
+   "p25": 20,
+   "p75": 46,
+   "n": 15,
+   "src": {
+    "Gametime Highlights": {
+     "min": 43,
+     "n": 15
+    }
+   }
+  }
+ }
 }

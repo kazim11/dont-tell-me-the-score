@@ -13,7 +13,9 @@ data = os.path.abspath(sys.argv[1]); WRITE = '--write' in sys.argv
 d = json.load(open(data)); hl = d.setdefault('hl', {}); games = hl.setdefault('games', {})
 P = lambda s: datetime.fromisoformat(s.replace('Z', '+00:00')).timestamp()
 todo = [f for f in d['fixtures'] if f['state'] == 'done' and f.get('ko') and f.get('vids') and f['id'] not in games and f['sport'] in GL]
-ids = sorted({v['id'] for f in todo for v in f['vids']}); pub = {}
+pub = json.load(open(sys.argv[sys.argv.index('--pub') + 1])) if '--pub' in sys.argv else {}  # optional upload times read from RSS feeds
+ids = sorted({v['id'] for f in todo for v in f['vids']} - set(pub))
+if '--no-api' in sys.argv: ids = []
 for i in range(0, len(ids), 50):
     for it in ytapi.api('videos', part='snippet', id=','.join(ids[i:i + 50])).get('items', []): pub[it['id']] = it['snippet']['publishedAt']
 for f in todo:
