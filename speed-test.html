@@ -19,6 +19,12 @@ button:disabled{opacity:.45}
 table{border-collapse:collapse;width:100%;max-width:560px;margin-top:8px;font-variant-numeric:tabular-nums}
 th,td{border-bottom:1px solid #3a3128;padding:6px 4px;text-align:left;font-size:13px;vertical-align:top}
 td small{color:#9c8f78}
+h2{font-size:17px;margin:28px 0 6px}
+#box2{position:relative;width:100%;max-width:560px;aspect-ratio:16/9;background:#000;border-radius:10px;overflow:hidden}
+#box2 iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+/* A full black cover that taps pass straight through, so your tap lands on YouTube's own player underneath while nothing of the video shows */
+#full2{position:absolute;inset:0;background:#000;z-index:3;display:grid;place-items:center;color:#c9a227;font-weight:600;pointer-events:none;text-align:center;padding:12px}
+#full2[hidden]{display:none}#tapres li{font-variant-numeric:tabular-nums}
 </style>
 </head>
 <body>
@@ -28,6 +34,11 @@ td small{color:#9c8f78}
 <button id="go" type="button">Run all</button>
 <p id="st">Loading YouTube's script…</p>
 <table><thead><tr><th>Way of loading</th><th>1st try</th><th>2nd try</th></tr></thead><tbody id="out"></tbody></table>
+<h2>Tap test: start the video with your own tap</h2>
+<p>Safari may treat a video you tap yourself differently from one the page starts. Tap Load, then tap the middle of the black box. The box stays fully covered, but your tap passes through to YouTube's own play button underneath. Do it 3 times.</p>
+<div id="box2"><div id="full2">Tap Load</div></div>
+<button id="ld" type="button">Load</button>
+<p id="st2"></p><ol id="tapres"></ol>
 <script>
 const VID='H4KvZtaFKVQ',LIMIT=20000,YT_='https://www.youtube.com',NC='https://www.youtube-nocookie.com';
 const $=id=>document.getElementById(id),st=t=>$('st').textContent=t,fmt=r=>r.err?'error '+r.err:r.t==null?'over 20 s':(r.t/1000).toFixed(1)+' s';
@@ -58,7 +69,21 @@ async function runAll(){$('go').disabled=true;$('out').textContent='';
   if(w.api&&!apiOK){tr.children[1].textContent=tr.children[2].textContent='script did not load';continue}
   for(let i=1;i<=2;i++){st('Testing '+w.k+', try '+i+'…');clear();const r=await w.run();tr.children[i].textContent=fmt(r);await new Promise(z=>setTimeout(z,600))}}
  clear();st('Done. Please send a screenshot of the table.');$('go').disabled=false}
-$('go').onclick=runAll;$('go').disabled=true;
+$('go').onclick=runAll;
+let tn=0;
+$('ld').onclick=()=>{const b=$('box2');b.querySelector('iframe')?.remove();$('full2').textContent='Tap the middle of this box';$('ld').disabled=true;tn++;
+ const host=YT_,f=document.createElement('iframe');f.allow='autoplay; encrypted-media; picture-in-picture';
+ f.src=host+'/embed/'+VID+'?playsinline=1&controls=1&rel=0&iv_load_policy=3&enablejsapi=1&origin='+encodeURIComponent(location.origin);
+ let t0=null,done=false;const close=()=>{$('full2').hidden=false;$('full2').textContent='Covered on purpose'};
+ const end=txt=>{if(done)return;done=true;clearInterval(hi);clearTimeout(g);removeEventListener('message',on);removeEventListener('blur',bl);close();f.remove();const li=document.createElement('li');li.textContent=txt;$('tapres').append(li);$('st2').textContent='Done. Tap Load for another go.';$('ld').disabled=false};
+ const g=setTimeout(()=>end('over 60 s'),60000);
+ const bl=()=>{setTimeout(()=>{if(document.activeElement===f&&t0==null){t0=performance.now();close();$('st2').textContent='Tapped. Waiting for the video…'}},0)};
+ const on=e=>{if(e.source!==f.contentWindow)return;let d;try{d=typeof e.data==='string'?JSON.parse(e.data):e.data}catch(x){return}if(!d||!d.event)return;
+  const s=d.event==='onStateChange'?d.info:(d.event==='infoDelivery'||d.event==='initialDelivery')&&d.info?d.info.playerState:undefined;
+  if((s===3||s===1)&&t0==null){t0=performance.now();close()}if(s===3)close();
+  if(s===1)end('Started '+((performance.now()-t0)/1000).toFixed(1)+' s after your tap');if(d.event==='onError')end('error '+d.info)};
+ addEventListener('message',on);addEventListener('blur',bl);b.prepend(f);$('st2').textContent='Now tap the middle of the black box.';
+ const hi=setInterval(()=>{try{f.contentWindow.postMessage(JSON.stringify({event:'listening',id:1,channel:'widget'}),host)}catch(x){}},250)};$('go').disabled=true;
 window.onYouTubeIframeAPIReady=()=>{apiOK=true;$('go').disabled=false;st('Ready. Tap Run all.')};
 setTimeout(()=>{if(!apiOK){$('go').disabled=false;st("YouTube's player script didn't load, so only the plain embeds will run. Tap Run all.")}},8000);
 const s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';document.head.append(s);
