@@ -21,4 +21,8 @@ for i, f in newf.items():
     if o is None or o.get('story') != f.get('story'):
         if WORDS.search(f.get('story', '')): bad.append('result wording in a story')
     if o and o['state'] == 'done' and f['state'] != 'done': bad.append('a finished game went back')
+M = 'January February March April May June July August September October November December'.split()
+for i, f in newf.items():  # a head-to-head line must not reach back to the game's own month: that meeting could be this game
+    m = re.search(r'Most recent, ([A-Za-z]+) (\d{4})', f.get('story', ''))
+    if m and m.group(1) in M and (int(m.group(2)), M.index(m.group(1)) + 1) >= (int(f['date'][:4]), int(f['date'][5:7])): bad.append('head-to-head may include this game')
 print('FAIL: ' + '; '.join(sorted(set(bad))) if bad else 'ok'); sys.exit(1 if bad else 0)
