@@ -1,14 +1,28 @@
 """YouTube Data API v3 helpers. Key comes from env YOUTUBE_API_KEY (never print or log it)."""
 import os, json, re, urllib.request, urllib.parse
-KEY = os.environ.get('YOUTUBE_API_KEY', '')
+KEYS = [k for k in (os.environ.get('YOUTUBE_API_KEY', ''), os.environ.get('YOUTUBE_API_KEY_2', '')) if k]  # the second key is a spare for when the first runs out
+KEY = KEYS[0] if KEYS else ''
+UNITS = 0       # quota units this process has spent (list and videos calls cost 1 each); printed as a count only
+_ki = 0         # index of the key in use
+QUOTA_EXIT = 3  # exit code meaning "every key is out of quota until 08:00 UK"
 
 def api(path, **p):
-    p['key'] = KEY
-    url = 'https://www.googleapis.com/youtube/v3/' + path + '?' + urllib.parse.urlencode(p)
-    try:
-        return json.load(urllib.request.urlopen(url, timeout=30))
-    except urllib.error.HTTPError as e:
-        raise SystemExit(f'API error {e.code} on {path}')  # message omitted: URL holds the key
+    global UNITS, _ki
+    while True:
+        p['key'] = KEYS[_ki] if KEYS else ''
+        url = 'https://www.googleapis.com/youtube/v3/' + path + '?' + urllib.parse.urlencode(p)
+        UNITS += 1
+        try:
+            return json.load(urllib.request.urlopen(url, timeout=30))
+        except urllib.error.HTTPError as e:
+            body = ''
+            try: body = e.read().decode('utf-8', 'ignore')
+            except Exception: pass
+            if e.code == 403 and 'quotaExceeded' in body:
+                if _ki + 1 < len(KEYS): _ki += 1; print('first key out of quota, using the spare key'); continue
+                print('YouTube quota used up on every key; it resets at 08:00 UK')
+                raise SystemExit(QUOTA_EXIT)
+            raise SystemExit(f'API error {e.code} on {path}')  # message omitted: URL holds the key
 
 def playlist_ids(pid, limit=400):
     out, tok = [], None
