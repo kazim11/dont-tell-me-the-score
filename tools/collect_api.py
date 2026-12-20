@@ -14,7 +14,9 @@ MAX_LEN = 20 * 60  # Kazim 18 Dec: a highlight video is never longer than 20 min
 BAD = ['u19', 'u21', 'u18', 'academy', 'women', 'classic', 'full show', 'react', 'preview', 'analy', 'press conference',
        'interview', 'match cam', 'live', 'watchalong', 'tactical', 'breakdown', 'reaction', 'podcast', 'all goals', 'mic', 'presser', '#shorts']
 MONTHS = ['january','february','march','april','may','june','july','august','september','october','november','december']
-SRC = {k: v for k, v in json.load(open(os.path.join(here, 'sources.json'))).items() if not k.startswith('_')}
+_SRCJ = json.load(open(os.path.join(here, 'sources.json')))
+SRC = {k: v for k, v in _SRCJ.items() if not k.startswith('_')}
+NO_EMBED = set(_SRCJ.get('_no_embed', {}).get('channels', []))  # channels that answer Error 150 on Kazim's device: external link only
 NICE = {'GAMETIME HIGHLIGHTS': 'Gametime Highlights'}
 
 def load_pool(sport, depth=400):
@@ -81,7 +83,7 @@ if __name__ == '__main__':
         if not hits: hits = one_team_fallback(f, pools[f['sport']], d['fixtures'])
         keep = []
         for i, v in hits:
-            if uk_ok(v) and (not SRC[f['sport']].get('check_embed') or embed_ok(i)): keep.append({'id': i, 'src': NICE.get(v['ch'], v['ch']), 'len': v['len']})
+            if uk_ok(v) and v['ch'] not in NO_EMBED and i not in BLOCKED and (not SRC[f['sport']].get('check_embed') or embed_ok(i)): keep.append({'id': i, 'src': NICE.get(v['ch'], v['ch']), 'len': v['len']})
             else: dropped.setdefault(f['id'], []).append(i)
         # No video can be played in the app: link the longest official one that is public and viewable in the UK as an external YouTube link
         # (the channel does not allow embedding, so YouTube's own page opens in a new tab and may show spoilers). BBC links are kept.

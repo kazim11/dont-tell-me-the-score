@@ -52,5 +52,14 @@
    "UCDVYQ4Zhbm3S2dlz7P1GBDg"
   ],
   "check_embed": true
+ },
+ "_no_embed": {
+  "channels": [
+   "Premier Sports",
+   "Sky Sports Football",
+   "Sky Sports Premier League",
+   "TNT Sports Football"
+  ],
+  "note": "20 Dec 2026: every video from these channels gave Error 150 on Kazim's UK phone (uk-check.html, 93 IDs). Their games get an external YouTube link instead. Re-run uk-check.html to see if they allow embedding again."
  }
 }
