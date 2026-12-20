@@ -322,6 +322,7 @@ body.dock .m.num .t{grid-row:1}body.dock .m.num .meta{grid-row:2}body.dock .m.nu
 @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 @keyframes boxOpen{from{opacity:0;transform:scale(.97)}to{opacity:1;transform:none}}
 @keyframes ruleIn{from{transform:scaleX(0);opacity:1}to{transform:scaleX(1);opacity:.35}}
+@keyframes drawLineX{0%{transform:scaleX(0);opacity:1}55%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}
 @keyframes drawLine{0%{transform:scaleY(0);opacity:1}55%{transform:scaleY(1);opacity:1}100%{transform:scaleY(1);opacity:0}}
 #pl.on .top{animation:rise .6s var(--ease) .12s both}
 #pl .top{position:relative}
@@ -703,6 +704,7 @@ dialog#ytw{max-width:min(420px,calc(100vw - 32px));padding:22px 22px 18px;border
 .xcta{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin-top:14px;padding:0 22px;border-radius:99px;background:var(--gold);color:#14100d;font:600 14px Inter,system-ui,sans-serif;text-decoration:none}.xcta[hidden]{display:none}.xcta:focus-visible{outline:none;box-shadow:0 0 0 3px var(--focus)}
 #cover:has(#coverX:not([hidden])) #coverMsg{color:#eee4d3;font-style:normal;max-width:34ch;margin-inline:auto}.xt span{white-space:normal!important}
 
+body.pin #pl.on::before{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--gold);transform-origin:left;pointer-events:none;z-index:2;animation:drawLineX 1s var(--ease) both}
 /* Phone and tablet player, option F (Kazim chose 20 Dec): editorial header with a league colour bar, video edge to edge, team colour cover, segmented sources */
 body.pin #pl{background:var(--bg);color:var(--ink);border-bottom:1px solid var(--line);box-shadow:0 10px 24px rgba(0,0,0,.16)}
 body.pin #pl .top{padding:12px 16px 10px;align-items:flex-start;gap:10px}
@@ -743,6 +745,42 @@ body.pin #src button{min-height:40px;padding:4px 10px;color:var(--ink)}
 body.pin #src .srow b{font:700 12px "Space Mono",ui-monospace,Menlo,monospace}
 body.pin #src .srow span{color:var(--mute)}
 body.pin #src .xl{width:34px;color:var(--mute)}
+@media(min-width:1100px){
+body.dock #pl .top{align-items:flex-start;gap:10px;padding:12px 32px 10px}
+body.dock #pl .top::after{display:block!important;content:"";position:absolute;left:32px;right:32px;bottom:0;height:1px;background:var(--ink);animation:none;transform:none}
+body.dock #pl .top #plT{border-left:4px solid var(--lc,var(--gold));padding-left:10px;white-space:normal;font:500 21px/1.12 "Space Grotesk",system-ui,sans-serif;letter-spacing:-.005em;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+body.dock #pl .top #plT small{display:block;margin:0 0 4px;font:700 10.5px/1.3 "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.16em;color:var(--gold)}
+body.dock #pl .top #close{flex:none;min-width:36px;min-height:36px;width:36px;height:36px;border:1px solid var(--line);background:none;color:var(--mute);border-radius:50%}
+body.dock #pl .top #close svg{width:15px;height:15px}
+body.dock #pl .top #close:hover{color:var(--gold);border-color:var(--gold)}
+body.dock #src .srow.on{background:var(--ink);border-color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.2)}
+body.dock #src .srow.on button,body.dock #src .srow.on b,body.dock #src .srow.on span,body.dock #src .srow.on .xl{color:var(--bg)!important}
+}
+@media(min-width:1100px){
+body.dock #cover{background:repeating-linear-gradient(135deg,rgba(255,255,255,.06) 0 2px,transparent 2px 14px),var(--h,#4a4a4e);color:#fff}
+body.dock #cover:not(.err) #coverMsg{position:absolute;left:0;right:0;top:calc(50% + 52px);margin:0 auto}
+body.dock #stage:has(#cover:not(.off))::after{display:none}
+body.dock #cover.err{background:#1c1c1e}
+body.dock #cover .pb{width:76px;height:76px;border:1.5px solid #fff;background:rgba(255,255,255,.16)}
+body.dock #cover .pb svg{width:30px;height:30px;margin-left:4px;fill:#fff}
+body.dock #cover:hover .pb{background:rgba(255,255,255,.3)}
+body.dock #cover.ready .pb{border-color:#fff;animation-name:readyPulseW}
+body.dock #cover .ld::before{border-color:rgba(255,255,255,.3);border-top-color:#fff}body.dock #cover .ld b{background:#fff}
+body.dock #coverMsg,body.dock #cover.ready #coverMsg{color:#fff;font:700 11px/1.4 "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase}
+body.dock #cover.ready #coverMsg::after{letter-spacing:.06em;text-transform:none;font-weight:400;font-size:12px;opacity:.85}
+body.dock #cover.err #coverMsg{text-transform:none;letter-spacing:0;font:400 14px/1.45 "Space Mono",ui-monospace,Menlo,monospace}
+body.dock #cover .wm{display:none}
+body.dock #cover .crc{top:136px;width:34px;height:34px;padding:5px;border-radius:50%;background:#fff;transform:none;opacity:1;filter:none;box-shadow:0 1px 3px rgba(0,0,0,.25)}
+body.dock #crL{left:15px}body.dock #crR{left:55px;right:auto}
+}
+@media(min-width:1100px){
+body.dock #cover{background:#14100d;box-shadow:inset 0 0 0 4px var(--h,#4a4a4e)}
+body.dock #cover .crc{top:calc(50% - 150px);width:64px;height:64px;padding:9px}
+body.dock #cover #crL.crc{left:calc(50% - 74px);right:auto}
+body.dock #cover #crR.crc{left:calc(50% + 10px);right:auto}
+body.dock #cover .pb{background:transparent;border-color:#eee4d3}
+body.dock #cover:not(.err) #coverMsg{top:calc(50% + 70px)}
+}
 /* Faint club crests behind the glass while a game waits to play (only the two teams' crests: nothing about the result) */
 #cover .crc{position:absolute;top:50%;width:min(30%,130px);aspect-ratio:1;object-fit:contain;transform:translateY(-62%);opacity:.22;filter:blur(1.5px) grayscale(.2);pointer-events:none}
 #crL{left:5%}#crR{right:5%}
@@ -779,7 +817,7 @@ body.pin #src .xl{width:34px;color:var(--mute)}
 <main id="out"></main>
 </div>
 <footer>
-<details id="chg"><summary>Version <span id="ver">1.27.3</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.28.4</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
@@ -1090,13 +1128,13 @@ const ERR={2:'the video link is broken',5:'this browser cannot play it',100:'it 
 // desktop: dock beside the list; phones and tablets keep the full-screen player
 const dockMQ=matchMedia('(min-width:1100px)');
 function markNow(){document.querySelectorAll('#out article.m,#out article.tl').forEach(a=>{const on=a.dataset.id===nowId,sp=a.querySelector('.watch span');a.classList.toggle('now',on);const t=on?'Playing':watched.has(a.dataset.id)?'Again':'Watch';if(sp&&sp.textContent!==t)sp.textContent=t})}
-function dockSet(){const open=$('pl').classList.contains('on'),d=open&&dockMQ.matches;
- // the games slide to the left as the video pane comes up (and back when it closes)
- const els=d!==document.body.classList.contains('dock')&&!matchMedia('(prefers-reduced-motion:reduce)').matches?[...document.querySelectorAll('body>.wrap,body>footer')]:[];
- const before=els.map(e=>e.getBoundingClientRect().left);
- document.body.classList.toggle('dock',d);
- els.forEach((e,i)=>{const dx=before[i]-e.getBoundingClientRect().left;if(Math.abs(dx)>1)e.animate([{transform:`translateX(${dx}px)`},{transform:'none'}],{duration:600,easing:'cubic-bezier(.22,.7,.2,1)'})});
- {const pin=open&&!d;document.body.classList.toggle('pin',pin);document.body.style.overflow='';plh()}}
+function dockSet(){const open=$('pl').classList.contains('on'),d=open&&dockMQ.matches,pin=open&&!d,B=document.body;
+ // the games slide aside as the video pane comes up (and back when it closes): sideways beside the docked player, down under the pinned one. Same 600ms curve on both.
+ const chg=d!==B.classList.contains('dock')||pin!==B.classList.contains('pin');
+ const els=chg&&!matchMedia('(prefers-reduced-motion:reduce)').matches?[...document.querySelectorAll('body>.wrap,body>footer')]:[];
+ const before=els.map(e=>e.getBoundingClientRect());
+ B.classList.toggle('dock',d);B.classList.toggle('pin',pin);B.style.overflow='';plh();
+ els.forEach((e,i)=>{const r=e.getBoundingClientRect(),dx=before[i].left-r.left,dy=pin||B.classList.contains('pin')?before[i].top-r.top:0;if(Math.abs(dx)>1||Math.abs(dy)>1)e.animate([{transform:`translate(${dx}px,${dy}px)`},{transform:'none'}],{duration:600,easing:'cubic-bezier(.22,.7,.2,1)'})})}
 dockMQ.addEventListener('change',dockSet);
 // pinned mode: the page below the video gets room for it, and sticky bars sit under it
 function plh(){const pl=$('pl');document.body.style.setProperty('--plh',document.body.classList.contains('pin')?pl.offsetHeight+'px':'0px')}

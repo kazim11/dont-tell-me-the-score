@@ -54,11 +54,6 @@
   ],
   "ids": [
    "UC0LrZO9wORIqn_aRJtKdgfA"
-  ],
-  "extra_ids": [
-   "UCiWLfSweyRNmLpgEHekhoAg",
-   "UCVSSpcmZD2PwPBqb8yKQKBA",
-   "UCWJ2lWNubArHWmf3FIHbfcQ"
   ]
  },
  "nfl": {
@@ -67,9 +62,6 @@
   ],
   "ids": [
    "UCDVYQ4Zhbm3S2dlz7P1GBDg"
-  ],
-  "extra_ids": [
-   "UCiWLfSweyRNmLpgEHekhoAg"
   ],
   "check_embed": true
  },
@@ -97,17 +89,17 @@
    "Tottenham Hotspur": "UCEg25rdRZXg32iwai6N6l0w"
   },
   "laliga": {
-   "Alav\u00e9s": "UCj1IgFSeXQJDZL1LnzCitIw",
+   "Alavés": "UCj1IgFSeXQJDZL1LnzCitIw",
    "Athletic Club": "UCUiLE_NqFKarAXFhhmXiIFA",
-   "Atl\u00e9tico Madrid": "UCuzKFwdh7z2GHcIOX_tXgxA",
+   "Atlético Madrid": "UCuzKFwdh7z2GHcIOX_tXgxA",
    "Barcelona": "UC14UlmYlSNiQCBe9Eookf_A",
    "Celta Vigo": "UCCJLVZYqRb_85b2Flpg04cg",
-   "Deportivo La Coru\u00f1a": "UCY2s1XaPzO60Hu6M_YZCTgA",
+   "Deportivo La Coruña": "UCY2s1XaPzO60Hu6M_YZCTgA",
    "Elche": "UCrPlIOjEoI_K9iipNIyWQlA",
    "Espanyol": "UClywhnD01yUU5kO6OgAeHUQ",
    "Getafe": "UC34fUqq4rxJc0cj5Hart0zQ",
    "Levante": "UCvOegN2N1FGPPv4xBNN2F9A",
-   "M\u00e1laga": "UCo_PhWZulZooYfQRo00vU-Q",
+   "Málaga": "UCo_PhWZulZooYfQRo00vU-Q",
    "Osasuna": "UC1iCMq31GZ6Sv3qIIRhQ3Tg",
    "Racing Santander": "UCPkCdE745MkHLx8YWOwi8ew",
    "Rayo Vallecano": "UCUTkI-vFAO7BjfpqIDFO8rQ",
@@ -117,38 +109,6 @@
    "Sevilla": "UCLy9lmj_0cqffXUzbGHNmYA",
    "Valencia": "UCgvyo5x49J8ht5H9imKfxMQ",
    "Villarreal": "UC0MLWyQ0L7uEZY8wbkDSTkw"
-  },
-  "nba": {
-   "Atlanta Hawks": "UCpfcwELvR1wtcRJ0UxNXHYw",
-   "Boston Celtics": "UCMfT9dr6xC_RIWoA9hI0meQ",
-   "Brooklyn Nets": "UCTenKHt0h3VjdMvRWP6Lbvw",
-   "Charlotte Hornets": "UCPhFI5lIFnSggz7HgY9UuuQ",
-   "Chicago Bulls": "UCvZi1jVVZ2yq0k5kkjzmuGw",
-   "Cleveland Cavaliers": "UCOdS-I1sYkKWhtTjMUWP_TA",
-   "Dallas Mavericks": "UCwMUtT-zjoJOrtNmSWoMo0w",
-   "Denver Nuggets": "UCl8hzdP5wVlhuzNG3WCJa1w",
-   "Detroit Pistons": "UCtcSBo9EzOtXHxiPhU6RN8A",
-   "Golden State Warriors": "UCeYc_OjHs3QNxIjti2whKzg",
-   "Houston Rockets": "UChdTjGHWrl-scbthhYSGB3g",
-   "Indiana Pacers": "UCUQDCnAwU-35cOo8WCzg6zA",
-   "LA Clippers": "UCoK6pw3iIVF9WAWnQd3hj-g",
-   "Los Angeles Lakers": "UC8CSt-oVqy8pUAoKSApTxQw",
-   "Memphis Grizzlies": "UCCK5EpWKYrAmILfaZThCV-Q",
-   "Miami Heat": "UC8bZbiKoPNRi3taABIaFeBw",
-   "Milwaukee Bucks": "UCRZDEVva3Z8h_Q0VetTgDUA",
-   "Minnesota Timberwolves": "UCXWDN5NKVFgnPt25CMh98Cg",
-   "New Orleans Pelicans": "UC04bmX7KOz9wjQFoLuey86g",
-   "New York Knicks": "UC0hb8f0OXHEzDrJDUq-YVVw",
-   "Oklahoma City Thunder": "UCpXdQhy6kb5CTD8hKlmOL3w",
-   "Orlando Magic": "UCxHFH-yfbhUrsWY4prPx3oQ",
-   "Philadelphia 76ers": "UC5qJUyng_ezl0TVjVJFqtfQ",
-   "Phoenix Suns": "UCLxlWVVHz2a8SdCfxzVXzQw",
-   "Portland Trail Blazers": "UCXk66yyzXo7-2M1BMqLhltQ",
-   "Sacramento Kings": "UCSgFigczGdNMilV1K23JgUQ",
-   "San Antonio Spurs": "UCEZHE-0CoHqeL1LGFa2EmQw",
-   "Toronto Raptors": "UCYBFE432C2AmNRDGEXE4uVg",
-   "Utah Jazz": "UCv9iSdeI9IzWfV8yTDsMYWA",
-   "Washington Wizards": "UChvzoBPvORuNGtHTMzjUsIQ"
   },
   "ucl": {
    "AEK Athens": "UCX8HprRO1BYnQ6Mu2nB9VsQ",
@@ -182,7 +142,7 @@
    "Liverpool": "UC9LQwHZoucFT94I2h6JOcjw",
    "Manchester City": "UCkzCjdRMrW2vXLx8mvPVLdQ",
    "Manchester United": "UC6yW44UGJJBvYTlfC7CRg2Q",
-   "Atl\u00e9tico Madrid": "UCuzKFwdh7z2GHcIOX_tXgxA",
+   "Atlético Madrid": "UCuzKFwdh7z2GHcIOX_tXgxA",
    "Barcelona": "UC14UlmYlSNiQCBe9Eookf_A",
    "Real Betis": "UCeB7JZwcar2fVoK2w2f9OwA",
    "Real Madrid": "UCWV3obpZVGgJ3j9FVhEjF2Q",
