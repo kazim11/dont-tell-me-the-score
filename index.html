@@ -832,7 +832,7 @@ body.dock .m .hlt{grid-row:5}
 .sa-cr{display:flex;gap:6px;flex:none}
 .sa-nm{display:grid;min-width:0;flex:1;font:600 14px/1.25 "Space Grotesk",system-ui,sans-serif}.sa-nm b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:600}.sa-nm em{font:italic 400 12px "Space Grotesk",sans-serif;opacity:.75}
 .sa .fire{background:#fffdf8;flex:none;white-space:nowrap;font-size:11px;padding:5px 8px;gap:4px}.sa .fire .sc{font-size:12px}.sa .fire.r5{color:#1d6785}.sa .fire.r4{color:#a8402c}.sa .fire.r3{color:#94702a}.sa .fire.r2{color:#5d6d38}.sa .fire.r1{color:#7d7262}
-.sa-pb{position:static;flex:none;width:44px;height:44px}
+.sa-pb{position:static;flex:none;width:44px;height:44px}.sa-soon{flex:none;font:700 10px "Space Mono",ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:#fff}
 }
 /* v1.32 league page banner: the same strip as the home cards, larger */
 .lb{display:none}
@@ -850,6 +850,34 @@ body.dock .m .hlt{grid-row:5}
 /* v1.32.1 watch score pills on coloured cards: solid pill with dark text so the contrast never depends on the card colour (all above 6:1) */
 html:root .sa .sa-row .fire,html:root .lb .sa-row .fire{background:#fffdf8;border-color:rgba(29,23,18,.22);box-shadow:none}
 html:root .sa .sa-row .fire.r5,html:root .lb .sa-row .fire.r5{color:#14566e}html:root .sa .sa-row .fire.r4,html:root .lb .sa-row .fire.r4{color:#8f3320}html:root .sa .sa-row .fire.r3,html:root .lb .sa-row .fire.r3{color:#7a5a14}html:root .sa .sa-row .fire.r2,html:root .lb .sa-row .fire.r2{color:#46562a}html:root .sa .sa-row .fire.r1,html:root .lb .sa-row .fire.r1{color:#5f5648}
+
+.hb{position:relative;margin-top:26px;border-radius:24px;overflow:hidden;isolation:isolate;color:#fff;display:grid;gap:20px;padding:30px 32px 32px;background:linear-gradient(135deg,color-mix(in srgb,var(--c) 78%,#000),color-mix(in srgb,var(--c) 38%,#000));box-shadow:0 24px 56px rgba(0,0,0,.34)}
+.hb::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(70% 90% at 85% 0,rgba(255,255,255,.2),transparent 60%);pointer-events:none}
+.hb-eb{display:inline-flex;align-items:center;gap:10px;font:700 12px "Space Mono",ui-monospace,monospace;letter-spacing:.2em;text-transform:uppercase}
+.hb-eb u{width:9px;height:9px;border-radius:50%;background:#f3c969;box-shadow:0 0 0 4px rgba(243,201,105,.3);animation:hbP 2.4s ease-in-out infinite}@keyframes hbP{50%{box-shadow:0 0 0 9px rgba(243,201,105,0)}}
+.hb-cr{display:flex;gap:14px}.hc{width:clamp(76px,12vw,128px);height:clamp(76px,12vw,128px);border-radius:50%;background:#fffdf8;display:grid;place-items:center;box-shadow:0 10px 28px rgba(0,0,0,.4);font:700 26px "Space Grotesk",sans-serif;color:#1d1712;overflow:hidden}.hc img{width:72%;height:72%;object-fit:contain}
+.hb-nm{margin:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;font:500 clamp(30px,5.4vw,60px)/1.05 "Space Grotesk",system-ui,sans-serif;letter-spacing:-.01em;overflow-wrap:anywhere}.hb-nm em{font:italic 500 .55em "Newsreader",Georgia,serif;opacity:.85}
+.hb-lg{font:700 12px "Space Mono",ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase}
+.hb-f{display:flex;align-items:center;gap:20px;flex-wrap:wrap}.hb-f .hb-lg{margin-right:auto}
+.hb-rt{display:grid;grid-template-columns:auto auto;align-items:center;column-gap:12px;row-gap:5px;padding:10px 16px 12px;border-radius:12px;background:#fffdf8;color:#1d1712}
+.hb-wl{grid-column:1/-1;font:700 10px "Space Mono",monospace;letter-spacing:.16em;text-transform:uppercase;color:#5f5648}
+.hb-sc{display:flex;align-items:center;gap:8px}.hb-sc b{font:500 44px/1 "Space Grotesk",sans-serif}.hb-sc i{font-style:normal;font-size:26px}.hb-vd{font:italic 500 18px "Newsreader",Georgia,serif}
+.hb-rt .tl-hl{grid-column:1/-1;display:flex;gap:5px;margin:0}.hb-rt .tl-hl i{width:11px;height:11px;border-radius:50%;background:rgba(29,23,18,.18);box-shadow:none}.hb-rt .tl-hl i.on{background:#1d1712}.hb-rt .tl-hl i.pt{background:linear-gradient(90deg,#1d1712 50%,rgba(29,23,18,.18) 50%)}
+.hb-go{display:inline-flex;align-items:center;justify-content:center;gap:12px;height:64px;padding:0 34px 0 24px;border:0;border-radius:99px;background:#f3c969;color:#000;font:600 19px "Space Grotesk",sans-serif;cursor:pointer;box-shadow:0 10px 24px rgba(0,0,0,.4);transition:transform .2s var(--ease),filter .2s}.hb-go svg{width:30px;height:30px;fill:currentColor}
+@media(hover:hover){.hb-go:hover{transform:translateY(-3px) scale(1.03);filter:brightness(1.06)}}.hb-go:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media(max-width:700px){.hb{padding:22px 18px 24px;border-radius:20px}.hb-f{flex-direction:column;align-items:stretch}.hb-f .hb-lg{margin:0}.hb-go{width:100%}}
+@media(prefers-reduced-motion:reduce){.hb-eb u{animation:none}}
+/* v1.35 main Spotlight: medium hero */
+.hbm,
+.hbm .hm-l,
+.hbm .hc{width:64px;height:64px;font-size:18px}.hbm .hb-cr{gap:8px}.hbm .hb-nm{font-size:clamp(24px,3.4vw,38px)}
+.hm-r{display:flex;align-items:center;gap:16px}.hbm .hm-r{flex-direction:column;align-items:stretch;gap:12px}
+.hbm .hb-go,
+.hbm .hb-rt,
+
+
+.hbm::after,
+@media(max-width:820px){.hbm,
 </style>
 <script>/* Animations: Auto follows the device's reduce motion setting; "on" plays them anyway (switch in the footer) */
 window.animOn=(()=>{try{return localStorage.getItem('sfh-anim')==='on'}catch(e){return false}})();
@@ -882,7 +910,7 @@ if(window.animOn)document.querySelectorAll('style').forEach(t=>{t.textContent=t.
 </div>
 <footer>
 <details><summary>Animations</summary><p><label class="sw"><input type="checkbox" id="animOn" role="switch">Always play animations</label></p><p id="animNote"></p></details>
-<details id="chg"><summary>Version <span id="ver">1.34.2</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.34.3</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
@@ -1010,13 +1038,13 @@ const dStr=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
 const wkWin=n=>{const m=monUK(),a=new Date(m),b=new Date(m);a.setDate(a.getDate()-7*n);b.setDate(b.getDate()-1);return[dStr(a),dStr(b)]};
 const pickBest=(g,n)=>{const[a,b]=wkWin(n);let w=g.filter(f=>ukDate(f)>=a&&ukDate(f)<=b);if(!w.length){const last=g.map(ukDate).sort().pop(),d=toDate(last);d.setDate(d.getDate()-(7*n-1));w=g.filter(f=>ukDate(f)>=dStr(d))}
  const pool=w.filter(f=>!watched.has(f.id)).length?w.filter(f=>!watched.has(f.id)):w;return pool.sort((x,y)=>y.score-x.score||(y.ko||y.date).localeCompare(x.ko||x.date))[0]}
+const bigC=(sp,t)=>{const u=teams[sp]?.[t];return u?`<span class="hc"><img src="${esc(u)}" alt="" decoding="async"></span>`:`<span class="hc">${esc(initials(t))}</span>`};
 const spotlight=()=>{ /* best-rated football game with a video from last week (Monday to Sunday). Never NBA or NFL */
-  const g=fx.filter(f=>['epl','laliga','ucl'].includes(f.sport)&&f.vid&&played(f)&&f.rating&&Number.isFinite(f.score));if(!g.length)return'';
-  const f=pickBest(g,1),s=sports.find(x=>x.key===f.sport);
-  return`<section class="spot" style="--c:${esc(s?.colour||'#c4a052')}" aria-label="Spotlight"><span class="eb">Spotlight</span>
-   <div class="sp-t"><span class="sp-tm">${crest(f.sport,vs(f)[0])}<b>${esc(vs(f)[0])}</b></span><em>v</em><span class="sp-tm">${crest(f.sport,vs(f)[1])}<b>${esc(vs(f)[1])}</b></span></div>
-   <div class="sp-m">${rating(f)}<span>${s?esc(s.name):''} <i>·</i> ${esc(shortDay(f.date))}</span></div>
-   <button class="watch sp-w" data-play="${esc(f.id)}" aria-label="Watch ${esc(vs(f)[0])} v ${esc(vs(f)[1])}">${ICON.play}<span>Watch</span></button></section>`};
+ const g=fx.filter(f=>['epl','laliga','ucl'].includes(f.sport)&&f.vid&&played(f)&&f.rating&&Number.isFinite(f.score));if(!g.length)return'';
+ const f=pickBest(g,1),s=sports.find(x=>x.key===f.sport),[h,a]=vs(f),r=Math.max(1,Math.min(5,f.rating|0)),sc=Math.max(0,Math.min(10,f.score));
+ return`<section class="hb hbm" style="--c:${esc(brandC(s))}" aria-label="Spotlight"><div class="hm-l"><span class="hb-eb"><u></u>Spotlight</span><div class="hm-t"><div class="hb-cr">${bigC(f.sport,h)}${bigC(f.sport,a)}</div><h2 class="hb-nm"><span>${esc(h)}</span><em>v</em><span>${esc(a)}</span></h2></div><span class="hb-lg">${esc(dn(s))}</span></div>
+  <div class="hm-r"><div class="hb-rt r${r}"><span class="hb-wl">Watch score</span><span class="hb-sc"><b>${sc.toFixed(1)}</b><i aria-hidden="true">${RE[r-1]}</i></span><span class="hb-vd">${RL[r-1]}</span>${holes(sc)}</div>
+  <button class="hb-go" data-play="${esc(f.id)}" aria-label="Watch ${esc(h)} v ${esc(a)}">${TLPLAY}<span>Watch</span></button></div></section>`};
 const DN={ucl:'UEFA Champions League'},dn=s=>DN[s.key]||s.name,brandC=s=>s.key==='ucl'?'#2f5bc4':s.colour;
 const REGION={epl:'England',laliga:'Spain',ucl:'Europe',nba:'United States',nfl:'United States'};
 const SOON=[{n:'FA Cup',d:'England',c:'#9b1b30',f:'en'},{n:'UEFA Nations League',d:'International',c:'#0d6b8a',f:'eu'}];
@@ -1025,10 +1053,14 @@ function leagueSpot(k){ /* best rated game with a video from the last complete m
  if(k==='nba'){const[a,b]=wkWin(1);day=all.filter(f=>ukDate(f)>=a&&ukDate(f)<=b)}
  else{const by={};all.forEach(f=>{if(f.week)(by[f.week]??=[]).push(f)});
   const w=Object.keys(by).map(Number).filter(n=>by[n].some(played)&&by[n].every(f=>played(f)||f.state==='postponed')).sort((x,y)=>y-x)[0];day=w?by[w]:[]}
- const g=day.filter(f=>f.vid&&played(f)&&f.rating&&Number.isFinite(f.score));if(!g.length)return null;
+ let g=day.filter(f=>(f.vid||f.ext?.length)&&played(f)&&f.rating&&Number.isFinite(f.score));if(!g.length)g=day.filter(f=>played(f)&&f.rating&&Number.isFinite(f.score)); /* no highlight links yet: still show the game, without a play button */ if(!g.length)return null;
  const pool=g.filter(f=>!watched.has(f.id)).length?g.filter(f=>!watched.has(f.id)):g;
  return pool.sort((x,y)=>y.score-x.score||(y.ko||y.date).localeCompare(x.ko||x.date))[0]}
-const spotStrip=f=>{const[h,a]=vs(f);return`<div class="sa-strip"><span class="sa-eb">Spotlight</span><div class="sa-row"><span class="sa-cr">${tlCrest(f.sport,h)}${tlCrest(f.sport,a)}</span><span class="sa-nm"><b>${esc(h)}</b><em>v</em><b>${esc(a)}</b></span>${rating(f)}<button class="tl-pb sa-pb" data-play="${esc(f.id)}" aria-label="Watch ${esc(h)} v ${esc(a)}">${TLPLAY}</button></div></div>`};
+const spotGo=f=>{const[h,a]=vs(f),nm=esc(h)+' v '+esc(a);
+ if(f.vid||isExt(f))return`<button class="tl-pb sa-pb" data-play="${esc(f.id)}" aria-label="Watch ${nm}">${TLPLAY}</button>`;
+ if(f.ext?.length)return`<a class="tl-pb sa-pb tl-ext" data-yt="1" href="${esc(f.ext[0].url)}" target="_blank" rel="noopener" aria-label="Open ${nm} on ${esc(f.ext[0].src)} (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>`;
+ return`<span class="sa-soon">Highlights soon</span>`};
+const spotStrip=f=>{const[h,a]=vs(f);return`<div class="sa-strip"><span class="sa-eb">Spotlight</span><div class="sa-row"><span class="sa-cr">${tlCrest(f.sport,h)}${tlCrest(f.sport,a)}</span><span class="sa-nm"><b>${esc(h)}</b><em>v</em><b>${esc(a)}</b></span>${rating(f)}${spotGo(f)}</div></div>`};
 function leagueBanner(k){ /* same strip as the home league cards, shown above the games on a league page. Desktop only (CSS), needs Ratings on */
  const o=$('out');o.querySelector('.lb')?.remove();if(!opts.showR||$('q').value.trim()||(opts.teams[k]||[]).length)return;
  const f=leagueSpot(k);if(!f)return;const s=sports.find(x=>x.key===k),g=o.querySelector('.grp'),h=`<div class="lb" style="--c:${esc(brandC(s))}">${spotStrip(f)}</div>`;
