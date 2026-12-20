@@ -726,7 +726,7 @@ dialog#ytw{max-width:min(420px,calc(100vw - 32px));padding:22px 22px 18px;border
 <main id="out"></main>
 </div>
 <footer>
-<details id="chg"><summary>Version <span id="ver">1.24.10</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.24.11</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
@@ -995,9 +995,8 @@ let refocus=false;try{api()}catch(e){}let lastLoad=Date.now();const reload=()=>{
 
 /* ---- player: YouTube's own controls, title and suggestions are always hidden ---- */
 /* Test switches for video start-up, set once with ?opt=embed,cue,soft,prog (or all). ?opt=0 clears them. Saved in this browser. */
-const OPT=(()=>{try{const q=new URLSearchParams(location.search).get('opt');if(q!==null){if(q==='0')localStorage.setItem('sfh-opt','none');else if(q==='default')localStorage.removeItem('sfh-opt');else localStorage.setItem('sfh-opt',q==='all'?'embed,cue,soft,prog':q)}const v=(localStorage.getItem('sfh-opt')||'embed').split(',');return{embed:v.includes('embed'),cue:v.includes('cue'),soft:v.includes('soft'),prog:v.includes('prog'),list:v.filter(x=>x&&x!=='none').join(',')||'none'}}catch(e){return{list:'none'}}})();
+const OPT=(()=>{try{const q=new URLSearchParams(location.search).get('opt');if(q!==null){if(q==='0')localStorage.setItem('sfh-opt','none');else if(q==='default')localStorage.removeItem('sfh-opt');else localStorage.setItem('sfh-opt',q==='all'?'embed,cue,soft':q)}const v=(localStorage.getItem('sfh-opt')||'embed').split(',');return{embed:v.includes('embed'),cue:v.includes('cue'),soft:v.includes('soft'),list:v.filter(x=>x&&x!=='none').join(',')||'none'}}catch(e){return{list:'none'}}})();
 let cuedId=null,cueFresh=false;
-if(OPT.prog)setInterval(()=>{const c=$('cover'),m=$('coverMsg');if(!c||c.classList.contains('off')||!c.classList.contains('busy')||!m.dataset.b||!$('pl').classList.contains('on'))return;const sec=Math.round((performance.now()-tm.t0)/1000);if(sec>=2)m.textContent=m.dataset.b.replace(/…$/,'')+' … '+sec+' s'},1000);
 let player=null,apiReady=null,cur=null,playing=false,curVid=null;
 const vidsOf=f=>f.vids?.length?[...f.vids].sort((a,b)=>(b.len||0)-(a.len||0)):[{id:f.vid,src:'',len:0}];
 const srcPref=LS('sfh-src')||{};
@@ -1011,11 +1010,11 @@ $('src').addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(!b
  blocked=false;const e2=vidsOf(cur).find(x=>x.id===curVid);if(e2?.src){srcPref[cur.sport]=e2.src;LS('sfh-src',srcPref)}
  drawSrc();if(pReady)go(true);else cover(true,'Tap to play')});
 const api=()=>apiReady??=new Promise(res=>{window.onYouTubeIframeAPIReady=()=>{tm.api=performance.now();res()};const s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';document.head.appendChild(s)});
-const cover=(on,msg)=>{if(msg)$('coverMsg').dataset.b=msg;$('coverX').hidden=true;$('cover').classList.toggle('off',!on);$('cover').classList.remove('err');if(msg){$('coverMsg').textContent=msg;$('nxt').hidden=true;$('cover').classList.toggle('busy',/^(Loading|Starting)/.test(msg))}};
+const cover=(on,msg)=>{$('coverX').hidden=true;$('cover').classList.toggle('off',!on);$('cover').classList.remove('err');if(msg){$('coverMsg').textContent=msg;$('nxt').hidden=true;$('cover').classList.toggle('busy',/^(Loading|Starting)/.test(msg))}};
 // Once the page is idle, load YouTube's player script (as bare.html does). The player itself is built when Watch is pressed, with the pane already visible.
 (window.requestIdleCallback||(f=>setTimeout(f,1500)))(()=>{api()},{timeout:4000});
 // Timings (switched off on the live site). Records stages from pressing Watch to the video playing. No titles, scores or results.
-const tm={lvl:(()=>{try{return +(localStorage.getItem('sfh-debug')||0)}catch(e){return 0}})(),smp:null,api:0,run:null,runs:[],t0:0,on:(()=>{try{const q=new URLSearchParams(location.search).get('debug');if(q==='1')localStorage.setItem('sfh-debug','1');if(q==='0')localStorage.removeItem('sfh-debug');return +(localStorage.getItem('sfh-debug')||0)>0}catch(e){return false}})(),
+const tm={lvl:(()=>{try{return +(localStorage.getItem('sfh-debug')||0)}catch(e){return 0}})(),smp:null,api:0,run:null,runs:[],t0:0,on:(()=>{try{const q=new URLSearchParams(location.search).get('debug');localStorage.removeItem('sfh-debug');return q==='1'}catch(e){return false}})(),
  start(pre,rdy){this.t0=performance.now();this.run={n:this.runs.length+1,pre,rdy,st:[],lg:[],done:false};clearInterval(this.smp);{const r=this.run;this.smp=setInterval(()=>{if(performance.now()-this.t0>40000||this.run!==r||!document.getElementById('pl').classList.contains('on')){clearInterval(this.smp);this.adCheck(false);return}if(this.on)this.l('tick',true);else this.adCheck(Math.round(player?.getDuration?.()||0))},500)}this.adCheck(false);this.runs.unshift(this.run);this.runs.length=Math.min(this.runs.length,4)},
  l(label,quiet){const r=this.run;if(!r||!this.on||!player?.getPlayerState)return;try{const d=Math.round(player.getDuration?.()||0),c=Math.round(player.getCurrentTime?.()||0),st=player.getPlayerState(),k=label+' st'+st+' dur'+d+' at'+c,last=r.lg[r.lg.length-1];if(quiet&&last&&last.slice(last.indexOf(' ')+1)===k.slice(k.indexOf(' ')+1))return;r.lg.push(Math.round(performance.now()-this.t0)+' '+k);this.adCheck(d)}catch(e){}this.draw()},
  // Suspected ad: the player is running (or loading) but its length is not the highlight's length
@@ -1023,7 +1022,7 @@ const tm={lvl:(()=>{try{return +(localStorage.getItem('sfh-debug')||0)}catch(e){
  m(label){const r=this.run;if(!r||r.done)return;r.st.push([label,Math.round(performance.now()-this.t0)]);this.draw()},
  s(code){const r=this.run;if(!r||r.done)return;if(code===3&&!r.buf){r.buf=1;this.m('Buffering')}if(code===1){r.done=true;r.st.push(['Playing',Math.round(performance.now()-this.t0)]);r.muted=muted;r.pre2=this.pre||'not preloaded';this.pre=null;this.draw()}},
  draw(){if(!this.on)return;let el=document.getElementById('tm');if(!el){el=document.createElement('div');el.id='tm';el.setAttribute('aria-hidden','true');document.body.appendChild(el)}
-  el.textContent='Switches: '+OPT.list+' (embed is the default; ?opt=0 turns all off, ?opt=default resets) | ?debug=0 turns this box off\n\n'+this.runs.map(r=>'Run '+r.n+(r.pre?' | player ready before click':' | player built on click')+(r.done?(r.muted?' | muted':' | sound')+' | '+r.pre2:' | waiting')+'\n'+(this.api&&this.api<this.t0?'script ready before click\n':'')+r.st.map(x=>x[0]+': '+x[1]+' ms').join('\n')+(r.lg.length?'\n--\n'+r.lg.slice(-9).join('\n'):'')).join('\n\n')}};
+  el.textContent='Switches: '+OPT.list+' (embed is the default; ?opt=0 turns all off, ?opt=default resets) | the box only shows when the address has ?debug=1\n\n'+this.runs.map(r=>'Run '+r.n+(r.pre?' | player ready before click':' | player built on click')+(r.done?(r.muted?' | muted':' | sound')+' | '+r.pre2:' | waiting')+'\n'+(this.api&&this.api<this.t0?'script ready before click\n':'')+r.st.map(x=>x[0]+': '+x[1]+' ms').join('\n')+(r.lg.length?'\n--\n'+r.lg.slice(-9).join('\n'):'')).join('\n\n')}};
 // The player uses youtube.com.
 const ytHost=()=>'https://www.youtube.com';
 let pReady=false,want=false,kick=null,rk=null,rk2=null,rkI=null,stateAt=0,rebuilt=false,muted=false,tried=false,tick=null,soundOn=false,hasVid=false;
