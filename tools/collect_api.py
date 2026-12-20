@@ -5,7 +5,7 @@ Rules: a video is kept only if public, embeddable and not region-blocked for GB 
 short ones sit below long ones; fixtures[].vid = the first. No fallback to other channels."""
 import sys, os, json, datetime, re
 here = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, here)
-from ytapi import playlist_ids, details, uk_ok, embed_ok
+from ytapi import playlist_ids, details, uk_ok, embed_ok, region_ok
 try: BLOCKED = set(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'uk_blocked.json'))))
 except Exception: BLOCKED = set()  # IDs that failed (error 100/101/150) on Kazim's UK device, from uk-check.html
 import find as F
@@ -83,11 +83,14 @@ if __name__ == '__main__':
         for i, v in hits:
             if uk_ok(v) and (not SRC[f['sport']].get('check_embed') or embed_ok(i)): keep.append({'id': i, 'src': NICE.get(v['ch'], v['ch']), 'len': v['len']})
             else: dropped.setdefault(f['id'], []).append(i)
-        if f['sport'] == 'nfl':  # official NFL videos cannot be embedded (Error 150): link the longest one as an external YouTube link instead
-            ext = sorted((v for i, v in hits if v['privacy'] == 'public' and uk_ok(v)), key=lambda v: -v['len'])
-            vid_of = {id(v): i for i, v in hits}
-            f['ext'] = [{'src': 'YouTube', 'url': 'https://www.youtube.com/watch?v=' + vid_of[id(ext[0])], 'len': ext[0]['len']}] if ext else []
-            if not f['ext']: f.pop('ext')
+        # No video can be played in the app: link the longest official one that is public and viewable in the UK as an external YouTube link
+        # (the channel does not allow embedding, so YouTube's own page opens in a new tab and may show spoilers). BBC links are kept.
+        ext = [x for x in (f.get('ext') or []) if x.get('src') != 'YouTube']
+        if not keep:
+            cand = sorted(((v['len'], i) for i, v in hits if region_ok(v)), reverse=True)
+            if cand: ext.append({'src': 'YouTube', 'url': 'https://www.youtube.com/watch?v=' + cand[0][1], 'len': cand[0][0]})
+        if ext: f['ext'] = ext
+        else: f.pop('ext', None)
         keep.sort(key=lambda e: (e['id'] in BLOCKED, -e['len']))  # known-blocked go last; no bypass, they stay listed
         f['vids'] = keep; f['vid'] = keep[0]['id'] if keep else ''
         top = keep[0]['len'] // 60 if keep else None

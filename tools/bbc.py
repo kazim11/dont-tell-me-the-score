@@ -58,13 +58,16 @@ def link(fixtures):
         if f['sport'] != 'epl' or f['state'] != 'done': continue
         if (today - datetime.date.fromisoformat(f['date'])).days > 14: continue
         hits = sorted((e for e in eps if match(e, f)), key=lambda e: e['pub'], reverse=True)
-        old = f.get('ext') or []
+        old = [x for x in (f.get('ext') or []) if x.get('src') != 'YouTube']; yt = [x for x in (f.get('ext') or []) if x.get('src') == 'YouTube']
         if hits:
             new = [{'src': 'BBC iPlayer', 'url': 'https://www.bbc.co.uk/iplayer/episode/' + hits[0]['id'], 'len': hits[0]['len']}]
-            added += 0 if new == old else 1; kept += 1 if new == old else 0; f['ext'] = new
+            added += 0 if new == old else 1; kept += 1 if new == old else 0; f['ext'] = new + yt
         elif old:
             if available(old[0]['url'].rsplit('/', 1)[-1]): kept += 1
-            else: del f['ext']; dropped += 1
+            else:
+                if yt: f['ext'] = yt
+                else: del f['ext']
+                dropped += 1
     return added, kept, dropped
 
 

@@ -483,7 +483,7 @@ body:not(.dock) #pl{--ink:#eee4d3;--mute:#a3957f;--faint:#6f6354;--line:rgba(214
 @supports(width:1cqw){.tl-nm{font-size:clamp(10.5px,calc((100cqw - 76px)/7.5),16px)}}
 .tl-nm b{font-weight:600}
 .tl-pb{position:absolute;right:10px;bottom:10px;width:50px;height:50px;border-radius:50%;border:1.5px solid currentColor;background:rgba(255,255,255,.14);color:inherit;display:grid;place-items:center;padding:0;cursor:pointer;transition:background .3s var(--ease)}
-.tl-ext{text-decoration:none}.tl-pb svg{width:55%;height:55%;fill:currentColor;display:block;transform:translateX(-.5px)}
+.tl-ext{text-decoration:none}.xn{display:block;font-size:11px;line-height:1.35;color:var(--faint);margin-top:6px}.tl-pb svg{width:55%;height:55%;fill:currentColor;display:block;transform:translateX(-.5px)}
 .tl-pb:hover,.tl-pb:focus-visible{background:rgba(255,255,255,.28);outline:none}.tl-pb:focus-visible{box-shadow:0 0 0 3px var(--focus)}
 .tl-perf{position:relative;border-top:2px dashed var(--line);margin:0 14px}
 .tl-perf::before,.tl-perf::after{content:"";position:absolute;top:-9px;width:16px;height:16px;border-radius:50%;background:var(--bg)}
@@ -715,7 +715,7 @@ nav.tabs .ic .fl{width:18px;height:12px;margin:0}body.menu nav.tabs .ic .fl{widt
 <main id="out"></main>
 </div>
 <footer>
-<details id="chg"><summary>Version <span id="ver">1.23.5</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.23.6</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
@@ -770,7 +770,9 @@ const NOHL='<span class="lvd aw no" role="img" aria-label="No highlights availab
 const AWAIT='<span class="lvd aw" role="img" aria-label="Finished, awaiting highlights"><i></i>Awaiting highlights</span>';
 const LIVE='<span class="lvd" role="img" aria-label="Live now"><i></i>Live</span>';
 const whenRow=f=>liveNow(f)?`<b>${LIVE}</b>`:`<b>${esc(ukClock(f.ko))}</b>${esc(ukDay(f.ko))} UK`;
-const whenTile=f=>liveNow(f)?LIVE:noHl(f)?NOHL:awaitHl(f)?AWAIT:f.ko?(ageMs(f)>48*36e5?'':esc(ukClock(f.ko))+' UK'):'Time TBC';
+const YTX='<span class="lvd aw" role="img" aria-label="Embedding is not allowed by the channel, so the link opens YouTube and may show spoilers"><i></i>Opens YouTube, may spoil</span>';
+const isYT=f=>!f.vid&&f.ext?.[0]?.src==='YouTube';
+const whenTile=f=>liveNow(f)?LIVE:isYT(f)?YTX:noHl(f)?NOHL:awaitHl(f)?AWAIT:f.ko?(ageMs(f)>48*36e5?'':esc(ukClock(f.ko))+' UK'):'Time TBC';
 const played=f=>f.state==='done'||(f.state!=='postponed'&&f.ko&&Date.now()-new Date(f.ko)>dur(f)+36e5);
 const ready=f=>f.vid&&!watched.has(f.id);
 const season=f=>{if(f.season)return f.season;const [y,m]=f.date.split('-').map(Number),a=m>=(f.sport==='nba'?10:8)?y:y-1;return a+'-'+String(a+1).slice(2)};
@@ -794,7 +796,7 @@ addEventListener('resize',fitNav);document.fonts?.ready.then(fitNav);
 const tickB=(id,w)=>''&&`<button class="tick" data-t="${esc(id)}" aria-pressed="${w}" title="${w?'Watched. Click to undo':'Mark as watched'}"><i class="box">${ICON.tick}</i><span>${w?'Watched':'Mark as watched'}</span></button>`;
 function row(f,s,showLeague,numbered){const w=watched.has(f.id),p=played(f);let act;
  if(f.vid)act=`<button class="watch" data-play="${esc(f.id)}" aria-label="Watch ${esc(f.home)} v ${esc(f.away)}">${ICON.play}<span>${nowId===f.id?'Playing':w?'Again':'Watch'}</span></button>`+tickB(f.id,w);
- else if(f.ext?.length)act=`<a class="watch" href="${esc(f.ext[0].url)}" target="_blank" rel="noopener" aria-label="Open ${esc(f.home)} v ${esc(f.away)} on ${esc(f.ext[0].src)}"><span>${esc(f.ext[0].src)}${f.ext[0].len?' '+Math.round(f.ext[0].len/60)+' min':''}</span></a>`+tickB(f.id,w);
+ else if(f.ext?.length)act=`<a class="watch" href="${esc(f.ext[0].url)}" target="_blank" rel="noopener" aria-label="Open ${esc(f.home)} v ${esc(f.away)} on ${esc(f.ext[0].src)}"><span>${esc(f.ext[0].src)}${f.ext[0].len?' '+Math.round(f.ext[0].len/60)+' min':''}</span></a>`+(isYT(f)?`<small class="xn">Embedding not allowed by the channel. Opens YouTube, may show spoilers.</small>`:'')+tickB(f.id,w);
  else if(f.state==='postponed')act=`<span class="state">Postponed</span>`;
  else if(awaitHl(f))act=`<span class="state">${noHl(f)?NOHL:AWAIT}</span>`+(p?tickB(f.id,w):'');
  else act=f.ko?`<div class="when">${whenRow(f)}</div>`:`<span class="state">Time TBC</span>`;
@@ -984,7 +986,7 @@ const pickVid=f=>{const v=vidsOf(f);return(v.find(e=>e.src&&e.src===srcPref[f.sp
 function drawSrc(){const v=vidsOf(cur),el=$('src'),ext=cur.ext||[];el.hidden=(!v.length||!v[0].id)&&!ext.length;el.classList.toggle('one',v.length<2);
  el.innerHTML='<div class="lab">Choose highlights</div>'+v.map(e=>{const m=e.len?Math.round(e.len/60)+' min':'';const meta=[m,e.lang==='es'?'Spanish':''].filter(Boolean).join(' · ');
   const url='https://www.youtube.com/watch?v='+encodeURIComponent(e.id);
-  return `<div class="srow${e.id===curVid?' on':''}" role="presentation"><button role="radio" aria-checked="${e.id===curVid}" data-v="${esc(e.id)}"><b>${esc(e.src||'Highlights')}</b>${meta?`<span>${meta}</span>`:''}</button><a class="xl" href="${url}" target="_blank" rel="noopener" aria-label="Open on YouTube" title="Open on YouTube. YouTube shows titles and comments"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></svg></a></div>`}).join('')+ext.map(x=>`<div class="srow"><a class="xt" href="${esc(x.url)}" target="_blank" rel="noopener"><b>${esc(x.src)}</b><span>${x.len?Math.round(x.len/60)+' min · ':''}Opens in a new tab. Not played here</span></a></div>`).join('')}
+  return `<div class="srow${e.id===curVid?' on':''}" role="presentation"><button role="radio" aria-checked="${e.id===curVid}" data-v="${esc(e.id)}"><b>${esc(e.src||'Highlights')}</b>${meta?`<span>${meta}</span>`:''}</button><a class="xl" href="${url}" target="_blank" rel="noopener" aria-label="Open on YouTube" title="Open on YouTube. YouTube shows titles and comments"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></svg></a></div>`}).join('')+ext.map(x=>`<div class="srow"><a class="xt" href="${esc(x.url)}" target="_blank" rel="noopener"><b>${esc(x.src)}</b><span>${x.len?Math.round(x.len/60)+' min · ':''}${x.src==='YouTube'?'The channel does not allow embedding, so this opens YouTube in a new tab. It may show spoilers':'Opens in a new tab. Not played here'}</span></a></div>`).join('')}
 $('src').addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(!b||b.dataset.v===curVid)return;curVid=b.dataset.v;
  blocked=false;const e2=vidsOf(cur).find(x=>x.id===curVid);if(e2?.src){srcPref[cur.sport]=e2.src;LS('sfh-src',srcPref)}
  drawSrc();if(pReady)go(true);else cover(true,'Tap to play')});

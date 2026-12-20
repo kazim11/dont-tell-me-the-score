@@ -59,3 +59,9 @@ def embed_ok(vid):
         except Exception:
             _emb[vid] = False
     return _emb[vid]
+
+def region_ok(v):
+    """Public and not region-restricted away from GB. Like uk_ok, but ignores the embeddable flag (used for external YouTube links)."""
+    if v['privacy'] != 'public': return False
+    if v['allowed'] is not None and 'GB' not in v['allowed']: return False
+    return not (v['blocked'] and 'GB' in v['blocked'])
