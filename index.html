@@ -1089,9 +1089,13 @@ async function openPlayer(id){cur=fx.find(f=>f.id===id);if(!cur)return;tm.start(
  cover(true,'Loading the player…');
  const ok=await Promise.race([api().then(()=>1),new Promise(r=>setTimeout(()=>r(0),8000))]);
  if(!ok){cover(true,location.protocol==='https:'&&!/claude/.test(location.host)?"YouTube didn't load. Check your connection or any content blocker, then reopen this game.":"Videos can't play in this preview. They will once the app is live.");return}
- mkPlayer(curVid);watchBuild()}
+ mkPlayer(curVid);watchBuild(20000)}
 // If the player never gets ready (for example it was built early and the browser held it back), rebuild it once, visibly
-function watchBuild(){setTimeout(()=>{if(pReady||!$('pl').classList.contains('on')||!player)return;try{player.destroy()}catch(e){}player=null;hasVid=false;if(!$('yt')){const d=document.createElement('div');d.id='yt';$('box').prepend(d)}mkPlayer()},6000)}
+/* Warm start: build the empty player a few seconds after the page loads, while the player screen is still hidden, so the heavy YouTube player code is already running when Watch is tapped. Turn off with ?warm=0 */
+(function(){const q=new URLSearchParams(location.search).get('warm'),sv=navigator.connection&&navigator.connection.saveData;if(q==='0'||sv)return;
+ const go=()=>{if(player||!document.getElementById('yt'))return;api().then(()=>{if(!player&&typeof YT!=='undefined'&&YT.Player)mkPlayer()}).catch(()=>{})};
+ addEventListener('load',()=>setTimeout(()=>(window.requestIdleCallback||(f=>f()))(go,{timeout:3000}),2500),{once:true})})();
+function watchBuild(ms){setTimeout(()=>{if(pReady||!$('pl').classList.contains('on')||!player)return;try{player.destroy()}catch(e){}player=null;hasVid=false;if(!$('yt')){const d=document.createElement('div');d.id='yt';$('box').prepend(d)}mkPlayer(curVid)},ms||6000)}
 const wantCtl=()=>1;let ctlMode=1;
 function mkPlayer(vid){if(player)return;ctlMode=wantCtl();muted=!soundOn;hasVid=!!vid;player=new YT.Player('yt',{host:ytHost(),...(vid?{videoId:vid}:{}),
   playerVars:{autoplay:0,mute:soundOn?0:1,controls:wantCtl(),fs:innerWidth<1100?1:0,rel:0,iv_load_policy:3,modestbranding:1,playsinline:1,cc_load_policy:0,origin:location.origin,widget_referrer:location.href},
