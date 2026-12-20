@@ -867,6 +867,17 @@ html:root .sa .sa-row .fire.r5,html:root .lb .sa-row .fire.r5{color:#14566e}html
 @media(hover:hover){.hb-go:hover{transform:translateY(-3px) scale(1.03);filter:brightness(1.06)}}.hb-go:focus-visible{outline:3px solid #fff;outline-offset:3px}
 @media(max-width:700px){.hb{padding:22px 18px 24px;border-radius:20px}.hb-f{flex-direction:column;align-items:stretch}.hb-f .hb-lg{margin:0}.hb-go{width:100%}}
 @media(prefers-reduced-motion:reduce){.hb-eb u{animation:none}}
+/* medium and compact versions of the full-width hero */
+.hbm,.hbc{grid-template-columns:1fr auto;align-items:center;gap:24px;padding:22px 26px;border-radius:20px}
+.hbm .hm-l,.hbc .hm-l{display:grid;gap:12px;min-width:0}.hm-t{display:flex;align-items:center;gap:16px;min-width:0}
+.hbm .hc{width:64px;height:64px;font-size:18px}.hbm .hb-cr{gap:8px}.hbm .hb-nm{font-size:clamp(24px,3.4vw,38px)}
+.hm-r{display:flex;align-items:center;gap:16px}.hbm .hm-r{flex-direction:column;align-items:stretch;gap:12px}
+.hbm .hb-go,.hbc .hb-go{height:50px;font-size:16px;padding:0 26px 0 18px}.hbm .hb-go svg,.hbc .hb-go svg{width:24px;height:24px}
+.hbm .hb-rt,.hbc .hb-rt{padding:8px 14px 9px}.hbm .hb-sc b{font-size:34px}.hbm .hb-sc i{font-size:22px}.hbm .hb-vd{font-size:16px}
+.hbc{padding:14px 18px;gap:18px}.hbc .hc{width:46px;height:46px;font-size:14px}.hbc .hb-cr{gap:6px}.hbc .hb-nm{font-size:clamp(20px,2.6vw,28px)}
+.hbc .hm-l{gap:12px}.hbc .hb-rt .tl-hl,.hbc .hb-wl{display:none}.hbc .hb-rt{grid-template-columns:auto auto;padding:8px 12px}.hbc .hb-sc b{font-size:26px}.hbc .hb-sc i{font-size:18px}.hbc .hb-vd{font-size:15px}
+.hbm::after,.hbc::after{background:radial-gradient(60% 120% at 90% 0,rgba(255,255,255,.18),transparent 60%)}
+@media(max-width:820px){.hbm,.hbc{grid-template-columns:1fr;gap:14px;padding:16px}.hm-r,.hbm .hm-r{flex-direction:row;align-items:center;justify-content:space-between;flex-wrap:wrap}.hbm .hb-go,.hbc .hb-go{flex:1;min-width:130px}.hm-t{flex-wrap:wrap}.hbm .hc{width:52px;height:52px}.hbc .hc{width:40px;height:40px}}
 /* 2 split: ticket on the right */
 .hb2{grid-template-columns:1fr 260px;align-items:center;gap:36px}.hb2 .hb-l{display:grid;gap:18px;align-content:center}.hb2 .hb-t{display:block}.hb2 .hb-t .tl{box-shadow:0 18px 40px rgba(0,0,0,.45)}
 @media(max-width:820px){.hb2{grid-template-columns:1fr}.hb2 .hb-t{max-width:260px}}
@@ -1045,6 +1056,8 @@ const spotlight=()=>{const g=fx.filter(f=>['epl','laliga','ucl'].includes(f.spor
  const crests=`<div class="hb-cr">${bigC(f.sport,h)}${bigC(f.sport,a)}</div>`;
  const meta=`<span class="hb-lg">${esc(dn(s))}</span>`;
  const V='3';let body='';
+ if(V==='m')body=`<div class="hm-l"><span class="hb-eb"><u></u>Spotlight</span><div class="hm-t">${crests}${names}</div>${meta}</div><div class="hm-r">${box}${btn}</div>`;
+ if(V==='c')body=`<div class="hm-l"><span class="hb-eb"><u></u>Spotlight</span><div class="hm-t">${crests}${names}</div></div><div class="hm-r">${box}${btn}</div>`;
  if(V==='1')body=`${'<span class="hb-eb"><u></u>Spotlight</span>'}${crests}${names}<div class="hb-f">${meta}${box}${btn}</div>`;
  if(V==='2')body=`<div class="hb-l"><span class="hb-eb"><u></u>Spotlight</span>${names}${meta}<div class="hb-f">${box}${btn}</div></div><div class="hb-t">${tile(f)}</div>`;
  if(V==='3')body=`<span class="hb-bg" aria-hidden="true">${bigC(f.sport,h)}</span><span class="hb-eb"><u></u>Spotlight</span>${crests}${names}${meta}<div class="hb-f">${box}${btn}</div>`;
