@@ -12,7 +12,7 @@ if old.get('sports') != new.get('sports') or old.get('teams') != new.get('teams'
 WORDS = re.compile(r"\b(won|win|wins|winner|beat|beats|defeat|defeated|lost|loss|comeback|thriller|upset|final score|scored|goal)\b", re.I)
 for i, f in newf.items():
     for x in f.get('ext', []):
-        if not str(x.get('url', '')).startswith('https://www.bbc.co.uk/iplayer/episode/') or not set(x) <= {'src', 'url', 'len'}: bad.append('bad external link')
+        if not re.fullmatch(r'https://www\.bbc\.co\.uk/iplayer/episode/\w+|https://www\.youtube\.com/watch\?v=[\w-]{11}', str(x.get('url', ''))) or not set(x) <= {'src', 'url', 'len'}: bad.append('bad external link')
     if set(f) - keys: bad.append('unknown field in a fixture')
     if f['state'] not in ('pre', 'done', 'postponed'): bad.append('bad state')
     o = oldf.get(i)

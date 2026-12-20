@@ -83,6 +83,11 @@ if __name__ == '__main__':
         for i, v in hits:
             if uk_ok(v) and (not SRC[f['sport']].get('check_embed') or embed_ok(i)): keep.append({'id': i, 'src': NICE.get(v['ch'], v['ch']), 'len': v['len']})
             else: dropped.setdefault(f['id'], []).append(i)
+        if f['sport'] == 'nfl':  # official NFL videos cannot be embedded (Error 150): link the longest one as an external YouTube link instead
+            ext = sorted((v for i, v in hits if v['privacy'] == 'public' and uk_ok(v)), key=lambda v: -v['len'])
+            vid_of = {id(v): i for i, v in hits}
+            f['ext'] = [{'src': 'YouTube', 'url': 'https://www.youtube.com/watch?v=' + vid_of[id(ext[0])], 'len': ext[0]['len']}] if ext else []
+            if not f['ext']: f.pop('ext')
         keep.sort(key=lambda e: (e['id'] in BLOCKED, -e['len']))  # known-blocked go last; no bypass, they stay listed
         f['vids'] = keep; f['vid'] = keep[0]['id'] if keep else ''
         top = keep[0]['len'] // 60 if keep else None

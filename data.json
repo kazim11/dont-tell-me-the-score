@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T07:40:39Z",
+ "updated": "2026-12-20T07:42:01Z",
  "sports": [
   {
    "key": "laliga",
@@ -5053,7 +5053,14 @@
    "story": "Minnesota Vikings visit Gillette Stadium. Records before kick-off: New England Patriots 7-5 and Minnesota Vikings 9-3.",
    "vids": [],
    "rating": 4,
-   "score": 8.4
+   "score": 8.4,
+   "ext": [
+    {
+     "src": "YouTube",
+     "url": "https://www.youtube.com/watch?v=79_H9Smw_rM",
+     "len": 722
+    }
+   ]
   },
   {
    "id": "nfl-2026-12-13-cincinnati-bengals",
@@ -5070,7 +5077,14 @@
    "story": "Kansas City Chiefs visit Paycor Stadium. Records before kick-off: Cincinnati Bengals 8-4 and Kansas City Chiefs 9-3.",
    "vids": [],
    "rating": 3,
-   "score": 7.9
+   "score": 7.9,
+   "ext": [
+    {
+     "src": "YouTube",
+     "url": "https://www.youtube.com/watch?v=iV5xpvlL5TA",
+     "len": 932
+    }
+   ]
   },
   {
    "id": "nfl-2026-12-13-cleveland-browns",
@@ -5087,7 +5101,14 @@
    "story": "Atlanta Falcons visit Huntington Bank Field. Records before kick-off: Cleveland Browns 7-5 and Atlanta Falcons 3-9.",
    "vids": [],
    "rating": 1,
-   "score": 2.0
+   "score": 2.0,
+   "ext": [
+    {
+     "src": "YouTube",
+     "url": "https://www.youtube.com/watch?v=cQYWD4QweFY",
+     "len": 783
+    }
+   ]
   },
   {
    "id": "nfl-2026-12-13-detroit-lions",
@@ -5104,7 +5125,14 @@
    "story": "Tennessee Titans visit Ford Field. Records before kick-off: Detroit Lions 9-3 and Tennessee Titans 2-10.",
    "vids": [],
    "rating": 2,
-   "score": 5.9
+   "score": 5.9,
+   "ext": [
+    {
+     "src": "YouTube",
+     "url": "https://www.youtube.com/watch?v=RgB7X4e9k64",
+     "len": 845
+    }
+   ]
   },
   {
    "id": "nfl-2026-12-13-miami-dolphins",
@@ -5121,7 +5149,14 @@
    "story": "Chicago Bears visit Hard Rock Stadium. Records before kick-off: Miami Dolphins 1-11 and Chicago Bears 10-2.",
    "vids": [],
    "rating": 2,
-   "score": 5.4
+   "score": 5.4,
+   "ext": [
+    {
+     "src": "YouTube",
+     "url": "https://www.youtube.com/watch?v=zYtbvkhUhps",
+     "len": 919
+    }
+   ]
   },
   {
    "id": "nfl-2026-12-13-new-york-jets",
@@ -5138,7 +5173,14 @@
    "story": "Denver Broncos visit MetLife Stadium. Records before kick-off: New York Jets 4-8 and Denver Broncos 9-3.",
    "vids": [],
    "rating": 4,
-   "score": 8.0
+   "score": 8.0,
+   "ext": [
+    {
+     "src": "YouTube",
+     "url": "https://www.youtube.com/watch?v=jQQeI2wZGxA",
+     "len": 1087
+    }
+   ]
   },
   {
    "id": "nfl-2026-12-13-philadelphia-eagles",
@@ -5155,7 +5197,14 @@
    "story": "Indianapolis Colts visit Lincoln Financial Field. Records before kick-off: Philadelphia Eagles 4-8 and Indianapolis Colts 3-9.",
    "vids": [],
    "rating": 1,
-   "score": 2.6
+   "score": 2.6,
+   "ext": [
+    {
+     "src": "YouTube",
+     "url": "https://www.youtube.com/watch?v=G7zDEdu1aeo",
+     "len": 764
+    }
+   ]
   },
   {
    "id": "nfl-2026-12-13-washington-commanders",
@@ -5172,7 +5221,14 @@
    "story": "Houston Texans visit Northwest Stadium. Records before kick-off: Washington Commanders 5-6-1 and Houston Texans 5-7.",
    "vids": [],
    "rating": 3,
-   "score": 6.5
+   "score": 6.5,
+   "ext": [
+    {
+     "src": "YouTube",
+     "url": "https://www.youtube.com/watch?v=VXcRodg7YOE",
+     "len": 993
+    }
+   ]
   },
   {
    "id": "nfl-2026-12-13-carolina-panthers",
@@ -5189,7 +5245,14 @@
    "story": "New Orleans Saints visit Bank of America Stadium. Records before kick-off: Carolina Panthers 6-6 and New Orleans Saints 3-9.",
    "vids": [],
    "rating": 2,
-   "score": 4.0
+   "score": 4.0,
+   "ext": [
+    {
+     "src": "YouTube",
+     "url": "https://www.youtube.com/watch?v=VaFE-c6bhEA",
+     "len": 971
+    }
+   ]
   },
   {
    "id": "nfl-2026-12-13-baltimore-ravens",
@@ -5206,7 +5269,14 @@
    "story": "Tampa Bay Buccaneers visit M&T Bank Stadium. Records before kick-off: Baltimore Ravens 4-8 and Tampa Bay Buccaneers 4-8.",
    "vids": [],
    "rating": 3,
-   "score": 7.4
+   "score": 7.4,
+   "ext": [
+    {
+     "src": "YouTube",
+     "url": "https://www.youtube.com/watch?v=AMUhLubvI1o",
+     "len": 895
+    }
+   ]
   },
   {
    "id": "nfl-2026-12-13-las-vegas-raiders",
@@ -5223,7 +5293,14 @@
    "story": "Los Angeles Chargers visit Allegiant Stadium. Records before kick-off: Las Vegas Raiders 5-7 and Los Angeles Chargers 1-11.",
    "vids": [],
    "rating": 1,
-   "score": 3.9
+   "score": 3.9,
+   "ext": [
+    {
+     "src": "YouTube",
+     "url": "https://www.youtube.com/watch?v=nE0Zjrwqof4",
+     "len": 896
+    }
+   ]
   },
   {
    "id": "nfl-2026-12-13-san-francisco-49ers",
@@ -5240,7 +5317,14 @@
    "story": "Los Angeles Rams visit Levi's Stadium. Records before kick-off: San Francisco 49ers 11-1 and Los Angeles Rams 7-5.",
    "vids": [],
    "rating": 2,
-   "score": 5.0
+   "score": 5.0,
+   "ext": [
+    {
+     "src": "YouTube",
+     "url": "https://www.youtube.com/watch?v=zxG1F_ojnfU",
+     "len": 780
+    }
+   ]
   },
   {
    "id": "nfl-2026-12-13-seattle-seahawks",
@@ -5257,7 +5341,14 @@
    "story": "New York Giants visit Lumen Field. Records before kick-off: Seattle Seahawks 7-5 and New York Giants 7-4-1.",
    "vids": [],
    "rating": 1,
-   "score": 3.3
+   "score": 3.3,
+   "ext": [
+    {
+     "src": "YouTube",
+     "url": "https://www.youtube.com/watch?v=KFD5SqnV2Aw",
+     "len": 746
+    }
+   ]
   },
   {
    "id": "nfl-2026-12-13-green-bay-packers",
@@ -5291,7 +5382,14 @@
    "story": "Pittsburgh Steelers visit EverBank Stadium. Records before kick-off: Jacksonville Jaguars 8-4 and Pittsburgh Steelers 8-4.",
    "vids": [],
    "rating": 3,
-   "score": 7.0
+   "score": 7.0,
+   "ext": [
+    {
+     "src": "YouTube",
+     "url": "https://www.youtube.com/watch?v=6G8pZ_RmFJI",
+     "len": 694
+    }
+   ]
   },
   {
    "id": "nfl-2026-12-17-los-angeles-chargers",
@@ -5308,7 +5406,14 @@
    "story": "San Francisco 49ers visit SoFi Stadium. Records before kick-off: Los Angeles Chargers 2-11 and San Francisco 49ers 12-1.",
    "vids": [],
    "rating": 3,
-   "score": 6.0
+   "score": 6.0,
+   "ext": [
+    {
+     "src": "YouTube",
+     "url": "https://www.youtube.com/watch?v=I7XjR4jjWFE",
+     "len": 908
+    }
+   ]
   },
   {
    "id": "nfl-2026-12-19-philadelphia-eagles",
@@ -5325,7 +5430,14 @@
    "story": "Seattle Seahawks visit Lincoln Financial Field. Records before kick-off: Philadelphia Eagles 4-9 and Seattle Seahawks 8-5.",
    "vids": [],
    "rating": 2,
-   "score": 4.5
+   "score": 4.5,
+   "ext": [
+    {
+     "src": "YouTube",
+     "url": "https://www.youtube.com/watch?v=NE_wLPHhCcE",
+     "len": 975
+    }
+   ]
   },
   {
    "id": "nfl-2026-12-19-buffalo-bills",
