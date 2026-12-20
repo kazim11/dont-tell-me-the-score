@@ -11,45 +11,56 @@ body{margin:0;padding:16px;font:15px/1.45 system-ui,-apple-system,sans-serif;bac
 h1{font-size:19px;margin:0 0 6px}
 p{margin:0 0 12px;color:#bfb29a}
 #box{position:relative;width:100%;max-width:560px;aspect-ratio:16/9;background:#000;border-radius:10px;overflow:hidden}
-#yt,#yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+#box iframe,#box>div:not(#shade){position:absolute;inset:0;width:100%;height:100%;border:0}
 /* The video is always covered: this page only measures timing and never shows a title or picture */
 #shade{position:absolute;inset:0;background:#000;z-index:2;display:grid;place-items:center;color:#c9a227;font-weight:600;text-align:center;padding:12px}
-.row{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
-button{font:600 15px system-ui,-apple-system,sans-serif;padding:12px 16px;border-radius:10px;border:1px solid #c9a227;background:#1f1a14;color:#eee4d3;min-height:44px}
+button{font:600 16px system-ui,-apple-system,sans-serif;padding:14px 18px;border-radius:10px;border:1px solid #c9a227;background:#1f1a14;color:#eee4d3;min-height:44px;margin:12px 0}
 button:disabled{opacity:.45}
 table{border-collapse:collapse;width:100%;max-width:560px;margin-top:8px;font-variant-numeric:tabular-nums}
-th,td{border-bottom:1px solid #3a3128;padding:6px 4px;text-align:left;font-size:13px}
+th,td{border-bottom:1px solid #3a3128;padding:6px 4px;text-align:left;font-size:13px;vertical-align:top}
+td small{color:#9c8f78}
 </style>
 </head>
 <body>
 <h1>Video start speed test</h1>
-<p>A bare page with only the YouTube player, to check whether the app's own code adds to the wait. The video stays fully covered and muted, so nothing about any game is shown. Results are times only.</p>
-<div id="box"><div id="yt"></div><div id="shade">Covered on purpose</div></div>
-<div class="row">
-<button id="a" type="button">Test A: build player on tap</button>
-<button id="b" type="button">Test B: player ready first</button>
-<button id="c" type="button">Test C: privacy-enhanced player</button>
-</div>
+<p>A bare page with only YouTube's player, trying different ways of loading it. The video stays fully covered and muted, so nothing about any game is shown. Results are times only. Tap Run all once and wait up to three minutes.</p>
+<div id="box"><div id="shade">Covered on purpose</div></div>
+<button id="go" type="button">Run all</button>
 <p id="st">Loading YouTube's script…</p>
-<table><thead><tr><th>#</th><th>Test</th><th>Player ready</th><th>Buffering</th><th>Playing</th></tr></thead><tbody id="out"></tbody></table>
+<table><thead><tr><th>Way of loading</th><th>1st try</th><th>2nd try</th></tr></thead><tbody id="out"></tbody></table>
 <script>
-const VIDS=['H4KvZtaFKVQ','2X-r8p1ilW0','jyed6Cke-VM'];let n=0,player=null,ready=false,run=null,guard=null;
-const $=id=>document.getElementById(id),st=t=>$('st').textContent=t,ms=x=>x==null?'—':(x/1000).toFixed(1)+' s';
-function row(r){const tr=document.createElement('tr');tr.innerHTML=`<td>${r.n}</td><td>${r.mode}</td><td>${ms(r.ready)}</td><td>${ms(r.buf)}</td><td>${r.err?'error '+r.err:ms(r.play)}</td>`;$('out').prepend(tr)}
-function done(){clearTimeout(guard);try{player.stopVideo()}catch(e){}row(run);st(run.err?'Error '+run.err+'. Try another run.':run.play==null?'Gave up after 40 s.':'Started in '+ms(run.play)+'. Run again for a few more readings.');run=null;$('a').disabled=$('b').disabled=$('c').disabled=false}
-function onState(e){if(!run)return;const t=performance.now()-run.t0;if(e.data===3&&run.buf==null)run.buf=t;if(e.data===1){run.play=t;done()}}
-function onErr(e){if(!run)return;run.err=e.data;done()}
-function fresh(){if(player){try{player.destroy()}catch(e){}player=null;ready=false}if(!$('yt')){const d=document.createElement('div');d.id='yt';$('box').prepend(d)}}
-function build(vid,onReady,host){player=new YT.Player('yt',{host:host||'https://www.youtube.com',...(vid?{videoId:vid}:{}),playerVars:{autoplay:vid?1:0,mute:1,controls:0,playsinline:1,rel:0,iv_load_policy:3,cc_load_policy:0,origin:location.origin},
- events:{onReady:()=>{ready=true;onReady&&onReady()},onStateChange:onState,onError:onErr}})}
-function start(mode){const vid=VIDS[n%VIDS.length];n++;$('a').disabled=$('b').disabled=true;run={n,mode,t0:performance.now()};guard=setTimeout(done,40000);
- if(mode==='A'){fresh();st('Building the player…');build(vid,()=>{run.ready=performance.now()-run.t0;st('Player ready, waiting for the video…');player.playVideo()})}
- else{run.ready=0;st('Asking for the video…');player.loadVideoById(vid)}}
-$('a').onclick=()=>start('A');
-$('c').onclick=()=>{const vid=VIDS[n%VIDS.length];n++;$('a').disabled=$('b').disabled=$('c').disabled=true;run={n,mode:'C',t0:performance.now()};guard=setTimeout(done,40000);fresh();st('Building the privacy-enhanced player…');build(vid,()=>{run.ready=performance.now()-run.t0;st('Player ready, waiting for the video…');player.playVideo()},'https://www.youtube-nocookie.com')};
-$('b').onclick=()=>{if(player&&ready)return start('B');fresh();$('a').disabled=$('b').disabled=true;st('Building the player first, please wait…');build(null,()=>{$('a').disabled=$('b').disabled=$('c').disabled=false;st('Player ready. Tap Test B again to time the video start.')})};
-$('a').disabled=$('b').disabled=$('c').disabled=true;
-window.onYouTubeIframeAPIReady=()=>{$('a').disabled=$('b').disabled=$('c').disabled=false;st('Ready. Tap a test. Do each one 3 times.')};
+const VID='H4KvZtaFKVQ',LIMIT=20000,YT_='https://www.youtube.com',NC='https://www.youtube-nocookie.com';
+const $=id=>document.getElementById(id),st=t=>$('st').textContent=t,fmt=r=>r.err?'error '+r.err:r.t==null?'over 20 s':(r.t/1000).toFixed(1)+' s';
+let apiOK=false;
+const WAYS=[
+ {k:'A',name:'Player script, youtube.com',note:'how the app works now',api:1,run:()=>viaApi(YT_)},
+ {k:'C',name:'Player script, privacy-enhanced address',note:'youtube-nocookie.com',api:1,run:()=>viaApi(NC)},
+ {k:'D',name:'Plain embed, youtube.com',note:'no player script',run:()=>viaFrame(YT_,true)},
+ {k:'E',name:'Plain embed, privacy-enhanced address',note:'no player script',run:()=>viaFrame(NC,true)},
+ {k:'H',name:'Plain embed, youtube.com, no autoplay permission',note:'iframe without allow',run:()=>viaFrame(YT_,false)}];
+function clear(){[...$('box').children].forEach(c=>{if(c.id!=='shade')c.remove()})}
+function holder(){const d=document.createElement('div');d.id='h'+Date.now();$('box').prepend(d);return d.id}
+// The IFrame API: build on tap with the video set, autoplay and mute
+function viaApi(host){return new Promise(res=>{const t0=performance.now();let p,done=false;const end=r=>{if(done)return;done=true;clearTimeout(g);try{p.stopVideo();p.destroy()}catch(e){}res(r)};const g=setTimeout(()=>end({}),LIMIT);
+ p=new YT.Player(holder(),{host,videoId:VID,playerVars:{autoplay:1,mute:1,controls:0,playsinline:1,rel:0,iv_load_policy:3,origin:location.origin},
+  events:{onReady:e=>e.target.playVideo(),onStateChange:e=>{if(e.data===1)end({t:performance.now()-t0})},onError:e=>end({err:e.data})}})})}
+// A plain iframe: no player script. State is read from the messages the embed sends to the page.
+function viaFrame(host,allow){return new Promise(res=>{const t0=performance.now();let done=false;const f=document.createElement('iframe');
+ f.src=host+'/embed/'+VID+'?autoplay=1&mute=1&playsinline=1&controls=0&rel=0&enablejsapi=1&origin='+encodeURIComponent(location.origin);
+ if(allow)f.allow='autoplay; encrypted-media; picture-in-picture';
+ const end=r=>{if(done)return;done=true;clearTimeout(g);clearInterval(hi);removeEventListener('message',on);f.remove();res(r)};const g=setTimeout(()=>end({}),LIMIT);
+ const on=e=>{if(e.source!==f.contentWindow)return;let d;try{d=typeof e.data==='string'?JSON.parse(e.data):e.data}catch(x){return}if(!d||!d.event)return;
+  const s=d.event==='onStateChange'?d.info:(d.event==='infoDelivery'||d.event==='initialDelivery')&&d.info?d.info.playerState:undefined;if(s===1)end({t:performance.now()-t0});if(d.event==='onError')end({err:d.info})};
+ addEventListener('message',on);$('box').prepend(f);
+ const hi=setInterval(()=>{try{f.contentWindow.postMessage(JSON.stringify({event:'listening',id:1,channel:'widget'}),host)}catch(e){}},250)})}
+async function runAll(){$('go').disabled=true;$('out').textContent='';
+ for(const w of WAYS){const tr=document.createElement('tr');tr.innerHTML=`<td>${w.k}. ${w.name}<br><small>${w.note}</small></td><td>…</td><td>…</td>`;$('out').append(tr);
+  if(w.api&&!apiOK){tr.children[1].textContent=tr.children[2].textContent='script did not load';continue}
+  for(let i=1;i<=2;i++){st('Testing '+w.k+', try '+i+'…');clear();const r=await w.run();tr.children[i].textContent=fmt(r);await new Promise(z=>setTimeout(z,600))}}
+ clear();st('Done. Please send a screenshot of the table.');$('go').disabled=false}
+$('go').onclick=runAll;$('go').disabled=true;
+window.onYouTubeIframeAPIReady=()=>{apiOK=true;$('go').disabled=false;st('Ready. Tap Run all.')};
+setTimeout(()=>{if(!apiOK){$('go').disabled=false;st("YouTube's player script didn't load, so only the plain embeds will run. Tap Run all.")}},8000);
 const s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';document.head.append(s);
 </script>
 </body>
