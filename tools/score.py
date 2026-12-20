@@ -138,7 +138,7 @@ def soccer_score(comp, table, sport):
     return st, max(0, dr)
 
 # ---------- NBA ----------
-def nba_score(ev):
+def nba_score(ev, stakes_only=False):
     comp = ev["competitions"][0]
     h, a = sorted(comp["competitors"], key=lambda c: c["homeAway"] != "home")
     hs, as_ = team_slug(h["team"]), team_slug(a["team"])
@@ -158,6 +158,7 @@ def nba_score(ev):
     if hs in NBA_MARQUEE: st += 8
     if as_ in NBA_MARQUEE: st += 8
     st = min(st, 100)
+    if stakes_only: return st, 0
 
     s = get(f"{API}/basketball/nba/summary?event={ev['id']}")
     plays = s.get("plays", [])
@@ -336,4 +337,5 @@ def main():
         json.dump(data, open(path, "w"), ensure_ascii=False, indent=1)
         print("written")
 
-main()
+if __name__ == "__main__":
+    main()
