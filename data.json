@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T07:25:58Z",
+ "updated": "2026-12-20T07:27:23Z",
  "sports": [
   {
    "key": "laliga",
@@ -5047,11 +5047,16 @@
    "away": "Minnesota Vikings",
    "comp": "NFL",
    "state": "done",
-   "vid": "RisoEtHJRy0",
+   "vid": "nH4gM65jvpk",
    "season": "2026",
    "week": 14,
    "story": "Minnesota Vikings visit Gillette Stadium. Records before kick-off: New England Patriots 7-5 and Minnesota Vikings 9-3.",
    "vids": [
+    {
+     "id": "nH4gM65jvpk",
+     "src": "Miền Nam TV",
+     "len": 796
+    },
     {
      "id": "RisoEtHJRy0",
      "src": "Người Bản Địa ",
@@ -5068,9 +5073,9 @@
      "len": 540
     },
     {
-     "id": "0z_-3QEZy9M",
-     "src": "Samodelki Vitmana",
-     "len": 488
+     "id": "wbBeaP6Pb10",
+     "src": "Miền Nam TV",
+     "len": 496
     }
    ],
    "rating": 4,
@@ -5128,16 +5133,11 @@
    "away": "Atlanta Falcons",
    "comp": "NFL",
    "state": "done",
-   "vid": "9j6kLJ7aST0",
+   "vid": "ZlxovmsFOCI",
    "season": "2026",
    "week": 14,
    "story": "Atlanta Falcons visit Huntington Bank Field. Records before kick-off: Cleveland Browns 7-5 and Atlanta Falcons 3-9.",
    "vids": [
-    {
-     "id": "9j6kLJ7aST0",
-     "src": "Van Truong Vlog",
-     "len": 665
-    },
     {
      "id": "ZlxovmsFOCI",
      "src": "Van Truong Vlog",
@@ -5300,26 +5300,11 @@
    "away": "Indianapolis Colts",
    "comp": "NFL",
    "state": "done",
-   "vid": "gmGtaPO1YlU",
+   "vid": "fEgdbkDeCp0",
    "season": "2026",
    "week": 14,
    "story": "Indianapolis Colts visit Lincoln Financial Field. Records before kick-off: Philadelphia Eagles 4-8 and Indianapolis Colts 3-9.",
    "vids": [
-    {
-     "id": "gmGtaPO1YlU",
-     "src": "NFL Daily Insider",
-     "len": 665
-    },
-    {
-     "id": "0SPvV9QClzw",
-     "src": "DokPlay",
-     "len": 526
-    },
-    {
-     "id": "zp7Glc-sqCM",
-     "src": "Nguyen Linh",
-     "len": 517
-    },
     {
      "id": "fEgdbkDeCp0",
      "src": "DokPlay",
@@ -9001,7 +8986,8 @@
     }
    ],
    "rating": 3,
-   "score": 6.5
+   "score": 6.5,
+   "ko": "2026-12-20T00:00:00Z"
   }
  ],
  "teams": {
