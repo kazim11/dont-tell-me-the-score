@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T22:20:32Z",
+ "updated": "2026-12-20T23:00:23Z",
  "sports": [
   {
    "key": "laliga",
@@ -611,7 +611,7 @@
    "season": "2026-27",
    "rating": 5,
    "story": "The Wizards visit TD Garden. Records before tip-off: Boston 18-8, among the East's best, and Washington 9-17. Head-to-head: Season series Celtics lead 2-0 before tip-off; Celtics won the last meeting in December 2026.",
-   "score": 9.2,
+   "score": 9.3,
    "vids": [
     {
      "id": "TXNwIgaWXaI",
@@ -772,7 +772,7 @@
    "season": "2026-27",
    "rating": 5,
    "story": "Miami visit FedExForum in a meeting of two winning teams. Records before tip-off: Memphis 18-9 and Miami 17-8. Head-to-head: First meeting of the season.",
-   "score": 9.3,
+   "score": 9.4,
    "vids": [
     {
      "id": "Uyc3o1aEmxA",
@@ -965,7 +965,7 @@
    ],
    "vid": "JzvfqvC2iMs",
    "rating": 3,
-   "score": 7.2
+   "score": 7.3
   },
   {
    "sport": "nba",
@@ -1011,7 +1011,7 @@
    ],
    "vid": "S-bAAt7FE9g",
    "rating": 4,
-   "score": 8.8
+   "score": 8.7
   },
   {
    "sport": "nba",
@@ -3209,7 +3209,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.2,
+   "score": 8.3,
    "ko": "2026-12-04T00:30:00Z"
   },
   {
@@ -3255,7 +3255,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.8,
+   "score": 5.7,
    "ko": "2026-12-04T03:00:00Z"
   },
   {
@@ -3301,7 +3301,7 @@
     }
    ],
    "rating": 5,
-   "score": 9.5,
+   "score": 9.6,
    "ko": "2026-12-05T02:30:00Z"
   },
   {
@@ -3324,7 +3324,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.7,
+   "score": 8.6,
    "ko": "2026-12-06T00:30:00Z"
   },
   {
@@ -3347,7 +3347,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.0,
+   "score": 6.9,
    "ko": "2026-12-06T03:00:00Z"
   },
   {
@@ -3462,7 +3462,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.9,
+   "score": 7.8,
    "ko": "2026-12-07T00:00:00Z"
   },
   {
@@ -3554,7 +3554,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.8,
+   "score": 6.7,
    "ko": "2026-12-08T00:30:00Z"
   },
   {
@@ -3600,7 +3600,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.8,
+   "score": 7.9,
    "ko": "2026-12-08T01:00:00Z"
   },
   {
@@ -3678,7 +3678,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.7,
+   "score": 6.8,
    "ko": "2026-12-11T00:00:00Z"
   },
   {
@@ -3885,7 +3885,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.5,
+   "score": 8.9,
    "ko": "2026-12-11T03:00:00Z"
   },
   {
@@ -3940,7 +3940,7 @@
    "story": "San Antonio Spurs visit Boston Celtics. Records before tip-off: Boston Celtics 16-8 and San Antonio Spurs 20-5. Head-to-head: Second meeting of the season.",
    "vids": [],
    "rating": 3,
-   "score": 6.7,
+   "score": 6.6,
    "ko": "2026-12-12T01:00:00Z"
   },
   {
@@ -3986,7 +3986,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.9,
+   "score": 6.8,
    "ko": "2026-12-13T00:00:00Z"
   },
   {
@@ -4055,7 +4055,7 @@
     }
    ],
    "rating": 5,
-   "score": 9.8,
+   "score": 9.9,
    "ko": "2026-12-13T01:30:00Z"
   },
   {
@@ -4123,8 +4123,8 @@
      "pub": "2026-12-13T06:31:06Z"
     }
    ],
-   "rating": 4,
-   "score": 8.9,
+   "rating": 5,
+   "score": 9.0,
    "ko": "2026-12-13T03:00:00Z"
   },
   {
@@ -4216,7 +4216,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.7,
+   "score": 5.8,
    "ko": "2026-12-13T23:00:00Z"
   },
   {
@@ -4239,7 +4239,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.6,
+   "score": 8.8,
    "ko": "2026-12-14T00:00:00Z"
   },
   {
@@ -4308,7 +4308,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.3,
+   "score": 8.4,
    "ko": "2026-12-15T00:00:00Z"
   },
   {
@@ -4423,7 +4423,7 @@
     }
    ],
    "rating": 5,
-   "score": 9.0,
+   "score": 9.1,
    "ko": "2026-12-15T01:00:00Z"
   },
   {
@@ -4446,7 +4446,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.2,
+   "score": 7.1,
    "ko": "2026-12-15T01:30:00Z"
   },
   {
@@ -4538,7 +4538,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.7,
+   "score": 8.5,
    "ko": "2026-12-16T01:00:00Z"
   },
   {
@@ -8519,11 +8519,13 @@
    "home": "Brooklyn Nets",
    "away": "Washington Wizards",
    "comp": "NBA",
-   "state": "pre",
+   "state": "done",
    "vid": "",
    "season": "2026-27",
    "story": "Washington Wizards visit Barclays Center.",
-   "vids": []
+   "vids": [],
+   "rating": 3,
+   "score": 7.2
   },
   {
    "id": "nba-2026-12-20-toronto-raptors",
