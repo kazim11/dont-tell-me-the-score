@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T02:21:34Z",
+ "updated": "2026-12-20T03:50:11Z",
  "sports": [
   {
    "key": "laliga",
@@ -667,7 +667,7 @@
    "season": "2026-27",
    "rating": 1,
    "story": "Utah come to the United Center. Records before tip-off: Chicago 10-15 and Utah 7-20, both trying to turn their seasons around. Head-to-head: First meeting of the season.",
-   "score": 2.4,
+   "score": 2.6,
    "vids": [
     {
      "id": "TGowvIyzVUw",
@@ -711,7 +711,7 @@
    "season": "2026-27",
    "rating": 1,
    "story": "Milwaukee visit Toyota Center. Records before tip-off: Houston 19-7, near the top of the West, and Milwaukee 5-22. Head-to-head: Season series Rockets lead 1-0 before tip-off; Rockets won the last meeting in October 2026.",
-   "score": 2.8,
+   "score": 2.9,
    "vids": [
     {
      "id": "oGLu2CEqmVA",
@@ -732,7 +732,7 @@
    "season": "2026-27",
    "rating": 1,
    "story": "Golden State head to Gainbridge Fieldhouse. Records before tip-off: Indiana 10-15 and Golden State 14-11. Head-to-head: First meeting of the season.",
-   "score": 2.6,
+   "score": 2.7,
    "vid": "ksCsv6ObS30",
    "vids": [
     {
@@ -821,7 +821,7 @@
    "season": "2026-27",
    "rating": 2,
    "story": "Sacramento visit Paycom Center. Records before tip-off: Oklahoma City 13-12 and Sacramento 3-21, the league's lowest win total. Head-to-head: Season series Thunder lead 1-0 before tip-off; Thunder won the last meeting in November 2026.",
-   "score": 5.2,
+   "score": 5.3,
    "vids": [
     {
      "id": "rrfNw6L6WTs",
@@ -842,7 +842,7 @@
    "season": "2026-27",
    "rating": 1,
    "story": "Cleveland visit Kia Center for an Eastern Conference game. Records before tip-off: Orlando 13-11 and Cleveland 10-16. Head-to-head: Season series Magic lead 1-0 before tip-off; Magic won the last meeting in December 2026.",
-   "score": 3.6,
+   "score": 3.7,
    "vid": "E2QwU8UG-gs",
    "vids": [
     {
@@ -895,7 +895,7 @@
    ],
    "vid": "Xij3gvPkkjE",
    "rating": 2,
-   "score": 4.0
+   "score": 4.1
   },
   {
    "sport": "nba",
@@ -939,7 +939,7 @@
    ],
    "vid": "JzvfqvC2iMs",
    "rating": 3,
-   "score": 7.2
+   "score": 7.3
   },
   {
    "sport": "nba",
@@ -1216,8 +1216,14 @@
    "id": "nba-2026-12-19-charlotte-hornets",
    "season": "2026-27",
    "story": "The Portland Trail Blazers visit the Charlotte Hornets. Records on 17 December: Charlotte Hornets 8-17, 14th in the East; Portland Trail Blazers 15-11, 8th in the West. Head-to-head: First meeting of the season.",
-   "vids": [],
-   "vid": "",
+   "vids": [
+    {
+     "id": "H4KvZtaFKVQ",
+     "src": "Gametime Highlights",
+     "len": 592
+    }
+   ],
+   "vid": "H4KvZtaFKVQ",
    "rating": 3,
    "score": 7.3
   },
@@ -3021,7 +3027,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.7,
+   "score": 4.8,
    "ko": "2026-12-06T20:30:00Z"
   },
   {
@@ -3197,7 +3203,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.7,
+   "score": 6.8,
    "ko": "2026-12-08T00:30:00Z"
   },
   {
@@ -3219,7 +3225,7 @@
     }
    ],
    "rating": 1,
-   "score": 2.7,
+   "score": 2.8,
    "ko": "2026-12-08T01:00:00Z"
   },
   {
@@ -3417,7 +3423,7 @@
     }
    ],
    "rating": 1,
-   "score": 3.5,
+   "score": 3.6,
    "ko": "2026-12-11T00:30:00Z"
   },
   {
@@ -3439,7 +3445,7 @@
     }
    ],
    "rating": 1,
-   "score": 3.7,
+   "score": 3.8,
    "ko": "2026-12-11T01:00:00Z"
   },
   {
@@ -3460,8 +3466,8 @@
      "len": 595
     }
    ],
-   "rating": 1,
-   "score": 3.9,
+   "rating": 2,
+   "score": 4.0,
    "ko": "2026-12-11T01:00:00Z"
   },
   {
@@ -3483,7 +3489,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.4,
+   "score": 4.5,
    "ko": "2026-12-11T02:00:00Z"
   },
   {
@@ -3505,7 +3511,7 @@
     }
    ],
    "rating": 1,
-   "score": 3.3,
+   "score": 3.5,
    "ko": "2026-12-11T03:00:00Z"
   },
   {
@@ -3565,7 +3571,7 @@
    "story": "Houston Rockets visit LA Clippers. Records before tip-off: LA Clippers 5-17 and Houston Rockets 18-5. Head-to-head: Second meeting of the season.",
    "vids": [],
    "rating": 1,
-   "score": 3.1,
+   "score": 3.2,
    "ko": "2026-12-11T03:30:00Z"
   },
   {
@@ -3609,7 +3615,7 @@
     }
    ],
    "rating": 1,
-   "score": 3.0,
+   "score": 3.1,
    "ko": "2026-12-12T22:00:00Z"
   },
   {
@@ -3653,7 +3659,7 @@
     }
    ],
    "rating": 1,
-   "score": 3.8,
+   "score": 3.9,
    "ko": "2026-12-13T00:30:00Z"
   },
   {
@@ -3719,7 +3725,7 @@
     }
    ],
    "rating": 1,
-   "score": 2.9,
+   "score": 3.0,
    "ko": "2026-12-13T02:00:00Z"
   },
   {
@@ -3829,7 +3835,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.5,
+   "score": 4.6,
    "ko": "2026-12-13T22:00:00Z"
   },
   {
@@ -3873,7 +3879,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.6,
+   "score": 8.5,
    "ko": "2026-12-14T00:00:00Z"
   },
   {
@@ -3895,7 +3901,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.3,
+   "score": 4.4,
    "ko": "2026-12-14T02:00:00Z"
   },
   {
@@ -3917,7 +3923,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.0,
+   "score": 5.1,
    "ko": "2026-12-15T00:00:00Z"
   },
   {
@@ -3983,7 +3989,7 @@
     }
    ],
    "rating": 1,
-   "score": 3.2,
+   "score": 3.3,
    "ko": "2026-12-15T00:30:00Z"
   },
   {
@@ -4027,7 +4033,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.2,
+   "score": 4.3,
    "ko": "2026-12-15T01:00:00Z"
   },
   {
@@ -4093,7 +4099,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.1,
+   "score": 4.2,
    "ko": "2026-12-15T02:00:00Z"
   },
   {
@@ -4137,7 +4143,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.0,
+   "score": 7.1,
    "ko": "2026-12-15T03:00:00Z"
   },
   {
@@ -4159,7 +4165,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.5,
+   "score": 8.6,
    "ko": "2026-12-16T01:00:00Z"
   },
   {
@@ -5127,6 +5133,42 @@
    "num": 9,
    "story": "Barcelona visit El Sadar.",
    "vids": []
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-19",
+   "home": "Atlanta Hawks",
+   "away": "Orlando Magic",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "nmfjkK6CsjM",
+   "id": "nba-2026-12-19-atlanta-hawks",
+   "season": "2026-27",
+   "story": "Orlando Magic visit Atlanta Hawks. Records before tip-off: Atlanta Hawks 16-10 and Orlando Magic 14-12. Head-to-head: Second meeting of the season.",
+   "vids": [
+    {
+     "id": "nmfjkK6CsjM",
+     "src": "Gametime Highlights",
+     "len": 531
+    }
+   ],
+   "rating": 3,
+   "score": 6.6
+  },
+  {
+   "sport": "nba",
+   "date": "2026-12-19",
+   "home": "Dallas Mavericks",
+   "away": "Chicago Bulls",
+   "comp": "NBA",
+   "state": "done",
+   "vid": "",
+   "id": "nba-2026-12-19-dallas-mavericks",
+   "season": "2026-27",
+   "story": "Chicago Bulls visit Dallas Mavericks. Records before tip-off: Dallas Mavericks 15-11 and Chicago Bulls 12-15. Head-to-head: First meeting of the season.",
+   "vids": [],
+   "rating": 1,
+   "score": 2.4
   }
  ],
  "teams": {
