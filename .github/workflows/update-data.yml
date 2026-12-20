@@ -1,6 +1,6 @@
 # Routine, no-AI data update: new fixtures, finished games, highlight links and ratings. Changes data.json only.
 # Full run 4 times a day (UK winter times 07:15, 15:45, 19:15, 23:45; in summer time an hour later by the UK clock),
-# plus a fast lane every 20 minutes that exits at once unless a game is waiting for its highlights.
+# plus a fast lane every 20 minutes (started by the Cloudflare timer) that exits at once unless a game is waiting for its highlights.
 # On the test branch it updates the test copy's own data.json (the test site), never main's.
 # The log prints counts only. Never add steps that print titles, teams or results.
 name: Update data
@@ -11,7 +11,7 @@ on:
     - cron: '45 15 * * *'
     - cron: '15 19 * * *'
     - cron: '45 23 * * *'
-    - cron: '*/20 * * * *'   # fast lane: only does work when a game is waiting for its highlights (see tools/gate.py)
+    # The 20-minute fast lane is started by the Cloudflare timer (workflow_dispatch, mode fast), not here, so it does not run twice.
   workflow_dispatch:
     inputs:
       mode:

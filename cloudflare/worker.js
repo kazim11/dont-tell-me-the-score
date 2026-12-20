@@ -3,9 +3,13 @@
 const FULL_RUNS = ['15 7 * * *', '45 15 * * *', '15 19 * * *', '45 23 * * *'];
 const URL = 'https://api.github.com/repos/kazim11/dont-tell-me-the-score/actions/workflows/update-data.yml/dispatches';
 
+// A cron with a fixed hour and minute (like '15 7 * * *') is a full run; anything with a step or star (like '*/20 * * * *') is the fast lane.
+// This still works if the times in Cloudflare are changed and no longer match the list above.
+const isFull = c => FULL_RUNS.includes(c) || /^\d+ \d+ /.test(c);
+
 export default {
   async scheduled(event, env, ctx) {
-    ctx.waitUntil(start(env, FULL_RUNS.includes(event.cron) ? 'full' : 'fast'));
+    ctx.waitUntil(start(env, isFull(event.cron) ? 'full' : 'fast'));
   },
   async fetch() { return new Response('Highlights timer. Nothing to see here.'); },
 };
