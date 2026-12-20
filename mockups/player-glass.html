@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Player mock-ups: Liquid Glass</title>
+<style>
+@font-face{font-family:SG;src:local("Space Grotesk")}
+*{box-sizing:border-box}
+body{margin:0;background:#1a1612;font:15px/1.4 "Space Grotesk",system-ui,-apple-system,sans-serif;color:#efe6d6;display:flex;flex-wrap:wrap;gap:28px;justify-content:center;padding:24px}
+.ph{width:390px;height:844px;position:relative;overflow:hidden;border-radius:44px;background:#f3ede3;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.cap{position:absolute;left:14px;right:14px;bottom:14px;background:#f3ede3;border-radius:18px;padding:10px;z-index:5;text-align:center;color:#3a2f25;font-weight:600;font-size:15px}
+.cap small{display:block;font-weight:400;color:#6d5f50;font-size:12px;margin-top:2px}
+/* page behind the player */
+.page{position:absolute;inset:0;padding:460px 20px 0}
+.card{height:150px;border-radius:22px;background:linear-gradient(160deg,#a51e22,#7c1418);margin-bottom:14px;position:relative}
+.card::after{content:"";position:absolute;left:16px;top:16px;width:44px;height:44px;border-radius:50%;background:#fff;box-shadow:52px 0 0 #fff}
+/* stand-in for the covered video: the real cover is opaque, nothing of the video shows */
+.vid{position:absolute;left:0;right:0;background:radial-gradient(circle at 50% 42%,#2a2119,#0d0a08 70%)}
+.play{width:92px;height:92px;border-radius:50%;display:grid;place-items:center;position:absolute;left:50%;top:50%;transform:translate(-50%,-62%)}
+.play svg{width:32px;height:32px;margin-left:5px;fill:#d6b35a}
+.tap{position:absolute;left:0;right:0;top:calc(50% + 42px);text-align:center;font:italic 500 17px Georgia,serif;color:#cbbfa9}
+/* Liquid Glass recipe: translucent fill, strong blur and saturation, a bright top edge, a soft inner glow and a gentle drop shadow */
+.glass{background:linear-gradient(180deg,rgba(255,255,255,.16),rgba(255,255,255,.06));-webkit-backdrop-filter:blur(22px) saturate(180%);backdrop-filter:blur(22px) saturate(180%);
+ border:1px solid rgba(255,255,255,.22);box-shadow:inset 0 1px 0 rgba(255,255,255,.45),inset 0 -1px 0 rgba(255,255,255,.08),0 8px 24px rgba(0,0,0,.35)}
+.glass.light{background:linear-gradient(180deg,rgba(255,255,255,.55),rgba(255,255,255,.28));border-color:rgba(255,255,255,.7);color:#2a211a}
+.btn{width:44px;height:44px;border-radius:50%;display:grid;place-items:center}
+.btn svg{width:20px;height:20px;stroke:#efe6d6;fill:none;stroke-width:2;stroke-linecap:round}
+.chip{flex:none;border-radius:18px;padding:10px 14px;display:flex;gap:10px;align-items:center}
+.chip b{display:block;font-size:13.5px}.chip span{font-size:11.5px;opacity:.75}
+.chip svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:2;flex:none;opacity:.8}
+.chip.on{outline:1.5px solid rgba(214,179,90,.9)}
+.row{display:flex;gap:10px;overflow:hidden}
+.ttl{font-size:16px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.status{height:47px}
+</style></head><body>
+
+<!-- A: frosted bars above and below the video -->
+<div class="ph"><div class="page"><div class="card"></div><div class="card"></div></div>
+ <div style="position:absolute;inset:0 0 auto 0;height:430px;background:rgba(13,10,8,.86);-webkit-backdrop-filter:blur(30px);backdrop-filter:blur(30px)">
+  <div class="status"></div>
+  <div style="display:flex;align-items:center;gap:10px;padding:4px 14px 10px"><div class="ttl" style="flex:1">Manchester City v Hull City</div>
+   <div class="btn glass"><svg viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg></div>
+   <div class="btn glass"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></div></div>
+  <div class="vid" style="top:105px;height:220px;margin:0 12px;border-radius:20px;overflow:hidden;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)">
+   <div class="play glass"><svg viewBox="0 0 24 24"><path d="M6 3.5v17l14-8.5z"/></svg></div><div class="tap">Tap to play</div></div>
+  <div class="row" style="position:absolute;left:12px;right:0;top:340px">
+   <div class="chip glass on"><div><b>Sky Sports Premier League</b><span>3 min</span></div><svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></svg></div>
+   <div class="chip glass"><div><b>BBC iPlayer</b><span>10 min · opens a new tab</span></div><svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></svg></div></div>
+ </div><div class="cap">A. Frosted panel<small>Rounded video card, glass buttons and source chips on a blurred dark panel</small></div></div>
+
+<!-- B: floating glass over an edge-to-edge video -->
+<div class="ph"><div class="page"><div class="card"></div><div class="card"></div></div>
+ <div style="position:absolute;inset:0 0 auto 0;height:420px;background:#0d0a08">
+  <div class="vid" style="top:0;height:420px"><div class="play glass" style="top:46%"><svg viewBox="0 0 24 24"><path d="M6 3.5v17l14-8.5z"/></svg></div><div class="tap" style="top:calc(46% + 42px)">Tap to play</div></div>
+  <div style="position:absolute;left:12px;right:12px;top:52px;display:flex;align-items:center;gap:8px">
+   <div class="glass" style="flex:1;border-radius:22px;padding:11px 16px"><div class="ttl">Manchester City v Hull City</div></div>
+   <div class="btn glass"><svg viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg></div>
+   <div class="btn glass"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></div></div>
+  <div class="row" style="position:absolute;left:12px;right:0;bottom:12px">
+   <div class="chip glass on"><div><b>Sky Sports Premier League</b><span>3 min</span></div><svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></svg></div>
+   <div class="chip glass"><div><b>BBC iPlayer</b><span>10 min · opens a new tab</span></div><svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></svg></div></div>
+ </div><div class="cap">B. Floating glass<small>Video edge to edge; title, buttons and sources float as glass capsules</small></div></div>
+
+<!-- C: light glass sheet under a rounded video -->
+<div class="ph"><div class="page" style="padding-top:500px"><div class="card"></div><div class="card"></div></div>
+ <div style="position:absolute;inset:0 0 auto 0;height:470px;background:linear-gradient(180deg,#0d0a08 0 320px,transparent 320px)">
+  <div class="status"></div>
+  <div class="vid" style="top:52px;height:250px;margin:0 10px;border-radius:26px;overflow:hidden"><div class="play glass"><svg viewBox="0 0 24 24"><path d="M6 3.5v17l14-8.5z"/></svg></div><div class="tap">Tap to play</div>
+   <div class="btn glass" style="position:absolute;right:10px;top:10px"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></div>
+   <div class="btn glass" style="position:absolute;right:62px;top:10px"><svg viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg></div></div>
+  <div class="glass light" style="position:absolute;left:10px;right:10px;top:316px;border-radius:26px;padding:12px 12px 12px">
+   <div class="ttl" style="padding:0 4px 10px">Manchester City v Hull City</div>
+   <div class="row"><div class="chip glass light on" style="color:#2a211a"><div><b>Sky Sports Premier League</b><span>3 min</span></div><svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></svg></div>
+   <div class="chip glass light" style="color:#2a211a"><div><b>BBC iPlayer</b><span>10 min</span></div><svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></svg></div></div></div>
+ </div><div class="cap">C. Light glass sheet<small>Rounded video with buttons on it; title and sources on a light glass sheet</small></div></div>
+</body></html>
