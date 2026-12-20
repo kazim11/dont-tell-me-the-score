@@ -926,7 +926,7 @@ if(window.animOn)document.querySelectorAll('style').forEach(t=>{t.textContent=t.
 </div>
 <footer>
 <details><summary>Animations</summary><p><label class="sw"><input type="checkbox" id="animOn" role="switch">Always play animations</label></p><p id="animNote"></p></details>
-<details id="chg"><summary>Version <span id="ver">1.34.4</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.34.5</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
@@ -948,7 +948,7 @@ if(window.animOn)document.querySelectorAll('style').forEach(t=>{t.textContent=t.
 {
 const $=i=>document.getElementById(i);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let sports=[],fx=[],motd=[],teams={},updated=null,loaded=false,nowId=null;
+let sports=[],fx=[],motd=[],teams={},updated=null,loaded=false,nowId=null,pendPlay=null;
 const LS=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem(k)||'null');localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}};
 const watched=new Set(); /* the watched feature was removed (Kazim, 19 Dec): nothing is ever marked */
 const o=LS('sfh-opts')||{};
@@ -1221,7 +1221,10 @@ async function load(){try{const r=await fetch('data.json',{cache:'no-cache'});co
  catch(e){$('sub').textContent='Could not load fixtures. Try reloading.'}}
 const pos={};let lastR=location.hash;addEventListener('scroll',()=>{pos[lastR]=scrollY},{passive:true});
 /* each league is its own space: switching closes and stops the video pane, clears team filters and search, and starts at the top */
-addEventListener('hashchange',()=>{if(cur||$('pl').classList.contains('on'))closeP();opts.teams={};saveOpts();$('q').value='';for(const k in pos)delete pos[k];lastR=location.hash;render();scrollTo(0,0);cur=null});
+addEventListener('hashchange',()=>{if(cur||$('pl').classList.contains('on'))closeP();opts.teams={};saveOpts();$('q').value='';for(const k in pos)delete pos[k];lastR=location.hash;render();scrollTo(0,0);cur=null;
+ if(pendPlay){const id=pendPlay;pendPlay=null;requestAnimationFrame(()=>{const el=document.querySelector(`#out [data-id="${CSS.escape(id)}"]`);
+  for(let q=el?.parentElement;q;q=q.parentElement)if(q.hidden&&q.id){const b=document.querySelector(`[data-fold][aria-controls="${q.id}"]`);if(b)setFold(b.dataset.fold,false)}
+  openPlayer(id);el?.scrollIntoView({block:'center',behavior:'auto'})})}});
 addEventListener('resize',segs);
 /* light or dark: follows the device setting until you choose; the choice is remembered on this device */
 const setMode=(t,keep)=>{document.documentElement.dataset.theme=t;if(!keep)LS('sfh-theme',t);$('tc').content=t==='light'?'#f4eee3':'#1c1c1e';
@@ -1237,7 +1240,9 @@ $('showR').addEventListener('change',()=>{opts.showR=$('showR').checked;saveOpts
 $('out').addEventListener('change',e=>{if(e.target.matches('[data-r]')){opts.showR=e.target.checked;$('showR').checked=opts.showR;saveOpts();render()}});
 $('out').addEventListener('click',e=>{const fb=e.target.closest('[data-fold]');if(fb){setFold(fb.dataset.fold,fb.getAttribute('aria-expanded')==='true');return}
  const c=e.target.closest('[data-md]');if(c){setFold(route()+':w'+c.dataset.md,false);document.getElementById('md-'+c.dataset.md)?.scrollIntoView({behavior:reduceMotion()?'auto':'smooth',block:'start'});return}
- const p=e.target.closest('[data-play]');if(p){openPlayer(p.dataset.play);return}
+ const p=e.target.closest('[data-play]');if(p){const g=!route()&&p.closest('.hb,.sa-strip')&&fx.find(f=>f.id===p.dataset.play);
+  if(g&&sports.some(x=>x.key===g.sport)){pendPlay=g.id;location.hash='#'+g.sport;return} /* a Spotlight on the home page opens the league page with the game playing, as if clicked there */
+  openPlayer(p.dataset.play);return}
  const t=e.target.closest('.tick');if(t){const id=t.dataset.t;setW(id,!watched.has(id));return}
  const v=e.target.closest('[data-rv]');if(v){showT.add(v.dataset.rv);render()}});
 let refocus=false;try{api()}catch(e){}let lastLoad=Date.now();const reload=()=>{if(document.hidden||Date.now()-lastLoad<60e3)return;lastLoad=Date.now();load()};addEventListener('focus',()=>{if(!refocus)reload()});document.addEventListener('visibilitychange',reload);setInterval(reload,15*60e3);render();load();
