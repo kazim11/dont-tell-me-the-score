@@ -5,6 +5,7 @@ Rules: a video is kept only if public, embeddable and not region-blocked for GB 
 short ones sit below long ones; fixtures[].vid = the first. No fallback to other channels."""
 import sys, os, json, datetime, re
 here = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, here)
+import ytapi
 from ytapi import playlist_ids, details, uk_ok, embed_ok, region_ok
 try: BLOCKED = set(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'uk_blocked.json'))))
 except Exception: BLOCKED = set()  # IDs that failed (error 100/101/150) on Kazim's UK device, from uk-check.html
@@ -99,21 +100,22 @@ def second_pass(d, only, depth, everything=False):
     universal extra channels first (sources.json extra_ids), then the two clubs' own channels (_teams). Existing links stay.
     Adds at most the longest video per channel. Prints game ids and counts only."""
     teams = _SRCJ.get('_teams', {}); cache = {}; today = datetime.date.today()
-    def pool_of(chid, deep=150):
+    def pool_of(chid, deep=100):
         if chid not in cache:
-            try: cache[chid] = {i: v for i, v in details(playlist_ids('UU' + chid[2:], (deep if depth >= 400 else min(deep, 100)))).items() if v['chid'] == chid}
+            try: cache[chid] = {i: v for i, v in details(playlist_ids('UU' + chid[2:], min(deep, 100 if depth < 150 else 150))).items() if v['chid'] == chid}
             except SystemExit: cache[chid] = {}; print('channel without readable uploads:', chid)  # e.g. a channel with no public uploads
         return cache[chid]
-    got = {}
-    for f in d['fixtures']:
+    got = {}; start = ytapi.UNITS; SECOND_BUDGET = 150  # units one run may spend on second sources; newest games first
+    for f in sorted(d['fixtures'], key=lambda x: x['date'], reverse=True):
         sp = f['sport']
         if f['state'] != 'done' or sp not in only: continue
+        if ytapi.UNITS - start > SECOND_BUDGET and not everything: print('second-source budget used; the rest waits for the next full run'); break
         if not everything and (today - datetime.date.fromisoformat(f['date'])).days > 21: continue
         vids = list(f.get('vids') or [])
         if f.get('vid') and not vids: vids = [{'id': f['vid'], 'src': '?', 'len': 0}]
         have = {e['src'] for e in vids}
         if len(have) >= 2: continue
-        def add(chids, label, deep=300):
+        def add(chids, label, deep=100):
             for chid in chids:
                 if len({e['src'] for e in vids}) >= 2 and label == 'team': return
                 best = None
@@ -125,7 +127,7 @@ def second_pass(d, only, depth, everything=False):
                 if best and embed_ok(best[0]):
                     vids.append({'id': best[0], 'src': NICE.get(best[1]['ch'], best[1]['ch']), 'len': best[1]['len']}); got[label] = got.get(label, 0) + 1
         F.d_sport = sp
-        add(SRC[sp].get('extra_ids', []), 'universal', 600)  # big channels upload dozens of videos a day, so read deeper
+        add(SRC[sp].get('extra_ids', []), 'universal', 150)
         if len({e['src'] for e in vids}) < 2:
             add([teams.get(sp, {}).get(t) for t in (f['home'], f['away']) if teams.get(sp, {}).get(t)], 'team')
         if len(vids) > len(f.get('vids') or []):
@@ -135,11 +137,12 @@ def second_pass(d, only, depth, everything=False):
             if keep_ext: f['ext'] = keep_ext
             else: f.pop('ext', None)
     print('second sources added', got)
+    print('units spent on second sources', ytapi.UNITS - start)
 
 if __name__ == '__main__':
     data = sys.argv[1]; args = [a for a in sys.argv[2:] if not a.startswith('--')]
     only = args[0].split(',') if args else list(SRC)
-    depth = next((int(a.split('=')[1]) for a in sys.argv if a.startswith('--depth=')), 400)  # fast lane reads only the newest uploads
+    depth = next((int(a.split('=')[1]) for a in sys.argv if a.startswith('--depth=')), 200)  # fast lane reads only the newest uploads
     F.learn_espn_names()
     d = json.load(open(data)); print('removed (not real highlights):', audit(d)) if '--no-audit' not in sys.argv else None; pools = {s: load_pool(s, depth) for s in only}
     man = details(sorted({i for l in MANUAL.values() for i in l})) if MANUAL else {}
@@ -147,7 +150,7 @@ if __name__ == '__main__':
     cutoff = (datetime.date.today() - datetime.timedelta(days=14)).isoformat()  # older games with a video are left alone
     for f in d['fixtures']:
         if f['state'] != 'done' or f['sport'] not in only: continue
-        if f.get('vid') and (f['date'] < cutoff or depth < 400) and '--all' not in sys.argv: continue  # shallow (fast) reads only fill games with no video
+        if f.get('vid') and (f['date'] < cutoff or depth < 100) and '--all' not in sys.argv: continue  # shallow (fast) reads only fill games with no video
         hits = [(i, v) for i, v in pools[f['sport']].items() if match(v, f)]
         if not hits: hits = one_team_fallback(f, pools[f['sport']], d['fixtures'])
         keep = []
@@ -174,3 +177,4 @@ if __name__ == '__main__':
     if '--write' in sys.argv:
         d['updated'] = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
         json.dump(d, open(data, 'w'), ensure_ascii=False, indent=1); print('written')
+    print('YouTube units used by this step', ytapi.UNITS)

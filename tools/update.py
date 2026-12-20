@@ -3,7 +3,9 @@ never titles, teams, scores or results.  Usage: python3 -I tools/update.py data.
 Steps: 1 mark finished or postponed games, 2 add new NBA games, 3 link highlight videos (14-day window, no
 fallback), 4 re-rate. Needs env YOUTUBE_API_KEY."""
 import sys, os, re, json, subprocess, datetime, unicodedata, urllib.request
-FAST = '--fast' in sys.argv  # fast lane: only flips, new NBA games at night, videos (newest 50 uploads), ratings if a game finished
+FAST = '--fast' in sys.argv
+LITE = '--lite' in sys.argv  # test-branch pushes: cheap run (newest uploads only, no second-source search)
+SPORTS = next((a.split('=', 1)[1] for a in sys.argv if a.startswith('--sports=')), None)  # fast lane: only these leagues are due  # fast lane: only flips, new NBA games at night, videos (newest 50 uploads), ratings if a game finished
 here = os.path.dirname(os.path.abspath(__file__)); data = os.path.abspath(sys.argv[1])
 API = "https://site.api.espn.com/apis/site/v2/sports/"
 PATH = {'epl': 'soccer/eng.1', 'laliga': 'soccer/esp.1', 'ucl': 'soccer/uefa.champions', 'nba': 'basketball/nba', 'nfl': 'football/nfl'}
@@ -20,6 +22,8 @@ def slug(t):
 
 def run(*cmd, quiet=False):
     r = subprocess.run([sys.executable, '-I', *cmd], capture_output=True, text=True, cwd=here)
+    if r.returncode == 3 and 'collect_api' in cmd[0]:  # every YouTube key is out of quota: skip the video step, keep the rest
+        print('YouTube quota used up: video step skipped until 08:00 UK'); return ''
     if r.returncode:  # only the last line of the error is shown (error type, never data)
         last = (r.stderr.strip().splitlines() or [''])[-1][:160]
         sys.exit(f"step failed: {os.path.basename(cmd[0])} (exit {r.returncode}) {last}")
@@ -64,7 +68,11 @@ nba_out = '' if NIGHT else run(os.path.join(here, 'build_nba.py'), data, (et - d
 print(nba_out or 'NBA step skipped')
 
 # 3. highlights, 4. ratings (score.py prints drama figures, so its output is discarded)
-out = run(os.path.join(here, 'collect_api.py'), data, '--write', *(['--depth=50'] if FAST else []))
+cflags = ['--depth=50', '--no-second'] if (FAST or LITE) else []
+if FAST and SPORTS == '': out = ''; print('no league due: YouTube not called')  # fast lane with only the overnight NBA window
+else: out = run(os.path.join(here, 'collect_api.py'), data, *([SPORTS] if FAST and SPORTS else []), '--write', *cflags)
+for l in out.splitlines():
+    if l.startswith(('YouTube units', 'units spent', 'second sources')): print(l)  # counts only
 flags = [l.split()[1] for l in out.splitlines() if re.match(r'^[a-z]+-\d{4}-\d\d-\d\d-', l)]
 now = datetime.datetime.now(datetime.timezone.utc)
 late = [f['id'] for f in json.load(open(data))['fixtures'] if f['state'] == 'done' and not f.get('vid') and f.get('ko')

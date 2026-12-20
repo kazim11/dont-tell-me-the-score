@@ -44,17 +44,20 @@ jobs:
             echo "run=true" >> "$GITHUB_OUTPUT"
           fi
       - name: Matching test (every link must still match its game)
-        if: github.event_name == 'push'
+        if: github.event_name == 'workflow_dispatch'
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          YOUTUBE_API_KEY_2: ${{ secrets.YOUTUBE_API_KEY_2 }}
         run: python3 -I tools/test_matching.py data.json
       - name: Update data.json
         if: steps.mode.outputs.run == 'true'
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          YOUTUBE_API_KEY_2: ${{ secrets.YOUTUBE_API_KEY_2 }}
         run: |
           cp data.json /tmp/old.json
-          python3 -I tools/update.py data.json ${{ steps.mode.outputs.fast }}
+          LITE=""; [ "${{ github.event_name }}" = "push" ] && LITE="--lite"
+          python3 -I tools/update.py data.json ${{ steps.mode.outputs.fast }} ${{ steps.mode.outputs.fast && format('--sports={0}', steps.mode.outputs.sports) || '' }} $LITE
       - name: Safety check
         if: steps.mode.outputs.run == 'true'
         run: python3 -I tools/validate.py /tmp/old.json data.json
