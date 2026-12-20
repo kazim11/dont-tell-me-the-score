@@ -14,6 +14,9 @@
 <script>try{const t=JSON.parse(localStorage.getItem("sfh-theme")||"null");document.documentElement.dataset.theme=t||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark")}catch(e){}</script>
 <meta name="claude:search" content="Don't Tell Me the Score: a personal app-style page for watching La Liga and NBA highlights without seeing scores. Grouped fixture lists by day, team crests, a built-in player that hides titles and thumbnails, warm dark editorial look with serif headlines and brass accents.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://www.youtube.com">
+<link rel="dns-prefetch" href="https://i.ytimg.com">
+<link rel="preload" href="https://www.youtube.com/iframe_api" as="script">
 
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=Newsreader:ital,wght@1,500&display=swap" rel="stylesheet">
 <style>
@@ -268,7 +271,7 @@ footer p{margin:6px 0}.vtag{display:block;font:500 11px/1 "Space Mono",ui-monosp
  body.dock #src button{flex:none;flex-direction:row;align-items:center;padding:10px 6px 10px 16px;gap:16px}
  body.dock #src button b,body.dock #src .xt b{font-size:14px}
  body.dock #src button span{font:400 16px "Space Grotesk",system-ui,sans-serif;color:var(--ink);white-space:nowrap}
- body.dock #src .xt{flex-direction:row;align-items:baseline;flex-wrap:wrap;gap:2px 16px;padding:10px 16px}body.dock #src .xt span{font:400 16px "Space Grotesk",system-ui,sans-serif;color:var(--ink)}
+ body.dock #src .xt{padding:10px 16px}body.dock #src .xtx{flex-direction:row;align-items:baseline;flex-wrap:wrap;gap:2px 16px}body.dock #src .xt span{font:400 16px "Space Grotesk",system-ui,sans-serif;color:var(--ink)}
  body.dock #pinfo{display:block;padding:10px 32px 40px}
  #split{display:none}
  body.dock #split{display:block;position:fixed;top:61px;bottom:0;left:var(--lw,40%);width:16px;margin-left:-8px;z-index:5;cursor:col-resize;touch-action:none}
@@ -380,7 +383,7 @@ body.dock #pl.on::before{content:"";position:absolute;left:-1px;top:0;bottom:0;w
 #src button{flex:1;min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:1px;min-height:44px;padding:6px 8px 6px 14px;border-radius:12px;border:0;background:none;color:var(--ink);cursor:pointer;text-align:left;transition:color .3s}
 #src .xt{flex:1;display:flex;flex-direction:column;gap:2px;padding:10px 14px;color:inherit;text-decoration:none;border-radius:12px}
 #src .xl{flex:none;display:grid;place-items:center;width:40px;color:var(--faint);border-radius:0 12px 12px 0;transition:color .3s}
-#src .xl svg{width:15px;height:15px}
+#src .xl svg,#src .xt>svg{width:15px;height:15px}#src .xt>svg{flex:none;align-self:center;color:var(--faint)}#src .xt{flex-direction:row;align-items:center;gap:10px}#src .xtx{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}#src .xt:hover>svg,#src .xt:focus-visible>svg{color:var(--gold)}
 #src .xl:hover,#src .xl:focus-visible{color:var(--gold)}
 #src button b,#src .xt b{font-size:13px;font-weight:600}
 #src button span,#src .xt span{font-size:11.5px;color:var(--mute)}
@@ -458,8 +461,9 @@ body:not(.dock) #pl{--ink:#eee4d3;--mute:#a3957f;--faint:#6f6354;--line:rgba(214
  body.pin #pc{display:none}
  body.pin #src{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;padding:6px 12px 10px;max-width:none;margin:0;scrollbar-width:none}
  body.pin #src::-webkit-scrollbar{display:none}
- body.pin #src .lab,body.pin #src .xl{display:none}
+ body.pin #src .lab{display:none}
  body.pin #src .srow{flex:none}
+ body.pin #src .srow:has(.xt){max-width:min(78vw,300px)}
  body.pin #src button{min-height:40px;padding:4px 14px}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
@@ -722,7 +726,7 @@ dialog#ytw{max-width:min(420px,calc(100vw - 32px));padding:22px 22px 18px;border
 <main id="out"></main>
 </div>
 <footer>
-<details id="chg"><summary>Version <span id="ver">1.23.17</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.24.0</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
@@ -990,12 +994,13 @@ let refocus=false;try{api()}catch(e){}let lastLoad=Date.now();const reload=()=>{
 let player=null,apiReady=null,cur=null,playing=false,curVid=null;
 const vidsOf=f=>f.vids?.length?[...f.vids].sort((a,b)=>(b.len||0)-(a.len||0)):[{id:f.vid,src:'',len:0}];
 const srcPref=LS('sfh-src')||{};
+const XI='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></svg>';
 const pickVid=f=>{const v=vidsOf(f);return(v.find(e=>e.src&&e.src===srcPref[f.sport])||v[0]).id};
 function drawSrc(){const v=vidsOf(cur).filter(e=>e.id),el=$('src'),ext=cur.ext||[];el.hidden=(!v.length||!v[0].id)&&!ext.length;el.classList.toggle('one',v.length<2);
  el.innerHTML='<div class="lab">Choose highlights</div>'+v.map(e=>{const m=e.len?Math.round(e.len/60)+' min':'';const meta=[m,e.lang==='es'?'Spanish':''].filter(Boolean).join(' · ');
   const url='https://www.youtube.com/watch?v='+encodeURIComponent(e.id);
-  return `<div class="srow${e.id===curVid?' on':''}" role="presentation"><button role="radio" aria-checked="${e.id===curVid}" data-v="${esc(e.id)}"><b>${esc(e.src||'Highlights')}</b>${meta?`<span>${meta}</span>`:''}</button><a class="xl" data-yt="open" href="${url}" target="_blank" rel="noopener" aria-label="Open on YouTube" title="Open on YouTube. May show spoilers"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></svg></a></div>`}).join('')+ext.map(x=>`<div class="srow"><a class="xt"${x.src==='YouTube'?' data-yt="1"':''} href="${esc(x.url)}" target="_blank" rel="noopener"><b>${esc(x.src)}</b><span>${x.len?Math.round(x.len/60)+' min · ':''}${x.src==='YouTube'?'The channel does not allow embedding, so this opens YouTube in a new tab. It may show spoilers':'Opens in a new tab. Not played here'}</span></a></div>`).join('')}
-$('src').addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(!b||b.dataset.v===curVid)return;curVid=b.dataset.v;
+  return `<div class="srow${e.id===curVid?' on':''}" role="presentation"><button role="radio" aria-checked="${e.id===curVid}" data-v="${esc(e.id)}"><b>${esc(e.src||'Highlights')}</b>${meta?`<span>${meta}</span>`:''}</button><a class="xl" data-yt="open" href="${url}" target="_blank" rel="noopener" aria-label="Open on YouTube" title="Open on YouTube. May show spoilers">${XI}</a></div>`}).join('')+ext.map(x=>{const yt=x.src==='YouTube';return `<div class="srow"><a class="xt" data-yt="${yt?'1':'x'}" data-site="${esc(x.src)}" href="${esc(x.url)}" target="_blank" rel="noopener" aria-label="Open ${esc(x.src)}" title="Opens ${esc(x.src)} in a new tab. May show spoilers"><span class="xtx"><b>${esc(x.src)}</b><span>${x.len?Math.round(x.len/60)+' min · ':''}${yt?'The channel does not allow embedding, so this opens YouTube in a new tab. It may show spoilers':'Opens in a new tab. Not played here'}</span></span>${XI}</a></div>`}).join('')}
+$('src').addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(!b||b.dataset.v===curVid)return;curVid=b.dataset.v;hasVid=false;
  blocked=false;const e2=vidsOf(cur).find(x=>x.id===curVid);if(e2?.src){srcPref[cur.sport]=e2.src;LS('sfh-src',srcPref)}
  drawSrc();if(pReady)go(true);else cover(true,'Tap to play')});
 const api=()=>apiReady??=new Promise(res=>{window.onYouTubeIframeAPIReady=()=>{tm.api=performance.now();res()};const s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';document.head.appendChild(s)});
@@ -1081,12 +1086,12 @@ async function openPlayer(id){cur=fx.find(f=>f.id===id);if(!cur)return;tm.start(
  cover(true,'Loading the player…');
  const ok=await Promise.race([api().then(()=>1),new Promise(r=>setTimeout(()=>r(0),8000))]);
  if(!ok){cover(true,location.protocol==='https:'&&!/claude/.test(location.host)?"YouTube didn't load. Check your connection or any content blocker, then reopen this game.":"Videos can't play in this preview. They will once the app is live.");return}
- mkPlayer();watchBuild()}
+ mkPlayer(curVid);watchBuild()}
 // If the player never gets ready (for example it was built early and the browser held it back), rebuild it once, visibly
 function watchBuild(){setTimeout(()=>{if(pReady||!$('pl').classList.contains('on')||!player)return;try{player.destroy()}catch(e){}player=null;hasVid=false;if(!$('yt')){const d=document.createElement('div');d.id='yt';$('box').prepend(d)}mkPlayer()},6000)}
 const wantCtl=()=>1;let ctlMode=1;
 function mkPlayer(vid){if(player)return;ctlMode=wantCtl();muted=!soundOn;hasVid=!!vid;player=new YT.Player('yt',{host:ytHost(),...(vid?{videoId:vid}:{}),
-  playerVars:{autoplay:vid?1:0,mute:soundOn?0:1,controls:wantCtl(),fs:innerWidth<1100?1:0,rel:0,iv_load_policy:3,modestbranding:1,playsinline:1,cc_load_policy:0,origin:location.origin,widget_referrer:location.href},
+  playerVars:{autoplay:0,mute:soundOn?0:1,controls:wantCtl(),fs:innerWidth<1100?1:0,rel:0,iv_load_policy:3,modestbranding:1,playsinline:1,cc_load_policy:0,origin:location.origin,widget_referrer:location.href},
   events:{onReady:()=>{pReady=true;tm.m('Player ready');noCC();watchTail();if(want)go();else if(curVid)cover(true,'Tap to play')},
    onAutoplayBlocked:()=>{if(want||tried)muteStart()},
    onError:e=>failed(e.data),
@@ -1110,7 +1115,7 @@ function muteStart(){clearTimeout(kick);if(playing)return;if(!muted){muted=true;
  kick=setTimeout(()=>{if(!playing)cover(true,"It won't start. Tap to try again")},6000)}
 function toggle(){if(!player||blocked)return;if(playing)player.pauseVideo();else if(pReady&&player.getPlayerState?.()===2)player.playVideo();else go()}
 $('cover').addEventListener('click',toggle);
-$('nxt').addEventListener('click',e=>{e.stopPropagation();const n=nextSrc();if(!n)return;blocked=false;curVid=n;drawSrc();if(pReady)go(true);else cover(true,'Tap to play')});
+$('nxt').addEventListener('click',e=>{e.stopPropagation();const n=nextSrc();if(!n)return;blocked=false;curVid=n;hasVid=false;drawSrc();if(pReady)go(true);else cover(true,'Tap to play')});
 let hintT=0;const SPH='<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/>',SP_ON=SPH+'<path d="M15.5 9a4 4 0 0 1 0 6"/></svg>',SP_OFF=SPH+'<path d="M16 9.5l5 5M21 9.5l-5 5"/></svg>';
 function drawSnd(){const b=$('snd');b.innerHTML=muted?SP_OFF:SP_ON;b.setAttribute('aria-label',muted?'Unmute':'Mute');b.classList.toggle('on',!muted);b.setAttribute('aria-pressed',String(!muted));clearTimeout(hintT);b.classList.toggle('hint',muted);$('sndPill').hidden=!muted;if(muted)hintT=setTimeout(()=>b.classList.remove('hint'),7000)}
 $('sndPill').addEventListener('click',()=>$('snd').click());
@@ -1157,11 +1162,11 @@ document.getElementById('chg').addEventListener('toggle',function(e){const b=doc
 
 /* Warning before any external YouTube link: embedding was not allowed, and YouTube's page may show spoilers */
 addEventListener('DOMContentLoaded',()=>{let ytUrl='';const w=document.getElementById('ytw');
-document.addEventListener('click',e=>{const a=e.target.closest('a[data-yt]');if(!a)return;e.preventDefault();ytUrl=a.href;document.getElementById('ytwP').textContent=(a.dataset.yt==='1'?'The channel does not allow this video to play inside the app, so it opens on YouTube in a new tab. ':'This opens YouTube in a new tab. ')+"YouTube's page can show the title, comments and other videos, which may give away the result.";if(w.showModal)w.showModal();else if(confirm('Embedding is not allowed by the channel. This opens YouTube, which may show spoilers. Continue?'))window.open(ytUrl,'_blank','noopener')});
+document.addEventListener('click',e=>{const a=e.target.closest('a[data-yt]');if(!a)return;e.preventDefault();ytUrl=a.href;document.getElementById('ytwP').textContent=(a.dataset.yt==='x'?'This opens '+(a.dataset.site||'another site')+' in a new tab. ':a.dataset.yt==='1'?'The channel does not allow this video to play inside the app, so it opens on YouTube in a new tab. ':'This opens YouTube in a new tab. ')+(a.dataset.yt==='x'?'That page can show titles, scores and other videos, which may give away the result.':"YouTube's page can show the title, comments and other videos, which may give away the result.");if(w.showModal)w.showModal();else if(confirm('Embedding is not allowed by the channel. This opens YouTube, which may show spoilers. Continue?'))window.open(ytUrl,'_blank','noopener')});
 document.getElementById('ytc').addEventListener('click',()=>w.close());
 document.getElementById('ytg').addEventListener('click',()=>{w.close();window.open(ytUrl,'_blank','noopener')});
 w.addEventListener('click',e=>{if(e.target===w)w.close()})});
 </script>
-<dialog id="ytw" aria-labelledby="ytwT"><h2 id="ytwT">Opens YouTube, may show spoilers</h2><p id="ytwP"></p><div class="yb"><button type="button" id="ytc">Cancel</button><button type="button" class="go" id="ytg">Continue to YouTube</button></div></dialog>
+<dialog id="ytw" aria-labelledby="ytwT"><h2 id="ytwT">Opens another site, may show spoilers</h2><p id="ytwP"></p><div class="yb"><button type="button" id="ytc">Cancel</button><button type="button" class="go" id="ytg">Continue to YouTube</button></div></dialog>
 </body>
 </html>
