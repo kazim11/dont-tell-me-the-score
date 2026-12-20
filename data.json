@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:00:26Z",
+ "updated": "2026-12-20T00:14:40Z",
  "sports": [
   {
    "key": "laliga",
@@ -120,8 +120,13 @@
    "rating": 4,
    "story": "Barcelona visit La Rosaleda as leaders. Table: Málaga are bottom on 5 points, while Barcelona top the league on 45. The biggest gap in the division, first against last. Head-to-head: Last 5 meetings, Málaga won 1, Barcelona won 3, 1 draw. Most recent, March 2018: Barcelona won.",
    "score": 8.9,
-   "vid": "HsNS4223-gg",
+   "vid": "HdUsfRUMlrU",
    "vids": [
+    {
+     "id": "HdUsfRUMlrU",
+     "src": "ESPN UK",
+     "len": 552
+    },
     {
      "id": "HsNS4223-gg",
      "src": "Premier Sports",
@@ -145,8 +150,14 @@
    "story": "Racing Santander, one of the ten founding clubs of La Liga, travel to the Benito Villamarín. Table: Betis are 4th on 30 points, holding a Champions League place, and Racing are 10th on 20. Head-to-head: Last 5 meetings, Real Betis won 4, 1 draw. Most recent, December 2018: Real Betis won.",
    "score": 4.6,
    "ko": "2026-12-12T20:00:00Z",
-   "vids": [],
-   "vid": ""
+   "vids": [
+    {
+     "id": "EmHkSM6SlKk",
+     "src": "ESPN UK",
+     "len": 511
+    }
+   ],
+   "vid": "EmHkSM6SlKk"
   },
   {
    "sport": "laliga",
@@ -371,8 +382,14 @@
    "num": 4,
    "season": "2026-27",
    "story": "Saturday night under the lights at Spotify Camp Nou. Lamine Yamal leads the hosts, while Real Sociedad bring Mikel Oyarzabal, who scored Spain's winner in the Euro 2024 final. Table: Barcelona lead on 48 points from 17 games, eight clear of Real Madrid, and have won their last five in all competitions. Real Sociedad are 6th on 25. Head-to-head: Last 5 meetings, Barcelona won 3, Real Sociedad won 2. Most recent, January 2026: Real Sociedad won.",
-   "vids": [],
-   "vid": "",
+   "vids": [
+    {
+     "id": "mW3jn8k9kRQ",
+     "src": "ESPN UK",
+     "len": 653
+    }
+   ],
+   "vid": "mW3jn8k9kRQ",
    "rating": 3,
    "score": 6.5
   },
