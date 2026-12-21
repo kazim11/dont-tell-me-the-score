@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:41:03Z",
+ "updated": "2026-12-21T15:47:37Z",
  "sports": [
   {
    "key": "laliga",
@@ -578,8 +578,21 @@
    "num": 8,
    "season": "2026-27",
    "story": "Getafe's Coliseum sits in the southern suburbs of Madrid. Levante, the other club in Valencia, make the trip inland. Table: a relegation six-pointer. Levante are 17th on 13 points, and Getafe are in the bottom three. Head-to-head: Last 5 meetings, Getafe won 1, Levante won 2, 2 drawn. Most recent, April 2026: Levante won.",
-   "vids": [],
-   "vid": "",
+   "vids": [
+    {
+     "id": "akqTYW4B_-Y",
+     "src": "Getafe C.F.",
+     "len": 301,
+     "pub": "2026-12-21T12:29:57Z"
+    },
+    {
+     "id": "a81ff0mfamk",
+     "src": "Levante UD",
+     "len": 180,
+     "pub": "2026-12-21T08:48:16Z"
+    }
+   ],
+   "vid": "akqTYW4B_-Y",
    "rating": 3,
    "score": 6.0
   },
@@ -5462,14 +5475,7 @@
    "story": "Minnesota Vikings visit Gillette Stadium. Records before kick-off: New England Patriots 7-5 and Minnesota Vikings 9-3.",
    "vids": [],
    "rating": 4,
-   "score": 8.3,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=79_H9Smw_rM",
-     "len": 722
-    }
-   ]
+   "score": 8.3
   },
   {
    "id": "nfl-2026-12-13-cincinnati-bengals",
@@ -5486,14 +5492,7 @@
    "story": "Kansas City Chiefs visit Paycor Stadium. Records before kick-off: Cincinnati Bengals 8-4 and Kansas City Chiefs 9-3.",
    "vids": [],
    "rating": 3,
-   "score": 7.4,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=iV5xpvlL5TA",
-     "len": 932
-    }
-   ]
+   "score": 7.4
   },
   {
    "id": "nfl-2026-12-13-cleveland-browns",
@@ -5510,14 +5509,7 @@
    "story": "Atlanta Falcons visit Huntington Bank Field. Records before kick-off: Cleveland Browns 7-5 and Atlanta Falcons 3-9.",
    "vids": [],
    "rating": 1,
-   "score": 2.0,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=cQYWD4QweFY",
-     "len": 783
-    }
-   ]
+   "score": 2.0
   },
   {
    "id": "nfl-2026-12-13-detroit-lions",
@@ -5534,14 +5526,7 @@
    "story": "Tennessee Titans visit Ford Field. Records before kick-off: Detroit Lions 9-3 and Tennessee Titans 2-10.",
    "vids": [],
    "rating": 2,
-   "score": 5.5,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=RgB7X4e9k64",
-     "len": 845
-    }
-   ]
+   "score": 5.5
   },
   {
    "id": "nfl-2026-12-13-miami-dolphins",
@@ -5558,14 +5543,7 @@
    "story": "Chicago Bears visit Hard Rock Stadium. Records before kick-off: Miami Dolphins 1-11 and Chicago Bears 10-2.",
    "vids": [],
    "rating": 2,
-   "score": 5.4,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=zYtbvkhUhps",
-     "len": 919
-    }
-   ]
+   "score": 5.4
   },
   {
    "id": "nfl-2026-12-13-new-york-jets",
@@ -5582,14 +5560,7 @@
    "story": "Denver Broncos visit MetLife Stadium. Records before kick-off: New York Jets 4-8 and Denver Broncos 9-3.",
    "vids": [],
    "rating": 3,
-   "score": 7.9,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=jQQeI2wZGxA",
-     "len": 1087
-    }
-   ]
+   "score": 7.9
   },
   {
    "id": "nfl-2026-12-13-philadelphia-eagles",
@@ -5606,14 +5577,7 @@
    "story": "Indianapolis Colts visit Lincoln Financial Field. Records before kick-off: Philadelphia Eagles 4-8 and Indianapolis Colts 3-9.",
    "vids": [],
    "rating": 1,
-   "score": 2.3,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=G7zDEdu1aeo",
-     "len": 764
-    }
-   ]
+   "score": 2.3
   },
   {
    "id": "nfl-2026-12-13-washington-commanders",
@@ -5630,14 +5594,7 @@
    "story": "Houston Texans visit Northwest Stadium. Records before kick-off: Washington Commanders 5-6-1 and Houston Texans 5-7.",
    "vids": [],
    "rating": 3,
-   "score": 6.8,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=VXcRodg7YOE",
-     "len": 993
-    }
-   ]
+   "score": 6.8
   },
   {
    "id": "nfl-2026-12-13-carolina-panthers",
@@ -5654,14 +5611,7 @@
    "story": "New Orleans Saints visit Bank of America Stadium. Records before kick-off: Carolina Panthers 6-6 and New Orleans Saints 3-9.",
    "vids": [],
    "rating": 2,
-   "score": 4.8,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=VaFE-c6bhEA",
-     "len": 971
-    }
-   ]
+   "score": 4.8
   },
   {
    "id": "nfl-2026-12-13-baltimore-ravens",
@@ -5678,14 +5628,7 @@
    "story": "Tampa Bay Buccaneers visit M&T Bank Stadium. Records before kick-off: Baltimore Ravens 4-8 and Tampa Bay Buccaneers 4-8.",
    "vids": [],
    "rating": 3,
-   "score": 7.3,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=AMUhLubvI1o",
-     "len": 895
-    }
-   ]
+   "score": 7.3
   },
   {
    "id": "nfl-2026-12-13-las-vegas-raiders",
@@ -5702,14 +5645,7 @@
    "story": "Los Angeles Chargers visit Allegiant Stadium. Records before kick-off: Las Vegas Raiders 5-7 and Los Angeles Chargers 1-11.",
    "vids": [],
    "rating": 2,
-   "score": 4.3,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=nE0Zjrwqof4",
-     "len": 896
-    }
-   ]
+   "score": 4.3
   },
   {
    "id": "nfl-2026-12-13-san-francisco-49ers",
@@ -5726,14 +5662,7 @@
    "story": "Los Angeles Rams visit Levi's Stadium. Records before kick-off: San Francisco 49ers 11-1 and Los Angeles Rams 7-5.",
    "vids": [],
    "rating": 2,
-   "score": 5.8,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=zxG1F_ojnfU",
-     "len": 780
-    }
-   ]
+   "score": 5.8
   },
   {
    "id": "nfl-2026-12-13-seattle-seahawks",
@@ -5750,14 +5679,7 @@
    "story": "New York Giants visit Lumen Field. Records before kick-off: Seattle Seahawks 7-5 and New York Giants 7-4-1.",
    "vids": [],
    "rating": 1,
-   "score": 3.4,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=KFD5SqnV2Aw",
-     "len": 746
-    }
-   ]
+   "score": 3.4
   },
   {
    "id": "nfl-2026-12-13-green-bay-packers",
@@ -5774,14 +5696,7 @@
    "story": "Buffalo Bills visit Lambeau Field. Records before kick-off: Green Bay Packers 7-5 and Buffalo Bills 10-2.",
    "vids": [],
    "rating": 5,
-   "score": 9.7,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=sQO1lJJYIYc",
-     "len": 1202
-    }
-   ]
+   "score": 9.7
   },
   {
    "id": "nfl-2026-12-14-jacksonville-jaguars",
@@ -5798,14 +5713,7 @@
    "story": "Pittsburgh Steelers visit EverBank Stadium. Records before kick-off: Jacksonville Jaguars 8-4 and Pittsburgh Steelers 8-4.",
    "vids": [],
    "rating": 3,
-   "score": 7.2,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=6G8pZ_RmFJI",
-     "len": 694
-    }
-   ]
+   "score": 7.2
   },
   {
    "id": "nfl-2026-12-17-los-angeles-chargers",
@@ -9079,10 +8987,10 @@
      "pub": "2026-12-20T22:08:13Z"
     },
     {
-     "id": "md9r57AJI7g",
-     "src": "Real Madrid",
-     "len": 186,
-     "pub": "2026-12-20T22:40:03Z"
+     "id": "nb_sMHQ9xt4",
+     "src": "Sky Sports Football",
+     "len": 125,
+     "pub": "2026-12-21T07:18:30Z"
     }
    ],
    "rating": 2,
@@ -14172,14 +14080,7 @@
    "story": "Dallas Cowboys visit Lumen Field. Records before kick-off: Seattle Seahawks 6-5 and Dallas Cowboys 5-7.",
    "vids": [],
    "rating": 1,
-   "score": 3.3,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=Oic-NnPrJcU",
-     "len": 714
-    }
-   ]
+   "score": 3.3
   }
  ],
  "teams": {
@@ -15099,6 +15000,34 @@
    "nfl-2026-12-20-los-angeles-rams": [
     -14,
     "NFL"
+   ],
+   "laliga-2026-12-20-getafe": [
+    803,
+    "Levante UD"
+   ],
+   "nba-2026-12-20-atlanta-hawks": [
+    56,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-20-new-orleans-pelicans": [
+    25,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-20-boston-celtics": [
+    57,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-20-milwaukee-bucks": [
+    -7,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-20-la-clippers": [
+    28,
+    "Gametime Highlights"
+   ],
+   "nfl-2026-12-20-minnesota-vikings": [
+    -4,
+    "NFL"
    ]
   },
   "epl": {
@@ -15114,10 +15043,10 @@
    }
   },
   "laliga": {
-   "min": 28,
+   "min": 31,
    "p25": 16,
-   "p75": 65,
-   "n": 19,
+   "p75": 156,
+   "n": 20,
    "src": {
     "Premier Sports": {
      "min": 34,
@@ -15134,34 +15063,38 @@
     "RC Celta": {
      "min": 27,
      "n": 1
+    },
+    "Levante UD": {
+     "min": 803,
+     "n": 1
     }
    }
   },
   "nba": {
-   "min": 34,
+   "min": 33,
    "p25": 20,
-   "p75": 45,
-   "n": 94,
+   "p75": 46,
+   "n": 99,
    "src": {
     "Gametime Highlights": {
-     "min": 34,
-     "n": 94
+     "min": 33,
+     "n": 99
     }
    }
   },
   "nfl": {
    "min": 60,
-   "p25": 11,
+   "p25": -4,
    "p75": 30,
-   "n": 6,
+   "n": 7,
    "src": {
     "NFL": {
-     "min": 13,
-     "n": 6
+     "min": 11,
+     "n": 7
     }
    },
    "est": true,
-   "med": 13
+   "med": 11
   },
   "ucl": {
    "min": 21,
