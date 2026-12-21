@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T02:30:29Z",
+ "updated": "2026-12-21T02:41:29Z",
  "sports": [
   {
    "key": "laliga",
@@ -2204,23 +2204,23 @@
    "away": "Tottenham Hotspur",
    "comp": "Premier League",
    "state": "done",
-   "vid": "igv4Hx12bVk",
+   "vid": "hTmFH5x741k",
    "season": "2026-27",
    "week": 16,
    "story": "Tottenham Hotspur visit Anfield. Table: Liverpool are 4th on 26 points and Tottenham Hotspur are 12th on 20. Head-to-head: Last 5 meetings, Liverpool won 4, 1 draw. Most recent, September 2026: Liverpool won.",
    "num": 5,
    "vids": [
     {
+     "id": "hTmFH5x741k",
+     "src": "Liverpool FC",
+     "len": 600,
+     "pub": "2026-12-21T00:00:16Z"
+    },
+    {
      "id": "igv4Hx12bVk",
      "src": "Sky Sports Premier League",
      "len": 200,
      "pub": "2026-12-19T19:48:02Z"
-    },
-    {
-     "id": "A4GTbfMFN2w",
-     "src": "Liverpool FC",
-     "len": 120,
-     "pub": "2026-12-19T22:00:02Z"
     }
    ],
    "rating": 5,
@@ -2253,6 +2253,12 @@
      "src": "Sky Sports Premier League",
      "len": 183,
      "pub": "2026-12-20T16:14:38Z"
+    },
+    {
+     "id": "Tp4xTWFcYgs",
+     "src": "Ipswich Town FC",
+     "len": 121,
+     "pub": "2026-12-21T00:00:04Z"
     }
    ],
    "rating": 2,
@@ -5701,14 +5707,7 @@
    "story": "Pittsburgh Steelers visit EverBank Stadium. Records before kick-off: Jacksonville Jaguars 8-4 and Pittsburgh Steelers 8-4.",
    "vids": [],
    "rating": 3,
-   "score": 7.2,
-   "ext": [
-    {
-     "src": "YouTube",
-     "url": "https://www.youtube.com/watch?v=6G8pZ_RmFJI",
-     "len": 694
-    }
-   ]
+   "score": 7.2
   },
   {
    "id": "nfl-2026-12-17-los-angeles-chargers",
@@ -8616,10 +8615,17 @@
    "away": "Utah Jazz",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "rkb-QS_HI1k",
    "season": "2026-27",
    "story": "Utah Jazz visit Cleveland Cavaliers. Records before tip-off: Cleveland Cavaliers 11-17 and Utah Jazz 7-22. Head-to-head: First meeting of the season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "rkb-QS_HI1k",
+     "src": "Gametime Highlights",
+     "len": 590,
+     "pub": "2026-12-21T02:31:42Z"
+    }
+   ],
    "rating": 3,
    "score": 6.8
   },
@@ -8923,6 +8929,12 @@
      "src": "Premier Sports",
      "len": 429,
      "pub": "2026-12-20T22:08:13Z"
+    },
+    {
+     "id": "md9r57AJI7g",
+     "src": "Real Madrid",
+     "len": 186,
+     "pub": "2026-12-20T22:40:03Z"
     }
    ],
    "rating": 2,
@@ -14816,6 +14828,38 @@
    "nfl-2026-12-20-carolina-panthers": [
     30,
     "NFL"
+   ],
+   "nba-2026-12-20-brooklyn-nets": [
+    99,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-20-toronto-raptors": [
+    32,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-20-memphis-grizzlies": [
+    54,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-20-cleveland-cavaliers": [
+    57,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-20-miami-heat": [
+    50,
+    "Gametime Highlights"
+   ],
+   "nfl-2026-12-20-arizona-cardinals": [
+    11,
+    "NFL"
+   ],
+   "nfl-2026-12-20-las-vegas-raiders": [
+    11,
+    "NFL"
+   ],
+   "nfl-2026-12-20-los-angeles-rams": [
+    -14,
+    "NFL"
    ]
   },
   "epl": {
@@ -14855,30 +14899,30 @@
    }
   },
   "nba": {
-   "min": 33,
-   "p25": 19,
-   "p75": 43,
-   "n": 89,
+   "min": 34,
+   "p25": 20,
+   "p75": 45,
+   "n": 94,
    "src": {
     "Gametime Highlights": {
-     "min": 33,
-     "n": 89
+     "min": 34,
+     "n": 94
     }
    }
   },
   "nfl": {
    "min": 60,
-   "p25": 15,
-   "p75": 34,
-   "n": 3,
+   "p25": 11,
+   "p75": 30,
+   "n": 6,
    "src": {
     "NFL": {
-     "min": 30,
-     "n": 3
+     "min": 13,
+     "n": 6
     }
    },
    "est": true,
-   "med": 30
+   "med": 13
   },
   "ucl": {
    "min": 21,
