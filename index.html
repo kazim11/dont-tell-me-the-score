@@ -943,7 +943,7 @@ if(window.animOn)document.querySelectorAll('style').forEach(t=>{t.textContent=t.
 </div>
 <footer>
 <details><summary>Animations</summary><p><label class="sw"><input type="checkbox" id="animOn" role="switch">Always play animations</label></p><p id="animNote"></p></details>
-<details id="chg"><summary>Version <span id="ver">1.35.13</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.35.14</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
@@ -1291,7 +1291,7 @@ $('src').addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(!b
  blocked=false;const e2=vidsOf(cur).find(x=>x.id===curVid);if(e2?.src){srcPref[cur.sport]=e2.src;LS('sfh-src',srcPref)}
  drawSrc();if(pReady){if(TAP)armTap();else go(true)}else cover(true,'Tap to play')});
 const api=()=>apiReady??=new Promise(res=>{window.onYouTubeIframeAPIReady=()=>{tm.api=performance.now();res()};const s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';document.head.appendChild(s)});
-const cover=(on,msg)=>{$('cover').classList.remove('thru','ready');$('coverX').hidden=true;$('cover').classList.toggle('off',!on);$('cover').classList.remove('err');if(msg){$('coverMsg').textContent=msg;$('nxt').hidden=true;$('cover').classList.toggle('busy',/^(Loading|Starting)/.test(msg))}};
+const cover=(on,msg)=>{if(msg&&cur&&isExt(cur)&&$('pl').classList.contains('on')&&!/needs to open/.test(msg))return;  /* external-only game: nothing else may overwrite its message */$('cover').classList.remove('thru','ready');$('coverX').hidden=true;$('cover').classList.toggle('off',!on);$('cover').classList.remove('err');if(msg){$('coverMsg').textContent=msg;$('nxt').hidden=true;$('cover').classList.toggle('busy',/^(Loading|Starting)/.test(msg))}};
 // Once the page is idle, load YouTube's player script (as bare.html does). The player itself is built when Watch is pressed, with the pane already visible.
 (window.requestIdleCallback||(f=>setTimeout(f,1500)))(()=>{api()},{timeout:4000});
 // Timings (switched off on the live site). Records stages from pressing Watch to the video playing. No titles, scores or results.
@@ -1344,7 +1344,8 @@ $('pinfo').addEventListener('click',e=>{const p=e.target.closest('[data-play]');
  const v=e.target.closest('[data-rv]');if(v){showT.add(v.dataset.rv);render()}});
 function nextSrc(){const v=vidsOf(cur),i=v.findIndex(e=>e.id===curVid);return v[i+1]?.id||null}
 let blocked=false;
-function failed(code){if(!cur||!$('pl').classList.contains('on')){cuedId=null;cueFresh=false;hasVid=false;return}  /* error from the hidden warm-up player: forget the cued video, load on tap instead */
+function failed(code){if(cur&&isExt(cur)&&$('pl').classList.contains('on'))return;  /* external-only game: keep its "opens on YouTube" message, a stray player error must not replace it */
+ if(!cur||!$('pl').classList.contains('on')){cuedId=null;cueFresh=false;hasVid=false;return}  /* error from the hidden warm-up player: forget the cued video, load on tap instead */
  clearTimeout(kick);want=false;blocked=true;const n=nextSrc(),why=ERR[code]||'YouTube refused it';console.warn('YouTube error',code,curVid);
  cover(true,`This video can't be played here: ${why} (error ${code}). ${code===150||code===101?'The channel does not allow embedding. Use the arrow icon beside the source below to open it on YouTube (it may show spoilers).':''}${vidsOf(cur).length>1?' You can also choose another source below'+(n?', or try the next one':'')+'.':''}`);
  $('cover').classList.add('err');$('nxt').hidden=!n}
