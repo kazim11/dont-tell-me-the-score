@@ -54,12 +54,15 @@ def football(sport, fx, today):
         rows.append((f, stakes, g(sh) + g(sa), form_ppg(h) + form_ppg(a)))
     return rows
 
+HY = {}  # fixture id -> hype number 0-100, used only to rank games not yet played
+
 def pick(rows):
     """rows: (fixture, stakes, goal expectancy, form). Returns ids marked big."""
     if not rows: return set()
     G, F = pct([r[2] for r in rows]), pct([r[3] for r in rows])
     H = [(.5 * r[1] + .35 * g + .15 * f, r[0], r[1]) for r, g, f in zip(rows, G, F)]
     H.sort(key=lambda x: -x[0])
+    for h, f, _ in H: HY[f["id"]] = round(h)
     near = [x for x in H if day(x[1]["date"]) <= datetime.date.today() + datetime.timedelta(days=SHARE_DAYS)]
     n = max(1, round(len(near) * SHARE)); per = {}; out = set()
     wk = lambda f: f.get("week") or (lambda d: d.isocalendar()[:2])(day(f["date"]))  # no matchweek (NBA): the Monday to Sunday week
@@ -98,6 +101,8 @@ def main():
         else: ids = pick(rows)
         big |= ids; counts[sport] = (len(rows), len(ids))
     for f in data["fixtures"]:
+        if f["id"] in HY: f["hype"] = HY[f["id"]]
+        elif f["state"] != "pre" or f.get("vid"): f.pop("hype", None)
         if f["id"] in big: f["big"] = 1
         elif f["state"] != "pre" or f.get("vid") or day(f["date"]) < today - datetime.timedelta(days=1): f.pop("big", None)
         elif f["sport"] in cand and f["id"] in {x["id"] for x in cand[f["sport"]]} and f["sport"] in counts: f.pop("big", None)
