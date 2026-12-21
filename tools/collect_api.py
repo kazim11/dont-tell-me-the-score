@@ -25,7 +25,9 @@ NOT = re.compile(r'press conf|presser|rueda de prensa|roda de premsa|bas[iı]n t
 FLOOR = {'nba': 240, 'nfl': 240}  # shortest real highlight in seconds per league (football 2 minutes); single-goal clips are shorter
 def real_highlight(title):
     t = title.lower()
-    return bool(YES.search(t)) and not NOT.search(t)
+    n = NOT.search(t)
+    if n and n.group(0) == 'show' and 'highlight' in t: n = NOT.search(t.replace('show', ' ', 1))  # 'Highlights Show' is a highlights video; a studio show without 'highlights' stays out (21 Dec)
+    return bool(YES.search(t)) and not n
 MONTHS = ['january','february','march','april','may','june','july','august','september','october','november','december']
 _SRCJ = json.load(open(os.path.join(here, 'sources.json')))
 SRC = {k: v for k, v in _SRCJ.items() if not k.startswith('_')}
