@@ -55,11 +55,14 @@ def sides_ok(title, f):
     """True when the title is about this fixture: no cup or other competition word (unless the fixture's own competition has it), and
     if the title reads 'A v B' or 'A 2-1 B', the two sides are this game's two clubs, one each side."""
     t = title.lower()
-    if CUP.search(t) and not CUP.search(f.get('comp', '').lower()): return False
+    if f['sport'] == 'football' or f['sport'] in ('epl', 'laliga', 'ucl'):
+        if CUP.search(t) and not CUP.search(f.get('comp', '').lower()): return False  # cup words only matter for football; NBA Cup group games are normal NBA games (21 Dec)
     m = SIDES.search(t)
     if not m: return True
     left, right = re.split(r'[|:]', t[:m.start()])[-1], re.split(r'[|:(]|\s[-\u2013]\s', t[m.end():])[0]  # the club name on each side only, not trailing words
-    return (F.has(left, f['home']) and F.has(right, f['away'])) or (F.has(left, f['away']) and F.has(right, f['home']))
+    hl, al, hr, ar = F.has(left, f['home']), F.has(left, f['away']), F.has(right, f['home']), F.has(right, f['away'])
+    if (hl and ar) or (al and hr): return True
+    return hl and al and not hr and not ar  # 'A v B Full Game Highlights - 8 December 2026': the dash only separates a date or suffix, both clubs sit left of it (21 Dec: this wrongly dropped NBA links)
 
 def match(v, f, names=True):
     t = v['title'].lower()
@@ -69,7 +72,7 @@ def match(v, f, names=True):
     if not date_ok(v['title'], f): return False
     F.d_sport = f['sport']
     if names and not (F.has(v['title'], f['home']) and F.has(v['title'], f['away']) and sides_ok(v['title'], f)): return False
-    if not names and CUP.search(v['title'].lower()) and not CUP.search(f.get('comp', '').lower()): return False
+    if not names and f['sport'] in ('epl', 'laliga', 'ucl') and CUP.search(v['title'].lower()) and not CUP.search(f.get('comp', '').lower()): return False
     if f['sport'] == 'nba' and 'full game' not in t and not ('highlight' in t and v['len'] >= 300): return False  # other channels (team, ESPN) may word it 'game highlights'; player clips are under 5 minutes
     if f['sport'] == 'nfl':  # only the official 'Game Highlights' for this week (titles hold week numbers, never results)
         if 'highlights' not in t or 'full game' in t: return False
@@ -167,7 +170,9 @@ if __name__ == '__main__':
     cutoff = (datetime.date.today() - datetime.timedelta(days=14)).isoformat()  # older games with a video are left alone
     for f in d['fixtures']:
         if f['state'] != 'done' or f['sport'] not in only: continue
-        if (f.get('vid') or (f['sport'] == 'nfl' and f.get('ext'))) and (f['date'] < cutoff or depth < 100) and '--all' not in sys.argv: continue  # NFL external links count as a video: a shallow pool must not wipe them  # shallow (fast) reads only fill games with no video
+        ko = datetime.datetime.fromisoformat(f['ko'].replace('Z', '+00:00')) if f.get('ko') else datetime.datetime.fromisoformat(f['date'] + 'T23:59:00+00:00')
+        if datetime.datetime.now(datetime.timezone.utc) - ko > datetime.timedelta(hours=48) and '--all' not in sys.argv: continue  # Kazim 21 Dec: only games from the last 48 hours are searched; a game with no video after 48 hours never gets one
+        if (f.get('vid') or any(x.get('src') == 'YouTube' for x in (f.get('ext') or []))) and '--all' not in sys.argv: continue  # Kazim 21 Dec: a game that already has a highlight is never searched again (a short feed read can then never wipe it). --all re-checks everything by hand. #  # NFL external links count as a video: a shallow pool must not wipe them  # shallow (fast) reads only fill games with no video
         hits = [(i, v) for i, v in pools[f['sport']].items() if match(v, f)]
         if not hits: hits = one_team_fallback(f, pools[f['sport']], d['fixtures'])
         if not hits and f['sport'] == 'nfl' and any(x.get('src') == 'YouTube' for x in (f.get('ext') or [])): continue  # a short or failed feed read (quota switch, old week past the depth) must never wipe an NFL link already found; 21 Dec 2026
