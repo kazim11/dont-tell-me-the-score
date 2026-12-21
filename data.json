@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T23:45:34Z",
+ "updated": "2026-12-21T00:00:43Z",
  "sports": [
   {
    "key": "laliga",
@@ -8522,7 +8522,7 @@
    "state": "done",
    "vid": "",
    "season": "2026-27",
-   "story": "Washington Wizards visit Barclays Center.",
+   "story": "Washington Wizards visit Brooklyn Nets. Records before tip-off: Brooklyn Nets 9-18 and Washington Wizards 10-18. Head-to-head: First meeting of the season.",
    "vids": [],
    "rating": 3,
    "score": 7.1
@@ -8538,7 +8538,7 @@
    "state": "done",
    "vid": "rxjMRPlro7Y",
    "season": "2026-27",
-   "story": "Houston Rockets visit Scotiabank Arena.",
+   "story": "Houston Rockets visit Toronto Raptors. Records before tip-off: Toronto Raptors 11-16 and Houston Rockets 21-7. Head-to-head: Second meeting of the season.",
    "vids": [
     {
      "id": "rxjMRPlro7Y",
@@ -8561,7 +8561,7 @@
    "state": "done",
    "vid": "",
    "season": "2026-27",
-   "story": "Phoenix Suns visit FedExForum.",
+   "story": "Phoenix Suns visit Memphis Grizzlies. Records before tip-off: Memphis Grizzlies 19-10 and Phoenix Suns 13-14. Head-to-head: First meeting of the season.",
    "vids": [],
    "rating": 3,
    "score": 6.2
