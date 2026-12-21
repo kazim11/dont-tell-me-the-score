@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T18:09:27Z",
+ "updated": "2026-12-21T18:39:34Z",
  "sports": [
   {
    "key": "laliga",
@@ -2351,7 +2351,10 @@
    "week": 16,
    "story": "Aston Villa visit Stamford Bridge. Table: Chelsea are 8th on 23 points and Aston Villa are 9th on 22. Head-to-head: Last 5 meetings, Chelsea won 2, Aston Villa won 2, 1 draw. Most recent, March 2026: Chelsea won.",
    "num": 10,
-   "big": 1
+   "big": 1,
+   "tv": [
+    "Sky Sports"
+   ]
   },
   {
    "id": "ucl-2027-01-19-bodoglimt",
@@ -4558,7 +4561,10 @@
    "week": 17,
    "num": 1,
    "story": "Leeds United visit Villa Park.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "TNT Sports"
+   ]
   },
   {
    "id": "epl-2026-12-26-everton",
@@ -4638,7 +4644,10 @@
    "week": 17,
    "num": 6,
    "story": "Liverpool visit The MKM Stadium.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "Sky Sports"
+   ]
   },
   {
    "id": "epl-2026-12-26-newcastle-united",
@@ -4655,7 +4664,10 @@
    "num": 7,
    "story": "Manchester City visit St. James' Park.",
    "vids": [],
-   "big": 1
+   "big": 1,
+   "tv": [
+    "Sky Sports"
+   ]
   },
   {
    "id": "epl-2026-12-27-coventry-city",
@@ -4671,7 +4683,10 @@
    "week": 17,
    "num": 8,
    "story": "Chelsea visit Coventry Building Society Arena.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "Sky Sports"
+   ]
   },
   {
    "id": "epl-2026-12-27-manchester-united",
@@ -4687,7 +4702,10 @@
    "week": 17,
    "num": 9,
    "story": "Nottingham Forest visit Old Trafford.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "Sky Sports"
+   ]
   },
   {
    "id": "epl-2026-12-27-crystal-palace",
@@ -4703,7 +4721,10 @@
    "week": 17,
    "num": 10,
    "story": "Arsenal visit Selhurst Park.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "Sky Sports"
+   ]
   },
   {
    "id": "epl-2026-12-29-hull-city",
@@ -4719,7 +4740,10 @@
    "week": 18,
    "num": 1,
    "story": "Leeds United visit The MKM Stadium.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "Sky Sports"
+   ]
   },
   {
    "id": "epl-2026-12-29-tottenham-hotspur",
@@ -4735,7 +4759,10 @@
    "week": 18,
    "num": 2,
    "story": "Brighton & Hove Albion visit Tottenham Hotspur Stadium.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "Sky Sports"
+   ]
   },
   {
    "id": "epl-2026-12-29-everton",
@@ -4752,7 +4779,10 @@
    "num": 3,
    "story": "Manchester City visit Hill Dickinson Stadium.",
    "vids": [],
-   "big": 1
+   "big": 1,
+   "tv": [
+    "Sky Sports"
+   ]
   },
   {
    "id": "epl-2026-12-30-coventry-city",
@@ -4768,7 +4798,10 @@
    "week": 18,
    "num": 4,
    "story": "Brentford visit Coventry Building Society Arena.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "Sky Sports"
+   ]
   },
   {
    "id": "epl-2026-12-30-crystal-palace",
@@ -4784,7 +4817,10 @@
    "week": 18,
    "num": 5,
    "story": "AFC Bournemouth visit Selhurst Park.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "Sky Sports"
+   ]
   },
   {
    "id": "epl-2026-12-30-fulham",
@@ -4800,7 +4836,10 @@
    "week": 18,
    "num": 6,
    "story": "Arsenal visit Craven Cottage.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "Sky Sports"
+   ]
   },
   {
    "id": "epl-2026-12-30-manchester-united",
@@ -4816,7 +4855,10 @@
    "week": 18,
    "num": 7,
    "story": "Sunderland visit Old Trafford.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "Sky Sports"
+   ]
   },
   {
    "id": "epl-2026-12-30-newcastle-united",
@@ -4832,7 +4874,10 @@
    "week": 18,
    "num": 8,
    "story": "Nottingham Forest visit St. James' Park.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "Sky Sports"
+   ]
   },
   {
    "id": "epl-2026-12-30-aston-villa",
@@ -4848,7 +4893,10 @@
    "week": 18,
    "num": 9,
    "story": "Liverpool visit Villa Park.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "Sky Sports"
+   ]
   },
   {
    "id": "epl-2026-12-30-ipswich-town",
@@ -4864,7 +4912,10 @@
    "week": 18,
    "num": 10,
    "story": "Chelsea visit Portman Road.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "Sky Sports"
+   ]
   },
   {
    "id": "epl-2027-01-01-leeds-united",
@@ -4880,7 +4931,10 @@
    "week": 19,
    "num": 1,
    "story": "Everton visit Elland Road.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "Sky Sports"
+   ]
   },
   {
    "id": "epl-2027-01-02-brighton-hove-albion",
@@ -4896,7 +4950,10 @@
    "week": 19,
    "num": 2,
    "story": "Manchester United visit American Express Stadium.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "TNT Sports"
+   ]
   },
   {
    "id": "epl-2027-01-02-arsenal",
@@ -4992,7 +5049,10 @@
    "week": 19,
    "num": 8,
    "story": "Aston Villa visit Vitality Stadium.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "Sky Sports"
+   ]
   },
   {
    "id": "epl-2027-01-03-chelsea",
@@ -5009,7 +5069,10 @@
    "num": 9,
    "story": "Newcastle United visit Stamford Bridge.",
    "vids": [],
-   "big": 1
+   "big": 1,
+   "tv": [
+    "Sky Sports"
+   ]
   },
   {
    "id": "epl-2027-01-03-manchester-city",
@@ -5026,7 +5089,10 @@
    "num": 10,
    "story": "Tottenham Hotspur visit Etihad Stadium.",
    "vids": [],
-   "big": 1
+   "big": 1,
+   "tv": [
+    "Sky Sports"
+   ]
   },
   {
    "id": "epl-2027-01-05-arsenal",
@@ -5042,7 +5108,10 @@
    "week": 20,
    "num": 1,
    "story": "Brentford visit Emirates Stadium.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "Sky Sports"
+   ]
   },
   {
    "id": "epl-2027-01-05-brighton-hove-albion",
@@ -5058,7 +5127,10 @@
    "week": 20,
    "num": 2,
    "story": "AFC Bournemouth visit American Express Stadium.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "Sky Sports"
+   ]
   },
   {
    "id": "epl-2027-01-05-everton",
@@ -5074,7 +5146,10 @@
    "week": 20,
    "num": 3,
    "story": "Aston Villa visit Hill Dickinson Stadium.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "Sky Sports"
+   ]
   },
   {
    "id": "epl-2027-01-05-nottingham-forest",
@@ -5090,7 +5165,10 @@
    "week": 20,
    "num": 4,
    "story": "Hull City visit The City Ground.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "Sky Sports"
+   ]
   },
   {
    "id": "epl-2027-01-05-sunderland",
@@ -5106,7 +5184,10 @@
    "week": 20,
    "num": 5,
    "story": "Liverpool visit Stadium of Light.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "Sky Sports"
+   ]
   },
   {
    "id": "epl-2027-01-06-crystal-palace",
@@ -5122,7 +5203,10 @@
    "week": 20,
    "num": 6,
    "story": "Chelsea visit Selhurst Park.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "Sky Sports"
+   ]
   },
   {
    "id": "epl-2027-01-06-fulham",
@@ -5138,7 +5222,10 @@
    "week": 20,
    "num": 7,
    "story": "Tottenham Hotspur visit Craven Cottage.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "Sky Sports"
+   ]
   },
   {
    "id": "epl-2027-01-06-ipswich-town",
@@ -5154,7 +5241,10 @@
    "week": 20,
    "num": 8,
    "story": "Coventry City visit Portman Road.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "Sky Sports"
+   ]
   },
   {
    "id": "epl-2027-01-06-leeds-united",
@@ -5171,7 +5261,10 @@
    "num": 9,
    "story": "Manchester City visit Elland Road.",
    "vids": [],
-   "big": 1
+   "big": 1,
+   "tv": [
+    "Sky Sports"
+   ]
   },
   {
    "id": "epl-2027-01-07-manchester-united",
@@ -5187,7 +5280,10 @@
    "week": 20,
    "num": 10,
    "story": "Newcastle United visit Old Trafford.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "Sky Sports"
+   ]
   },
   {
    "id": "laliga-2027-01-02-rayo-vallecano",
@@ -6434,7 +6530,10 @@
    "week": 21,
    "num": 1,
    "story": "Everton visit Coventry Building Society Arena.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "TNT Sports"
+   ]
   },
   {
    "id": "epl-2027-01-16-chelsea",
@@ -6530,7 +6629,10 @@
    "week": 21,
    "num": 7,
    "story": "Manchester United visit Villa Park.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "Sky Sports"
+   ]
   },
   {
    "id": "epl-2027-01-17-afc-bournemouth",
@@ -6546,7 +6648,10 @@
    "week": 21,
    "num": 8,
    "story": "Ipswich Town visit Vitality Stadium.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "Sky Sports"
+   ]
   },
   {
    "id": "epl-2027-01-17-tottenham-hotspur",
@@ -6562,7 +6667,10 @@
    "week": 21,
    "num": 9,
    "story": "Leeds United visit Tottenham Hotspur Stadium.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "Sky Sports"
+   ]
   },
   {
    "id": "epl-2027-01-18-brentford",
@@ -6579,7 +6687,10 @@
    "num": 10,
    "story": "Brighton & Hove Albion visit Gtech Community Stadium.",
    "vids": [],
-   "big": 1
+   "big": 1,
+   "tv": [
+    "Sky Sports"
+   ]
   },
   {
    "id": "epl-2027-01-23-fulham",
@@ -6627,7 +6738,10 @@
    "week": 22,
    "num": 3,
    "story": "Newcastle United visit Emirates Stadium.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "Sky Sports"
+   ]
   },
   {
    "id": "epl-2027-01-23-brighton-hove-albion",
@@ -6644,7 +6758,10 @@
    "num": 4,
    "story": "Manchester City visit American Express Stadium.",
    "vids": [],
-   "big": 1
+   "big": 1,
+   "tv": [
+    "TNT Sports"
+   ]
   },
   {
    "id": "epl-2027-01-24-crystal-palace",
@@ -6660,7 +6777,10 @@
    "week": 22,
    "num": 5,
    "story": "Tottenham Hotspur visit Selhurst Park.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "Sky Sports"
+   ]
   },
   {
    "id": "epl-2027-01-24-everton",
@@ -6676,7 +6796,10 @@
    "week": 22,
    "num": 6,
    "story": "Brentford visit Hill Dickinson Stadium.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "Sky Sports"
+   ]
   },
   {
    "id": "epl-2027-01-24-nottingham-forest",
@@ -6692,7 +6815,10 @@
    "week": 22,
    "num": 7,
    "story": "AFC Bournemouth visit The City Ground.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "Sky Sports"
+   ]
   },
   {
    "id": "epl-2027-01-24-sunderland",
@@ -6708,7 +6834,10 @@
    "week": 22,
    "num": 8,
    "story": "Coventry City visit Stadium of Light.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "Sky Sports"
+   ]
   },
   {
    "id": "epl-2027-01-24-manchester-united",
@@ -6724,7 +6853,10 @@
    "week": 22,
    "num": 9,
    "story": "Liverpool visit Old Trafford.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "Sky Sports"
+   ]
   },
   {
    "id": "epl-2027-01-25-leeds-united",
@@ -6740,7 +6872,10 @@
    "week": 22,
    "num": 10,
    "story": "Chelsea visit Elland Road.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "Sky Sports"
+   ]
   },
   {
    "id": "epl-2027-01-30-liverpool",
@@ -6756,7 +6891,10 @@
    "week": 23,
    "num": 1,
    "story": "Everton visit Anfield.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "TNT Sports"
+   ]
   },
   {
    "id": "epl-2027-01-30-aston-villa",
@@ -6804,7 +6942,10 @@
    "week": 23,
    "num": 4,
    "story": "Nottingham Forest visit Stamford Bridge.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "Sky Sports"
+   ]
   },
   {
    "id": "epl-2027-01-31-afc-bournemouth",
@@ -6820,7 +6961,10 @@
    "week": 23,
    "num": 5,
    "story": "Fulham visit Vitality Stadium.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "Sky Sports"
+   ]
   },
   {
    "id": "epl-2027-01-31-coventry-city",
@@ -6836,7 +6980,10 @@
    "week": 23,
    "num": 6,
    "story": "Leeds United visit Coventry Building Society Arena.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "Sky Sports"
+   ]
   },
   {
    "id": "epl-2027-01-31-hull-city",
@@ -6852,7 +6999,10 @@
    "week": 23,
    "num": 7,
    "story": "Crystal Palace visit The MKM Stadium.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "Sky Sports"
+   ]
   },
   {
    "id": "epl-2027-01-31-tottenham-hotspur",
@@ -6868,7 +7018,10 @@
    "week": 23,
    "num": 8,
    "story": "Sunderland visit Tottenham Hotspur Stadium.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "Sky Sports"
+   ]
   },
   {
    "id": "epl-2027-01-31-manchester-city",
@@ -6885,7 +7038,10 @@
    "num": 9,
    "story": "Arsenal visit Etihad Stadium.",
    "vids": [],
-   "big": 1
+   "big": 1,
+   "tv": [
+    "Sky Sports"
+   ]
   },
   {
    "id": "epl-2027-02-01-brentford",
@@ -6901,7 +7057,10 @@
    "week": 23,
    "num": 10,
    "story": "Manchester United visit Gtech Community Stadium.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "Sky Sports"
+   ]
   },
   {
    "id": "epl-2027-02-06-arsenal",
