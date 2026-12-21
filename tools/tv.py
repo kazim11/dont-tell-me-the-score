@@ -1,8 +1,10 @@
-"""UK TV channel for upcoming Premier League games (field tv = list of channel names, empty when none is listed).
+"""UK TV channel for upcoming Premier League and NFL games (field tv = list of channel names, empty when none is listed).
 Source: the Premier League's own broadcast feed that powers premierleague.com/en/watch-live (UK view, countryCodes=GB).
 Only TV channels are kept (radio is dropped); a game with no listed UK channel gets no field. Prints counts only.
+NFL: the listings on skysports.com/watch/nfl-on-sky (Sky Sports games only; a game that page does not list is left blank).
 Usage: python3 -I tools/tv.py data.json [--write]"""
-import sys, json, re, datetime, urllib.request, urllib.parse
+import sys, json, re, html, datetime, urllib.request, urllib.parse
+from zoneinfo import ZoneInfo
 API = 'https://api.premierleague.com/broadcasting/'
 def get(path, **p):
     req = urllib.request.Request(API + path + '?' + urllib.parse.urlencode(p, safe=','), headers={'User-Agent': 'Mozilla/5.0'})
@@ -15,10 +17,47 @@ def events(start, end):
         out += d.get('content', [])
         if page + 1 >= d.get('pageInfo', {}).get('numPages', 1): return out
         page += 1
+def sky_nfl():
+    """[(uk_date, away, home, [channels])] from Sky's NFL page; only future listings are used."""
+    req = urllib.request.Request('https://www.skysports.com/watch/nfl-on-sky', headers={'User-Agent': 'Mozilla/5.0'})
+    page = urllib.request.urlopen(req, timeout=30).read().decode('utf-8', 'ignore')
+    page = re.sub(r'<script.*?</script>|<style.*?</style>', '', page, flags=re.S)
+    lines = [html.unescape(l).strip() for l in re.sub(r'<[^>]+>', '\n', page).split('\n') if l.strip()]
+    today = datetime.date.today(); out = []; day = None
+    for i, l in enumerate(lines):
+        m = re.fullmatch(r'(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun) (\d{1,2})(?:st|nd|rd|th) (\w+)', l)
+        if m:
+            try: dt = datetime.datetime.strptime(f'{m.group(1)} {m.group(2)} {today.year}', '%d %B %Y').date()
+            except ValueError: day = None; continue
+            if dt < today - datetime.timedelta(days=200): dt = dt.replace(year=today.year + 1)
+            day = dt; continue
+        g = re.fullmatch(r'NFL: (.+) @ (.+)', l)
+        if g and day and i + 1 < len(lines):
+            ch = [re.sub(r'\s*\(\d\d:\d\d\)$', '', c).strip() for c in lines[i + 1].split(',')]
+            ch = [c for c in dict.fromkeys(ch) if c.startswith('Sky') or c in ('Netflix', 'Amazon Prime Video', 'BBC One', 'BBC Two')]
+            if ch: out.append((day, g.group(1), g.group(2), ch))
+    return out
+
+def nfl(d):
+    fx = [f for f in d['fixtures'] if f['sport'] == 'nfl' and f['state'] == 'pre' and f.get('ko')]
+    listed = matched = 0
+    try: games = sky_nfl()
+    except Exception as e: print('tv nfl skipped:', type(e).__name__); return
+    for f in fx: f.pop('tv', None)
+    for day, away, home, ch in games:
+        listed += 1
+        for f in fx:
+            ukd = datetime.datetime.fromisoformat(f['ko'].replace('Z', '+00:00')).astimezone(ZoneInfo('Europe/London')).date()
+            if ukd == day and norm(f['home']) == norm(home) and norm(f['away']) == norm(away): f['tv'] = ch; matched += 1; break
+    print('tv nfl: games on the Sky page', listed, 'matched to fixtures', matched)
+
 def main(path, write):
-    d = json.load(open(path)); today = datetime.date.today()
+    d = json.load(open(path)); today = datetime.date.today(); nfl(d)
     fx = [f for f in d['fixtures'] if f['sport'] == 'epl' and f['state'] == 'pre' and today - datetime.timedelta(days=1) <= datetime.date.fromisoformat(f['date']) <= today + datetime.timedelta(days=60)]
-    if not fx: print('tv: no upcoming Premier League games'); return
+    if not fx:
+        print('tv: no upcoming Premier League games')
+        if write: json.dump(d, open(path, 'w'), ensure_ascii=False, indent=1)
+        return
     evs = [e for e in events((today - datetime.timedelta(days=1)).isoformat(), (today + datetime.timedelta(days=60)).isoformat())
            if (e.get('contentReference') or {}).get('type') == 'SDP_FOOTBALL_MATCH']
     ids = [str(e['contentReference']['id']) for e in evs]; chans = {}
