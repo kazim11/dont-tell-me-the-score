@@ -24,6 +24,7 @@ on:
 permissions:
   contents: write
   actions: write
+  issues: write
 
 concurrency:
   group: update-data
@@ -80,3 +81,14 @@ jobs:
           fi
           git push origin HEAD:${{ github.ref_name }}
           gh workflow run pages.yml --ref main
+      - name: Health check (opens one issue only when something is wrong)
+        if: github.event_name == 'schedule' && github.ref == 'refs/heads/main'
+        id: health
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 -I tools/health.py data.json
+          if [ -f health.txt ] && [ -z "$(gh issue list --state open --label data-health --json number --jq '.[0].number')" ]; then
+            gh label create data-health --color B60205 --description "Automatic data health check" 2>/dev/null || true
+            gh issue create --title "Highlights data needs a look" --label data-health --body-file health.txt
+          fi

@@ -4,11 +4,13 @@ KEYS = [k for k in (os.environ.get('YOUTUBE_API_KEY', ''), os.environ.get('YOUTU
 KEY = KEYS[0] if KEYS else ''
 UNITS = 0       # quota units this process has spent (list and videos calls cost 1 each); printed as a count only
 _ki = 0         # index of the key in use
+RUN_CAP = int(os.environ.get('YT_RUN_CAP', '700'))  # most quota units one run may spend; a full run normally needs about 250, so a runaway loop stops here
 QUOTA_EXIT = 3  # exit code meaning "every key is out of quota until 08:00 UK"
 
 def api(path, **p):
     global UNITS, _ki
     while True:
+        if UNITS >= RUN_CAP: print('run quota cap reached; stopping YouTube calls for this run'); raise SystemExit(QUOTA_EXIT)
         p['key'] = KEYS[_ki] if KEYS else ''
         url = 'https://www.googleapis.com/youtube/v3/' + path + '?' + urllib.parse.urlencode(p)
         UNITS += 1

@@ -17,6 +17,10 @@ def slug(t):
         if m: return m.group(1)
     return re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFKD", t['displayName']).encode("ascii", "ignore").decode().lower()).strip("-")
 
+def nba_season(day):
+    y = day.year if day.month >= 8 else day.year - 1  # season starts in October; no hard-coded year, so next season needs no code change
+    return f'{y}-{(y + 1) % 100:02d}'
+
 def season_of(dt):
     y = dt.year if dt.month >= 7 else dt.year - 1
     return f"{y}-{(y + 1) % 100:02d}"
@@ -95,7 +99,7 @@ def build_nba_upcoming(fixtures, days=3):
             venue = e.get('venue', {}).get('fullName') or c.get('venue', {}).get('fullName')
             utc = datetime.datetime.fromisoformat(e['date'].replace('Z', '+00:00'))
             new.append({'id': fid, 'sport': 'nba', 'date': day.isoformat(), 'ko': utc.strftime('%Y-%m-%dT%H:%M:%SZ'), 'home': h['team']['displayName'],
-                        'away': a['team']['displayName'], 'comp': 'NBA', 'state': 'pre', 'vid': '', 'season': '2026-27',
+                        'away': a['team']['displayName'], 'comp': 'NBA', 'state': 'pre', 'vid': '', 'season': nba_season(day),
                         'story': f"{a['team']['displayName']} visit {venue}." if venue else f"{a['team']['displayName']} visit {h['team']['displayName']}.", 'vids': []})
             have.add(fid)
     return new
