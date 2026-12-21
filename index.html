@@ -905,6 +905,9 @@ html:root .sa .sa-row .fire.r5,html:root .lb .sa-row .fire.r5{color:#14566e}html
 @media(hover:hover){.hb-go:hover{transform:translateY(-3px) scale(1.03);filter:brightness(1.06)}}.hb-go:focus-visible{outline:3px solid #fff;outline-offset:3px}
 @media(max-width:700px){.hb{padding:22px 18px 24px;border-radius:20px}.hb-f{flex-direction:column;align-items:stretch}.hb-f .hb-lg{margin:0}.hb-go{width:100%}}
 @media(prefers-reduced-motion:reduce){.hb-eb u{animation:none}}
+.hcar{margin-top:26px}.hct{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}.hct::-webkit-scrollbar{display:none}
+.hbm.hcs{flex:0 0 100%;margin:0;scroll-snap-align:start;box-sizing:border-box;min-width:0}.hct .hb-rt:not([class*=" r"]) .hb-sc b{font-size:30px}
+.hcd{display:flex;justify-content:center;gap:0;margin-top:6px}.hcd button{width:26px;height:26px;border:0;background:none;padding:0;display:grid;place-items:center;cursor:pointer}.hcd i{display:block;width:6px;height:6px;border-radius:3px;background:var(--line);transition:width .3s,background .3s}.hcd .on i{width:18px;background:var(--gold)}.hcd button:focus-visible{outline:2px solid var(--focus);outline-offset:1px;border-radius:6px}
 /* medium and compact versions of the full-width hero */
 .hbm{grid-template-columns:1fr auto;align-items:center;gap:24px;padding:22px 26px;border-radius:20px}
 .hbm .hm-l{display:grid;gap:12px;min-width:0}.hm-t{display:flex;align-items:center;gap:16px;min-width:0}
@@ -949,7 +952,7 @@ if(window.animOn)document.querySelectorAll('style').forEach(t=>{t.textContent=t.
 </div>
 <footer>
 <details><summary>Animations</summary><p><label class="sw"><input type="checkbox" id="animOn" role="switch">Always play animations</label></p><p id="animNote"></p></details>
-<details id="chg"><summary>Version <span id="ver">1.35.40</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.35.41</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
@@ -1080,12 +1083,34 @@ const wkWin=n=>{const m=monUK(),a=new Date(m),b=new Date(m);a.setDate(a.getDate(
 const pickBest=(g,n)=>{const[a,b]=wkWin(n);let w=g.filter(f=>ukDate(f)>=a&&ukDate(f)<=b);if(!w.length){const last=g.map(ukDate).sort().pop(),d=toDate(last);d.setDate(d.getDate()-(7*n-1));w=g.filter(f=>ukDate(f)>=dStr(d))}
  const pool=w.filter(f=>!watched.has(f.id)).length?w.filter(f=>!watched.has(f.id)):w;return pool.sort((x,y)=>y.score-x.score||(y.ko||y.date).localeCompare(x.ko||x.date))[0]}
 const bigC=(sp,t)=>{const u=teams[sp]?.[t];return u?`<span class="hc"><img src="${esc(u)}" alt="" decoding="async"></span>`:`<span class="hc">${esc(initials(t))}</span>`};
-const spotlight=()=>{ /* best-rated football game with a video from last week (Monday to Sunday). Never NBA or NFL */
- const g=fx.filter(f=>['epl','laliga','ucl'].includes(f.sport)&&f.vid&&played(f)&&f.rating&&Number.isFinite(f.score));if(!g.length)return'';
- const f=pickBest(g,1),s=sports.find(x=>x.key===f.sport),[h,a]=vs(f),r=Math.max(1,Math.min(5,f.rating|0)),sc=Math.max(0,Math.min(10,f.score));
- return`<section class="hb hbm" style="--c:${esc(brandC(s))}" aria-label="Spotlight"><div class="hm-l"><span class="hb-eb"><u></u>Spotlight</span><div class="hm-t"><div class="hb-cr">${bigC(f.sport,h)}${bigC(f.sport,a)}</div><h2 class="hb-nm"><span>${esc(h)}</span><em>v</em><span>${esc(a)}</span></h2></div><span class="hb-lg">${esc(dn(s))}</span></div>
-  <div class="hm-r"><div class="hb-rt r${r}"><span class="hb-wl">Watch score</span><span class="hb-sc"><b>${sc.toFixed(1)}</b><i aria-hidden="true">${RE[r-1]}</i></span><span class="hb-vd">${RL[r-1]}</span>${holes(sc)}</div>
-  <button class="hb-go" data-play="${esc(f.id)}" aria-label="Watch ${esc(h)} v ${esc(a)}">${TLPLAY}<span>Watch</span></button></div></section>`};
+const hypeOf=f=>Number.isFinite(f.hype)?f.hype:f.big?60:0;
+const inHrs=f=>{const m=Math.max(0,Math.round((Date.parse(f.ko)-Date.now())/6e4)),h=Math.floor(m/60);return h?h+'h '+m%60+'m':m+' min'};
+const hbGo=(f,ok)=>ok?`<button class="hb-go" data-play="${esc(f.id)}" aria-label="Watch ${esc(vs(f)[0])} v ${esc(vs(f)[1])}">${TLPLAY}<span>Watch</span></button>`:`<a class="hb-go" href="#${esc(f.sport)}" aria-label="Open ${esc(vs(f)[0])} v ${esc(vs(f)[1])}"><span>View game</span></a>`;
+/* one slide of the home carousel. mode: 'done' (watch score and Watch button), 'soon' (live or about to start), 'up' (biggest game coming up) */
+const hbSlide=(f,eb,mode)=>{const s=sports.find(x=>x.key===f.sport),[h,a]=vs(f);let rt,go;
+ if(mode==='done'){const r=Math.max(1,Math.min(5,f.rating|0)),sc=Math.max(0,Math.min(10,f.score));rt=`<div class="hb-rt r${r}"><span class="hb-wl">Watch score</span><span class="hb-sc"><b>${sc.toFixed(1)}</b><i aria-hidden="true">${RE[r-1]}</i></span><span class="hb-vd">${RL[r-1]}</span>${holes(sc)}</div>`;go=hbGo(f,f.vid||isExt(f))}
+ else{rt=`<div class="hb-rt"><span class="hb-wl">${f.big?'Big game':'Hype'}</span><span class="hb-sc"><b aria-hidden="true">⚡</b></span><span class="hb-vd">${mode==='soon'?(liveNow(f)?'Live now':'Kick-off in '+inHrs(f)):esc(tlWhen(f))+(f.ko?' · '+esc(ukClock(f.ko))+' UK':'')}</span></div>`;go=hbGo(f,false)}
+ return`<section class="hb hbm hcs" style="--c:${esc(brandC(s))}"><div class="hm-l"><span class="hb-eb"><u></u>${esc(eb)}</span><div class="hm-t"><div class="hb-cr">${bigC(f.sport,h)}${bigC(f.sport,a)}</div><h2 class="hb-nm"><span>${esc(h)}</span><em>v</em><span>${esc(a)}</span></h2></div><span class="hb-lg">${esc(dn(s))}</span></div><div class="hm-r">${rt}${go}</div></section>`};
+const rated=f=>f.rating&&Number.isFinite(f.score);
+const byHype=(x,y)=>hypeOf(y)-hypeOf(x)||Date.parse(x.ko||x.date)-Date.parse(y.ko||y.date);
+function carousel(){ /* up to four slides: 1 the biggest game live now or starting within 3 hours, 2 last week's best football game, 3 the best non-football game, 4 the biggest game coming up. Slides with nothing to show are left out */
+ const sl=[],now=Date.now();
+ const soon=fx.filter(f=>f.state!=='postponed'&&f.ko&&(liveNow(f)||(notYet(f)&&Date.parse(f.ko)-now<=3*36e5))).sort(byHype)[0];
+ if(soon)sl.push(hbSlide(soon,liveNow(soon)?'Live now':'Starting soon','soon'));
+ if(opts.showR){const g=fx.filter(f=>['epl','laliga','ucl'].includes(f.sport)&&f.vid&&played(f)&&rated(f));if(g.length)sl.push(hbSlide(pickBest(g,1),'Spotlight','done'));
+  const o=['nba','nfl'].map(leagueSpot).filter(Boolean).sort((x,y)=>y.score-x.score)[0];if(o)sl.push(hbSlide(o,'Spotlight · '+(o.sport==='nba'?'Basketball':'American football'),'done'))}
+ const up=fx.filter(f=>notYet(f)&&f.id!==soon?.id&&hypeOf(f)>0).sort(byHype)[0];
+ if(up)sl.push(hbSlide(up,'Biggest game coming up','up'));
+ if(!sl.length)return'';
+ return`<div class="hcar" role="region" aria-roledescription="carousel" aria-label="Spotlight"><div class="hct">${sl.join('')}</div>${sl.length>1?`<div class="hcd">${sl.map((_,i)=>`<button type="button" class="${i?'':'on'}" data-hc="${i}" aria-label="Slide ${i+1} of ${sl.length}"><i></i></button>`).join('')}</div>`:''}</div>`}
+/* swipe or tap the dots; it moves on by itself every 3 seconds until you touch it, and never moves for people who ask for less motion */
+let carT=0,carPause=0;
+function initCar(){const c=document.querySelector('#out .hcar'),t=c?.querySelector('.hct');if(!t)return;const d=[...c.querySelectorAll('.hcd button')],n=d.length;if(n<2)return;
+ const cur=()=>Math.round(t.scrollLeft/t.clientWidth),go=i=>t.scrollTo({left:i*t.clientWidth,behavior:reduceMotion()?'auto':'smooth'}),mark=()=>{const i=cur();d.forEach((b,k)=>b.classList.toggle('on',k===i))};
+ t.addEventListener('scroll',()=>{clearTimeout(t._m);t._m=setTimeout(mark,60)},{passive:true});
+ d.forEach(b=>b.addEventListener('click',()=>{carPause=Date.now()+12e3;go(+b.dataset.hc)}));
+ const hold=()=>{carPause=Date.now()+12e3};['pointerdown','touchstart','wheel','focusin','mouseenter'].forEach(e=>c.addEventListener(e,hold,{passive:true}));
+ clearInterval(carT);carT=setInterval(()=>{if(!document.body.contains(c)){clearInterval(carT);return}if(document.hidden||reduceMotion()||Date.now()<carPause)return;go((cur()+1)%n)},3000)}
 const DN={ucl:'UEFA Champions League'},dn=s=>DN[s.key]||s.name,brandC=s=>s.key==='ucl'?'#2f5bc4':s.colour;
 const REGION={epl:'England',laliga:'Spain',ucl:'Europe',nba:'United States',nfl:'United States'};
 const SOON=[{n:'FA Cup',d:'England',c:'#9b1b30',f:'en'},{n:'UEFA Nations League',d:'International',c:'#0d6b8a',f:'eu'}];
@@ -1109,11 +1134,11 @@ function leagueBanner(k){ /* same strip as the home league cards, shown above th
 function home(){
  /* home: a menu of leagues, available now and coming soon. Counts only say how many highlights are waiting, never anything about a result. On desktop each league card carries its own Spotlight strip */
  const ord=['epl','laliga','ucl','nba','nfl'],rk=k=>ord.indexOf(k)+1||9;
- $('out').innerHTML=(opts.showR?spotlight():'')+`<h2 class="lm-h"><span>Available now</span><span>${sports.length} leagues</span></h2><nav class="lmenu sa-grid" aria-label="Leagues">`+[...sports].sort((a,b)=>rk(a.key)-rk(b.key)).map(s=>{
+ $('out').innerHTML=carousel()+`<h2 class="lm-h"><span>Available now</span><span>${sports.length} leagues</span></h2><nav class="lmenu sa-grid" aria-label="Leagues">`+[...sports].sort((a,b)=>rk(a.key)-rk(b.key)).map(s=>{
   const f=opts.showR?leagueSpot(s.key):null,[h,a]=f?vs(f):[],
   strip=f?spotStrip(f):'';
   return`<div class="sa" style="--c:${esc(brandC(s))}"><a class="lcard" href="#${esc(s.key)}" style="--c:${esc(brandC(s))}"><span class="lc-t"><b>${fl(FLAG[s.key])}${esc(dn(s))}</b><small>${esc(REGION[s.key]||'')}</small></span><span class="lc-go" aria-hidden="true">${ICON.chev}</span></a>${strip}</div>`}).join('')+`</nav>`
- +`<h2 class="lm-h"><span>Coming soon</span><span>${SOON.length} more</span></h2><div class="lmenu lsoon">`+SOON.map(x=>`<div class="lcs" style="--c:${x.c}"><span class="lc-t"><b>${fl(x.f)}${esc(x.n)}</b><small>${esc(x.d)}</small></span><span class="lcs-tag">Soon</span></div>`).join('')+`</div>`}
+ +`<h2 class="lm-h"><span>Coming soon</span><span>${SOON.length} more</span></h2><div class="lmenu lsoon">`+SOON.map(x=>`<div class="lcs" style="--c:${x.c}"><span class="lc-t"><b>${fl(x.f)}${esc(x.n)}</b><small>${esc(x.d)}</small></span><span class="lcs-tag">Soon</span></div>`).join('')+`</div>`;initCar()}
 
 
 /* NBA page: weeks run Monday to Sunday, Week 1 = 19 Oct 2026 (US dates). Each game is a ticket in its home team's colour */
