@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T00:15:37Z",
+ "updated": "2026-12-21T00:45:30Z",
  "sports": [
   {
    "key": "laliga",
@@ -5547,8 +5547,8 @@
    "week": 14,
    "story": "Denver Broncos visit MetLife Stadium. Records before kick-off: New York Jets 4-8 and Denver Broncos 9-3.",
    "vids": [],
-   "rating": 4,
-   "score": 8.0
+   "rating": 3,
+   "score": 7.9
   },
   {
    "id": "nfl-2026-12-13-philadelphia-eagles",
@@ -5633,7 +5633,7 @@
    "story": "Los Angeles Chargers visit Allegiant Stadium. Records before kick-off: Las Vegas Raiders 5-7 and Los Angeles Chargers 1-11.",
    "vids": [],
    "rating": 2,
-   "score": 4.4
+   "score": 4.3
   },
   {
    "id": "nfl-2026-12-13-san-francisco-49ers",
@@ -5650,7 +5650,7 @@
    "story": "Los Angeles Rams visit Levi's Stadium. Records before kick-off: San Francisco 49ers 11-1 and Los Angeles Rams 7-5.",
    "vids": [],
    "rating": 2,
-   "score": 5.9
+   "score": 5.8
   },
   {
    "id": "nfl-2026-12-13-seattle-seahawks",
@@ -5773,7 +5773,7 @@
    "story": "Chicago Bears visit Highmark Stadium. Records before kick-off: Buffalo Bills 11-2 and Chicago Bears 11-2.",
    "vids": [],
    "rating": 5,
-   "score": 9.1,
+   "score": 9.0,
    "ext": [
     {
      "src": "YouTube",
@@ -5852,7 +5852,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.4
+   "score": 6.3
   },
   {
    "id": "nfl-2026-12-20-pittsburgh-steelers",
@@ -5876,7 +5876,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.3
+   "score": 8.2
   },
   {
    "id": "nfl-2026-12-20-tampa-bay-buccaneers",
@@ -5989,7 +5989,14 @@
    "story": "New York Jets visit State Farm Stadium. Records before kick-off: Arizona Cardinals 4-9 and New York Jets 4-9.",
    "vids": [],
    "rating": 1,
-   "score": 2.0
+   "score": 2.0,
+   "ext": [
+    {
+     "src": "YouTube",
+     "url": "https://www.youtube.com/watch?v=T1DK0XWFrQI",
+     "len": 945
+    }
+   ]
   },
   {
    "id": "nfl-2026-12-20-las-vegas-raiders",
@@ -5999,12 +6006,14 @@
    "home": "Las Vegas Raiders",
    "away": "Denver Broncos",
    "comp": "NFL",
-   "state": "pre",
+   "state": "done",
    "vid": "",
    "season": "2026",
    "week": 15,
    "story": "Denver Broncos visit Allegiant Stadium. Records before kick-off: Las Vegas Raiders 5-8 and Denver Broncos 10-3.",
-   "vids": []
+   "vids": [],
+   "rating": 5,
+   "score": 9.1
   },
   {
    "id": "nfl-2026-12-20-los-angeles-rams",
@@ -6014,12 +6023,21 @@
    "home": "Los Angeles Rams",
    "away": "Dallas Cowboys",
    "comp": "NFL",
-   "state": "pre",
+   "state": "done",
    "vid": "",
    "season": "2026",
    "week": 15,
    "story": "Dallas Cowboys visit SoFi Stadium. Records before kick-off: Los Angeles Rams 7-6 and Dallas Cowboys 5-8.",
-   "vids": []
+   "vids": [],
+   "ext": [
+    {
+     "src": "YouTube",
+     "url": "https://www.youtube.com/watch?v=gPC2OFY3g_s",
+     "len": 739
+    }
+   ],
+   "rating": 3,
+   "score": 6.5
   },
   {
    "id": "nfl-2026-12-20-minnesota-vikings",
@@ -8568,10 +8586,17 @@
    "away": "Phoenix Suns",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "n6q8BZa8els",
    "season": "2026-27",
    "story": "Phoenix Suns visit Memphis Grizzlies. Records before tip-off: Memphis Grizzlies 19-10 and Phoenix Suns 13-14. Head-to-head: First meeting of the season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "n6q8BZa8els",
+     "src": "Gametime Highlights",
+     "len": 591,
+     "pub": "2026-12-21T00:29:16Z"
+    }
+   ],
    "rating": 3,
    "score": 6.2
   },
@@ -9395,7 +9420,7 @@
    "story": "San Francisco 49ers visit Melbourne Cricket Ground.",
    "vids": [],
    "rating": 3,
-   "score": 6.1,
+   "score": 6.0,
    "ext": [
     {
      "src": "YouTube",
@@ -9515,7 +9540,7 @@
    "story": "Atlanta Falcons visit Acrisure Stadium.",
    "vids": [],
    "rating": 2,
-   "score": 5.7,
+   "score": 5.6,
    "ext": [
     {
      "src": "YouTube",
@@ -9659,7 +9684,7 @@
    "story": "Washington Commanders visit Lincoln Financial Field.",
    "vids": [],
    "rating": 3,
-   "score": 7.2,
+   "score": 7.1,
    "ext": [
     {
      "src": "YouTube",
@@ -9803,7 +9828,7 @@
    "story": "Minnesota Vikings visit Soldier Field. Records before kick-off: Chicago Bears 1-0 and Minnesota Vikings 1-0.",
    "vids": [],
    "rating": 3,
-   "score": 7.9,
+   "score": 7.8,
    "ext": [
     {
      "src": "YouTube",
@@ -9899,7 +9924,7 @@
    "story": "Cleveland Browns visit Raymond James Stadium. Records before kick-off: Tampa Bay Buccaneers 0-1 and Cleveland Browns 0-1.",
    "vids": [],
    "rating": 2,
-   "score": 5.8
+   "score": 5.7
   },
   {
    "id": "nfl-2026-09-20-baltimore-ravens",
@@ -9964,7 +9989,7 @@
    "story": "Jacksonville Jaguars visit Empower Field at Mile High. Records before kick-off: Denver Broncos 0-1 and Jacksonville Jaguars 1-0.",
    "vids": [],
    "rating": 3,
-   "score": 6.5,
+   "score": 6.4,
    "ext": [
     {
      "src": "YouTube",
@@ -10060,7 +10085,7 @@
    "story": "Miami Dolphins visit Levi's Stadium. Records before kick-off: San Francisco 49ers 1-0 and Miami Dolphins 0-1.",
    "vids": [],
    "rating": 1,
-   "score": 3.0,
+   "score": 3.1,
    "ext": [
     {
      "src": "YouTube",
@@ -10204,7 +10229,7 @@
    "story": "New York Jets visit Ford Field. Records before kick-off: Detroit Lions 1-1 and New York Jets 1-1.",
    "vids": [],
    "rating": 2,
-   "score": 5.8,
+   "score": 5.7,
    "ext": [
     {
      "src": "YouTube",
@@ -10252,7 +10277,7 @@
    "story": "Kansas City Chiefs visit Hard Rock Stadium. Records before kick-off: Miami Dolphins 0-2 and Kansas City Chiefs 2-0.",
    "vids": [],
    "rating": 1,
-   "score": 3.0,
+   "score": 3.1,
    "ext": [
     {
      "src": "YouTube",
@@ -10372,7 +10397,7 @@
    "story": "Arizona Cardinals visit Levi's Stadium. Records before kick-off: San Francisco 49ers 2-0 and Arizona Cardinals 1-1.",
    "vids": [],
    "rating": 3,
-   "score": 7.6,
+   "score": 7.5,
    "ext": [
     {
      "src": "YouTube",
@@ -10444,7 +10469,7 @@
    "story": "Las Vegas Raiders visit Caesars Superdome. Records before kick-off: New Orleans Saints 1-1 and Las Vegas Raiders 2-0.",
    "vids": [],
    "rating": 3,
-   "score": 7.1,
+   "score": 7.0,
    "ext": [
     {
      "src": "YouTube",
@@ -10540,7 +10565,7 @@
    "story": "Indianapolis Colts visit Tottenham Hotspur Stadium. Records before kick-off: Washington Commanders 1-2 and Indianapolis Colts 1-2.",
    "vids": [],
    "rating": 1,
-   "score": 3.1,
+   "score": 2.8,
    "ext": [
     {
      "src": "YouTube",
@@ -10564,7 +10589,7 @@
    "story": "New England Patriots visit Highmark Stadium. Records before kick-off: Buffalo Bills 3-0 and New England Patriots 1-2.",
    "vids": [],
    "rating": 5,
-   "score": 9.2,
+   "score": 9.1,
    "ext": [
     {
      "src": "YouTube",
@@ -10660,7 +10685,7 @@
    "story": "Los Angeles Rams visit Lincoln Financial Field. Records before kick-off: Philadelphia Eagles 2-1 and Los Angeles Rams 1-2.",
    "vids": [],
    "rating": 3,
-   "score": 7.8,
+   "score": 7.7,
    "ext": [
     {
      "src": "YouTube",
@@ -10684,7 +10709,7 @@
    "story": "Green Bay Packers visit Raymond James Stadium. Records before kick-off: Tampa Bay Buccaneers 0-3 and Green Bay Packers 1-2.",
    "vids": [],
    "rating": 2,
-   "score": 5.7,
+   "score": 5.6,
    "ext": [
     {
      "src": "YouTube",
@@ -10828,7 +10853,7 @@
    "story": "Los Angeles Chargers visit Lumen Field. Records before kick-off: Seattle Seahawks 2-1 and Los Angeles Chargers 0-3.",
    "vids": [],
    "rating": 3,
-   "score": 6.2,
+   "score": 6.1,
    "ext": [
     {
      "src": "YouTube",
@@ -10876,7 +10901,7 @@
    "story": "Atlanta Falcons visit Caesars Superdome. Records before kick-off: New Orleans Saints 1-2 and Atlanta Falcons 1-2.",
    "vids": [],
    "rating": 2,
-   "score": 5.5,
+   "score": 5.4,
    "ext": [
     {
      "src": "YouTube",
@@ -10900,7 +10925,7 @@
    "story": "Tampa Bay Buccaneers visit AT&T Stadium. Records before kick-off: Dallas Cowboys 2-2 and Tampa Bay Buccaneers 0-4.",
    "vids": [],
    "rating": 2,
-   "score": 5.3,
+   "score": 5.2,
    "ext": [
     {
      "src": "YouTube",
@@ -10948,7 +10973,7 @@
    "story": "Chicago Bears visit Lambeau Field. Records before kick-off: Green Bay Packers 2-2 and Chicago Bears 3-1.",
    "vids": [],
    "rating": 2,
-   "score": 4.3,
+   "score": 4.4,
    "ext": [
     {
      "src": "YouTube",
@@ -10972,7 +10997,7 @@
    "story": "Houston Texans visit Nissan Stadium. Records before kick-off: Tennessee Titans 0-4 and Houston Texans 0-4.",
    "vids": [],
    "rating": 2,
-   "score": 4.4,
+   "score": 4.3,
    "ext": [
     {
      "src": "YouTube",
@@ -11020,7 +11045,7 @@
    "story": "Las Vegas Raiders visit Gillette Stadium. Records before kick-off: New England Patriots 2-2 and Las Vegas Raiders 3-1.",
    "vids": [],
    "rating": 1,
-   "score": 2.9,
+   "score": 3.0,
    "ext": [
     {
      "src": "YouTube",
@@ -11109,7 +11134,7 @@
    "story": "New York Giants visit Northwest Stadium. Records before kick-off: Washington Commanders 1-3 and New York Giants 3-1.",
    "vids": [],
    "rating": 4,
-   "score": 8.4,
+   "score": 8.3,
    "ext": [
     {
      "src": "YouTube",
@@ -11133,7 +11158,7 @@
    "story": "Denver Broncos visit SoFi Stadium. Records before kick-off: Los Angeles Chargers 0-4 and Denver Broncos 2-2.",
    "vids": [],
    "rating": 3,
-   "score": 6.6,
+   "score": 6.5,
    "ext": [
     {
      "src": "YouTube",
@@ -11229,7 +11254,7 @@
    "story": "Buffalo Bills visit SoFi Stadium. Records before kick-off: Los Angeles Rams 2-2 and Buffalo Bills 3-1.",
    "vids": [],
    "rating": 4,
-   "score": 8.9,
+   "score": 8.8,
    "ext": [
     {
      "src": "YouTube",
@@ -11277,7 +11302,7 @@
    "story": "Houston Texans visit Wembley Stadium. Records before kick-off: Jacksonville Jaguars 4-1 and Houston Texans 1-4.",
    "vids": [],
    "rating": 4,
-   "score": 8.2,
+   "score": 8.1,
    "ext": [
     {
      "src": "YouTube",
@@ -11469,7 +11494,7 @@
    "story": "Arizona Cardinals visit SoFi Stadium. Records before kick-off: Los Angeles Rams 2-3 and Arizona Cardinals 1-4.",
    "vids": [],
    "rating": 4,
-   "score": 8.6,
+   "score": 8.5,
    "ext": [
     {
      "src": "YouTube",
@@ -11493,7 +11518,7 @@
    "story": "Los Angeles Chargers visit Arrowhead Stadium. Records before kick-off: Kansas City Chiefs 4-0 and Los Angeles Chargers 0-5.",
    "vids": [],
    "rating": 2,
-   "score": 4.3,
+   "score": 4.4,
    "ext": [
     {
      "src": "YouTube",
@@ -11517,7 +11542,7 @@
    "story": "Buffalo Bills visit Allegiant Stadium. Records before kick-off: Las Vegas Raiders 3-2 and Buffalo Bills 4-1.",
    "vids": [],
    "rating": 4,
-   "score": 8.7,
+   "score": 8.6,
    "ext": [
     {
      "src": "YouTube",
@@ -11853,7 +11878,7 @@
    "story": "Los Angeles Rams visit Allegiant Stadium. Records before kick-off: Las Vegas Raiders 3-3 and Los Angeles Rams 2-4.",
    "vids": [],
    "rating": 1,
-   "score": 3.1,
+   "score": 2.8,
    "ext": [
     {
      "src": "YouTube",
@@ -11973,7 +11998,7 @@
    "story": "Tennessee Titans visit Paycor Stadium. Records before kick-off: Cincinnati Bengals 4-2 and Tennessee Titans 1-6.",
    "vids": [],
    "rating": 4,
-   "score": 8.5,
+   "score": 8.4,
    "ext": [
     {
      "src": "YouTube",
@@ -12020,8 +12045,8 @@
    "week": 8,
    "story": "Minnesota Vikings visit Ford Field. Records before kick-off: Detroit Lions 4-2 and Minnesota Vikings 6-0.",
    "vids": [],
-   "rating": 5,
-   "score": 9.0,
+   "rating": 4,
+   "score": 8.9,
    "ext": [
     {
      "src": "YouTube",
@@ -12069,7 +12094,7 @@
    "story": "Cleveland Browns visit Acrisure Stadium. Records before kick-off: Pittsburgh Steelers 5-2 and Cleveland Browns 5-2.",
    "vids": [],
    "rating": 2,
-   "score": 5.7,
+   "score": 5.8,
    "ext": [
     {
      "src": "YouTube",
@@ -12189,7 +12214,7 @@
    "story": "New England Patriots visit Hard Rock Stadium. Records before kick-off: Miami Dolphins 1-5 and New England Patriots 4-3.",
    "vids": [],
    "rating": 3,
-   "score": 7.5,
+   "score": 7.6,
    "ext": [
     {
      "src": "YouTube",
@@ -12237,7 +12262,7 @@
    "story": "Chicago Bears visit Lumen Field. Records before kick-off: Seattle Seahawks 4-3 and Chicago Bears 5-2.",
    "vids": [],
    "rating": 2,
-   "score": 4.8,
+   "score": 4.7,
    "ext": [
     {
      "src": "YouTube",
@@ -12285,7 +12310,7 @@
    "story": "Cincinnati Bengals visit Santiago Bernabéu. Records before kick-off: Atlanta Falcons 3-5 and Cincinnati Bengals 5-2.",
    "vids": [],
    "rating": 2,
-   "score": 4.6,
+   "score": 4.5,
    "ext": [
     {
      "src": "YouTube",
@@ -12309,7 +12334,7 @@
    "story": "Dallas Cowboys visit Lucas Oil Stadium. Records before kick-off: Indianapolis Colts 2-6 and Dallas Cowboys 3-5.",
    "vids": [],
    "rating": 3,
-   "score": 7.5,
+   "score": 7.4,
    "ext": [
     {
      "src": "YouTube",
@@ -12333,7 +12358,7 @@
    "story": "New York Jets visit Arrowhead Stadium. Records before kick-off: Kansas City Chiefs 5-2 and New York Jets 2-6.",
    "vids": [],
    "rating": 2,
-   "score": 5.1,
+   "score": 5.0,
    "ext": [
     {
      "src": "YouTube",
@@ -12549,7 +12574,7 @@
    "story": "Arizona Cardinals visit Lumen Field. Records before kick-off: Seattle Seahawks 4-4 and Arizona Cardinals 3-5.",
    "vids": [],
    "rating": 2,
-   "score": 4.4,
+   "score": 4.3,
    "ext": [
     {
      "src": "YouTube",
@@ -12645,7 +12670,7 @@
    "story": "New England Patriots visit FC Bayern Munich Stadium. Records before kick-off: Detroit Lions 6-2 and New England Patriots 5-4.",
    "vids": [],
    "rating": 1,
-   "score": 2.9,
+   "score": 3.0,
    "ext": [
     {
      "src": "YouTube",
@@ -12669,7 +12694,7 @@
    "story": "Kansas City Chiefs visit Mercedes-Benz Stadium. Records before kick-off: Atlanta Falcons 3-6 and Kansas City Chiefs 6-2.",
    "vids": [],
    "rating": 1,
-   "score": 2.8,
+   "score": 2.9,
    "ext": [
     {
      "src": "YouTube",
@@ -12717,7 +12742,7 @@
    "story": "Minnesota Vikings visit Lambeau Field. Records before kick-off: Green Bay Packers 6-3 and Minnesota Vikings 6-2.",
    "vids": [],
    "rating": 2,
-   "score": 5.6,
+   "score": 5.8,
    "ext": [
     {
      "src": "YouTube",
@@ -12789,7 +12814,7 @@
    "story": "Carolina Panthers visit Caesars Superdome. Records before kick-off: New Orleans Saints 3-5 and Carolina Panthers 3-5.",
    "vids": [],
    "rating": 4,
-   "score": 8.1,
+   "score": 8.0,
    "ext": [
     {
      "src": "YouTube",
@@ -12885,7 +12910,7 @@
    "story": "San Francisco 49ers visit AT&T Stadium. Records before kick-off: Dallas Cowboys 4-5 and San Francisco 49ers 7-1.",
    "vids": [],
    "rating": 3,
-   "score": 7.7,
+   "score": 7.6,
    "ext": [
     {
      "src": "YouTube",
@@ -12933,7 +12958,7 @@
    "story": "Los Angeles Chargers visit M&T Bank Stadium. Records before kick-off: Baltimore Ravens 4-5 and Los Angeles Chargers 0-8.",
    "vids": [],
    "rating": 3,
-   "score": 6.4,
+   "score": 6.3,
    "ext": [
     {
      "src": "YouTube",
@@ -13077,7 +13102,7 @@
    "story": "Arizona Cardinals visit Arrowhead Stadium. Records before kick-off: Kansas City Chiefs 7-2 and Arizona Cardinals 3-7.",
    "vids": [],
    "rating": 1,
-   "score": 2.8,
+   "score": 2.9,
    "ext": [
     {
      "src": "YouTube",
@@ -13101,7 +13126,7 @@
    "story": "Pittsburgh Steelers visit Lincoln Financial Field. Records before kick-off: Philadelphia Eagles 2-7 and Pittsburgh Steelers 6-3.",
    "vids": [],
    "rating": 3,
-   "score": 6.8,
+   "score": 6.7,
    "ext": [
     {
      "src": "YouTube",
@@ -13149,7 +13174,7 @@
    "story": "New York Jets visit SoFi Stadium. Records before kick-off: Los Angeles Chargers 1-8 and New York Jets 2-8.",
    "vids": [],
    "rating": 2,
-   "score": 5.8,
+   "score": 5.7,
    "ext": [
     {
      "src": "YouTube",
@@ -13197,7 +13222,7 @@
    "story": "Jacksonville Jaguars visit MetLife Stadium. Records before kick-off: New York Giants 5-3-1 and Jacksonville Jaguars 7-2.",
    "vids": [],
    "rating": 3,
-   "score": 7.1,
+   "score": 7.2,
    "ext": [
     {
      "src": "YouTube",
@@ -13245,7 +13270,7 @@
    "story": "Cincinnati Bengals visit Northwest Stadium. Records before kick-off: Washington Commanders 3-5-1 and Cincinnati Bengals 7-2.",
    "vids": [],
    "rating": 4,
-   "score": 8.8,
+   "score": 8.7,
    "ext": [
     {
      "src": "YouTube",
@@ -13317,7 +13342,7 @@
    "story": "Philadelphia Eagles visit AT&T Stadium. Records before kick-off: Dallas Cowboys 5-6 and Philadelphia Eagles 3-7.",
    "vids": [],
    "rating": 5,
-   "score": 9.1,
+   "score": 9.2,
    "ext": [
     {
      "src": "YouTube",
@@ -13365,7 +13390,7 @@
    "story": "Denver Broncos visit Acrisure Stadium. Records before kick-off: Pittsburgh Steelers 6-4 and Denver Broncos 8-2.",
    "vids": [],
    "rating": 3,
-   "score": 6.3,
+   "score": 6.2,
    "ext": [
     {
      "src": "YouTube",
@@ -13605,7 +13630,7 @@
    "story": "Las Vegas Raiders visit Huntington Bank Field. Records before kick-off: Cleveland Browns 6-4 and Las Vegas Raiders 4-7.",
    "vids": [],
    "rating": 3,
-   "score": 7.3,
+   "score": 7.2,
    "ext": [
     {
      "src": "YouTube",
@@ -13693,8 +13718,8 @@
    "week": 13,
    "story": "Jacksonville Jaguars visit Soldier Field. Records before kick-off: Chicago Bears 9-2 and Jacksonville Jaguars 8-3.",
    "vids": [],
-   "rating": 3,
-   "score": 6.0
+   "rating": 2,
+   "score": 5.9
   },
   {
    "id": "nfl-2026-12-06-cleveland-browns",
