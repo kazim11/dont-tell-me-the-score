@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T03:45:27Z",
+ "updated": "2026-12-21T05:00:39Z",
  "sports": [
   {
    "key": "laliga",
@@ -6060,7 +6060,14 @@
    "story": "Detroit Lions visit U.S. Bank Stadium. Records before kick-off: Minnesota Vikings 10-3 and Detroit Lions 10-3.",
    "vids": [],
    "rating": 5,
-   "score": 9.8
+   "score": 9.8,
+   "ext": [
+    {
+     "src": "YouTube",
+     "url": "https://www.youtube.com/watch?v=y_EQCXt68iE",
+     "len": 880
+    }
+   ]
   },
   {
    "id": "nfl-2026-12-21-kansas-city-chiefs",
@@ -8709,10 +8716,17 @@
    "away": "Detroit Pistons",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "YHE0qgQ99e0",
    "season": "2026-27",
    "story": "Detroit Pistons visit Boston Celtics. Records before tip-off: Boston Celtics 21-8 and Detroit Pistons 16-11. Head-to-head: Meeting number 3 this season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "YHE0qgQ99e0",
+     "src": "Gametime Highlights",
+     "len": 593,
+     "pub": "2026-12-21T04:32:10Z"
+    }
+   ],
    "rating": 5,
    "score": 9.6
   },
