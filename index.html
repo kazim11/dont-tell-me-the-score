@@ -356,7 +356,8 @@ body.dock #pl.on::before{content:"";position:absolute;left:-1px;top:0;bottom:0;w
 #shield span{font:600 10px "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--faint);opacity:.7}
 #tailc{position:absolute;left:0;right:0;top:0;bottom:var(--band);z-index:2;background:#0d0a08;display:none;align-items:center;justify-content:center;text-align:center;padding:16px;font:italic 15px "Space Grotesk",system-ui,sans-serif;color:var(--mute)}
 #box.tail #tailc{display:flex}
-#box.adon #timec,#box.adon #botc{display:none}  /* during an advert the bottom covers go too, so YouTube's Skip button can be tapped; the title cover on top stays */
+#box.adon #timec,#box.adon #botc{display:none}
+body.pin #stage:has(#box.adon){height:calc(100vw*9/16 + 74px + 58px)}  /* phones crop the bottom of the player where YouTube puts its Skip button: during an advert show that part too */  /* during an advert the bottom covers go too, so YouTube's Skip button can be tapped; the title cover on top stays */
 #botc,#timec{position:absolute;left:0;right:0;z-index:2;background:#000;pointer-events:auto}
 #botc{bottom:0;height:58px}
 #timec{bottom:88px;height:34px;display:flex;align-items:center;padding:0 22px;font:500 13px "Space Mono",ui-monospace,Menlo,monospace;color:#ddd;font-variant-numeric:tabular-nums}
@@ -961,7 +962,7 @@ if(window.animOn)document.querySelectorAll('style').forEach(t=>{t.textContent=t.
 </div>
 <footer>
 <details><summary>Animations</summary><p><label class="sw"><input type="checkbox" id="animOn" role="switch">Always play animations</label></p><p id="animNote"></p></details>
-<details id="chg"><summary>Version <span id="ver">1.35.50</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.35.51</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
