@@ -110,6 +110,8 @@ h1 .lg{width:46px;height:46px;flex:none}
 .search input{width:100%;height:38px;border:1px solid var(--line);border-radius:var(--r);background:transparent;padding:0 12px 0 34px;font-size:15px;transition:border-color .3s}
 .search input:focus{border-color:rgba(196,160,82,.5);outline:none}
 .search input::placeholder{color:var(--faint)}
+.qs{position:absolute;left:0;right:0;top:calc(100% + 4px);z-index:60;margin:0;padding:4px;list-style:none;max-height:min(280px,50vh);overflow:auto;background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:0 10px 28px rgba(0,0,0,.35)}.qs[hidden]{display:none}
+.qs li{padding:11px 12px;border-radius:6px;font-size:15px;cursor:pointer;min-height:44px;display:flex;align-items:center;justify-content:space-between;gap:10px}.qs li small{font:600 10px "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--faint)}.qs li.on,.qs li:hover{background:var(--fill,rgba(196,160,82,.14))}.qs li b{color:var(--gold);font-weight:700}
 .search svg{position:absolute;left:11px;top:50%;translate:0 -50%;width:15px;height:15px;color:var(--faint)}
 .sw{display:flex;align-items:center;gap:9px;font-size:13px;font-weight:600;color:var(--mute);cursor:pointer;white-space:nowrap;user-select:none}
 .sw input{appearance:none;margin:0;width:38px;height:22px;border-radius:99px;background:var(--fill);position:relative;cursor:pointer;transition:background .3s var(--ease);box-shadow:inset 0 0 0 1px var(--line)}
@@ -935,7 +937,7 @@ if(window.animOn)document.querySelectorAll('style').forEach(t=>{t.textContent=t.
 </div>
 <div class="tools" id="tools" hidden>
 <div class="row1">
-<label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" id="q" placeholder="Search teams" aria-label="Search teams"></label>
+<label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" id="q" placeholder="Search teams" aria-label="Search teams" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="qs" aria-autocomplete="list"><ul id="qs" class="qs" role="listbox" hidden></ul></label>
 <label class="sw"><input type="checkbox" id="showR" role="switch">Ratings</label>
 </div>
 </div>
@@ -944,7 +946,7 @@ if(window.animOn)document.querySelectorAll('style').forEach(t=>{t.textContent=t.
 </div>
 <footer>
 <details><summary>Animations</summary><p><label class="sw"><input type="checkbox" id="animOn" role="switch">Always play animations</label></p><p id="animNote"></p></details>
-<details id="chg"><summary>Version <span id="ver">1.35.38</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.35.39</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
@@ -1267,6 +1269,21 @@ setMode(LS('sfh-theme')||(mq.matches?'light':'dark'),!LS('sfh-theme'));
 mq.addEventListener('change',e=>{if(!LS('sfh-theme'))setMode(e.matches?'light':'dark',true)});
 $('mode').addEventListener('click',()=>setMode(document.documentElement.dataset.theme==='light'?'dark':'light'));
 {let qt;$('q').addEventListener('input',()=>{clearTimeout(qt);qt=setTimeout(render,120)})}
+/* Team suggestions under the search box: type a few letters, pick a team (tap, or arrow keys and Enter) */
+{const q=$('q'),ul=$('qs');let items=[],ai=-1;const norm=t=>t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+ const close=()=>{ul.hidden=true;q.setAttribute('aria-expanded','false');ai=-1};
+ const mark=()=>[...ul.children].forEach((li,i)=>li.classList.toggle('on',i===ai));
+ const pick=i=>{if(!items[i])return;q.value=items[i][0];close();clearTimeout(0);render()};
+ const show=()=>{const v=norm(q.value.trim());if(!v){close();return}const k=route(),m=new Map();
+  for(const f of fx){if(k&&f.sport!==k)continue;for(const n of [f.home,f.away])if(n&&!m.has(n)){const t=norm(n),w=t.split(/\s+/),at=t.indexOf(v);if(at<0)continue;m.set(n,[n,t.startsWith(v)||w.some(x=>x.startsWith(v))?0:1,(sports.find(x=>x.key===f.sport)||{}).mono||''])}}
+  items=[...m.values()].sort((a,b)=>a[1]-b[1]||a[0].localeCompare(b[0])).slice(0,8);
+  if(!items.length||(items.length===1&&norm(items[0][0])===v)){close();return}
+  ul.innerHTML=items.map((t,i)=>{const n=t[0],at=norm(n).indexOf(v);return `<li role="option" id="qs${i}" data-i="${i}"><span>${esc(n.slice(0,at))}<b>${esc(n.slice(at,at+v.length))}</b>${esc(n.slice(at+v.length))}</span>${k?'':`<small>${esc(t[2])}</small>`}</li>`}).join('');
+  ai=-1;ul.hidden=false;q.setAttribute('aria-expanded','true')};
+ q.addEventListener('input',show);q.addEventListener('focus',show);q.addEventListener('blur',()=>setTimeout(close,120));
+ q.addEventListener('keydown',e=>{if(ul.hidden)return;if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();ai=(ai+(e.key==='ArrowDown'?1:-1)+items.length)%items.length;mark();q.setAttribute('aria-activedescendant','qs'+ai)}else if(e.key==='Enter'&&ai>=0){e.preventDefault();pick(ai)}else if(e.key==='Escape')close()});
+ ul.addEventListener('mousedown',e=>e.preventDefault());ul.addEventListener('click',e=>{const li=e.target.closest('li');if(li)pick(+li.dataset.i)});
+ addEventListener('hashchange',close)}
 $('animOn').checked=animOn;$('animNote').textContent='Your device currently reports reduce motion as '+(matchMedia('(prefers-reduced-motion:reduce)').matches?'on':'off')+'. '+(animOn?'Animations are always on here.':'Auto follows that setting.');$('animOn').addEventListener('change',()=>{try{$('animOn').checked?localStorage.setItem('sfh-anim','on'):localStorage.removeItem('sfh-anim')}catch(e){}location.reload()});
 $('showR').addEventListener('change',()=>{opts.showR=$('showR').checked;saveOpts();render()});
 $('out').addEventListener('change',e=>{if(e.target.matches('[data-r]')){opts.showR=e.target.checked;$('showR').checked=opts.showR;saveOpts();render()}});
