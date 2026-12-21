@@ -1594,14 +1594,21 @@
    "away": "Internazionale",
    "comp": "Champions League",
    "state": "done",
-   "vid": "",
+   "vid": "janPwj57o9M",
    "season": "2026-27",
    "week": 6,
    "story": "Internazionale visit Signal Iduna Park. Table: in the 36-team league phase, Borussia Dortmund are 11th on 10 points, in the play-off places, and Internazionale are 13th on 9, in the play-off places. Head-to-head: Last 3 meetings, Borussia Dortmund won 1, Internazionale won 2. Most recent, January 2026: Internazionale won.",
    "num": 13,
    "rating": 5,
    "score": 9.8,
-   "vids": []
+   "vids": [
+    {
+     "id": "janPwj57o9M",
+     "src": "TNT Sports Football",
+     "len": 269,
+     "pub": "2026-12-09T22:19:11Z"
+    }
+   ]
   },
   {
    "id": "ucl-2026-12-09-lask-linz",
