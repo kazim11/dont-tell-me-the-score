@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T02:45:26Z",
+ "updated": "2026-12-21T03:00:39Z",
  "sports": [
   {
    "key": "laliga",
@@ -8677,10 +8677,17 @@
    "away": "San Antonio Spurs",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "uTfR_twEUdM",
    "season": "2026-27",
    "story": "San Antonio Spurs visit New Orleans Pelicans. Records before tip-off: New Orleans Pelicans 8-21 and San Antonio Spurs 23-7. Head-to-head: Second meeting of the season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "uTfR_twEUdM",
+     "src": "Gametime Highlights",
+     "len": 589,
+     "pub": "2026-12-21T02:59:47Z"
+    }
+   ],
    "rating": 2,
    "score": 4.5
   },
