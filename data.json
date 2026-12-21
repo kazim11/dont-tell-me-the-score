@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T18:39:34Z",
+ "updated": "2026-12-21T18:46:56Z",
  "sports": [
   {
    "key": "laliga",
@@ -6259,7 +6259,11 @@
    "season": "2026",
    "week": 15,
    "story": "New England Patriots visit Arrowhead Stadium. Records before kick-off: Kansas City Chiefs 9-4 and New England Patriots 7-6.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "Sky Sports Main Event",
+    "Sky Sports NFL"
+   ]
   },
   {
    "id": "nfl-2026-12-24-philadelphia-eagles",
@@ -6274,7 +6278,11 @@
    "season": "2026",
    "week": 16,
    "story": "Houston Texans visit Lincoln Financial Field.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "Sky Sports Main Event",
+    "Sky Sports NFL"
+   ]
   },
   {
    "id": "nfl-2026-12-25-chicago-bears",
@@ -6484,7 +6492,11 @@
    "season": "2026",
    "week": 16,
    "story": "Jacksonville Jaguars visit AT&T Stadium.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "Sky Sports Main Event",
+    "Sky Sports NFL"
+   ]
   },
   {
    "id": "nfl-2026-12-28-detroit-lions",
@@ -6499,7 +6511,11 @@
    "season": "2026",
    "week": 16,
    "story": "New York Giants visit Ford Field.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "Sky Sports Main Event",
+    "Sky Sports NFL"
+   ]
   },
   {
    "id": "nfl-2026-12-31-cincinnati-bengals",
@@ -6514,7 +6530,11 @@
    "season": "2026",
    "week": 17,
    "story": "Baltimore Ravens visit Paycor Stadium.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "Sky Sports Main Event",
+    "Sky Sports NFL"
+   ]
   },
   {
    "id": "epl-2027-01-16-coventry-city",
@@ -8735,7 +8755,10 @@
    "season": "2026",
    "week": 17,
    "story": "Philadelphia Eagles visit Levi's Stadium.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "Sky Sports NFL"
+   ]
   },
   {
    "id": "nfl-2027-01-04-green-bay-packers",
@@ -8750,7 +8773,11 @@
    "season": "2026",
    "week": 17,
    "story": "Houston Texans visit Lambeau Field.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "Sky Sports Main Event",
+    "Sky Sports NFL"
+   ]
   },
   {
    "id": "nba-2026-12-19-dallas-mavericks",
@@ -9194,7 +9221,11 @@
    "vid": "",
    "season": "2026-27",
    "story": "Detroit Pistons visit Paycom Center.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "Sky Sports Main Event",
+    "Sky Sports+"
+   ]
   },
   {
    "id": "nba-2026-12-22-golden-state-warriors",
@@ -9208,7 +9239,10 @@
    "vid": "",
    "season": "2026-27",
    "story": "Dallas Mavericks visit Chase Center.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "Sky Sports Main Event"
+   ]
   },
   {
    "id": "laliga-2026-12-20-deportivo",
