@@ -715,7 +715,7 @@ nav.tabs .ic .fl{width:18px;height:12px;margin:0}body.menu nav.tabs .ic .fl{widt
 @media(prefers-reduced-motion:reduce){#pl .eq u{animation:none}#pl .eq u:nth-child(1){transform:scaleY(.5)}#pl .eq u:nth-child(2){transform:scaleY(1)}#pl .eq u:nth-child(3){transform:scaleY(.7)}}
 dialog#ytw{max-width:min(420px,calc(100vw - 32px));padding:22px 22px 18px;border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--ink);box-shadow:0 18px 50px rgba(0,0,0,.45)}dialog#ytw::backdrop{background:rgba(0,0,0,.6)}
 #ytw h2{margin:0 0 8px;font:500 22px/1.2 Newsreader,Georgia,serif}#ytw p{margin:0 0 16px;color:var(--mute);font-size:15px;line-height:1.5}#ytw .yb{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end}
-#ytw button{min-height:44px;padding:0 20px;border-radius:99px;border:1px solid var(--gold);background:none;color:var(--ink);font:600 14px Inter,system-ui,sans-serif;cursor:pointer}#ytw button.go{background:var(--gold);color:#14100d}#ytw button:focus-visible{outline:none;box-shadow:0 0 0 3px var(--focus)}
+#ytw button{min-height:44px;padding:0 20px;border-radius:99px;border:1px solid var(--gold);background:none;color:var(--ink);font:600 14px Inter,system-ui,sans-serif;cursor:pointer}#ytw button.go{background:var(--gold);color:#14100d}#ytw a.go{margin:0}#ytw button:focus-visible{outline:none;box-shadow:0 0 0 3px var(--focus)}
 .xcta{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin-top:14px;padding:0 22px;border-radius:99px;background:var(--gold);color:#14100d;font:600 14px Inter,system-ui,sans-serif;text-decoration:none}.xcta[hidden]{display:none}.xcta:focus-visible{outline:none;box-shadow:0 0 0 3px var(--focus)}
 #cover:has(#coverX:not([hidden])) #coverMsg{color:#eee4d3;font-style:normal;max-width:34ch;margin-inline:auto}.xt span{white-space:normal!important}
 
@@ -943,7 +943,7 @@ if(window.animOn)document.querySelectorAll('style').forEach(t=>{t.textContent=t.
 </div>
 <footer>
 <details><summary>Animations</summary><p><label class="sw"><input type="checkbox" id="animOn" role="switch">Always play animations</label></p><p id="animNote"></p></details>
-<details id="chg"><summary>Version <span id="ver">1.35.11</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.35.12</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
@@ -1460,11 +1460,11 @@ document.getElementById('chg').addEventListener('toggle',function(e){const b=doc
 
 /* Warning before any external YouTube link: embedding was not allowed, and YouTube's page may show spoilers */
 addEventListener('DOMContentLoaded',()=>{let ytUrl='';const w=document.getElementById('ytw');
-document.addEventListener('click',e=>{const a=e.target.closest('a[data-yt]');if(!a)return;e.preventDefault();ytUrl=a.href;document.getElementById('ytwP').textContent=(a.dataset.yt==='x'?'This opens '+(a.dataset.site||'another site')+' in a new tab. ':a.dataset.yt==='1'?'The channel does not allow this video to play inside the app, so it opens on YouTube in a new tab. ':'This opens YouTube in a new tab. ')+(a.dataset.yt==='x'?'That page can show titles, scores and other videos, which may give away the result.':"YouTube's page can show the title, comments and other videos, which may give away the result.");if(w.showModal)w.showModal();else if(confirm('Embedding is not allowed by the channel. This opens YouTube, which may show spoilers. Continue?'))window.open(ytUrl,'_blank','noopener')});
+document.addEventListener('click',e=>{const a=e.target.closest('a[data-yt]');if(!a)return;e.preventDefault();ytUrl=a.href;document.getElementById('ytg').href=ytUrl;document.getElementById('ytwP').textContent=(a.dataset.yt==='x'?'This opens '+(a.dataset.site||'another site')+' in a new tab. ':a.dataset.yt==='1'?'The channel does not allow this video to play inside the app, so it opens on YouTube in a new tab. ':'This opens YouTube in a new tab. ')+(a.dataset.yt==='x'?'That page can show titles, scores and other videos, which may give away the result.':"YouTube's page can show the title, comments and other videos, which may give away the result.");if(w.showModal)w.showModal();else if(confirm('Embedding is not allowed by the channel. This opens YouTube, which may show spoilers. Continue?'))window.open(ytUrl,'_blank','noopener')});
 document.getElementById('ytc').addEventListener('click',()=>w.close());
-document.getElementById('ytg').addEventListener('click',()=>{w.close();window.open(ytUrl,'_blank','noopener')});
+document.getElementById('ytg').addEventListener('click',()=>{setTimeout(()=>w.close(),0)});  /* a real link, so iPhone opens it natively (window.open can fail or reload the page there) */
 w.addEventListener('click',e=>{if(e.target===w)w.close()})});
 </script>
-<dialog id="ytw" aria-labelledby="ytwT"><h2 id="ytwT">Opens another site, may show spoilers</h2><p id="ytwP"></p><div class="yb"><button type="button" id="ytc">Cancel</button><button type="button" class="go" id="ytg">Continue to YouTube</button></div></dialog>
+<dialog id="ytw" aria-labelledby="ytwT"><h2 id="ytwT">Opens another site, may show spoilers</h2><p id="ytwP"></p><div class="yb"><button type="button" id="ytc">Cancel</button><a class="xcta go" id="ytg" target="_blank" rel="noopener" href="https://www.youtube.com/">Continue to YouTube</a></div></dialog>
 </body>
 </html>
