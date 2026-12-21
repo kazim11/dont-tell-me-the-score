@@ -943,7 +943,7 @@ if(window.animOn)document.querySelectorAll('style').forEach(t=>{t.textContent=t.
 </div>
 <footer>
 <details><summary>Animations</summary><p><label class="sw"><input type="checkbox" id="animOn" role="switch">Always play animations</label></p><p id="animNote"></p></details>
-<details id="chg"><summary>Version <span id="ver">1.35.14</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.35.15</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
@@ -1382,7 +1382,7 @@ async function openPlayer(id){cur=fx.find(f=>f.id===id);if(!cur)return;tm.start(
 (function(){const q=new URLSearchParams(location.search).get('warm'),sv=navigator.connection&&navigator.connection.saveData;if(q==='0'||sv||OPT.embed)return;
  const go=()=>{if(player||!document.getElementById('yt'))return;api().then(()=>{if(player||typeof YT==='undefined'||!YT.Player)return;let v;if(OPT.cue){try{const a=[...document.querySelectorAll('#out article[data-id]')].find(x=>x.querySelector('button.watch,button.tl-pb'));const f=a&&fx.find(x=>x.id===a.dataset.id);if(f&&!isExt(f)){const e=pickVid(f);if(e)v=e}}catch(e){}}mkPlayer(v)}).catch(()=>{})};
  addEventListener('load',()=>setTimeout(()=>(window.requestIdleCallback||(f=>f()))(go,{timeout:3000}),2500),{once:true})})();
-function watchBuild(ms){setTimeout(()=>{if(pReady||!$('pl').classList.contains('on')||!player)return;try{player.destroy()}catch(e){}player=null;hasVid=false;if(!$('yt')){const d=document.createElement('div');d.id='yt';$('box').prepend(d)}mkPlayer()},ms||6000)}
+function watchBuild(ms){setTimeout(()=>{if(pReady||!$('pl').classList.contains('on')||!player||(cur&&isExt(cur)))return;  /* external-only game: never rebuild the player under its message (that made the panel flash) */try{player.destroy()}catch(e){}player=null;hasVid=false;if(!$('yt')){const d=document.createElement('div');d.id='yt';$('box').prepend(d)}mkPlayer()},ms||6000)}
 const wantCtl=()=>1;let ctlMode=1;
 function mkPlayer(vid){if(player)return;ctlMode=wantCtl();muted=!soundOn;hasVid=!!vid;cuedId=vid||null;cueFresh=!!vid;player=new YT.Player('yt',{host:ytHost(),...(vid?{videoId:vid}:{}),
   playerVars:{autoplay:OPT.embed&&vid?1:0,mute:soundOn?0:1,controls:wantCtl(),fs:innerWidth<1100?1:0,rel:0,iv_load_policy:3,modestbranding:1,playsinline:1,cc_load_policy:0,origin:location.origin,widget_referrer:location.href},
@@ -1405,7 +1405,7 @@ function go(load){if(!pReady){want=true;cover(true,'Loading the player…');retu
  $('snd').hidden=true;
  clearTimeout(rk);clearTimeout(rk2);clearInterval(rkI);{const t=performance.now();let n=0,ld=t;stateAt=t;
   /* Watchdog: if the player sits unstarted for 2s, ask for the video again (up to 4 times). Never rebuild while it is buffering; rebuild once after 20s of nothing. */
-  rkI=setInterval(()=>{if(playing||!$('pl').classList.contains('on')||!player?.getPlayerState){clearInterval(rkI);return}
+  rkI=setInterval(()=>{if(playing||!$('pl').classList.contains('on')||!player?.getPlayerState||(cur&&isExt(cur))){clearInterval(rkI);return}
    const st=player.getPlayerState(),now=performance.now(),idle=(st===-1||st===5)&&!(player.getCurrentTime?.()>0);
    if(idle&&n<(OPT.soft?1:4)&&now-Math.max(stateAt,ld)>=(OPT.soft?6000:2000)){n++;ld=now;tm.m('Not started: asking again #'+n);player.loadVideoById(curVid);return}
    if(idle&&!rebuilt&&now-t>(OPT.soft?25000:20000)){rebuilt=true;clearInterval(rkI);tm.m('Still not started: rebuilding the player');try{player.destroy()}catch(e){}player=null;pReady=false;hasVid=false;want=true;if(!$('yt')){const d=document.createElement('div');d.id='yt';$('box').prepend(d)}cover(true,'Loading the player…');mkPlayer()}},500)}
