@@ -505,6 +505,7 @@ body:not(.dock):not(.pin) #pl{--ink:#eee4d3;--mute:#a3957f;--faint:#6f6354;--lin
 .tl-wl{font:600 10px "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
 .tl-sc{display:flex;align-items:center;gap:8px}.tl-sc b{font:500 30px/1 "Space Grotesk",system-ui,sans-serif;letter-spacing:-.01em}.tl-sc i{font-style:normal;font-size:18px}
 .tl-vd{font:italic 400 14px "Space Grotesk",system-ui,sans-serif;color:var(--mute)}
+.tl-when:has(.tvc){display:flex;justify-content:space-between;align-items:center;gap:6px}.tvc{display:inline-flex;align-items:center;height:13px;padding:0 6px;border-radius:4px;background:#0b1f4b;color:#fff;font:700 10px/1 "Space Mono",ui-monospace,Menlo,monospace;font-style:normal;letter-spacing:.06em}
 .tl-when{font:500 11px/1.5 ui-monospace,"SF Mono",Menlo,monospace;color:var(--mute)}
 .tl.w{opacity:.5;filter:grayscale(1)}
 .m.up{opacity:.55;filter:grayscale(1)}
@@ -943,7 +944,7 @@ if(window.animOn)document.querySelectorAll('style').forEach(t=>{t.textContent=t.
 </div>
 <footer>
 <details><summary>Animations</summary><p><label class="sw"><input type="checkbox" id="animOn" role="switch">Always play animations</label></p><p id="animNote"></p></details>
-<details id="chg"><summary>Version <span id="ver">1.35.33</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.35.34</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
@@ -1022,7 +1023,9 @@ const whenRow=f=>liveNow(f)?`<b>${LIVE}</b>`:`<b>${esc(ukClock(f.ko))}</b>${esc(
 const NFLW=w=>({19:'Wild Card round',20:'Divisional round',21:'Conference championships',22:'Super Bowl'})[w]||'Week '+w;
 const vs=f=>f.sport==='nba'||f.sport==='nfl'?[f.away,f.home]:[f.home,f.away];
 const ytExt=f=>f.ext?.find(x=>x.src==='YouTube'),isYT=f=>!f.vid&&!!ytExt(f),isExt=f=>!f.vid&&!!f.ext?.length;
-const whenTile=f=>liveNow(f)?LIVE:noHl(f)?NOHL:awaitHl(f)?AWAIT:f.ko?(ageMs(f)>48*36e5?'':esc(ukClock(f.ko))+' UK'):'Time TBC';
+const tvShort=n=>/sky/i.test(n)?'SKY':/tnt/i.test(n)?'TNT':/amazon|prime/i.test(n)?'PRIME':/bbc/i.test(n)?'BBC':/itv/i.test(n)?'ITV':/netflix/i.test(n)?'NETFLIX':/premier sports/i.test(n)?'PREM':n.toUpperCase().slice(0,6);
+const tvChip=f=>Array.isArray(f.tv)&&f.tv.length?`<i class="tvc" title="${esc(f.tv.join(', '))} (UK TV)">${esc(tvShort(f.tv[0]))}</i>`:'';  /* UK TV channel for games not yet started; blank when none is listed */
+const whenTile=f=>liveNow(f)?LIVE:noHl(f)?NOHL:awaitHl(f)?AWAIT:f.ko?(ageMs(f)>48*36e5?'':esc(ukClock(f.ko))+' UK'+tvChip(f)):'Time TBC';
 const played=f=>f.state==='done'||(f.state!=='postponed'&&f.ko&&Date.now()-new Date(f.ko)>dur(f)+36e5);
 const ready=f=>f.vid&&!watched.has(f.id);
 const season=f=>{if(f.season)return f.season;const [y,m]=f.date.split('-').map(Number),a=m>=(f.sport==='nba'?10:8)?y:y-1;return a+'-'+String(a+1).slice(2)};

@@ -100,6 +100,9 @@ print('sources per played game (none, one, two or more):', {k: tuple(v) for k, v
 print('videos checked', len(flags), 'without a video', flags.count('NONE'), 'short only', flags.count('SHORT'))
 if not FAST or flipped['done'] or 'new games 0' not in nba_out.replace('NBA step skipped', 'new games 0'):
     run(os.path.join(here, 'score.py'), data, '--write')
+if not FAST:
+    try: print(run(os.path.join(here, 'tv.py'), data, '--write').strip())  # UK TV channels for upcoming Premier League games: counts only
+    except BaseException as e: print('tv step skipped:', type(e).__name__)
 try: print(run(os.path.join(here, 'hype.py'), data).strip())  # big game marks: counts only
 except BaseException as e: print('hype step skipped:', type(e).__name__)
 left = {s: sum(1 for f in json.load(open(data))['fixtures'] if f['sport'] == s and f['state'] == 'pre' and f['date'] >= today) for s in PATH}
