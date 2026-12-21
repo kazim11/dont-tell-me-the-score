@@ -75,7 +75,7 @@ def build(fixtures, start, end):
             venue = e.get('venue', {}).get('fullName') or c.get('venue', {}).get('fullName')
             new.append({'id': fid, 'sport': 'nfl', 'date': et.isoformat(), 'ko': utc.strftime('%Y-%m-%dT%H:%M:%SZ'),
                         'home': h['team']['displayName'], 'away': a['team']['displayName'], 'comp': 'NFL',
-                        'state': 'done' if e['status']['type'].get('completed') else 'pre', 'vid': '', 'season': '2026', 'week': wk,
+                        'state': 'done' if e['status']['type'].get('completed') else 'pre', 'vid': '', 'season': str(et.year if et.month >= 3 else et.year - 1), 'week': wk,
                         'story': story(h['team']['displayName'], a['team']['displayName'], venue, rec, wk), 'vids': []})
             have.add(fid)
         day += datetime.timedelta(days=1)
