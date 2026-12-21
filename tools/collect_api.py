@@ -170,6 +170,7 @@ if __name__ == '__main__':
         if (f.get('vid') or (f['sport'] == 'nfl' and f.get('ext'))) and (f['date'] < cutoff or depth < 100) and '--all' not in sys.argv: continue  # NFL external links count as a video: a shallow pool must not wipe them  # shallow (fast) reads only fill games with no video
         hits = [(i, v) for i, v in pools[f['sport']].items() if match(v, f)]
         if not hits: hits = one_team_fallback(f, pools[f['sport']], d['fixtures'])
+        if not hits and f['sport'] == 'nfl' and any(x.get('src') == 'YouTube' for x in (f.get('ext') or [])): continue  # a short or failed feed read (quota switch, old week past the depth) must never wipe an NFL link already found; 21 Dec 2026
         keep = []
         for i, v in hits:
             if uk_ok(v) and v['ch'] not in NO_EMBED and i not in BLOCKED and (not SRC[f['sport']].get('check_embed') or embed_ok(i)): keep.append({'id': i, 'src': NICE.get(v['ch'], v['ch']), 'len': v['len'], 'pub': v['pub'].replace('+00:00', 'Z')})
