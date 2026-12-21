@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T03:30:36Z",
+ "updated": "2026-12-21T03:45:27Z",
  "sports": [
   {
    "key": "laliga",
@@ -611,7 +611,7 @@
    "season": "2026-27",
    "rating": 5,
    "story": "The Wizards visit TD Garden. Records before tip-off: Boston 18-8, among the East's best, and Washington 9-17. Head-to-head: Season series Celtics lead 2-0 before tip-off; Celtics won the last meeting in December 2026.",
-   "score": 9.3,
+   "score": 9.1,
    "vids": [
     {
      "id": "TXNwIgaWXaI",
@@ -772,7 +772,7 @@
    "season": "2026-27",
    "rating": 5,
    "story": "Miami visit FedExForum in a meeting of two winning teams. Records before tip-off: Memphis 18-9 and Miami 17-8. Head-to-head: First meeting of the season.",
-   "score": 9.4,
+   "score": 9.3,
    "vids": [
     {
      "id": "Uyc3o1aEmxA",
@@ -1195,7 +1195,7 @@
    ],
    "vid": "k_BdNV96iy0",
    "rating": 4,
-   "score": 8.2
+   "score": 8.1
   },
   {
    "sport": "nba",
@@ -1264,7 +1264,7 @@
    ],
    "vid": "H4KvZtaFKVQ",
    "rating": 3,
-   "score": 7.4
+   "score": 7.3
   },
   {
    "id": "ucl-2026-12-08-viking-fk",
@@ -3307,7 +3307,7 @@
     }
    ],
    "rating": 5,
-   "score": 9.6,
+   "score": 9.4,
    "ko": "2026-12-05T02:30:00Z"
   },
   {
@@ -3330,7 +3330,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.8,
+   "score": 8.7,
    "ko": "2026-12-06T00:30:00Z"
   },
   {
@@ -3353,7 +3353,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.9,
+   "score": 7.0,
    "ko": "2026-12-06T03:00:00Z"
   },
   {
@@ -3445,7 +3445,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.5,
+   "score": 6.4,
    "ko": "2026-12-06T23:00:00Z"
   },
   {
@@ -3468,7 +3468,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.8,
+   "score": 7.7,
    "ko": "2026-12-07T00:00:00Z"
   },
   {
@@ -3491,7 +3491,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.6,
+   "score": 7.5,
    "ko": "2026-12-07T00:00:00Z"
   },
   {
@@ -3537,7 +3537,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.5,
+   "score": 5.6,
    "ko": "2026-12-08T00:00:00Z"
   },
   {
@@ -3560,7 +3560,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.9,
+   "score": 6.8,
    "ko": "2026-12-08T00:30:00Z"
   },
   {
@@ -3606,7 +3606,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.9,
+   "score": 7.8,
    "ko": "2026-12-08T01:00:00Z"
   },
   {
@@ -3622,7 +3622,7 @@
    "story": "Boston Celtics visit Atlanta Hawks. Records before tip-off: Atlanta Hawks 14-8 and Boston Celtics 15-8. Head-to-head: Second meeting of the season.",
    "vids": [],
    "rating": 3,
-   "score": 7.0,
+   "score": 7.1,
    "ko": "2026-12-09T00:00:00Z"
   },
   {
@@ -3707,7 +3707,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.7,
+   "score": 7.6,
    "ko": "2026-12-11T00:00:00Z"
   },
   {
@@ -3752,8 +3752,8 @@
      "pub": "2026-12-11T04:26:18Z"
     }
    ],
-   "rating": 4,
-   "score": 8.0,
+   "rating": 3,
+   "score": 7.9,
    "ko": "2026-12-11T00:30:00Z"
   },
   {
@@ -3891,7 +3891,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.7,
+   "score": 8.6,
    "ko": "2026-12-11T03:00:00Z"
   },
   {
@@ -3914,7 +3914,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.4,
+   "score": 8.3,
    "ko": "2026-12-11T03:00:00Z"
   },
   {
@@ -3946,7 +3946,7 @@
    "story": "San Antonio Spurs visit Boston Celtics. Records before tip-off: Boston Celtics 16-8 and San Antonio Spurs 20-5. Head-to-head: Second meeting of the season.",
    "vids": [],
    "rating": 3,
-   "score": 6.7,
+   "score": 6.6,
    "ko": "2026-12-12T01:00:00Z"
   },
   {
@@ -3992,7 +3992,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.0,
+   "score": 6.9,
    "ko": "2026-12-13T00:00:00Z"
   },
   {
@@ -4129,8 +4129,8 @@
      "pub": "2026-12-13T06:31:06Z"
     }
    ],
-   "rating": 5,
-   "score": 9.0,
+   "rating": 4,
+   "score": 8.9,
    "ko": "2026-12-13T03:00:00Z"
   },
   {
@@ -4176,7 +4176,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.6,
+   "score": 5.5,
    "ko": "2026-12-13T20:30:00Z"
   },
   {
@@ -4245,7 +4245,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.9,
+   "score": 8.8,
    "ko": "2026-12-14T00:00:00Z"
   },
   {
@@ -4314,7 +4314,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.3,
+   "score": 8.2,
    "ko": "2026-12-15T00:00:00Z"
   },
   {
@@ -4429,7 +4429,7 @@
     }
    ],
    "rating": 5,
-   "score": 9.1,
+   "score": 9.0,
    "ko": "2026-12-15T01:00:00Z"
   },
   {
@@ -4521,7 +4521,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.1,
+   "score": 7.0,
    "ko": "2026-12-15T03:00:00Z"
   },
   {
@@ -4544,7 +4544,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.6,
+   "score": 8.4,
    "ko": "2026-12-16T01:00:00Z"
   },
   {
@@ -8535,7 +8535,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.1
+   "score": 8.0
   },
   {
    "id": "nba-2026-12-20-brooklyn-nets",
@@ -8558,7 +8558,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.2
+   "score": 7.1
   },
   {
    "id": "nba-2026-12-20-toronto-raptors",
@@ -8661,10 +8661,17 @@
    "away": "Oklahoma City Thunder",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "LqGgKBv2F8Y",
    "season": "2026-27",
    "story": "Oklahoma City Thunder visit Atlanta Hawks. Records before tip-off: Atlanta Hawks 17-10 and Oklahoma City Thunder 14-13. Head-to-head: Second meeting of the season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "LqGgKBv2F8Y",
+     "src": "Gametime Highlights",
+     "len": 596,
+     "pub": "2026-12-21T03:31:17Z"
+    }
+   ],
    "rating": 2,
    "score": 5.8
   },
@@ -8699,11 +8706,13 @@
    "home": "Boston Celtics",
    "away": "Detroit Pistons",
    "comp": "NBA",
-   "state": "pre",
+   "state": "done",
    "vid": "",
    "season": "2026-27",
-   "story": "Detroit Pistons visit TD Garden.",
-   "vids": []
+   "story": "Detroit Pistons visit Boston Celtics. Records before tip-off: Boston Celtics 21-8 and Detroit Pistons 16-11. Head-to-head: Meeting number 3 this season.",
+   "vids": [],
+   "rating": 5,
+   "score": 9.6
   },
   {
    "id": "nba-2026-12-20-milwaukee-bucks",
