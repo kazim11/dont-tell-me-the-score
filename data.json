@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:15:31Z",
+ "updated": "2026-12-21T08:00:31Z",
  "sports": [
   {
    "key": "laliga",
@@ -8755,10 +8755,17 @@
    "away": "Indiana Pacers",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "yCE2TifNsSI",
    "season": "2026-27",
    "story": "Indiana Pacers visit LA Clippers. Records before tip-off: LA Clippers 5-21 and Indiana Pacers 11-16. Head-to-head: First meeting of the season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "yCE2TifNsSI",
+     "src": "Gametime Highlights",
+     "len": 585,
+     "pub": "2026-12-21T06:02:53Z"
+    }
+   ],
    "rating": 2,
    "score": 5.6
   },
