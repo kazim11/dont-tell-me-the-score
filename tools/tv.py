@@ -1,4 +1,4 @@
-"""UK TV channel for upcoming Premier League and NFL games (field tv = list of channel names, empty when none is listed).
+"""UK TV channel for upcoming Premier League, NFL and NBA games (field tv = list of channel names, empty when none is listed).
 Source: the Premier League's own broadcast feed that powers premierleague.com/en/watch-live (UK view, countryCodes=GB).
 Only TV channels are kept (radio is dropped); a game with no listed UK channel gets no field. Prints counts only.
 NFL: the listings on skysports.com/watch/nfl-on-sky (Sky Sports games only; a game that page does not list is left blank).
@@ -17,9 +17,10 @@ def events(start, end):
         out += d.get('content', [])
         if page + 1 >= d.get('pageInfo', {}).get('numPages', 1): return out
         page += 1
-def sky_nfl():
+def nick(s): return s.split()[-1].lower()
+def sky_page(code, label):
     """[(uk_date, away, home, [channels])] from Sky's NFL page; only future listings are used."""
-    req = urllib.request.Request('https://www.skysports.com/watch/nfl-on-sky', headers={'User-Agent': 'Mozilla/5.0'})
+    req = urllib.request.Request(f'https://www.skysports.com/watch/{code}', headers={'User-Agent': 'Mozilla/5.0'})
     page = urllib.request.urlopen(req, timeout=30).read().decode('utf-8', 'ignore')
     page = re.sub(r'<script.*?</script>|<style.*?</style>', '', page, flags=re.S)
     lines = [html.unescape(l).strip() for l in re.sub(r'<[^>]+>', '\n', page).split('\n') if l.strip()]
@@ -31,28 +32,31 @@ def sky_nfl():
             except ValueError: day = None; continue
             if dt < today - datetime.timedelta(days=200): dt = dt.replace(year=today.year + 1)
             day = dt; continue
-        g = re.fullmatch(r'NFL: (.+) @ (.+)', l)
+        g = re.fullmatch(r'(?:LIVE )?' + label + r': (.+) @ (.+)', l)
         if g and day and i + 1 < len(lines):
             ch = [re.sub(r'\s*\(\d\d:\d\d\)$', '', c).strip() for c in lines[i + 1].split(',')]
             ch = [c for c in dict.fromkeys(ch) if c.startswith('Sky') or c in ('Netflix', 'Amazon Prime Video', 'BBC One', 'BBC Two')]
             if ch: out.append((day, g.group(1), g.group(2), ch))
     return out
 
-def nfl(d):
-    fx = [f for f in d['fixtures'] if f['sport'] == 'nfl' and f['state'] == 'pre' and f.get('ko')]
+def sky(d, sport, code, label):
+    fx = [f for f in d['fixtures'] if f['sport'] == sport and f['state'] == 'pre' and f.get('ko')]
     listed = matched = 0
-    try: games = sky_nfl()
-    except Exception as e: print('tv nfl skipped:', type(e).__name__); return
+    try: games = sky_page(code, label)
+    except Exception as e: print('tv', sport, 'skipped:', type(e).__name__); return
     for f in fx: f.pop('tv', None)
     for day, away, home, ch in games:
         listed += 1
         for f in fx:
             ukd = datetime.datetime.fromisoformat(f['ko'].replace('Z', '+00:00')).astimezone(ZoneInfo('Europe/London')).date()
-            if ukd == day and norm(f['home']) == norm(home) and norm(f['away']) == norm(away): f['tv'] = ch; matched += 1; break
-    print('tv nfl: games on the Sky page', listed, 'matched to fixtures', matched)
+            if ukd == day and nick(f['home']) == nick(home) and nick(f['away']) == nick(away): f['tv'] = ch; matched += 1; break
+    print('tv', sport, ': games on the Sky page', listed, 'matched to fixtures', matched)
 
 def main(path, write):
-    d = json.load(open(path)); today = datetime.date.today(); nfl(d)
+    d = json.load(open(path)); today = datetime.date.today(); sky(d, 'nfl', 'nfl-on-sky', 'NFL'); sky(d, 'nba', 'basketball-on-sky', 'NBA')
+    for f in d['fixtures']:  # Kazim: every Champions League game is on TNT Sports
+        if f['sport'] == 'ucl' and f['state'] == 'pre': f['tv'] = ['TNT Sports']
+        elif f['sport'] == 'ucl': f.pop('tv', None)
     fx = [f for f in d['fixtures'] if f['sport'] == 'epl' and f['state'] == 'pre' and today - datetime.timedelta(days=1) <= datetime.date.fromisoformat(f['date']) <= today + datetime.timedelta(days=60)]
     if not fx:
         print('tv: no upcoming Premier League games')
