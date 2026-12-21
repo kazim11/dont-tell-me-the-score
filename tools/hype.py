@@ -7,7 +7,8 @@ import json, sys, os, datetime
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import score as S
 
-SHARE, CAP, WINDOW_DAYS, MIN_STAKES = .12, 2, 14, 50
+SHARE, CAP, WINDOW_DAYS, MIN_STAKES = .12, 2, 60, 50
+SHARE_DAYS = 14  # the 12% share is judged over the next 14 days; every later matchweek in the window still gets one (Kazim 21 Dec)
 FOOT = {"laliga": "esp.1", "epl": "eng.1", "ucl": "uefa.champions"}
 
 def pct(v):
@@ -59,13 +60,18 @@ def pick(rows):
     G, F = pct([r[2] for r in rows]), pct([r[3] for r in rows])
     H = [(.5 * r[1] + .35 * g + .15 * f, r[0], r[1]) for r, g, f in zip(rows, G, F)]
     H.sort(key=lambda x: -x[0])
-    n = max(1, round(len(H) * SHARE)); per = {}; out = set()
-    for h, f, stakes in H:
+    near = [x for x in H if day(x[1]["date"]) <= datetime.date.today() + datetime.timedelta(days=SHARE_DAYS)]
+    n = max(1, round(len(near) * SHARE)); per = {}; out = set()
+    wk = lambda f: f.get("week") or (lambda d: d.isocalendar()[:2])(day(f["date"]))  # no matchweek (NBA): the Monday to Sunday week
+    for h, f, stakes in near:
         if len(out) >= n: break
         if stakes < MIN_STAKES: continue
-        k = (f.get("week") or f["date"])
+        k = wk(f)
         if per.get(k, 0) >= CAP: continue
         per[k] = per.get(k, 0) + 1; out.add(f["id"])
+    for h, f, stakes in H:  # at least one per matchweek: the highest-rated game of any week still without one
+        k = wk(f)
+        if per.get(k, 0) == 0: per[k] = 1; out.add(f["id"])
     return out
 
 def stakes_only(sport, fx):
