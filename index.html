@@ -906,6 +906,10 @@ html:root .sa .sa-row .fire.r5,html:root .lb .sa-row .fire.r5{color:#14566e}html
 @media(max-width:700px){.hb{padding:22px 18px 24px;border-radius:20px}.hb-f{flex-direction:column;align-items:stretch}.hb-f .hb-lg{margin:0}.hb-go{width:100%}}
 @media(prefers-reduced-motion:reduce){.hb-eb u{animation:none}}
 .hcar{margin-top:26px}.hct{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}.hct::-webkit-scrollbar{display:none}
+.hcs{align-content:space-between}.hcs .hm-t{flex-direction:column;align-items:flex-start;gap:12px}.hcs .hb-nm{flex-direction:column;align-items:flex-start;gap:2px 0;min-height:2.1em;font-size:clamp(22px,3.2vw,36px)}.hcs .hb-nm em{display:none}.hcs .hb-nm span+span::before{content:"v ";font:italic 500 .55em "Newsreader",Georgia,serif;opacity:.85}
+.hcs .hb-rt{box-sizing:border-box;min-height:92px;align-content:center}.hcs .hm-r{align-self:end}
+@media(min-width:821px){.hcs .hb-rt{width:252px}}
+@media(max-width:820px){.hcs .hm-r{flex-direction:column;align-items:stretch}.hcs .hb-rt{width:100%}}
 .hbm.hcs{flex:0 0 100%;margin:0;scroll-snap-align:start;box-sizing:border-box;min-width:0}.hct .hb-rt:not([class*=" r"]) .hb-sc b{font-size:30px}
 .hcd{display:flex;justify-content:center;gap:0;margin-top:6px}.hcd button{width:26px;height:26px;border:0;background:none;padding:0;display:grid;place-items:center;cursor:pointer}.hcd i{display:block;width:6px;height:6px;border-radius:3px;background:var(--line);transition:width .3s,background .3s}.hcd .on i{width:18px;background:var(--gold)}.hcd button:focus-visible{outline:2px solid var(--focus);outline-offset:1px;border-radius:6px}
 /* medium and compact versions of the full-width hero */
@@ -952,7 +956,7 @@ if(window.animOn)document.querySelectorAll('style').forEach(t=>{t.textContent=t.
 </div>
 <footer>
 <details><summary>Animations</summary><p><label class="sw"><input type="checkbox" id="animOn" role="switch">Always play animations</label></p><p id="animNote"></p></details>
-<details id="chg"><summary>Version <span id="ver">1.35.41</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.35.42</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
