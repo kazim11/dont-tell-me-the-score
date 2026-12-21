@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:30:28Z",
+ "updated": "2026-12-21T22:45:27Z",
  "sports": [
   {
    "key": "laliga",
@@ -609,8 +609,15 @@
    "num": 10,
    "season": "2026-27",
    "story": "Monday night football at San Mamés. Athletic famously pick players only from the Basque Country, which makes every season a test of their homegrown model. Real Betis visit from Seville. Table: Betis are 4th on 31 points, holding the last Champions League place. Athletic are 7th on 24. Head-to-head: Last 5 meetings, Athletic Club won 2, Real Betis won 1, 2 drawn. Most recent, March 2026: Athletic Club won.",
-   "vids": [],
-   "vid": "",
+   "vids": [
+    {
+     "id": "th3kTsI3B20",
+     "src": "Athletic Club",
+     "len": 179,
+     "pub": "2026-12-21T22:41:58Z"
+    }
+   ],
+   "vid": "th3kTsI3B20",
    "rating": 5,
    "score": 9.0
   },
@@ -2402,17 +2409,21 @@
    "away": "Aston Villa",
    "comp": "Premier League",
    "state": "done",
-   "vid": "",
+   "vid": "RZPvOMSgzcA",
    "season": "2026-27",
    "week": 16,
    "story": "Aston Villa visit Stamford Bridge. Table: Chelsea are 8th on 23 points and Aston Villa are 9th on 22. Head-to-head: Last 5 meetings, Chelsea won 2, Aston Villa won 2, 1 draw. Most recent, March 2026: Chelsea won.",
    "num": 10,
-   "tv": [
-    "Sky Sports"
-   ],
    "rating": 2,
    "score": 4.7,
-   "vids": []
+   "vids": [
+    {
+     "id": "RZPvOMSgzcA",
+     "src": "Sky Sports Premier League",
+     "len": 200,
+     "pub": "2026-12-21T22:32:16Z"
+    }
+   ]
   },
   {
    "id": "ucl-2027-01-19-bodoglimt",
@@ -9593,11 +9604,11 @@
    "season": "2026-27",
    "story": "Detroit Pistons visit Paycom Center.",
    "vids": [],
+   "hype": 64,
    "tv": [
     "Sky Sports Main Event",
     "Sky Sports+"
-   ],
-   "hype": 64
+   ]
   },
   {
    "id": "nba-2026-12-22-golden-state-warriors",
@@ -9612,10 +9623,10 @@
    "season": "2026-27",
    "story": "Dallas Mavericks visit Chase Center.",
    "vids": [],
+   "hype": 70,
    "tv": [
     "Sky Sports Main Event"
-   ],
-   "hype": 70
+   ]
   },
   {
    "id": "laliga-2026-12-20-deportivo",
@@ -15702,25 +15713,45 @@
    "nfl-2026-12-20-minnesota-vikings": [
     -4,
     "NFL"
+   ],
+   "laliga-2026-12-21-athletic-club": [
+    107,
+    "Athletic Club"
+   ],
+   "epl-2026-12-21-chelsea": [
+    37,
+    "Sky Sports Premier League"
+   ],
+   "nba-2026-12-08-atlanta-hawks": [
+    -2,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-08-memphis-grizzlies": [
+    20,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-11-boston-celtics": [
+    5,
+    "Gametime Highlights"
    ]
   },
   "epl": {
    "min": 28,
-   "p25": 23,
+   "p25": 24,
    "p75": 38,
-   "n": 39,
+   "n": 40,
    "src": {
     "Sky Sports Premier League": {
      "min": 28,
-     "n": 39
+     "n": 40
     }
    }
   },
   "laliga": {
-   "min": 31,
+   "min": 34,
    "p25": 16,
-   "p75": 156,
-   "n": 20,
+   "p75": 107,
+   "n": 21,
    "src": {
     "Premier Sports": {
      "min": 34,
@@ -15741,18 +15772,22 @@
     "Levante UD": {
      "min": 803,
      "n": 1
+    },
+    "Athletic Club": {
+     "min": 107,
+     "n": 1
     }
    }
   },
   "nba": {
-   "min": 33,
-   "p25": 20,
-   "p75": 46,
-   "n": 99,
+   "min": 32,
+   "p25": 19,
+   "p75": 45,
+   "n": 102,
    "src": {
     "Gametime Highlights": {
-     "min": 33,
-     "n": 99
+     "min": 32,
+     "n": 102
     }
    }
   },
