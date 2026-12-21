@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T18:46:56Z",
+ "updated": "2026-12-21T19:32:45Z",
  "sports": [
   {
    "key": "laliga",
@@ -2372,7 +2372,10 @@
    "week": 7,
    "story": "Atlético Madrid visit Aspmyra Stadion. Table: in the 36-team league phase, Bodo/Glimt are 28th on 7 points, outside the knockout places, and Atlético Madrid are 19th on 8, in the play-off places. Head-to-head: One previous meeting, January 2026: Bodo/Glimt won.",
    "num": 1,
-   "hype": 31
+   "hype": 31,
+   "tv": [
+    "TNT Sports"
+   ]
   },
   {
    "id": "ucl-2027-01-19-galatasaray",
@@ -2388,7 +2391,10 @@
    "week": 7,
    "story": "Feyenoord Rotterdam visit RAMS Park. Table: in the 36-team league phase, Galatasaray are 12th on 10 points, in the play-off places, and Feyenoord Rotterdam are 34th on 3, outside the knockout places.",
    "num": 2,
-   "hype": 32
+   "hype": 32,
+   "tv": [
+    "TNT Sports"
+   ]
   },
   {
    "id": "ucl-2027-01-19-aek-athens",
@@ -2404,7 +2410,10 @@
    "week": 7,
    "story": "AS Roma visit OPAP Arena. Table: in the 36-team league phase, AEK Athens are 33rd on 4 points, outside the knockout places, and AS Roma are 29th on 6, outside the knockout places. Head-to-head: Last 2 meetings, 2 drawn. Most recent, November 2002: a draw.",
    "num": 3,
-   "hype": 34
+   "hype": 34,
+   "tv": [
+    "TNT Sports"
+   ]
   },
   {
    "id": "ucl-2027-01-19-aston-villa",
@@ -2420,7 +2429,10 @@
    "week": 7,
    "story": "Borussia Dortmund visit Villa Park. Table: in the 36-team league phase, Aston Villa are 10th on 10 points, in the play-off places, and Borussia Dortmund are 6th on 13, in the top eight, on course for the last 16. Head-to-head: One previous meeting, August 2024: Borussia Dortmund won.",
    "num": 4,
-   "hype": 52
+   "hype": 52,
+   "tv": [
+    "TNT Sports"
+   ]
   },
   {
    "id": "ucl-2027-01-19-fc-porto",
@@ -2436,7 +2448,10 @@
    "week": 7,
    "story": "Slavia Prague visit Estádio do Dragão. Table: in the 36-team league phase, FC Porto are 14th on 9 points, in the play-off places, and Slavia Prague are 32nd on 4, outside the knockout places.",
    "num": 5,
-   "hype": 23
+   "hype": 23,
+   "tv": [
+    "TNT Sports"
+   ]
   },
   {
    "id": "ucl-2027-01-19-internazionale",
@@ -2452,7 +2467,10 @@
    "week": 7,
    "story": "Liverpool visit San Siro. Table: in the 36-team league phase, Internazionale are 13th on 9 points, in the play-off places, and Liverpool are 7th on 12, in the top eight, on course for the last 16. Head-to-head: Last 5 meetings, Internazionale won 1, Liverpool won 4. Most recent, December 2025: Liverpool won.",
    "num": 6,
-   "hype": 79
+   "hype": 79,
+   "tv": [
+    "TNT Sports"
+   ]
   },
   {
    "id": "ucl-2027-01-19-lille",
@@ -2468,7 +2486,10 @@
    "week": 7,
    "story": "Slovan Bratislava visit Decathlon Arena - Stade Pierre-Mauroy. Table: in the 36-team league phase, Lille are 27th on 7 points, outside the knockout places, and Slovan Bratislava are 36th on 0, outside the knockout places. Head-to-head: Last 2 meetings, Lille won 1, 1 draw. Most recent, November 2023: a draw.",
    "num": 7,
-   "hype": 14
+   "hype": 14,
+   "tv": [
+    "TNT Sports"
+   ]
   },
   {
    "id": "ucl-2027-01-19-real-madrid",
@@ -2484,7 +2505,10 @@
    "week": 7,
    "story": "LASK Linz visit Santiago Bernabéu. Table: in the 36-team league phase, Real Madrid are 1st on 18 points, in the top eight, on course for the last 16, and LASK Linz are 22nd on 7, in the play-off places.",
    "num": 8,
-   "hype": 71
+   "hype": 71,
+   "tv": [
+    "TNT Sports"
+   ]
   },
   {
    "id": "ucl-2027-01-19-vfb-stuttgart",
@@ -2500,7 +2524,10 @@
    "week": 7,
    "story": "Club Brugge visit MHPArena. Table: in the 36-team league phase, VfB Stuttgart are 23rd on 7 points, in the play-off places, and Club Brugge are 15th on 9, in the play-off places. Head-to-head: Last 2 meetings, VfB Stuttgart won 2. Most recent, December 2002: VfB Stuttgart won.",
    "num": 9,
-   "hype": 10
+   "hype": 10,
+   "tv": [
+    "TNT Sports"
+   ]
   },
   {
    "id": "ucl-2027-01-20-fenerbahce",
@@ -2516,7 +2543,10 @@
    "week": 7,
    "story": "Villarreal visit Şükrü Saracoğlu Stadium. Table: in the 36-team league phase, Fenerbahce are 17th on 9 points, in the play-off places, and Villarreal are 16th on 9, in the play-off places. Head-to-head: One previous meeting, December 2022: Fenerbahce won.",
    "num": 10,
-   "hype": 52
+   "hype": 52,
+   "tv": [
+    "TNT Sports"
+   ]
   },
   {
    "id": "ucl-2027-01-20-sabah-fk",
@@ -2532,7 +2562,10 @@
    "week": 7,
    "story": "Napoli visit Baku Olympic Stadium. Table: in the 36-team league phase, Sabah FK are 35th on 3 points, outside the knockout places, and Napoli are 25th on 7, outside the knockout places.",
    "num": 11,
-   "hype": 37
+   "hype": 37,
+   "tv": [
+    "TNT Sports"
+   ]
   },
   {
    "id": "ucl-2027-01-20-como",
@@ -2548,7 +2581,10 @@
    "week": 7,
    "story": "Paris Saint-Germain visit Giuseppe Sinigaglia. Table: in the 36-team league phase, Como are 4th on 13 points, in the top eight, on course for the last 16, and Paris Saint-Germain are 3rd on 14, in the top eight, on course for the last 16.",
    "num": 12,
-   "hype": 75
+   "hype": 75,
+   "tv": [
+    "TNT Sports"
+   ]
   },
   {
    "id": "ucl-2027-01-20-lens",
@@ -2564,7 +2600,10 @@
    "week": 7,
    "story": "Manchester City visit Stade Bollaert-Delelis. Table: in the 36-team league phase, Lens are 30th on 6 points, outside the knockout places, and Manchester City are 11th on 10, in the play-off places.",
    "num": 13,
-   "hype": 60
+   "hype": 60,
+   "tv": [
+    "TNT Sports"
+   ]
   },
   {
    "id": "ucl-2027-01-20-manchester-united",
@@ -2581,7 +2620,10 @@
    "story": "Bayern Munich visit Old Trafford. Table: in the 36-team league phase, Manchester United are 20th on 8 points, in the play-off places, and Bayern Munich are 18th on 8, in the play-off places. Head-to-head: Last 5 meetings, Bayern Munich won 4, 1 draw. Most recent, December 2023: Bayern Munich won.",
    "num": 14,
    "big": 1,
-   "hype": 81
+   "hype": 81,
+   "tv": [
+    "TNT Sports"
+   ]
   },
   {
    "id": "ucl-2027-01-20-rb-leipzig",
@@ -2597,7 +2639,10 @@
    "week": 7,
    "story": "Shakhtar Donetsk visit Red Bull Arena. Table: in the 36-team league phase, RB Leipzig are 26th on 7 points, outside the knockout places, and Shakhtar Donetsk are 21st on 7, in the play-off places. Head-to-head: Last 2 meetings, RB Leipzig won 1, Shakhtar Donetsk won 1. Most recent, November 2022: RB Leipzig won.",
    "num": 15,
-   "hype": 16
+   "hype": 16,
+   "tv": [
+    "TNT Sports"
+   ]
   },
   {
    "id": "ucl-2027-01-20-real-betis",
@@ -2613,7 +2658,10 @@
    "week": 7,
    "story": "Arsenal visit Estadio La Cartuja. Table: in the 36-team league phase, Real Betis are 5th on 13 points, in the top eight, on course for the last 16, and Arsenal are 9th on 11, in the play-off places. Head-to-head: One previous meeting, August 2026: Real Betis won.",
    "num": 16,
-   "hype": 44
+   "hype": 44,
+   "tv": [
+    "TNT Sports"
+   ]
   },
   {
    "id": "ucl-2027-01-20-sporting-cp",
@@ -2629,7 +2677,10 @@
    "week": 7,
    "story": "Barcelona visit Estádio José Alvalade. Table: in the 36-team league phase, Sporting CP are 8th on 11 points, in the top eight, on course for the last 16, and Barcelona are 2nd on 15, in the top eight, on course for the last 16. Head-to-head: Last 4 meetings, Barcelona won 4. Most recent, December 2017: Barcelona won.",
    "num": 17,
-   "hype": 76
+   "hype": 76,
+   "tv": [
+    "TNT Sports"
+   ]
   },
   {
    "id": "ucl-2027-01-20-viking-fk",
@@ -2645,7 +2696,10 @@
    "week": 7,
    "story": "PSV Eindhoven visit Viking Stadion. Table: in the 36-team league phase, Viking FK are 24th on 7 points, in the play-off places, and PSV Eindhoven are 31st on 5, outside the knockout places.",
    "num": 18,
-   "hype": 31
+   "hype": 31,
+   "tv": [
+    "TNT Sports"
+   ]
   },
   {
    "id": "epl-2026-12-01-coventry-city",
@@ -8451,7 +8505,10 @@
    "num": 1,
    "story": "Sabah FK visit Emirates Stadium.",
    "vids": [],
-   "hype": 39
+   "hype": 39,
+   "tv": [
+    "TNT Sports"
+   ]
   },
   {
    "id": "ucl-2027-01-27-as-roma",
@@ -8468,7 +8525,10 @@
    "num": 2,
    "story": "Lille visit Olimpico.",
    "vids": [],
-   "hype": 24
+   "hype": 24,
+   "tv": [
+    "TNT Sports"
+   ]
   },
   {
    "id": "ucl-2027-01-27-atletico-madrid",
@@ -8485,7 +8545,10 @@
    "num": 3,
    "story": "Fenerbahce visit Riyadh Air Metropolitano.",
    "vids": [],
-   "hype": 36
+   "hype": 36,
+   "tv": [
+    "TNT Sports"
+   ]
   },
   {
    "id": "ucl-2027-01-27-barcelona",
@@ -8503,7 +8566,10 @@
    "story": "Como visit Spotify Camp Nou.",
    "vids": [],
    "big": 1,
-   "hype": 82
+   "hype": 82,
+   "tv": [
+    "TNT Sports"
+   ]
   },
   {
    "id": "ucl-2027-01-27-bayern-munich",
@@ -8520,7 +8586,10 @@
    "num": 5,
    "story": "Real Betis visit Allianz Arena.",
    "vids": [],
-   "hype": 61
+   "hype": 61,
+   "tv": [
+    "TNT Sports"
+   ]
   },
   {
    "id": "ucl-2027-01-27-borussia-dortmund",
@@ -8537,7 +8606,10 @@
    "num": 6,
    "story": "AEK Athens visit Signal Iduna Park.",
    "vids": [],
-   "hype": 35
+   "hype": 35,
+   "tv": [
+    "TNT Sports"
+   ]
   },
   {
    "id": "ucl-2027-01-27-club-brugge",
@@ -8554,7 +8626,10 @@
    "num": 7,
    "story": "Bodo/Glimt visit Jan Breydel Stadium.",
    "vids": [],
-   "hype": 23
+   "hype": 23,
+   "tv": [
+    "TNT Sports"
+   ]
   },
   {
    "id": "ucl-2027-01-27-feyenoord-rotterdam",
@@ -8571,7 +8646,10 @@
    "num": 8,
    "story": "RB Leipzig visit De Kuip.",
    "vids": [],
-   "hype": 20
+   "hype": 20,
+   "tv": [
+    "TNT Sports"
+   ]
   },
   {
    "id": "ucl-2027-01-27-lask-linz",
@@ -8588,7 +8666,10 @@
    "num": 9,
    "story": "FC Porto visit Raiffeisen Arena (Linz).",
    "vids": [],
-   "hype": 32
+   "hype": 32,
+   "tv": [
+    "TNT Sports"
+   ]
   },
   {
    "id": "ucl-2027-01-27-liverpool",
@@ -8605,7 +8686,10 @@
    "num": 10,
    "story": "Lens visit Anfield.",
    "vids": [],
-   "hype": 64
+   "hype": 64,
+   "tv": [
+    "TNT Sports"
+   ]
   },
   {
    "id": "ucl-2027-01-27-manchester-city",
@@ -8622,7 +8706,10 @@
    "num": 11,
    "story": "Sporting CP visit Etihad Stadium.",
    "vids": [],
-   "hype": 59
+   "hype": 59,
+   "tv": [
+    "TNT Sports"
+   ]
   },
   {
    "id": "ucl-2027-01-27-napoli",
@@ -8639,7 +8726,10 @@
    "num": 12,
    "story": "Viking FK visit Stadio Diego Armando Maradona.",
    "vids": [],
-   "hype": 58
+   "hype": 58,
+   "tv": [
+    "TNT Sports"
+   ]
   },
   {
    "id": "ucl-2027-01-27-paris-saint-germain",
@@ -8656,7 +8746,10 @@
    "num": 13,
    "story": "Galatasaray visit Parc des Princes.",
    "vids": [],
-   "hype": 73
+   "hype": 73,
+   "tv": [
+    "TNT Sports"
+   ]
   },
   {
    "id": "ucl-2027-01-27-psv-eindhoven",
@@ -8673,7 +8766,10 @@
    "num": 14,
    "story": "VfB Stuttgart visit Philips Stadion.",
    "vids": [],
-   "hype": 17
+   "hype": 17,
+   "tv": [
+    "TNT Sports"
+   ]
   },
   {
    "id": "ucl-2027-01-27-shakhtar-donetsk",
@@ -8690,7 +8786,10 @@
    "num": 15,
    "story": "Real Madrid visit Stamford Bridge.",
    "vids": [],
-   "hype": 52
+   "hype": 52,
+   "tv": [
+    "TNT Sports"
+   ]
   },
   {
    "id": "ucl-2027-01-27-slavia-prague",
@@ -8707,7 +8806,10 @@
    "num": 16,
    "story": "Aston Villa visit Fortuna Arena.",
    "vids": [],
-   "hype": 35
+   "hype": 35,
+   "tv": [
+    "TNT Sports"
+   ]
   },
   {
    "id": "ucl-2027-01-27-slovan-bratislava",
@@ -8724,7 +8826,10 @@
    "num": 17,
    "story": "Internazionale visit Národny Futbalovy Stadión.",
    "vids": [],
-   "hype": 32
+   "hype": 32,
+   "tv": [
+    "TNT Sports"
+   ]
   },
   {
    "id": "ucl-2027-01-27-villarreal",
@@ -8741,7 +8846,10 @@
    "num": 18,
    "story": "Manchester United visit Estadio de la Cerámica.",
    "vids": [],
-   "hype": 59
+   "hype": 59,
+   "tv": [
+    "TNT Sports"
+   ]
   },
   {
    "id": "nfl-2027-01-03-new-england-patriots",
@@ -9429,11 +9537,11 @@
    "season": "2026-27",
    "story": "Detroit Pistons visit Paycom Center.",
    "vids": [],
+   "hype": 64,
    "tv": [
     "Sky Sports Main Event",
     "Sky Sports+"
-   ],
-   "hype": 64
+   ]
   },
   {
    "id": "nba-2026-12-22-golden-state-warriors",
@@ -9448,10 +9556,10 @@
    "season": "2026-27",
    "story": "Dallas Mavericks visit Chase Center.",
    "vids": [],
+   "hype": 70,
    "tv": [
     "Sky Sports Main Event"
-   ],
-   "hype": 70
+   ]
   },
   {
    "id": "laliga-2026-12-20-deportivo",
