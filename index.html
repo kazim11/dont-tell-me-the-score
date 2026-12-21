@@ -505,6 +505,7 @@ body:not(.dock):not(.pin) #pl{--ink:#eee4d3;--mute:#a3957f;--faint:#6f6354;--lin
 .tl-wl{font:600 10px "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
 .tl-sc{display:flex;align-items:center;gap:8px}.tl-sc b{font:500 30px/1 "Space Grotesk",system-ui,sans-serif;letter-spacing:-.01em}.tl-sc i{font-style:normal;font-size:18px}
 .tl-vd{font:italic 400 14px "Space Grotesk",system-ui,sans-serif;color:var(--mute)}
+.tl-when:has(.tvc){display:flex;justify-content:space-between;align-items:center;gap:6px}.tvc{display:inline-flex;align-items:center;height:13px;padding:0 6px;border-radius:4px;background:#0b1f4b;color:#fff;font:700 10px/1 "Space Mono",ui-monospace,Menlo,monospace;font-style:normal;letter-spacing:.06em}
 .tl-when{font:500 11px/1.5 ui-monospace,"SF Mono",Menlo,monospace;color:var(--mute)}
 .tl.w{opacity:.5;filter:grayscale(1)}
 .m.up{opacity:.55;filter:grayscale(1)}
@@ -942,7 +943,7 @@ if(window.animOn)document.querySelectorAll('style').forEach(t=>{t.textContent=t.
 </div>
 <footer>
 <details><summary>Animations</summary><p><label class="sw"><input type="checkbox" id="animOn" role="switch">Always play animations</label></p><p id="animNote"></p></details>
-<details id="chg"><summary>Version <span id="ver">1.35.31</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.35.32</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
@@ -1011,7 +1012,7 @@ const newAt=f=>{let t=Infinity;for(const v of f.vids||[]){const x=v.pub&&Date.pa
 const isNew=f=>{const t=newAt(f);return!!f.vid&&t<=Date.now()&&Date.now()-t<NEWMS};
 const newPill=f=>isNew(f)?'<span class="nwp" title="Added in the last 12 hours">New</span>':'';
 const BOLT='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 2 5 13.5h6L10 22l9-12h-6.2z"/></svg>';
-const isBig=f=>opts.showR&&f.big===1&&f.state==='pre'&&!f.vid;
+const isBig=f=>opts.showR&&f.big===1&&f.state==='pre'&&!f.vid&&!played(f);  /* hidden once the game has finished, even before the updater marks it done */
 const bigTag=f=>isBig(f)?`<span class="bg" title="Big game"><b aria-hidden="true">⚡</b>Big game</span>`:'';
 const hlClock=ms=>ukClock(new Date(ms).toISOString());
 const hltBox=f=>{if(!showHlt(f))return'';const t=hlAt(f),sp=t.hl-t.ko,pc=Math.max(0,Math.min(1,(Date.now()-t.ko)/sp))*100,fp=(t.ft-t.ko)/sp*100,late=Date.now()>=t.hl; /* expected time passed: say so calmly instead of showing a past time */
@@ -1021,7 +1022,9 @@ const whenRow=f=>liveNow(f)?`<b>${LIVE}</b>`:`<b>${esc(ukClock(f.ko))}</b>${esc(
 const NFLW=w=>({19:'Wild Card round',20:'Divisional round',21:'Conference championships',22:'Super Bowl'})[w]||'Week '+w;
 const vs=f=>f.sport==='nba'||f.sport==='nfl'?[f.away,f.home]:[f.home,f.away];
 const ytExt=f=>f.ext?.find(x=>x.src==='YouTube'),isYT=f=>!f.vid&&!!ytExt(f),isExt=f=>!f.vid&&!!f.ext?.length;
-const whenTile=f=>liveNow(f)?LIVE:noHl(f)?NOHL:awaitHl(f)?AWAIT:f.ko?(ageMs(f)>48*36e5?'':esc(ukClock(f.ko))+' UK'):'Time TBC';
+const tvShort=n=>/sky/i.test(n)?'SKY':/tnt/i.test(n)?'TNT':/amazon|prime/i.test(n)?'PRIME':/bbc/i.test(n)?'BBC':/itv/i.test(n)?'ITV':/netflix/i.test(n)?'NETFLIX':/premier sports/i.test(n)?'PREM':n.toUpperCase().slice(0,6);
+const tvChip=f=>Array.isArray(f.tv)&&f.tv.length?`<i class="tvc" title="${esc(f.tv.join(', '))} (UK TV)">${esc(tvShort(f.tv[0]))}</i>`:'';  /* UK TV channel for games not yet started; blank when none is listed */
+const whenTile=f=>liveNow(f)?LIVE:noHl(f)?NOHL:awaitHl(f)?AWAIT:f.ko?(ageMs(f)>48*36e5?'':esc(ukClock(f.ko))+' UK'+tvChip(f)):'Time TBC';
 const played=f=>f.state==='done'||(f.state!=='postponed'&&f.ko&&Date.now()-new Date(f.ko)>dur(f)+36e5);
 const ready=f=>f.vid&&!watched.has(f.id);
 const season=f=>{if(f.season)return f.season;const [y,m]=f.date.split('-').map(Number),a=m>=(f.sport==='nba'?10:8)?y:y-1;return a+'-'+String(a+1).slice(2)};
@@ -1108,10 +1111,10 @@ function home(){
 
 
 /* NBA page: weeks run Monday to Sunday, Week 1 = 19 Oct 2026 (US dates). Each game is a ticket in its home team's colour */
-const fold=new Set((()=>{const v=LS('sfh-fold');return Array.isArray(v)?v:[]})());
-const opn=new Set((()=>{const v=LS('sfh-open');return Array.isArray(v)?v:[]})()),auto=new Set(),isF=k=>fold.has(k)||(auto.has(k)&&!opn.has(k));  /* auto: older NFL weeks start folded so the page stays light on phones */
+const fold=new Set();  /* folds are not remembered: a refresh resets every matchday to its default */
+const opn=new Set(),auto=new Set(),isF=k=>fold.has(k)||(auto.has(k)&&!opn.has(k));  /* auto: older NFL weeks start folded so the page stays light on phones */
 const foldBtn=(k,id,label,tag)=>{const c=isF(k);return`<${tag}><button type="button" class="fh" data-fold="${k}" aria-expanded="${!c}" aria-controls="${id}"><i class="fc" aria-hidden="true">${ICON.chev}</i>${label}</button></${tag}>`};
-function setFold(k,c){c?(fold.add(k),opn.delete(k)):(fold.delete(k),opn.add(k));LS('sfh-fold',[...fold]);LS('sfh-open',[...opn]);document.querySelectorAll(`[data-fold="${k}"]`).forEach(b=>{b.setAttribute('aria-expanded',!c);const t=document.getElementById(b.getAttribute('aria-controls'));if(t){t.hidden=c;if(!c){t.classList.remove('fo');void t.offsetWidth;t.classList.add('fo');setTimeout(()=>t.classList.remove('fo'),400)}}})}
+function setFold(k,c){c?(fold.add(k),opn.delete(k)):(fold.delete(k),opn.add(k));document.querySelectorAll(`[data-fold="${k}"]`).forEach(b=>{b.setAttribute('aria-expanded',!c);const t=document.getElementById(b.getAttribute('aria-controls'));if(t){t.hidden=c;if(!c){t.classList.remove('fo');void t.offsetWidth;t.classList.add('fo');setTimeout(()=>t.classList.remove('fo'),400)}}})}
 const NBAC={"Arizona Cardinals":"#a40227","Atlanta Falcons":"#a71930","Baltimore Ravens":"#29126f","Buffalo Bills":"#00338d","Carolina Panthers":"#0085ca","Chicago Bears":"#0b1c3a","Cincinnati Bengals":"#fb4f14","Cleveland Browns":"#472a08","Dallas Cowboys":"#002a5c","Denver Broncos":"#0a2343","Detroit Lions":"#0076b6","Green Bay Packers":"#204e32","Houston Texans":"#021018","Indianapolis Colts":"#003b75","Jacksonville Jaguars":"#007487","Kansas City Chiefs":"#e31837","Las Vegas Raiders":"#000000","Los Angeles Chargers":"#0080c6","Los Angeles Rams":"#003594","Miami Dolphins":"#008e97","Minnesota Vikings":"#4f2683","New England Patriots":"#002a5c","New Orleans Saints":"#d3bc8d","New York Giants":"#003c7f","New York Jets":"#115740","Philadelphia Eagles":"#06424d","Pittsburgh Steelers":"#000000","San Francisco 49ers":"#aa0000","Seattle Seahawks":"#002a5c","Tampa Bay Buccaneers":"#bd1c36","Tennessee Titans":"#4495d2","Washington Commanders":"#5a1414","Atlanta Hawks":"#c8102e","Boston Celtics":"#008348","Brooklyn Nets":"#000000","Charlotte Hornets":"#008ca8","Chicago Bulls":"#ce1141","Cleveland Cavaliers":"#860038","Dallas Mavericks":"#0064b1","Denver Nuggets":"#0e2240","Detroit Pistons":"#1d428a","Golden State Warriors":"#fdb927","Houston Rockets":"#ce0e2d","Indiana Pacers":"#0c2340","LA Clippers":"#12173f","Los Angeles Lakers":"#552583","Memphis Grizzlies":"#5d76a9","Miami Heat":"#98002e","Milwaukee Bucks":"#00471b","Minnesota Timberwolves":"#266092","New Orleans Pelicans":"#0a2240","New York Knicks":"#1d428a","Oklahoma City Thunder":"#007ac1","Orlando Magic":"#0150b5","Philadelphia 76ers":"#1d428a","Phoenix Suns":"#29127a","Portland Trail Blazers":"#e03a3e","Sacramento Kings":"#5a2d81","San Antonio Spurs":"#000000","Toronto Raptors":"#d91244","Utah Jazz":"#4e008e","Washington Wizards":"#e31837"},NBAW0=Date.UTC(2026,9,19);
 const nbaWk=d=>{const[y,m,dd]=d.split('-').map(Number);return Math.floor((Date.UTC(y,m-1,dd)-NBAW0)/6048e5)+1};
 const ukDate=f=>f.ko?new Date(f.ko).toLocaleDateString('en-CA',{timeZone:'Europe/London'}):f.date;
@@ -1150,13 +1153,15 @@ function leaguePage(k,rows){{const t0=Date.now(),near=rows.reduce((b,f)=>{const 
  const nb=k==='nba',wkOf=f=>nb?nbaWk(ukDate(f)):(f.week||0),mds={};rows.forEach(f=>(mds[wkOf(f)]??=[]).push(f));
  
  const past=w=>mds[w].some(f=>played(f)),ws=Object.keys(mds).map(Number).sort((a,b)=>past(a)!==past(b)?(past(a)?1:-1):past(a)?b-a:a-b);  /* coming-up matchdays sit above the current and past ones */
- const nextW=ws.find(x=>!past(x)),far=nextW!==undefined&&Math.min(...mds[nextW].map(f=>Date.parse(f.ko||f.date)))-Date.now()>1728e5;
+ const kt=f=>Date.parse(f.ko||f.date),H48=1728e5,nextW=ws.find(x=>!past(x)),curW=ws.find(x=>past(x));
+ const closedW=w=>w===undefined||(mds[w].every(played)&&Date.now()-Math.max(...mds[w].map(kt))>H48);  /* a matchday closes 48 hours after its last game */
+ const foldW=w=>{const g=mds[w];if(!past(w))return !(Math.min(...g.map(kt))-Date.now()<=H48||(w===nextW&&closedW(curW)));return g.every(played)&&closedW(w)};  /* open while a game is left, or for 48 hours after the last one; the next matchday opens when the current one closes, or when one of its games starts within 48 hours */
  const lab=w=>nb?'Week '+w:k==='nfl'&&w?NFLW(w):w?(LBL[k]||'Week')+' '+w:'Fixtures';
  const fm=x=>x.toLocaleDateString('en-GB',{day:'numeric',month:'short',timeZone:'UTC'});
  const span=w=>{if(nb){const a=new Date(NBAW0+(w-1)*6048e5);return fm(a)+' to '+fm(new Date(+a+6*864e5))}const ds=mds[w].map(ukDate).sort();return ds[0]===ds[ds.length-1]?fm(toDate(ds[0])):fm(toDate(ds[0]))+' to '+fm(toDate(ds[ds.length-1]))};
  const dh=d=>toDate(d).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'long'}).replace(',','');
  $('out').innerHTML=(nb?top3():'')+(ws.length>1?`<div class="chips" role="group" aria-label="Jump to a section">`+ws.map(w=>`<button data-md="${w}">${esc(lab(w))}</button>`).join('')+`</div>`:'')+ws.map(w=>{const g=mds[w],n=g.filter(ready).length,days={};g.forEach(f=>(days[ukDate(f)]??=[]).push(f));
-  const dp=d=>days[d].some(played),dk=Object.keys(days).sort((a,b)=>b.localeCompare(a))  /* newest day first inside a matchday */,wk=k+':w'+w;if(far&&w===nextW&&!past(w))auto.add(wk);  /* next game over 48 hours away: the next matchday starts folded; the current matchday always starts open; tap to open */
+  const dp=d=>days[d].some(played),dk=Object.keys(days).sort((a,b)=>b.localeCompare(a))  /* newest day first inside a matchday */,wk=k+':w'+w;if(foldW(w))auto.add(wk);
   return`<section class="grp" id="md-${w}"><div class="gh mdh"><div>${foldBtn(wk,'fb-'+k+'-w'+w,esc(lab(w)),'h2')}</div><small><span class="sp">${esc(span(w))}</span> <i>·</i> ${g.length+' '+(g.length===1?'game':'games')+(past(w)?'':', coming up')}</small></div><div class="fb" id="fb-${k}-w${w}"${isF(wk)?' hidden':''}>`+dk.map(d=>{const x=days[d].sort((a,b)=>-((a.ko||a.date).localeCompare(b.ko||b.date))||a.home.localeCompare(b.home)),dk2=k+':d'+d;
    return`<div class="dayh">${foldBtn(dk2,'fb-'+k+'-d'+d,esc(dh(d)),'h3')}<small>${x.length} ${x.length===1?'game':'games'}</small></div><div class="tl-grid" id="fb-${k}-d${d}"${isF(dk2)?' hidden':''}>${x.map(tile).join('')}</div>`+motdBar(k,Object.keys(days),d)}).join('')+`</div></section>`}).join('')}
 
