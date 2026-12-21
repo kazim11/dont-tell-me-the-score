@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T17:41:13Z",
+ "updated": "2026-12-21T18:09:27Z",
  "sports": [
   {
    "key": "laliga",
@@ -585,7 +585,8 @@
    "season": "2026-27",
    "story": "Monday night football at San Mamés. Athletic famously pick players only from the Basque Country, which makes every season a test of their homegrown model. Real Betis visit from Seville. Table: Betis are 4th on 31 points, holding the last Champions League place. Athletic are 7th on 24. Head-to-head: Last 5 meetings, Athletic Club won 2, Real Betis won 1, 2 drawn. Most recent, March 2026: Athletic Club won.",
    "vids": [],
-   "vid": ""
+   "vid": "",
+   "big": 1
   },
   {
    "sport": "nba",
@@ -2560,7 +2561,8 @@
    "season": "2026-27",
    "week": 7,
    "story": "Bayern Munich visit Old Trafford. Table: in the 36-team league phase, Manchester United are 20th on 8 points, in the play-off places, and Bayern Munich are 18th on 8, in the play-off places. Head-to-head: Last 5 meetings, Bayern Munich won 4, 1 draw. Most recent, December 2023: Bayern Munich won.",
-   "num": 14
+   "num": 14,
+   "big": 1
   },
   {
    "id": "ucl-2027-01-20-rb-leipzig",
@@ -4749,7 +4751,8 @@
    "week": 18,
    "num": 3,
    "story": "Manchester City visit Hill Dickinson Stadium.",
-   "vids": []
+   "vids": [],
+   "big": 1
   },
   {
    "id": "epl-2026-12-30-coventry-city",
@@ -5167,7 +5170,8 @@
    "week": 20,
    "num": 9,
    "story": "Manchester City visit Elland Road.",
-   "vids": []
+   "vids": [],
+   "big": 1
   },
   {
    "id": "epl-2027-01-07-manchester-united",
@@ -6574,7 +6578,8 @@
    "week": 21,
    "num": 10,
    "story": "Brighton & Hove Albion visit Gtech Community Stadium.",
-   "vids": []
+   "vids": [],
+   "big": 1
   },
   {
    "id": "epl-2027-01-23-fulham",
@@ -6638,7 +6643,8 @@
    "week": 22,
    "num": 4,
    "story": "Manchester City visit American Express Stadium.",
-   "vids": []
+   "vids": [],
+   "big": 1
   },
   {
    "id": "epl-2027-01-24-crystal-palace",
@@ -6878,7 +6884,8 @@
    "week": 23,
    "num": 9,
    "story": "Arsenal visit Etihad Stadium.",
-   "vids": []
+   "vids": [],
+   "big": 1
   },
   {
    "id": "epl-2027-02-01-brentford",
@@ -7022,7 +7029,8 @@
    "week": 24,
    "num": 8,
    "story": "Chelsea visit Old Trafford.",
-   "vids": []
+   "vids": [],
+   "big": 1
   },
   {
    "id": "epl-2027-02-06-nottingham-forest",
@@ -7198,7 +7206,8 @@
    "week": 25,
    "num": 9,
    "story": "Chelsea visit St. James' Park.",
-   "vids": []
+   "vids": [],
+   "big": 1
   },
   {
    "id": "epl-2027-02-10-tottenham-hotspur",
@@ -7230,7 +7239,8 @@
    "week": 19,
    "num": 6,
    "story": "Real Sociedad visit Mendizorrotza.",
-   "vids": []
+   "vids": [],
+   "big": 1
   },
   {
    "id": "laliga-2027-01-10-espanyol",
@@ -7310,7 +7320,8 @@
    "week": 20,
    "num": 1,
    "story": "Real Sociedad visit Riyadh Air Metropolitano.",
-   "vids": []
+   "vids": [],
+   "big": 1
   },
   {
    "id": "laliga-2027-01-17-barcelona",
@@ -7582,7 +7593,8 @@
    "week": 21,
    "num": 8,
    "story": "Real Betis visit Santiago Bernabéu.",
-   "vids": []
+   "vids": [],
+   "big": 1
   },
   {
    "id": "laliga-2027-01-24-real-sociedad",
@@ -7726,7 +7738,8 @@
    "week": 22,
    "num": 7,
    "story": "Real Madrid visit Estadio de Vallecas.",
-   "vids": []
+   "vids": [],
+   "big": 1
   },
   {
    "id": "laliga-2027-01-31-real-betis",
@@ -7886,7 +7899,8 @@
    "week": 23,
    "num": 7,
    "story": "Sevilla visit Estadio La Cartuja.",
-   "vids": []
+   "vids": [],
+   "big": 1
   },
   {
    "id": "laliga-2027-02-07-valencia",
@@ -8062,7 +8076,8 @@
    "week": 24,
    "num": 10,
    "story": "Barcelona visit Estadio de la Cerámica.",
-   "vids": []
+   "vids": [],
+   "big": 1
   },
   {
    "id": "ucl-2027-01-27-arsenal",
@@ -8126,7 +8141,8 @@
    "week": 8,
    "num": 4,
    "story": "Como visit Spotify Camp Nou.",
-   "vids": []
+   "vids": [],
+   "big": 1
   },
   {
    "id": "ucl-2027-01-27-bayern-munich",
@@ -9033,8 +9049,7 @@
    "vid": "",
    "season": "2026-27",
    "story": "Dallas Mavericks visit Chase Center.",
-   "vids": [],
-   "big": 1
+   "vids": []
   },
   {
    "id": "laliga-2026-12-20-deportivo",
