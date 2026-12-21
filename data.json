@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T01:15:26Z",
+ "updated": "2026-12-21T01:30:39Z",
  "sports": [
   {
    "key": "laliga",
@@ -887,7 +887,7 @@
    "season": "2026-27",
    "rating": 2,
    "story": "The Spurs, the league's best team, visit Scotiabank Arena. Records before tip-off: Toronto 10-15 and San Antonio 22-5. Head-to-head: Season series Spurs lead 1-0 before tip-off; Spurs won the last meeting in December 2026.",
-   "score": 5.0,
+   "score": 5.1,
    "vids": [
     {
      "id": "JTYdvfEue0s",
@@ -1011,7 +1011,7 @@
    ],
    "vid": "S-bAAt7FE9g",
    "rating": 4,
-   "score": 8.8
+   "score": 8.7
   },
   {
    "sport": "nba",
@@ -3324,7 +3324,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.6,
+   "score": 8.8,
    "ko": "2026-12-06T00:30:00Z"
   },
   {
@@ -3724,7 +3724,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.9,
+   "score": 5.8,
    "ko": "2026-12-11T00:00:00Z"
   },
   {
@@ -3885,7 +3885,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.7,
+   "score": 8.6,
    "ko": "2026-12-11T03:00:00Z"
   },
   {
@@ -4331,7 +4331,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.1,
+   "score": 5.0,
    "ko": "2026-12-15T00:00:00Z"
   },
   {
@@ -4492,7 +4492,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.8,
+   "score": 5.9,
    "ko": "2026-12-15T02:00:00Z"
   },
   {
@@ -8629,11 +8629,13 @@
    "home": "Miami Heat",
    "away": "Sacramento Kings",
    "comp": "NBA",
-   "state": "pre",
+   "state": "done",
    "vid": "",
    "season": "2026-27",
-   "story": "Sacramento Kings visit Kaseya Center.",
-   "vids": []
+   "story": "Sacramento Kings visit Miami Heat. Records before tip-off: Miami Heat 18-9 and Sacramento Kings 4-22. Head-to-head: Second meeting of the season.",
+   "vids": [],
+   "rating": 2,
+   "score": 4.9
   },
   {
    "id": "nba-2026-12-20-atlanta-hawks",
