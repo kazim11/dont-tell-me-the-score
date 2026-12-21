@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:00:27Z",
+ "updated": "2026-12-21T22:15:25Z",
  "sports": [
   {
    "key": "laliga",
@@ -98,9 +98,9 @@
    "week": 16,
    "num": 2,
    "season": "2026-27",
-   "rating": 4,
+   "rating": 3,
    "story": "Levante host Alavés at the Ciutat de València. Table: Levante are 18th on 12 points, in the drop zone, and Alavés are 9th on 20 in mid-table. Head-to-head: Last 5 meetings, Levante won 1, Alavés won 2, 2 drawn. Most recent, February 2026: Levante won.",
-   "score": 8.0,
+   "score": 7.9,
    "vid": "oqOG1vlsDHY",
    "vids": [
     {
@@ -131,7 +131,7 @@
    "season": "2026-27",
    "rating": 4,
    "story": "Barcelona visit La Rosaleda as leaders. Table: Málaga are bottom on 5 points, while Barcelona top the league on 45. The biggest gap in the division, first against last. Head-to-head: Last 5 meetings, Málaga won 1, Barcelona won 3, 1 draw. Most recent, March 2018: Barcelona won.",
-   "score": 8.9,
+   "score": 8.0,
    "vid": "HsNS4223-gg",
    "vids": [
     {
@@ -162,7 +162,7 @@
    "season": "2026-27",
    "rating": 2,
    "story": "Racing Santander, one of the ten founding clubs of La Liga, travel to the Benito Villamarín. Table: Betis are 4th on 30 points, holding a Champions League place, and Racing are 10th on 20. Head-to-head: Last 5 meetings, Real Betis won 4, 1 draw. Most recent, December 2018: Real Betis won.",
-   "score": 5.1,
+   "score": 4.6,
    "ko": "2026-12-12T20:00:00Z",
    "vids": [
     {
@@ -193,7 +193,7 @@
    "season": "2026-27",
    "rating": 2,
    "story": "Villarreal welcome Rayo Vallecano to the Estadio de la Cerámica. Table: Villarreal are 8th on 21 points and Rayo 13th on 18, with only three points between them. Head-to-head: Last 5 meetings, Villarreal won 3, Rayo Vallecano won 1, 1 draw. Most recent, May 2026: Rayo Vallecano won.",
-   "score": 4.4,
+   "score": 4.0,
    "vid": "xsM-clkyf8c",
    "vids": [
     {
@@ -222,9 +222,9 @@
    "week": 16,
    "num": 6,
    "season": "2026-27",
-   "rating": 5,
+   "rating": 4,
    "story": "Valencia make the trip to the Metropolitano. Table: Atlético are 3rd on 34 points, chasing the top two, and Valencia are 15th on 16, keen to stay clear of the bottom three. Head-to-head: Last 5 meetings, Atlético Madrid won 5. Most recent, May 2026: Atlético Madrid won.",
-   "score": 9.0,
+   "score": 8.9,
    "vid": "xp3-4_XX6Wg",
    "vids": [
     {
@@ -254,9 +254,9 @@
    "week": 16,
    "num": 7,
    "season": "2026-27",
-   "rating": 2,
+   "rating": 3,
    "story": "Athletic Club travel to Riazor, Deportivo's home on the Atlantic seafront. Table: Deportivo are 12th on 18 points and Athletic 7th on 23, eyeing a European place. Head-to-head: Last 5 meetings, Deportivo La Coruña won 1, Athletic Club won 3, 1 draw. Most recent, April 2018: Deportivo La Coruña won.",
-   "score": 4.8,
+   "score": 6.8,
    "vids": [
     {
      "id": "Y29cR5vm5Co",
@@ -287,7 +287,7 @@
    "season": "2026-27",
    "rating": 3,
    "story": "Osasuna visit the Bernabéu. Table: Real Madrid are 2nd on 37 points, chasing Barcelona at the top, and Osasuna are 12th on 19. Head-to-head: Last 5 meetings, Real Madrid won 3, Osasuna won 1, 1 draw. Most recent, February 2026: Osasuna won.",
-   "score": 7.9,
+   "score": 7.5,
    "vids": [
     {
      "id": "eFlzdKct01o",
@@ -395,7 +395,7 @@
    ],
    "vid": "jyed6Cke-VM",
    "rating": 2,
-   "score": 5.9
+   "score": 5.0
   },
   {
    "sport": "laliga",
@@ -450,8 +450,8 @@
     }
    ],
    "vid": "r8jZPhz2x6o",
-   "rating": 3,
-   "score": 7.5
+   "rating": 2,
+   "score": 5.6
   },
   {
    "sport": "laliga",
@@ -476,7 +476,7 @@
    ],
    "vid": "mW3jn8k9kRQ",
    "rating": 3,
-   "score": 6.8
+   "score": 6.0
   },
   {
    "sport": "laliga",
@@ -538,7 +538,7 @@
    ],
    "vid": "5_aUFsZqpNk",
    "rating": 2,
-   "score": 4.0
+   "score": 4.3
   },
   {
    "sport": "laliga",
@@ -593,8 +593,8 @@
     }
    ],
    "vid": "akqTYW4B_-Y",
-   "rating": 3,
-   "score": 6.0
+   "rating": 2,
+   "score": 5.9
   },
   {
    "sport": "laliga",
@@ -602,7 +602,7 @@
    "home": "Athletic Club",
    "away": "Real Betis",
    "comp": "La Liga",
-   "state": "pre",
+   "state": "done",
    "ko": "2026-12-21T19:00:00Z",
    "id": "laliga-2026-12-21-athletic-club",
    "week": 17,
@@ -611,8 +611,8 @@
    "story": "Monday night football at San Mamés. Athletic famously pick players only from the Basque Country, which makes every season a test of their homegrown model. Real Betis visit from Seville. Table: Betis are 4th on 31 points, holding the last Champions League place. Athletic are 7th on 24. Head-to-head: Last 5 meetings, Athletic Club won 2, Real Betis won 1, 2 drawn. Most recent, March 2026: Athletic Club won.",
    "vids": [],
    "vid": "",
-   "hype": 45,
-   "big": 1
+   "rating": 5,
+   "score": 9.0
   },
   {
    "sport": "nba",
@@ -2411,7 +2411,8 @@
     "Sky Sports"
    ],
    "rating": 2,
-   "score": 4.7
+   "score": 4.7,
+   "vids": []
   },
   {
    "id": "ucl-2027-01-19-bodoglimt",
@@ -2601,7 +2602,7 @@
    "tv": [
     "TNT Sports"
    ],
-   "hype": 51
+   "hype": 52
   },
   {
    "id": "ucl-2027-01-20-sabah-fk",
@@ -2716,7 +2717,7 @@
    "tv": [
     "TNT Sports"
    ],
-   "hype": 43
+   "hype": 40
   },
   {
    "id": "ucl-2027-01-20-sporting-cp",
@@ -5486,7 +5487,7 @@
    "num": 2,
    "story": "Valencia visit Estadi Ciutat de València.",
    "vids": [],
-   "hype": 46
+   "hype": 47
   },
   {
    "id": "laliga-2027-01-02-real-sociedad",
@@ -5538,7 +5539,7 @@
    "num": 5,
    "story": "Sevilla visit Estadio de la Cerámica.",
    "vids": [],
-   "hype": 79
+   "hype": 60
   },
   {
    "id": "laliga-2027-01-03-real-madrid",
@@ -5555,7 +5556,7 @@
    "num": 6,
    "story": "Getafe visit Santiago Bernabéu.",
    "vids": [],
-   "hype": 67
+   "hype": 68
   },
   {
    "id": "laliga-2027-01-03-malaga",
@@ -5589,7 +5590,7 @@
    "num": 8,
    "story": "Athletic Club visit El Sardineros.",
    "vids": [],
-   "hype": 39
+   "hype": 47
   },
   {
    "id": "laliga-2027-01-03-celta-vigo",
@@ -5623,7 +5624,7 @@
    "num": 10,
    "story": "Alavés visit Estadio La Cartuja.",
    "vids": [],
-   "hype": 48
+   "hype": 45
   },
   {
    "id": "laliga-2027-01-08-elche",
@@ -5640,7 +5641,7 @@
    "num": 1,
    "story": "Getafe visit Estadio Martínez Valero.",
    "vids": [],
-   "hype": 27
+   "hype": 28
   },
   {
    "id": "laliga-2027-01-09-atletico-madrid",
@@ -5691,7 +5692,7 @@
    "num": 4,
    "story": "Málaga visit Mestalla Stadium.",
    "vids": [],
-   "hype": 21
+   "hype": 22
   },
   {
    "id": "laliga-2027-01-09-real-madrid",
@@ -7653,7 +7654,7 @@
    "num": 6,
    "story": "Real Sociedad visit Mendizorrotza.",
    "vids": [],
-   "hype": 75,
+   "hype": 76,
    "big": 1
   },
   {
@@ -7671,7 +7672,7 @@
    "num": 7,
    "story": "Real Betis visit RCDE Stadium.",
    "vids": [],
-   "hype": 30
+   "hype": 28
   },
   {
    "id": "laliga-2027-01-10-athletic-club",
@@ -7688,7 +7689,7 @@
    "num": 8,
    "story": "Villarreal visit San Mamés.",
    "vids": [],
-   "hype": 49
+   "hype": 50
   },
   {
    "id": "laliga-2027-01-10-osasuna",
@@ -7705,7 +7706,7 @@
    "num": 9,
    "story": "Barcelona visit El Sadar.",
    "vids": [],
-   "hype": 71
+   "hype": 72
   },
   {
    "id": "laliga-2027-01-11-sevilla",
@@ -7722,7 +7723,7 @@
    "num": 10,
    "story": "Celta Vigo visit Ramón Sánchez Pizjuán Stadium.",
    "vids": [],
-   "hype": 27
+   "hype": 28
   },
   {
    "id": "laliga-2027-01-17-atletico-madrid",
@@ -7791,7 +7792,7 @@
    "num": 4,
    "story": "Athletic Club visit Estadio Coliseum.",
    "vids": [],
-   "hype": 18
+   "hype": 26
   },
   {
    "id": "laliga-2027-01-17-levante",
@@ -7876,7 +7877,7 @@
    "num": 9,
    "story": "Deportivo visit Estadio La Cartuja.",
    "vids": [],
-   "hype": 44
+   "hype": 41
   },
   {
    "id": "laliga-2027-01-17-villarreal",
@@ -7893,7 +7894,7 @@
    "num": 10,
    "story": "Alavés visit Estadio de la Cerámica.",
    "vids": [],
-   "hype": 51
+   "hype": 44
   },
   {
    "id": "laliga-2027-01-24-alaves",
@@ -7927,7 +7928,7 @@
    "num": 2,
    "story": "Levante visit San Mamés.",
    "vids": [],
-   "hype": 25
+   "hype": 33
   },
   {
    "id": "laliga-2027-01-24-deportivo",
@@ -7961,7 +7962,7 @@
    "num": 4,
    "story": "Rayo Vallecano visit Estadio Martínez Valero.",
    "vids": [],
-   "hype": 16
+   "hype": 17
   },
   {
    "id": "laliga-2027-01-24-espanyol",
@@ -8029,7 +8030,7 @@
    "num": 8,
    "story": "Real Betis visit Santiago Bernabéu.",
    "vids": [],
-   "hype": 91,
+   "hype": 89,
    "big": 1
   },
   {
@@ -8149,7 +8150,7 @@
    "num": 5,
    "story": "Alavés visit La Rosaleda.",
    "vids": [],
-   "hype": 31
+   "hype": 32
   },
   {
    "id": "laliga-2027-01-31-osasuna",
@@ -8201,7 +8202,7 @@
    "num": 8,
    "story": "Elche visit Estadio La Cartuja.",
    "vids": [],
-   "hype": 32
+   "hype": 30
   },
   {
    "id": "laliga-2027-01-31-sevilla",
@@ -8218,7 +8219,7 @@
    "num": 9,
    "story": "Athletic Club visit Ramón Sánchez Pizjuán Stadium.",
    "vids": [],
-   "hype": 56
+   "hype": 77
   },
   {
    "id": "laliga-2027-01-31-villarreal",
@@ -8235,7 +8236,7 @@
    "num": 10,
    "story": "Racing Santander visit Estadio de la Cerámica.",
    "vids": [],
-   "hype": 48
+   "hype": 41
   },
   {
    "id": "laliga-2027-02-07-alaves",
@@ -8269,7 +8270,7 @@
    "num": 2,
    "story": "Osasuna visit San Mamés.",
    "vids": [],
-   "hype": 49
+   "hype": 57
   },
   {
    "id": "laliga-2027-02-07-deportivo",
@@ -8320,7 +8321,7 @@
    "num": 5,
    "story": "Rayo Vallecano visit RCDE Stadium.",
    "vids": [],
-   "hype": 19
+   "hype": 20
   },
   {
    "id": "laliga-2027-02-07-getafe",
@@ -8337,7 +8338,7 @@
    "num": 6,
    "story": "Villarreal visit Estadio Coliseum.",
    "vids": [],
-   "hype": 26
+   "hype": 19
   },
   {
    "id": "laliga-2027-02-07-real-betis",
@@ -8354,7 +8355,7 @@
    "num": 7,
    "story": "Sevilla visit Estadio La Cartuja.",
    "vids": [],
-   "hype": 87,
+   "hype": 86,
    "big": 1
   },
   {
@@ -8406,7 +8407,7 @@
    "num": 2,
    "story": "Deportivo visit Estadio Martínez Valero.",
    "vids": [],
-   "hype": 13
+   "hype": 14
   },
   {
    "id": "laliga-2027-02-14-levante",
@@ -8474,7 +8475,8 @@
    "num": 6,
    "story": "Athletic Club visit Santiago Bernabéu.",
    "vids": [],
-   "hype": 67
+   "hype": 83,
+   "big": 1
   },
   {
    "id": "laliga-2027-02-14-real-sociedad",
@@ -8491,7 +8493,7 @@
    "num": 7,
    "story": "Real Betis visit Reale Arena.",
    "vids": [],
-   "hype": 66
+   "hype": 57
   },
   {
    "id": "laliga-2027-02-14-sevilla",
@@ -8508,7 +8510,7 @@
    "num": 8,
    "story": "Espanyol visit Ramón Sánchez Pizjuán Stadium.",
    "vids": [],
-   "hype": 32
+   "hype": 33
   },
   {
    "id": "laliga-2027-02-14-valencia",
@@ -8542,8 +8544,7 @@
    "num": 10,
    "story": "Barcelona visit Estadio de la Cerámica.",
    "vids": [],
-   "hype": 99,
-   "big": 1
+   "hype": 83
   },
   {
    "id": "ucl-2027-01-27-arsenal",
@@ -8603,7 +8604,7 @@
    "tv": [
     "TNT Sports"
    ],
-   "hype": 36
+   "hype": 37
   },
   {
    "id": "ucl-2027-01-27-barcelona",
@@ -8644,7 +8645,7 @@
    "tv": [
     "TNT Sports"
    ],
-   "hype": 60
+   "hype": 57
   },
   {
    "id": "ucl-2027-01-27-borussia-dortmund",
@@ -8744,7 +8745,7 @@
    "tv": [
     "TNT Sports"
    ],
-   "hype": 64
+   "hype": 65
   },
   {
    "id": "ucl-2027-01-27-manchester-city",
@@ -8764,7 +8765,7 @@
    "tv": [
     "TNT Sports"
    ],
-   "hype": 59
+   "hype": 60
   },
   {
    "id": "ucl-2027-01-27-napoli",
@@ -8804,7 +8805,7 @@
    "tv": [
     "TNT Sports"
    ],
-   "hype": 72
+   "hype": 73
   },
   {
    "id": "ucl-2027-01-27-psv-eindhoven",
@@ -8824,7 +8825,7 @@
    "tv": [
     "TNT Sports"
    ],
-   "hype": 16
+   "hype": 17
   },
   {
    "id": "ucl-2027-01-27-shakhtar-donetsk",
@@ -8844,7 +8845,7 @@
    "tv": [
     "TNT Sports"
    ],
-   "hype": 51
+   "hype": 52
   },
   {
    "id": "ucl-2027-01-27-slavia-prague",
@@ -9645,7 +9646,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.5
+   "score": 5.3
   },
   {
    "id": "nfl-2027-01-10-buffalo-bills",
