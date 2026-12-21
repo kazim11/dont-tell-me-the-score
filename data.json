@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T00:45:30Z",
+ "updated": "2026-12-21T01:00:40Z",
  "sports": [
   {
    "key": "laliga",
@@ -6013,7 +6013,14 @@
    "story": "Denver Broncos visit Allegiant Stadium. Records before kick-off: Las Vegas Raiders 5-8 and Denver Broncos 10-3.",
    "vids": [],
    "rating": 5,
-   "score": 9.1
+   "score": 9.1,
+   "ext": [
+    {
+     "src": "YouTube",
+     "url": "https://www.youtube.com/watch?v=gkGh-ljz17E",
+     "len": 1024
+    }
+   ]
   },
   {
    "id": "nfl-2026-12-20-los-angeles-rams",
