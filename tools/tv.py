@@ -54,6 +54,9 @@ def sky(d, sport, code, label):
 
 def main(path, write):
     d = json.load(open(path)); today = datetime.date.today(); sky(d, 'nfl', 'nfl-on-sky', 'NFL'); sky(d, 'nba', 'basketball-on-sky', 'NBA')
+    for f in d['fixtures']:  # Kazim: every Champions League game is on TNT Sports
+        if f['sport'] == 'ucl' and f['state'] == 'pre': f['tv'] = ['TNT Sports']
+        elif f['sport'] == 'ucl': f.pop('tv', None)
     fx = [f for f in d['fixtures'] if f['sport'] == 'epl' and f['state'] == 'pre' and today - datetime.timedelta(days=1) <= datetime.date.fromisoformat(f['date']) <= today + datetime.timedelta(days=60)]
     if not fx:
         print('tv: no upcoming Premier League games')
