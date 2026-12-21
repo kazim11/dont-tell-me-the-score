@@ -130,7 +130,8 @@ def second_pass(d, only, depth, everything=False):
         sp = f['sport']
         if f['state'] != 'done' or sp not in only: continue
         if ytapi.UNITS - start > SECOND_BUDGET and not everything: print('second-source budget used; the rest waits for the next full run'); break
-        if not everything and (today - datetime.date.fromisoformat(f['date'])).days > 21: continue
+        ko = datetime.datetime.fromisoformat(f['ko'].replace('Z', '+00:00')) if f.get('ko') else datetime.datetime.fromisoformat(f['date'] + 'T23:59:00+00:00')
+        if not everything and datetime.datetime.now(datetime.timezone.utc) - ko > datetime.timedelta(hours=48): continue  # Kazim 21 Dec: second sources are only searched for 48 hours after the game; after that one source is final
         vids = list(f.get('vids') or [])
         if f.get('vid') and not vids: vids = [{'id': f['vid'], 'src': '?', 'len': 0}]
         have = {e['src'] for e in vids}
