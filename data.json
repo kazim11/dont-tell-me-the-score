@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T14:15:23Z",
+ "updated": "2026-12-22T15:02:58Z",
  "sports": [
   {
    "key": "laliga",
@@ -5701,23 +5701,6 @@
    "hype": 34
   },
   {
-   "id": "laliga-2027-01-09-valencia",
-   "sport": "laliga",
-   "date": "2027-01-09",
-   "ko": "2027-01-09T17:30:00Z",
-   "home": "Valencia",
-   "away": "Málaga",
-   "comp": "La Liga",
-   "state": "pre",
-   "vid": "",
-   "season": "2026-27",
-   "week": 19,
-   "num": 4,
-   "story": "Málaga visit Mestalla Stadium.",
-   "vids": [],
-   "hype": 22
-  },
-  {
    "id": "laliga-2027-01-09-real-madrid",
    "sport": "laliga",
    "date": "2027-01-09",
@@ -6468,10 +6451,6 @@
    "week": 15,
    "story": "New England Patriots visit Arrowhead Stadium. Records before kick-off: Kansas City Chiefs 9-4 and New England Patriots 7-6.",
    "vids": [],
-   "tv": [
-    "Sky Sports Main Event",
-    "Sky Sports NFL"
-   ],
    "rating": 5,
    "score": 9.3,
    "ext": [
@@ -6494,7 +6473,7 @@
    "vid": "",
    "season": "2026",
    "week": 16,
-   "story": "Houston Texans visit Lincoln Financial Field.",
+   "story": "Houston Texans visit Lincoln Financial Field. Records before kick-off: Philadelphia Eagles 4-10 and Houston Texans 5-9.",
    "vids": [],
    "tv": [
     "Sky Sports Main Event",
@@ -6513,7 +6492,7 @@
    "vid": "",
    "season": "2026",
    "week": 16,
-   "story": "Green Bay Packers visit Soldier Field.",
+   "story": "Green Bay Packers visit Soldier Field. Records before kick-off: Chicago Bears 11-3 and Green Bay Packers 8-6.",
    "vids": []
   },
   {
@@ -6528,7 +6507,7 @@
    "vid": "",
    "season": "2026",
    "week": 16,
-   "story": "Buffalo Bills visit Empower Field at Mile High.",
+   "story": "Buffalo Bills visit Empower Field at Mile High. Records before kick-off: Denver Broncos 11-3 and Buffalo Bills 12-2.",
    "vids": []
   },
   {
@@ -6543,7 +6522,7 @@
    "vid": "",
    "season": "2026",
    "week": 16,
-   "story": "Los Angeles Rams visit Lumen Field.",
+   "story": "Los Angeles Rams visit Lumen Field. Records before kick-off: Seattle Seahawks 9-5 and Los Angeles Rams 8-6.",
    "vids": []
   },
   {
@@ -6558,7 +6537,7 @@
    "vid": "",
    "season": "2026",
    "week": 16,
-   "story": "Cincinnati Bengals visit Lucas Oil Stadium.",
+   "story": "Cincinnati Bengals visit Lucas Oil Stadium. Records before kick-off: Indianapolis Colts 4-10 and Cincinnati Bengals 9-5.",
    "vids": []
   },
   {
@@ -6573,7 +6552,7 @@
    "vid": "",
    "season": "2026",
    "week": 16,
-   "story": "Washington Commanders visit U.S. Bank Stadium.",
+   "story": "Washington Commanders visit U.S. Bank Stadium. Records before kick-off: Minnesota Vikings 10-4 and Washington Commanders 6-7-1.",
    "vids": []
   },
   {
@@ -6588,7 +6567,7 @@
    "vid": "",
    "season": "2026",
    "week": 16,
-   "story": "Tampa Bay Buccaneers visit Mercedes-Benz Stadium.",
+   "story": "Tampa Bay Buccaneers visit Mercedes-Benz Stadium. Records before kick-off: Atlanta Falcons 4-10 and Tampa Bay Buccaneers 5-9.",
    "vids": []
   },
   {
@@ -6603,7 +6582,7 @@
    "vid": "",
    "season": "2026",
    "week": 16,
-   "story": "Los Angeles Chargers visit Hard Rock Stadium.",
+   "story": "Los Angeles Chargers visit Hard Rock Stadium. Records before kick-off: Miami Dolphins 1-13 and Los Angeles Chargers 2-12.",
    "vids": []
   },
   {
@@ -6618,7 +6597,7 @@
    "vid": "",
    "season": "2026",
    "week": 16,
-   "story": "Arizona Cardinals visit Caesars Superdome.",
+   "story": "Arizona Cardinals visit Caesars Superdome. Records before kick-off: New Orleans Saints 4-10 and Arizona Cardinals 4-10.",
    "vids": []
   },
   {
@@ -6633,7 +6612,7 @@
    "vid": "",
    "season": "2026",
    "week": 16,
-   "story": "New England Patriots visit MetLife Stadium.",
+   "story": "New England Patriots visit MetLife Stadium. Records before kick-off: New York Jets 5-9 and New England Patriots 8-6.",
    "vids": []
   },
   {
@@ -6648,7 +6627,7 @@
    "vid": "",
    "season": "2026",
    "week": 16,
-   "story": "Carolina Panthers visit Acrisure Stadium.",
+   "story": "Carolina Panthers visit Acrisure Stadium. Records before kick-off: Pittsburgh Steelers 8-5-1 and Carolina Panthers 8-6.",
    "vids": []
   },
   {
@@ -6663,7 +6642,7 @@
    "vid": "",
    "season": "2026",
    "week": 16,
-   "story": "Cleveland Browns visit M&T Bank Stadium.",
+   "story": "Cleveland Browns visit M&T Bank Stadium. Records before kick-off: Baltimore Ravens 4-9-1 and Cleveland Browns 8-6.",
    "vids": []
   },
   {
@@ -6678,7 +6657,7 @@
    "vid": "",
    "season": "2026",
    "week": 16,
-   "story": "Tennessee Titans visit Allegiant Stadium.",
+   "story": "Tennessee Titans visit Allegiant Stadium. Records before kick-off: Las Vegas Raiders 5-9 and Tennessee Titans 3-11.",
    "vids": []
   },
   {
@@ -6693,7 +6672,7 @@
    "vid": "",
    "season": "2026",
    "week": 16,
-   "story": "San Francisco 49ers visit Arrowhead Stadium.",
+   "story": "San Francisco 49ers visit Arrowhead Stadium. Records before kick-off: Kansas City Chiefs 9-5 and San Francisco 49ers 13-1.",
    "vids": []
   },
   {
@@ -6708,7 +6687,7 @@
    "vid": "",
    "season": "2026",
    "week": 16,
-   "story": "Jacksonville Jaguars visit AT&T Stadium.",
+   "story": "Jacksonville Jaguars visit AT&T Stadium. Records before kick-off: Dallas Cowboys 5-9 and Jacksonville Jaguars 10-4.",
    "vids": [],
    "tv": [
     "Sky Sports Main Event",
@@ -6727,7 +6706,7 @@
    "vid": "",
    "season": "2026",
    "week": 16,
-   "story": "New York Giants visit Ford Field.",
+   "story": "New York Giants visit Ford Field. Records before kick-off: Detroit Lions 11-3 and New York Giants 8-5-1.",
    "vids": [],
    "tv": [
     "Sky Sports Main Event",
@@ -9690,7 +9669,7 @@
    "season": "2026-27",
    "story": "Toronto Raptors visit Capital One Arena.",
    "vids": [],
-   "hype": 8
+   "hype": 7
   },
   {
    "id": "nba-2026-12-22-oklahoma-city-thunder",
@@ -9705,7 +9684,7 @@
    "season": "2026-27",
    "story": "Detroit Pistons visit Paycom Center.",
    "vids": [],
-   "hype": 63,
+   "hype": 54,
    "tv": [
     "Sky Sports Main Event",
     "Sky Sports+"
@@ -9724,7 +9703,7 @@
    "season": "2026-27",
    "story": "Dallas Mavericks visit Chase Center.",
    "vids": [],
-   "hype": 70,
+   "hype": 61,
    "tv": [
     "Sky Sports Main Event"
    ]
@@ -10013,7 +9992,7 @@
    "season": "2026-27",
    "story": "Detroit Pistons visit State Farm Arena.",
    "vids": [],
-   "hype": 47
+   "hype": 40
   },
   {
    "id": "nba-2026-12-23-orlando-magic",
@@ -10028,7 +10007,7 @@
    "season": "2026-27",
    "story": "Charlotte Hornets visit Kia Center.",
    "vids": [],
-   "hype": 8
+   "hype": 7
   },
   {
    "id": "nba-2026-12-23-washington-wizards",
@@ -10043,7 +10022,7 @@
    "season": "2026-27",
    "story": "Cleveland Cavaliers visit Capital One Arena.",
    "vids": [],
-   "hype": 8
+   "hype": 7
   },
   {
    "id": "nba-2026-12-23-boston-celtics",
@@ -10058,7 +10037,7 @@
    "season": "2026-27",
    "story": "Portland Trail Blazers visit TD Garden.",
    "vids": [],
-   "hype": 56
+   "hype": 48
   },
   {
    "id": "nba-2026-12-23-brooklyn-nets",
@@ -10073,7 +10052,7 @@
    "season": "2026-27",
    "story": "San Antonio Spurs visit Barclays Center.",
    "vids": [],
-   "hype": 34
+   "hype": 28
   },
   {
    "id": "nba-2026-12-23-miami-heat",
@@ -10088,7 +10067,7 @@
    "season": "2026-27",
    "story": "Chicago Bulls visit Kaseya Center.",
    "vids": [],
-   "hype": 50
+   "hype": 43
   },
   {
    "id": "nba-2026-12-23-new-york-knicks",
@@ -10103,7 +10082,7 @@
    "season": "2026-27",
    "story": "Utah Jazz visit Madison Square Garden.",
    "vids": [],
-   "hype": 23
+   "hype": 19
   },
   {
    "id": "nba-2026-12-23-philadelphia-76ers",
@@ -10118,8 +10097,7 @@
    "season": "2026-27",
    "story": "Houston Rockets visit Xfinity Mobile Arena.",
    "vids": [],
-   "big": 1,
-   "hype": 96
+   "hype": 92
   },
   {
    "id": "nba-2026-12-23-memphis-grizzlies",
@@ -10134,7 +10112,7 @@
    "season": "2026-27",
    "story": "Toronto Raptors visit FedExForum.",
    "vids": [],
-   "hype": 34
+   "hype": 28
   },
   {
    "id": "nba-2026-12-23-milwaukee-bucks",
@@ -10149,7 +10127,7 @@
    "season": "2026-27",
    "story": "Minnesota Timberwolves visit Fiserv Forum.",
    "vids": [],
-   "hype": 34
+   "hype": 28
   },
   {
    "id": "nba-2026-12-23-new-orleans-pelicans",
@@ -10164,7 +10142,7 @@
    "season": "2026-27",
    "story": "Oklahoma City Thunder visit Smoothie King Center.",
    "vids": [],
-   "hype": 8
+   "hype": 7
   },
   {
    "id": "nba-2026-12-23-phoenix-suns",
@@ -10179,7 +10157,7 @@
    "season": "2026-27",
    "story": "Indiana Pacers visit Mortgage Matchup Center.",
    "vids": [],
-   "hype": 8
+   "hype": 7
   },
   {
    "id": "nba-2026-12-23-los-angeles-lakers",
@@ -10194,8 +10172,7 @@
    "season": "2026-27",
    "story": "Denver Nuggets visit crypto.com Arena.",
    "vids": [],
-   "hype": 80,
-   "big": 1
+   "hype": 75
   },
   {
    "id": "nba-2026-12-23-sacramento-kings",
@@ -10210,7 +10187,7 @@
    "season": "2026-27",
    "story": "Dallas Mavericks visit Golden 1 Center.",
    "vids": [],
-   "hype": 8
+   "hype": 7
   },
   {
    "id": "nba-2026-12-23-la-clippers",
@@ -10225,7 +10202,7 @@
    "season": "2026-27",
    "story": "Golden State Warriors visit Intuit Dome.",
    "vids": [],
-   "hype": 23
+   "hype": 19
   },
   {
    "sport": "nba",
@@ -15038,6 +15015,117 @@
    "story": "Everton visit Stadium of Light.",
    "vids": [],
    "hype": 22
+  },
+  {
+   "id": "laliga-2027-01-10-valencia",
+   "sport": "laliga",
+   "date": "2027-01-10",
+   "ko": "2027-01-10T15:15:00Z",
+   "home": "Valencia",
+   "away": "Málaga",
+   "comp": "La Liga",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 20,
+   "num": 11,
+   "story": "Málaga visit Mestalla Stadium.",
+   "vids": [],
+   "hype": 22
+  },
+  {
+   "id": "nba-2026-12-25-new-york-knicks",
+   "sport": "nba",
+   "date": "2026-12-25",
+   "ko": "2026-12-25T17:00:00Z",
+   "home": "New York Knicks",
+   "away": "San Antonio Spurs",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "San Antonio Spurs visit Madison Square Garden.",
+   "vids": [],
+   "tv": [
+    "Sky Sports+"
+   ],
+   "hype": 75
+  },
+  {
+   "id": "nba-2026-12-25-boston-celtics",
+   "sport": "nba",
+   "date": "2026-12-25",
+   "ko": "2026-12-25T19:30:00Z",
+   "home": "Boston Celtics",
+   "away": "Miami Heat",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "Miami Heat visit TD Garden.",
+   "vids": [],
+   "tv": [
+    "Sky Sports+"
+   ],
+   "hype": 98,
+   "big": 1
+  },
+  {
+   "id": "nba-2026-12-25-los-angeles-lakers",
+   "sport": "nba",
+   "date": "2026-12-25",
+   "ko": "2026-12-25T22:00:00Z",
+   "home": "Los Angeles Lakers",
+   "away": "Philadelphia 76ers",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "Philadelphia 76ers visit crypto.com Arena.",
+   "vids": [],
+   "tv": [
+    "Sky Sports+"
+   ],
+   "hype": 98,
+   "big": 1
+  },
+  {
+   "id": "nba-2026-12-25-minnesota-timberwolves",
+   "sport": "nba",
+   "date": "2026-12-25",
+   "ko": "2026-12-26T01:00:00Z",
+   "home": "Minnesota Timberwolves",
+   "away": "Oklahoma City Thunder",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "Oklahoma City Thunder visit Target Center.",
+   "vids": [],
+   "tv": [
+    "Sky Sports+"
+   ],
+   "hype": 68
+  },
+  {
+   "id": "nba-2026-12-25-golden-state-warriors",
+   "sport": "nba",
+   "date": "2026-12-25",
+   "ko": "2026-12-26T03:30:00Z",
+   "home": "Golden State Warriors",
+   "away": "Denver Nuggets",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "Denver Nuggets visit Chase Center.",
+   "vids": [],
+   "tv": [
+    "Sky Sports Main Event",
+    "Sky Sports Mix",
+    "Sky Sports+"
+   ],
+   "hype": 61
   }
  ],
  "teams": {
@@ -16029,6 +16117,26 @@
    "nba-2026-12-21-new-orleans-pelicans": [
     28,
     "Gametime Highlights"
+   ],
+   "nba-2026-12-21-minnesota-timberwolves": [
+    120,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-21-san-antonio-spurs": [
+    48,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-21-los-angeles-lakers": [
+    -7,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-21-la-clippers": [
+    23,
+    "Gametime Highlights"
+   ],
+   "nfl-2026-12-21-kansas-city-chiefs": [
+    4,
+    "NFL"
    ]
   },
   "epl": {
@@ -16078,28 +16186,26 @@
   "nba": {
    "min": 32,
    "p25": 20,
-   "p75": 45,
-   "n": 108,
+   "p75": 46,
+   "n": 112,
    "src": {
     "Gametime Highlights": {
      "min": 32,
-     "n": 108
+     "n": 112
     }
    }
   },
   "nfl": {
-   "min": 60,
-   "p25": -4,
+   "min": 11,
+   "p25": 4,
    "p75": 30,
-   "n": 7,
+   "n": 8,
    "src": {
     "NFL": {
      "min": 11,
-     "n": 7
+     "n": 8
     }
-   },
-   "est": true,
-   "med": 11
+   }
   },
   "ucl": {
    "min": 21,
