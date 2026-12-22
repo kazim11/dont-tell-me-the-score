@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T03:45:36Z",
+ "updated": "2026-12-22T04:00:29Z",
  "sports": [
   {
    "key": "laliga",
@@ -9539,10 +9539,17 @@
    "away": "Chicago Bulls",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "fpcHY6bPaEA",
    "season": "2026-27",
    "story": "Chicago Bulls visit Miami Heat. Records before tip-off: Miami Heat 19-9 and Chicago Bulls 12-16. Head-to-head: Second meeting of the season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "fpcHY6bPaEA",
+     "src": "Gametime Highlights",
+     "len": 588,
+     "pub": "2026-12-22T03:50:31Z"
+    }
+   ],
    "rating": 3,
    "score": 7.5
   },
