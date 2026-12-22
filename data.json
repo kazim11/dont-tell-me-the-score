@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T02:15:36Z",
+ "updated": "2026-12-22T03:00:50Z",
  "sports": [
   {
    "key": "laliga",
@@ -9447,10 +9447,17 @@
    "away": "Philadelphia 76ers",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "QDed-79ApaA",
    "season": "2026-27",
    "story": "Philadelphia 76ers visit Charlotte Hornets. Records before tip-off: Charlotte Hornets 9-18 and Philadelphia 76ers 19-9. Head-to-head: Second meeting of the season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "QDed-79ApaA",
+     "src": "Gametime Highlights",
+     "len": 585,
+     "pub": "2026-12-22T02:34:31Z"
+    }
+   ],
    "rating": 2,
    "score": 5.4
   },
