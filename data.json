@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:46:59Z",
+ "updated": "2026-12-22T00:00:35Z",
  "sports": [
   {
    "key": "laliga",
@@ -5266,7 +5266,6 @@
    "num": 10,
    "story": "Tottenham Hotspur visit Etihad Stadium.",
    "vids": [],
-   "big": 1,
    "tv": [
     "Sky Sports"
    ],
@@ -5290,7 +5289,8 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 70
+   "hype": 70,
+   "big": 1
   },
   {
    "id": "epl-2027-01-05-brighton-hove-albion",
@@ -5450,8 +5450,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 77,
-   "big": 1
+   "hype": 77
   },
   {
    "id": "epl-2027-01-07-manchester-united",
