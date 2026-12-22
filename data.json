@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T06:15:31Z",
+ "updated": "2026-12-22T06:30:28Z",
  "sports": [
   {
    "key": "laliga",
@@ -9663,10 +9663,17 @@
    "away": "Denver Nuggets",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "MjUqP7jr9RI",
    "season": "2026-27",
    "story": "Denver Nuggets visit LA Clippers. Records before tip-off: LA Clippers 5-22 and Denver Nuggets 14-12. Head-to-head: First meeting of the season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "MjUqP7jr9RI",
+     "src": "Gametime Highlights",
+     "len": 588,
+     "pub": "2026-12-22T06:27:59Z"
+    }
+   ],
    "rating": 1,
    "score": 2.0
   },
