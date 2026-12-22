@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:04:20Z",
+ "updated": "2026-12-22T22:00:24Z",
  "sports": [
   {
    "key": "laliga",
@@ -2550,7 +2550,7 @@
    "tv": [
     "TNT Sports"
    ],
-   "hype": 79
+   "hype": 77
   },
   {
    "id": "ucl-2027-01-19-lille",
@@ -2569,7 +2569,7 @@
    "tv": [
     "TNT Sports"
    ],
-   "hype": 14
+   "hype": 15
   },
   {
    "id": "ucl-2027-01-19-real-madrid",
@@ -8740,7 +8740,7 @@
    "tv": [
     "TNT Sports"
    ],
-   "hype": 36
+   "hype": 37
   },
   {
    "id": "ucl-2027-01-27-slovan-bratislava",
