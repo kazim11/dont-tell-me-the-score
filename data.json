@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:15:20Z",
+ "updated": "2026-12-22T23:47:32Z",
  "sports": [
   {
    "key": "laliga",
@@ -2683,7 +2683,7 @@
    "tv": [
     "TNT Sports"
    ],
-   "hype": 60
+   "hype": 59
   },
   {
    "id": "ucl-2027-01-20-manchester-united",
@@ -8540,7 +8540,7 @@
    "tv": [
     "TNT Sports"
    ],
-   "hype": 35
+   "hype": 34
   },
   {
    "id": "ucl-2027-01-27-club-brugge",
@@ -8620,7 +8620,7 @@
    "tv": [
     "TNT Sports"
    ],
-   "hype": 65
+   "hype": 64
   },
   {
    "id": "ucl-2027-01-27-manchester-city",
@@ -8640,7 +8640,7 @@
    "tv": [
     "TNT Sports"
    ],
-   "hype": 60
+   "hype": 64
   },
   {
    "id": "ucl-2027-01-27-napoli",
@@ -8680,7 +8680,7 @@
    "tv": [
     "TNT Sports"
    ],
-   "hype": 73
+   "hype": 72
   },
   {
    "id": "ucl-2027-01-27-psv-eindhoven",
