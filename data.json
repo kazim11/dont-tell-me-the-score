@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T05:30:37Z",
+ "updated": "2026-12-22T05:45:34Z",
  "sports": [
   {
    "key": "laliga",
@@ -9571,10 +9571,17 @@
    "away": "Phoenix Suns",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "huWLufobNYE",
    "season": "2026-27",
    "story": "Phoenix Suns visit Minnesota Timberwolves. Records before tip-off: Minnesota Timberwolves 20-9 and Phoenix Suns 14-14. Head-to-head: Second meeting of the season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "huWLufobNYE",
+     "src": "Gametime Highlights",
+     "len": 583,
+     "pub": "2026-12-22T05:35:18Z"
+    }
+   ],
    "rating": 3,
    "score": 7.4
   },
