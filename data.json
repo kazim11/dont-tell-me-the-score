@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T03:30:36Z",
+ "updated": "2026-12-22T03:45:36Z",
  "sports": [
   {
    "key": "laliga",
@@ -863,7 +863,7 @@
    "season": "2026-27",
    "rating": 2,
    "story": "Sacramento visit Paycom Center. Records before tip-off: Oklahoma City 13-12 and Sacramento 3-21, the league's lowest win total. Head-to-head: Season series Thunder lead 1-0 before tip-off; Thunder won the last meeting in November 2026.",
-   "score": 5.3,
+   "score": 5.2,
    "vids": [
     {
      "id": "rrfNw6L6WTs",
@@ -964,7 +964,7 @@
    ],
    "vid": "pNxjVaIrA14",
    "rating": 3,
-   "score": 7.5
+   "score": 7.6
   },
   {
    "sport": "nba",
@@ -987,7 +987,7 @@
    ],
    "vid": "JzvfqvC2iMs",
    "rating": 3,
-   "score": 7.4
+   "score": 7.3
   },
   {
    "sport": "nba",
@@ -1102,7 +1102,7 @@
    ],
    "vid": "02c6FGAsr1E",
    "rating": 3,
-   "score": 6.5
+   "score": 6.6
   },
   {
    "sport": "nba",
@@ -1148,7 +1148,7 @@
    ],
    "vid": "8LjhGisRBDU",
    "rating": 2,
-   "score": 5.2
+   "score": 5.3
   },
   {
    "sport": "nba",
@@ -1217,7 +1217,7 @@
    ],
    "vid": "k_BdNV96iy0",
    "rating": 4,
-   "score": 8.4
+   "score": 8.2
   },
   {
    "sport": "nba",
@@ -1263,7 +1263,7 @@
    ],
    "vid": "_FPzkUgGnHw",
    "rating": 3,
-   "score": 7.6
+   "score": 7.7
   },
   {
    "sport": "nba",
@@ -3371,7 +3371,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.1,
+   "score": 6.0,
    "ko": "2026-12-04T03:00:00Z"
   },
   {
@@ -3463,7 +3463,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.0,
+   "score": 6.8,
    "ko": "2026-12-06T03:00:00Z"
   },
   {
@@ -3555,7 +3555,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.6,
+   "score": 6.5,
    "ko": "2026-12-06T23:00:00Z"
   },
   {
@@ -3831,7 +3831,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.7,
+   "score": 7.6,
    "ko": "2026-12-11T00:00:00Z"
   },
   {
@@ -3969,7 +3969,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.5,
+   "score": 4.4,
    "ko": "2026-12-11T02:00:00Z"
   },
   {
@@ -4077,7 +4077,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.8,
+   "score": 6.7,
    "ko": "2026-12-12T01:00:00Z"
   },
   {
@@ -4123,7 +4123,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.1,
+   "score": 7.0,
    "ko": "2026-12-13T00:00:00Z"
   },
   {
@@ -4169,7 +4169,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.4,
+   "score": 6.3,
    "ko": "2026-12-13T01:00:00Z"
   },
   {
@@ -9206,7 +9206,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.2
+   "score": 8.4
   },
   {
    "id": "nba-2026-12-20-brooklyn-nets",
@@ -9298,7 +9298,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.8
+   "score": 6.9
   },
   {
    "id": "nba-2026-12-20-miami-heat",
@@ -9344,7 +9344,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.0
+   "score": 6.1
   },
   {
    "id": "nba-2026-12-20-new-orleans-pelicans",
@@ -9516,10 +9516,17 @@
    "away": "Portland Trail Blazers",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "vF6ytsYiwG0",
    "season": "2026-27",
    "story": "Portland Trail Blazers visit Brooklyn Nets. Records before tip-off: Brooklyn Nets 10-18 and Portland Trail Blazers 17-11. Head-to-head: First meeting of the season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "vF6ytsYiwG0",
+     "src": "Gametime Highlights",
+     "len": 583,
+     "pub": "2026-12-22T03:41:40Z"
+    }
+   ],
    "rating": 1,
    "score": 3.6
   },
@@ -9547,12 +9554,13 @@
    "home": "Minnesota Timberwolves",
    "away": "Phoenix Suns",
    "comp": "NBA",
-   "state": "pre",
+   "state": "done",
    "vid": "",
    "season": "2026-27",
-   "story": "Phoenix Suns visit Target Center.",
+   "story": "Phoenix Suns visit Minnesota Timberwolves. Records before tip-off: Minnesota Timberwolves 20-9 and Phoenix Suns 14-14. Head-to-head: Second meeting of the season.",
    "vids": [],
-   "hype": 48
+   "rating": 3,
+   "score": 7.4
   },
   {
    "id": "nba-2026-12-21-new-orleans-pelicans",
@@ -9568,7 +9576,7 @@
    "story": "Memphis Grizzlies visit New Orleans Pelicans. Records before tip-off: New Orleans Pelicans 8-22 and Memphis Grizzlies 19-11. Head-to-head: Meeting number 3 this season.",
    "vids": [],
    "rating": 2,
-   "score": 4.4
+   "score": 4.5
   },
   {
    "id": "nba-2026-12-21-san-antonio-spurs",
@@ -9599,7 +9607,7 @@
    "season": "2026-27",
    "story": "Indiana Pacers visit crypto.com Arena.",
    "vids": [],
-   "hype": 41
+   "hype": 43
   },
   {
    "id": "nba-2026-12-21-la-clippers",
@@ -9614,7 +9622,7 @@
    "season": "2026-27",
    "story": "Denver Nuggets visit Intuit Dome.",
    "vids": [],
-   "hype": 8
+   "hype": 9
   },
   {
    "id": "nba-2026-12-22-washington-wizards",
@@ -9629,7 +9637,7 @@
    "season": "2026-27",
    "story": "Toronto Raptors visit Capital One Arena.",
    "vids": [],
-   "hype": 8
+   "hype": 9
   },
   {
    "id": "nba-2026-12-22-oklahoma-city-thunder",
@@ -9663,7 +9671,7 @@
    "season": "2026-27",
    "story": "Dallas Mavericks visit Chase Center.",
    "vids": [],
-   "hype": 71,
+   "hype": 70,
    "tv": [
     "Sky Sports Main Event"
    ]
@@ -9952,7 +9960,7 @@
    "season": "2026-27",
    "story": "Detroit Pistons visit State Farm Arena.",
    "vids": [],
-   "hype": 48
+   "hype": 49
   },
   {
    "id": "nba-2026-12-23-orlando-magic",
@@ -9967,7 +9975,7 @@
    "season": "2026-27",
    "story": "Charlotte Hornets visit Kia Center.",
    "vids": [],
-   "hype": 8
+   "hype": 9
   },
   {
    "id": "nba-2026-12-23-washington-wizards",
@@ -9982,7 +9990,7 @@
    "season": "2026-27",
    "story": "Cleveland Cavaliers visit Capital One Arena.",
    "vids": [],
-   "hype": 8
+   "hype": 9
   },
   {
    "id": "nba-2026-12-23-boston-celtics",
@@ -10012,7 +10020,7 @@
    "season": "2026-27",
    "story": "San Antonio Spurs visit Barclays Center.",
    "vids": [],
-   "hype": 32
+   "hype": 34
   },
   {
    "id": "nba-2026-12-23-miami-heat",
@@ -10042,7 +10050,7 @@
    "season": "2026-27",
    "story": "Utah Jazz visit Madison Square Garden.",
    "vids": [],
-   "hype": 23
+   "hype": 24
   },
   {
    "id": "nba-2026-12-23-philadelphia-76ers",
@@ -10073,7 +10081,7 @@
    "season": "2026-27",
    "story": "Toronto Raptors visit FedExForum.",
    "vids": [],
-   "hype": 32
+   "hype": 34
   },
   {
    "id": "nba-2026-12-23-milwaukee-bucks",
@@ -10088,7 +10096,7 @@
    "season": "2026-27",
    "story": "Minnesota Timberwolves visit Fiserv Forum.",
    "vids": [],
-   "hype": 32
+   "hype": 34
   },
   {
    "id": "nba-2026-12-23-new-orleans-pelicans",
@@ -10103,7 +10111,7 @@
    "season": "2026-27",
    "story": "Oklahoma City Thunder visit Smoothie King Center.",
    "vids": [],
-   "hype": 8
+   "hype": 9
   },
   {
    "id": "nba-2026-12-23-phoenix-suns",
@@ -10118,7 +10126,7 @@
    "season": "2026-27",
    "story": "Indiana Pacers visit Mortgage Matchup Center.",
    "vids": [],
-   "hype": 8
+   "hype": 9
   },
   {
    "id": "nba-2026-12-23-los-angeles-lakers",
@@ -10149,7 +10157,7 @@
    "season": "2026-27",
    "story": "Dallas Mavericks visit Golden 1 Center.",
    "vids": [],
-   "hype": 8
+   "hype": 9
   },
   {
    "id": "nba-2026-12-23-la-clippers",
@@ -10164,7 +10172,7 @@
    "season": "2026-27",
    "story": "Golden State Warriors visit Intuit Dome.",
    "vids": [],
-   "hype": 23
+   "hype": 24
   },
   {
    "sport": "nba",
@@ -10186,7 +10194,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.7,
+   "score": 6.6,
    "ko": "2026-12-20T00:00:00Z"
   },
   {
