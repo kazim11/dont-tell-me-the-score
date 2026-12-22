@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T04:00:29Z",
+ "updated": "2026-12-22T04:12:10Z",
  "sports": [
   {
    "key": "laliga",
@@ -9578,10 +9578,17 @@
    "away": "Memphis Grizzlies",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "GTw0Sl_bN0o",
    "season": "2026-27",
    "story": "Memphis Grizzlies visit New Orleans Pelicans. Records before tip-off: New Orleans Pelicans 8-22 and Memphis Grizzlies 19-11. Head-to-head: Meeting number 3 this season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "GTw0Sl_bN0o",
+     "src": "Gametime Highlights",
+     "len": 587,
+     "pub": "2026-12-22T04:02:47Z"
+    }
+   ],
    "rating": 2,
    "score": 4.5
   },
@@ -15959,6 +15966,30 @@
    "nba-2026-12-11-boston-celtics": [
     5,
     "Gametime Highlights"
+   ],
+   "nba-2026-12-21-charlotte-hornets": [
+    0,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-21-cleveland-cavaliers": [
+    26,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-21-orlando-magic": [
+    42,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-21-brooklyn-nets": [
+    37,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-21-miami-heat": [
+    46,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-21-new-orleans-pelicans": [
+    28,
+    "Gametime Highlights"
    ]
   },
   "epl": {
@@ -16007,13 +16038,13 @@
   },
   "nba": {
    "min": 32,
-   "p25": 19,
+   "p25": 20,
    "p75": 45,
-   "n": 102,
+   "n": 108,
    "src": {
     "Gametime Highlights": {
      "min": 32,
-     "n": 102
+     "n": 108
     }
    }
   },
