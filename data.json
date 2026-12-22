@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T00:15:25Z",
+ "updated": "2026-12-22T01:22:36Z",
  "sports": [
   {
    "key": "laliga",
@@ -2422,6 +2422,12 @@
      "src": "Sky Sports Premier League",
      "len": 200,
      "pub": "2026-12-21T22:32:16Z"
+    },
+    {
+     "id": "Bok8A8zRau0",
+     "src": "Chelsea Football Club",
+     "len": 122,
+     "pub": "2026-12-22T00:01:02Z"
     }
    ],
    "ext": [
@@ -4713,7 +4719,7 @@
    "tv": [
     "TNT Sports"
    ],
-   "hype": 49
+   "hype": 50
   },
   {
    "id": "epl-2026-12-26-everton",
@@ -4747,7 +4753,7 @@
    "num": 3,
    "story": "Brighton & Hove Albion visit Craven Cottage.",
    "vids": [],
-   "hype": 20
+   "hype": 21
   },
   {
    "id": "epl-2026-12-26-ipswich-town",
@@ -4801,7 +4807,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 34
+   "hype": 33
   },
   {
    "id": "epl-2026-12-26-newcastle-united",
@@ -5269,7 +5275,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 65
+   "hype": 66
   },
   {
    "id": "epl-2027-01-05-arsenal",
@@ -5350,7 +5356,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 15
+   "hype": 14
   },
   {
    "id": "epl-2027-01-05-sunderland",
@@ -6881,7 +6887,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 26
+   "hype": 25
   },
   {
    "id": "epl-2027-01-17-tottenham-hotspur",
@@ -6996,7 +7002,7 @@
    "tv": [
     "TNT Sports"
    ],
-   "hype": 87,
+   "hype": 86,
    "big": 1
   },
   {
@@ -7017,7 +7023,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 40
+   "hype": 39
   },
   {
    "id": "epl-2027-01-24-everton",
@@ -7117,7 +7123,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 59
+   "hype": 58
   },
   {
    "id": "epl-2027-01-30-liverpool",
@@ -7154,7 +7160,7 @@
    "num": 2,
    "story": "Ipswich Town visit Villa Park.",
    "vids": [],
-   "hype": 41
+   "hype": 42
   },
   {
    "id": "epl-2027-01-30-newcastle-united",
@@ -7171,7 +7177,7 @@
    "num": 3,
    "story": "Brighton & Hove Albion visit St. James' Park.",
    "vids": [],
-   "hype": 41
+   "hype": 42
   },
   {
    "id": "epl-2027-01-30-chelsea",
@@ -7291,7 +7297,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 84,
+   "hype": 83,
    "big": 1
   },
   {
@@ -7329,7 +7335,7 @@
    "num": 1,
    "story": "Liverpool visit Emirates Stadium.",
    "vids": [],
-   "hype": 68
+   "hype": 69
   },
   {
    "id": "epl-2027-02-06-brighton-hove-albion",
@@ -7346,7 +7352,7 @@
    "num": 2,
    "story": "Hull City visit American Express Stadium.",
    "vids": [],
-   "hype": 30
+   "hype": 31
   },
   {
    "id": "epl-2027-02-06-crystal-palace",
@@ -7448,7 +7454,7 @@
    "num": 8,
    "story": "Chelsea visit Old Trafford.",
    "vids": [],
-   "hype": 71,
+   "hype": 72,
    "big": 1
   },
   {
@@ -7654,7 +7660,7 @@
    "num": 10,
    "story": "Manchester City visit Tottenham Hotspur Stadium.",
    "vids": [],
-   "hype": 65
+   "hype": 66
   },
   {
    "id": "laliga-2027-01-10-alaves",
@@ -14772,6 +14778,177 @@
      "len": 714
     }
    ]
+  },
+  {
+   "id": "epl-2027-02-20-afc-bournemouth",
+   "sport": "epl",
+   "date": "2027-02-20",
+   "ko": "2027-02-20T15:00:00Z",
+   "home": "AFC Bournemouth",
+   "away": "Crystal Palace",
+   "comp": "Premier League",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 26,
+   "num": 1,
+   "story": "Crystal Palace visit Vitality Stadium.",
+   "vids": [],
+   "hype": 33
+  },
+  {
+   "id": "epl-2027-02-20-arsenal",
+   "sport": "epl",
+   "date": "2027-02-20",
+   "ko": "2027-02-20T15:00:00Z",
+   "home": "Arsenal",
+   "away": "Fulham",
+   "comp": "Premier League",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 26,
+   "num": 2,
+   "story": "Fulham visit Emirates Stadium.",
+   "vids": [],
+   "hype": 33
+  },
+  {
+   "id": "epl-2027-02-20-brentford",
+   "sport": "epl",
+   "date": "2027-02-20",
+   "ko": "2027-02-20T15:00:00Z",
+   "home": "Brentford",
+   "away": "Coventry City",
+   "comp": "Premier League",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 26,
+   "num": 3,
+   "story": "Coventry City visit Gtech Community Stadium.",
+   "vids": [],
+   "hype": 40
+  },
+  {
+   "id": "epl-2027-02-20-brighton-hove-albion",
+   "sport": "epl",
+   "date": "2027-02-20",
+   "ko": "2027-02-20T15:00:00Z",
+   "home": "Brighton & Hove Albion",
+   "away": "Tottenham Hotspur",
+   "comp": "Premier League",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 26,
+   "num": 4,
+   "story": "Tottenham Hotspur visit American Express Stadium.",
+   "vids": [],
+   "hype": 30
+  },
+  {
+   "id": "epl-2027-02-20-chelsea",
+   "sport": "epl",
+   "date": "2027-02-20",
+   "ko": "2027-02-20T15:00:00Z",
+   "home": "Chelsea",
+   "away": "Ipswich Town",
+   "comp": "Premier League",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 26,
+   "num": 5,
+   "story": "Ipswich Town visit Stamford Bridge.",
+   "vids": [],
+   "hype": 45
+  },
+  {
+   "id": "epl-2027-02-20-leeds-united",
+   "sport": "epl",
+   "date": "2027-02-20",
+   "ko": "2027-02-20T15:00:00Z",
+   "home": "Leeds United",
+   "away": "Aston Villa",
+   "comp": "Premier League",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 26,
+   "num": 6,
+   "story": "Aston Villa visit Elland Road.",
+   "vids": [],
+   "hype": 50
+  },
+  {
+   "id": "epl-2027-02-20-liverpool",
+   "sport": "epl",
+   "date": "2027-02-20",
+   "ko": "2027-02-20T15:00:00Z",
+   "home": "Liverpool",
+   "away": "Hull City",
+   "comp": "Premier League",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 26,
+   "num": 7,
+   "story": "Hull City visit Anfield.",
+   "vids": [],
+   "hype": 33
+  },
+  {
+   "id": "epl-2027-02-20-manchester-city",
+   "sport": "epl",
+   "date": "2027-02-20",
+   "ko": "2027-02-20T15:00:00Z",
+   "home": "Manchester City",
+   "away": "Newcastle United",
+   "comp": "Premier League",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 26,
+   "num": 8,
+   "story": "Newcastle United visit Etihad Stadium.",
+   "vids": [],
+   "hype": 73,
+   "big": 1
+  },
+  {
+   "id": "epl-2027-02-20-nottingham-forest",
+   "sport": "epl",
+   "date": "2027-02-20",
+   "ko": "2027-02-20T15:00:00Z",
+   "home": "Nottingham Forest",
+   "away": "Manchester United",
+   "comp": "Premier League",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 26,
+   "num": 9,
+   "story": "Manchester United visit The City Ground.",
+   "vids": [],
+   "hype": 36
+  },
+  {
+   "id": "epl-2027-02-20-sunderland",
+   "sport": "epl",
+   "date": "2027-02-20",
+   "ko": "2027-02-20T15:00:00Z",
+   "home": "Sunderland",
+   "away": "Everton",
+   "comp": "Premier League",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 26,
+   "num": 10,
+   "story": "Everton visit Stadium of Light.",
+   "vids": [],
+   "hype": 22
   }
  ],
  "teams": {
