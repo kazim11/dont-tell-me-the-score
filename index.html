@@ -964,7 +964,7 @@ if(window.animOn)document.querySelectorAll('style').forEach(t=>{t.textContent=t.
 </div>
 <footer>
 <details><summary>Animations</summary><p><label class="sw"><input type="checkbox" id="animOn" role="switch">Always play animations</label></p><p id="animNote"></p></details>
-<details id="chg"><summary>Version <span id="ver">1.36.5</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.36.6</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
@@ -1033,11 +1033,13 @@ const newAt=f=>{let t=Infinity;for(const v of f.vids||[]){const x=v.pub&&Date.pa
 const isNew=f=>{const t=newAt(f);return!!f.vid&&t<=Date.now()&&Date.now()-t<NEWMS};
 const newPill=f=>isNew(f)?'<span class="nwp" title="Added in the last 12 hours">New</span>':'';
 const BOLT='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 2 5 13.5h6L10 22l9-12h-6.2z"/></svg>';
+/* league wording: each league uses its own words for the start, the end, a big fixture and a fixture itself */
+const FB={ko:'Kick-off',ft:'Full time',big:'Big match',n:['match','matches'],pre:'Before kick-off'},TERM={nba:{ko:'Tip-off',ft:'Final buzzer',big:'Big game',n:['game','games'],pre:'Before tip-off'},nfl:{ko:'Kick-off',ft:'Final whistle',big:'Big game',n:['game','games'],pre:'Before kick-off'},f1:{ko:'Start',ft:'Session end',big:'Big race',n:['session','sessions'],pre:'Before the session'}},lg=k=>TERM[k]||FB;
 const isBig=f=>opts.showR&&f.big===1&&f.state==='pre'&&!f.vid&&!played(f);  /* hidden once the game has finished, even before the updater marks it done */
-const bigTag=f=>isBig(f)?`<span class="bg" title="Big game"><b aria-hidden="true">⚡</b>Big game</span>`:'';
+const bigTag=f=>isBig(f)?`<span class="bg" title="${lg(f.sport).big}"><b aria-hidden="true">⚡</b>${lg(f.sport).big}</span>`:'';
 const hlClock=ms=>ukClock(new Date(ms).toISOString());
 const hltBox=f=>{if(!showHlt(f))return'';const t=hlAt(f),sp=t.hl-t.ko,pc=Math.max(0,Math.min(1,(Date.now()-t.ko)/sp))*100,fp=(t.ft-t.ko)/sp*100,late=Date.now()>=t.hl; /* expected time passed: say so calmly instead of showing a past time */
- return`<div class="hlt" aria-label="${late?'Highlights should be posted any minute now':'Highlights usually appear around '+hlClock(t.hl)+' UK'}${hlEst(f)?" (estimate)":""}"><div class="rail"><i class="fill" style="width:${pc.toFixed(1)}%"></i><i class="dot k"></i><i class="dot" style="left:${fp.toFixed(1)}%"></i><i class="dot h"></i></div><div class="lab"><span>Kick-off<b>${hlClock(t.ko)}</b></span><span>Full time<b>${hlClock(t.ft)}</b></span><span class="hl">Highlights<b>${late?'<i class="ln">Soon</i><i class="lg">Any minute now</i>':hlClock(t.hl)+(hlEst(f)?'<i class="es">est</i>':'')}</b></span></div></div>`};
+ return`<div class="hlt" aria-label="${late?'Highlights should be posted any minute now':'Highlights usually appear around '+hlClock(t.hl)+' UK'}${hlEst(f)?" (estimate)":""}"><div class="rail"><i class="fill" style="width:${pc.toFixed(1)}%"></i><i class="dot k"></i><i class="dot" style="left:${fp.toFixed(1)}%"></i><i class="dot h"></i></div><div class="lab"><span>${lg(f.sport).ko}<b>${hlClock(t.ko)}</b></span><span>${lg(f.sport).ft}<b>${hlClock(t.ft)}</b></span><span class="hl">Highlights<b>${late?'<i class="ln">Soon</i><i class="lg">Any minute now</i>':hlClock(t.hl)+(hlEst(f)?'<i class="es">est</i>':'')}</b></span></div></div>`};
 const whenRow=f=>liveNow(f)?`<b>${LIVE}</b>`:`<b>${esc(ukClock(f.ko))}</b>${esc(ukDay(f.ko))} UK`;
 /* US sports (NBA, NFL) name the visiting team first: 'Bills v Packers'. Data keeps home and away as ESPN has them. */
 const NFLW=w=>({19:'Wild Card round',20:'Divisional round',21:'Conference championships',22:'Super Bowl'})[w]||'Week '+w;
@@ -1088,7 +1090,7 @@ function row(f,s,showLeague,numbered){const w=watched.has(f.id),p=played(f);let 
 const showT=new Set();
 function story(f){if(!f.story)return'';const m=f.story.match(/^(.*?)\s*((?:Table:|Records before tip-off|Records on).*)$/s),bg=m?m[1]:f.story,tb=m?m[2]:'';
  const blk=tb&&!showT.has(f.id)&&fx.filter(g=>g.id!==f.id&&g.sport===f.sport&&(g.ko||g.date)<(f.ko||f.date)&&played(g)&&!watched.has(g.id)&&[g.home,g.away].some(t=>t===f.home||t===f.away)).sort((a,b)=>(b.ko||b.date).localeCompare(a.ko||a.date))[0];
- return`<div class="story"><span class="kick">${f.sport==='nba'?'Before tip-off':'Before kick-off'}</span><p>${esc(bg)}</p>${tb?blk?`<p class="tb locked">${f.sport==='nba'?'Records':'Table'} and head-to-head hidden until you watch ${esc(vt(blk))}. <button class="reveal" data-rv="${esc(f.id)}">Show anyway</button></p>`:`<p class="tb">${esc(tb).replace(/\s*Head-to-head:\s*/,'</p><p class="tb"><span class="h2h">Head-to-head</span> ')}</p>`:''}</div>`}
+ return`<div class="story"><span class="kick">${lg(f.sport).pre}</span><p>${esc(bg)}</p>${tb?blk?`<p class="tb locked">${f.sport==='nba'?'Records':'Table'} and head-to-head hidden until you watch ${esc(vt(blk))}. <button class="reveal" data-rv="${esc(f.id)}">Show anyway</button></p>`:`<p class="tb">${esc(tb).replace(/\s*Head-to-head:\s*/,'</p><p class="tb"><span class="h2h">Head-to-head</span> ')}</p>`:''}</div>`}
 
 /* The Spotlight changes every Monday morning (UK time): the window is the last full Monday to Sunday week (two weeks for the league strips), so the pick stays the same all week */
 const monUK=()=>{const t=new Date().toLocaleDateString('en-CA',{timeZone:'Europe/London'}),d=toDate(t);d.setDate(d.getDate()-((d.getDay()+6)%7));return d};
@@ -1103,7 +1105,7 @@ const hbGo=(f,ok)=>ok?`<button class="hb-go" data-play="${esc(f.id)}" aria-label
 /* one slide of the home carousel. mode: 'done' (watch score and Watch button), 'soon' (live or about to start), 'up' (biggest game coming up) */
 const hbSlide=(f,eb,mode)=>{const s=sports.find(x=>x.key===f.sport),[h,a]=vs(f);let rt,go;
  if(mode==='done'){const r=Math.max(1,Math.min(5,f.rating|0)),sc=Math.max(0,Math.min(10,f.score));rt=`<div class="hb-rt r${r}"><span class="hb-wl">Watch score</span><span class="hb-sc"><b>${sc.toFixed(1)}</b><i aria-hidden="true">${RE[r-1]}</i></span><span class="hb-vd">${RL[r-1]}</span>${holes(sc)}</div>`;go=hbGo(f,f.vid||isExt(f))}
- else{rt=`<div class="hb-rt"><span class="hb-wl">${f.big?'Big game':'Hype'}</span><span class="hb-sc"><b aria-hidden="true">⚡</b></span><span class="hb-vd">${mode==='soon'?(liveNow(f)?'Live now':'Kick-off in '+inHrs(f)):esc(tlWhen(f))+(f.ko?' · '+esc(ukClock(f.ko))+' UK':'')}</span></div>`;go=hbGo(f,false)}
+ else{rt=`<div class="hb-rt"><span class="hb-wl">${f.big?lg(f.sport).big:'Hype'}</span><span class="hb-sc"><b aria-hidden="true">⚡</b></span><span class="hb-vd">${mode==='soon'?(liveNow(f)?'Live now':lg(f.sport).ko+' in '+inHrs(f)):esc(tlWhen(f))+(f.ko?' · '+esc(ukClock(f.ko))+' UK':'')}</span></div>`;go=hbGo(f,false)}
  return`<section class="hb hbm hcs" style="--c:${esc(brandC(s))}"><div class="hm-l"><span class="hb-eb"><u></u>${esc(eb)}</span><div class="hm-t"><div class="hb-cr">${bigC(f.sport,h)}${bigC(f.sport,a)}</div><h2 class="hb-nm"><span>${esc(h)}</span><em>v</em><span>${esc(a)}</span></h2></div><span class="hb-lg">${esc(dn(s))}</span></div><div class="hm-r">${rt}${go}</div></section>`};
 const rated=f=>f.rating&&Number.isFinite(f.score);
 const byHype=(x,y)=>hypeOf(y)-hypeOf(x)||Date.parse(x.ko||x.date)-Date.parse(y.ko||y.date);
@@ -1195,7 +1197,7 @@ function motdBar(k,ds,d){if(k!=='epl'||!motd.length)return'';const a=ds[0],b=new
  return ep.map(m=>{const dt=toDate(m.date).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',timeZone:'UTC'}),ex=m.expires&&!m.live?'<i> · </i>until '+toDate(m.expires).toLocaleDateString('en-GB',{day:'numeric',month:'short',timeZone:'UTC'}):'';
   return`<a class="motd${m.live?' lv':''}" href="${esc(m.url)}" target="_blank" rel="noopener" aria-label="Match of the Day${m.live?', live now':''}, ${esc(dt)}, opens BBC iPlayer in a new tab"><span class="mk">BBC iPlayer</span><b>Match of the Day</b>${m.live?'<span class="liv"><u></u>Live now</span>':''}<span class="md">${esc(dt)}${m.len?'<i> · </i>'+Math.round(m.len/60)+' min':''}${ex}</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></svg></a>`}).join('')}
 function leaguePage(k,rows){{const t0=Date.now(),near=k==='f1'?0:rows.reduce((b,f)=>{const g=Math.abs(Date.parse(f.date)-t0);return !b||g<b[0]?[g,f]:b},0);if(near){const cs=season(near[1]);rows=rows.filter(f=>season(f)===cs)}} /* a new season starts its week numbers again, so show only the season nearest to today */
- const nb=k==='nba',UN=k==='f1'?['session','sessions']:['game','games'],wkOf=f=>nb?nbaWk(ukDate(f)):(f.week||0),mds={};rows.forEach(f=>(mds[wkOf(f)]??=[]).push(f));
+ const nb=k==='nba',UN=lg(k).n,wkOf=f=>nb?nbaWk(ukDate(f)):(f.week||0),mds={};rows.forEach(f=>(mds[wkOf(f)]??=[]).push(f));
  
  const past=w=>mds[w].some(f=>played(f)),ws=Object.keys(mds).map(Number).sort((a,b)=>past(a)!==past(b)?(past(a)?1:-1):past(a)?b-a:a-b);  /* coming-up matchdays sit above the current and past ones */
  const kt=f=>Date.parse(f.ko||f.date),H48=1728e5,nextW=ws.find(x=>!past(x)),curW=ws.find(x=>past(x));
@@ -1217,7 +1219,7 @@ function mdTimer(k,ws,mds){ /* the page does not redraw by itself, so set one ti
  const nx=Math.min(...at.filter(t=>t>now+1e3));if(Number.isFinite(nx))mdT=setTimeout(()=>{if(route()===k&&!cur)render()},Math.min(nx-now+1e3,2147e6))}
 function sportPage(k){const s=sports.find(x=>x.key===k),q=$('q').value.trim().toLowerCase();
  const sel=[],rows=fx.filter(f=>f.sport===k&&(!q||(f.home+' '+f.away).toLowerCase().includes(q))&&(!sel.length||sel.includes(f.home)||sel.includes(f.away)));
- if(!rows.length){$('out').innerHTML=`<div class="empty">${q||sel.length?'No games match those teams.':'No fixtures yet. The next update will add them.'}</div>`;return}
+ if(!rows.length){$('out').innerHTML=`<div class="empty">${q||sel.length?`No ${lg(k).n[1]} match those teams.`:'No fixtures yet. The next update will add them.'}</div>`;return}
   {leaguePage(k,rows);leagueBanner(k);return}
  if(false){const t=today(),mds={};rows.forEach(f=>(mds[f.week]??=[]).push(f));
   const past=w=>mds[w].some(f=>played(f)),ws=Object.keys(mds).map(Number).sort((a,b)=>past(a)!==past(b)?(past(a)?-1:1):past(a)?b-a:a-b);
