@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:47:32Z",
+ "updated": "2026-12-23T00:00:51Z",
  "sports": [
   {
    "key": "laliga",
@@ -5456,7 +5456,8 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 77
+   "hype": 77,
+   "big": 1
   },
   {
    "id": "epl-2027-01-07-manchester-united",
@@ -15353,18 +15354,6 @@
    "len": 3660,
    "date": "2026-11-28",
    "expires": "2026-12-29"
-  },
-  {
-   "url": "https://www.bbc.co.uk/iplayer/episode/m0034qg1",
-   "len": 2940,
-   "date": "2026-11-22",
-   "expires": "2026-12-22"
-  },
-  {
-   "url": "https://www.bbc.co.uk/iplayer/episode/m0034qyj",
-   "len": 5220,
-   "date": "2026-11-21",
-   "expires": "2026-12-22"
   }
  ],
  "hl": {
