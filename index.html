@@ -557,6 +557,7 @@ body:not(.dock):not(.pin) #pl{--ink:#eee4d3;--mute:#a3957f;--faint:#6f6354;--lin
 .fc{display:inline-grid;place-items:center;width:20px;height:20px;flex:none;color:var(--mute);transition:transform .3s var(--ease),color .3s}.fc svg{width:16px;height:16px}
 .fh[aria-expanded=true] .fc{transform:rotate(90deg)}@media(hover:hover){.fh:hover .fc{color:var(--gold)}}
 .fb[hidden],.tl-grid[hidden]{display:none}
+.gh:has([data-fold]),.dayh:has([data-fold]){cursor:pointer;-webkit-tap-highlight-color:transparent}@media(hover:hover){.gh:hover .fc,.dayh:hover .fc{color:var(--gold)}}
 .dayh h3{margin:0}.dayh h3 .fh{font:500 22px "Space Grotesk",system-ui,sans-serif}.mdh h2 .fh{font:inherit}
 .tl.fbl .tl-nm{white-space:normal;overflow-wrap:break-word;hyphens:auto;-webkit-hyphens:auto}.tl.fbl .tl-nm b{font-weight:600}
 @supports(width:1cqw){.tl.fbl .tl-nm{font-size:clamp(11px,calc((100cqw - 76px)/7.2),15px)}}
@@ -965,7 +966,7 @@ if(window.animOn)document.querySelectorAll('style').forEach(t=>{t.textContent=t.
 </div>
 <footer>
 <details><summary>Animations</summary><p><label class="sw"><input type="checkbox" id="animOn" role="switch">Always play animations</label></p><p id="animNote"></p></details>
-<details id="chg"><summary>Version <span id="ver">1.37.7</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.37.8</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
@@ -1338,7 +1339,7 @@ $('mode').addEventListener('click',()=>setMode(document.documentElement.dataset.
 $('animOn').checked=animOn;$('animNote').textContent='Your device currently reports reduce motion as '+(matchMedia('(prefers-reduced-motion:reduce)').matches?'on':'off')+'. '+(animOn?'Animations are always on here.':'Auto follows that setting.');$('animOn').addEventListener('change',()=>{try{$('animOn').checked?localStorage.setItem('sfh-anim','on'):localStorage.removeItem('sfh-anim')}catch(e){}location.reload()});
 $('showR').addEventListener('change',()=>{opts.showR=$('showR').checked;saveOpts();render()});
 $('out').addEventListener('change',e=>{if(e.target.matches('[data-r]')){opts.showR=e.target.checked;$('showR').checked=opts.showR;saveOpts();render()}});
-$('out').addEventListener('click',e=>{const fb=e.target.closest('[data-fold]');if(fb){setFold(fb.dataset.fold,fb.getAttribute('aria-expanded')==='true');return}
+$('out').addEventListener('click',e=>{const fb=e.target.closest('[data-fold]')||(e.target.closest('a,button,input,select,label')?null:e.target.closest('.gh,.dayh')?.querySelector('[data-fold]'));if(fb){setFold(fb.dataset.fold,fb.getAttribute('aria-expanded')==='true');return}
  const c=e.target.closest('[data-md]');if(c){setFold(route()+':w'+c.dataset.md,false);document.getElementById('md-'+c.dataset.md)?.scrollIntoView({behavior:reduceMotion()?'auto':'smooth',block:'start'});return}
  const p=e.target.closest('[data-play]');if(p){const g=!route()&&p.closest('.hb,.sa-strip')&&fx.find(f=>f.id===p.dataset.play);
   if(g&&sports.some(x=>x.key===g.sport)){pendPlay=g.id;location.hash='#'+g.sport;return} /* a Spotlight on the home page opens the league page with the game playing, as if clicked there */
