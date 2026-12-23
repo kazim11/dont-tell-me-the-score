@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:15:34Z",
+ "updated": "2026-12-23T03:30:27Z",
  "sports": [
   {
    "key": "laliga",
@@ -9524,10 +9524,17 @@
    "away": "Toronto Raptors",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "n6PErFAE_so",
    "season": "2026-27",
    "story": "Toronto Raptors visit Washington Wizards. Records before tip-off: Washington Wizards 10-19 and Toronto Raptors 12-16. Head-to-head: Meeting number 3 this season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "n6PErFAE_so",
+     "src": "Gametime Highlights",
+     "len": 594,
+     "pub": "2026-12-23T03:23:49Z"
+    }
+   ],
    "rating": 2,
    "score": 5.8
   },
