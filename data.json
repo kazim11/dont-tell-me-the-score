@@ -14659,22 +14659,24 @@
    "away": "Qualifying",
    "comp": "Formula 1",
    "state": "done",
-   "vid": "",
+   "vid": "cymufTsyEXo",
    "season": "2026",
    "week": 202621,
    "story": "Round 21 of 23. Las Vegas Street Circuit, USA.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "cymufTsyEXo",
+     "src": "Sky Sports F1",
+     "len": 289,
+     "pub": "2026-11-21T05:34:15Z"
+    }
+   ],
    "cc": "us",
    "ext": [
     {
      "src": "Formula 1",
      "url": "https://www.youtube.com/watch?v=jiBlTDJ-mFw",
      "len": 481
-    },
-    {
-     "src": "Sky Sports F1",
-     "url": "https://www.youtube.com/watch?v=cymufTsyEXo",
-     "len": 289
     }
    ]
   },
@@ -14687,18 +14689,20 @@
    "away": "Race",
    "comp": "Formula 1",
    "state": "done",
-   "vid": "",
+   "vid": "YHXDPFQAPDw",
    "season": "2026",
    "week": 202621,
    "story": "Round 21 of 23. Las Vegas Street Circuit, USA.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "YHXDPFQAPDw",
+     "src": "Sky Sports F1",
+     "len": 1733,
+     "pub": "2026-11-22T12:28:27Z"
+    }
+   ],
    "cc": "us",
    "ext": [
-    {
-     "src": "Sky Sports F1",
-     "url": "https://www.youtube.com/watch?v=YHXDPFQAPDw",
-     "len": 1733
-    },
     {
      "src": "Formula 1",
      "url": "https://www.youtube.com/watch?v=Vyk_6bNm7lo",
@@ -14715,22 +14719,24 @@
    "away": "Qualifying",
    "comp": "Formula 1",
    "state": "done",
-   "vid": "",
+   "vid": "lBEXnJOf1lE",
    "season": "2026",
    "week": 202622,
    "story": "Round 22 of 23. Lusail International Circuit, Qatar.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "lBEXnJOf1lE",
+     "src": "Sky Sports F1",
+     "len": 403,
+     "pub": "2026-11-28T19:43:49Z"
+    }
+   ],
    "cc": "qa",
    "ext": [
     {
      "src": "Formula 1",
      "url": "https://www.youtube.com/watch?v=XgIpc_kWIwo",
      "len": 498
-    },
-    {
-     "src": "Sky Sports F1",
-     "url": "https://www.youtube.com/watch?v=lBEXnJOf1lE",
-     "len": 403
     }
    ]
   },
@@ -14743,18 +14749,20 @@
    "away": "Race",
    "comp": "Formula 1",
    "state": "done",
-   "vid": "",
+   "vid": "Az0dntQ0Umk",
    "season": "2026",
    "week": 202622,
    "story": "Round 22 of 23. Lusail International Circuit, Qatar.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "Az0dntQ0Umk",
+     "src": "Sky Sports F1",
+     "len": 1038,
+     "pub": "2026-11-29T18:32:23Z"
+    }
+   ],
    "cc": "qa",
    "ext": [
-    {
-     "src": "Sky Sports F1",
-     "url": "https://www.youtube.com/watch?v=Az0dntQ0Umk",
-     "len": 1038
-    },
     {
      "src": "Formula 1",
      "url": "https://www.youtube.com/watch?v=G_FfByX4QBI",
@@ -14771,22 +14779,24 @@
    "away": "Qualifying",
    "comp": "Formula 1",
    "state": "done",
-   "vid": "",
+   "vid": "nqzO1bYCESU",
    "season": "2026",
    "week": 202623,
    "story": "Round 23 of 23. Yas Marina Circuit, United Arab Emirates.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "nqzO1bYCESU",
+     "src": "Sky Sports F1",
+     "len": 396,
+     "pub": "2026-12-05T15:40:16Z"
+    }
+   ],
    "cc": "ae",
    "ext": [
     {
      "src": "Formula 1",
      "url": "https://www.youtube.com/watch?v=slwwnfLeQyM",
      "len": 481
-    },
-    {
-     "src": "Sky Sports F1",
-     "url": "https://www.youtube.com/watch?v=nqzO1bYCESU",
-     "len": 396
     }
    ]
   },
@@ -14799,18 +14809,20 @@
    "away": "Race",
    "comp": "Formula 1",
    "state": "done",
-   "vid": "",
+   "vid": "elY3Uy4AwdY",
    "season": "2026",
    "week": 202623,
    "story": "Round 23 of 23. Yas Marina Circuit, United Arab Emirates.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "elY3Uy4AwdY",
+     "src": "Sky Sports F1",
+     "len": 1369,
+     "pub": "2026-12-06T16:29:59Z"
+    }
+   ],
    "cc": "ae",
    "ext": [
-    {
-     "src": "Sky Sports F1",
-     "url": "https://www.youtube.com/watch?v=elY3Uy4AwdY",
-     "len": 1369
-    },
     {
      "src": "Formula 1",
      "url": "https://www.youtube.com/watch?v=gYVEQWkpIMA",

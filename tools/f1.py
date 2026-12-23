@@ -106,6 +106,9 @@ def sync(fixtures, today, backfill=0):
 # ---- highlights --------------------------------------------------------------------------------------------------------------------
 CHANNELS = [('UC3kxJQ9RfaS5CKeYbbFMi4Q', 'Sky Sports F1'), ('UCB_qr75-ydFVKSF9Dmo6izg', 'Formula 1')]  # Kazim 23 Dec 2026
 MAX_LEN, MIN_LEN = 30 * 60, 120
+# Kazim 23 Dec: Sky Sports F1 plays fine in the app on his UK phone (the US container's embed-page test wrongly says no for UK-only content,
+# so it is not used here); the official FORMULA 1 channel does not embed, so it opens on YouTube with the spoiler warning.
+LINK_ONLY = {'Formula 1'}
 OTHER = re.compile(r'\b(f2|f3|f1 academy|academy|formula 2|formula 3|porsche|supercup|w series|reaction|preview|classic|onboard)\b')
 TAIL = {'qualifying': 'Qualifying', 'sprint qualifying': 'Sprint Qualifying', 'sprint shootout': 'Sprint Qualifying', 'sprint': 'Sprint', 'sprint race': 'Sprint',
         'race': 'Race', 'extended': 'Race', 'extended race': 'Race'}
@@ -149,10 +152,10 @@ def link(fixtures, all_=False, depth=50):
             if not (MIN_LEN <= v['len'] <= MAX_LEN) or v['live'] != 'none' or not uk_ok(v) or i in blocked: continue
             if not session_of(v['title'], f): continue
             if v['src'] not in best or v['len'] > best[v['src']][1]['len']: best[v['src']] = (i, v)
-        if best:  # a video YouTube's own embed page says can play in the app goes in vids; the rest open on YouTube (ext), like the NFL
+        if best:  # Sky Sports F1 plays in the app (vids); the official channel opens on YouTube (ext), like the NFL
             vids, ext = [], []
             for i, v in sorted(best.values(), key=lambda x: -x[1]['len']):
-                if ytapi.embed_ok(i): vids.append({'id': i, 'src': v['src'], 'len': v['len'], 'pub': v['pub'].replace('+00:00', 'Z')})
+                if v['src'] not in LINK_ONLY: vids.append({'id': i, 'src': v['src'], 'len': v['len'], 'pub': v['pub'].replace('+00:00', 'Z')})
                 else: ext.append({'src': v['src'], 'url': 'https://www.youtube.com/watch?v=' + i, 'len': v['len']})
             f['vids'] = vids; f['vid'] = vids[0]['id'] if vids else ''
             if ext: f['ext'] = ext
