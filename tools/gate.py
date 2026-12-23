@@ -4,7 +4,7 @@ Polling backs off with age: every run (20 min) for 3 hours after the expected en
 Older games are left to the 4 daily full runs. Writes run=, sports= and night= to $GITHUB_OUTPUT. Prints counts only, no teams."""
 import sys, os, json, datetime
 now = datetime.datetime.now(datetime.timezone.utc)
-LENGTH = {'epl': 115, 'laliga': 115, 'ucl': 115, 'nba': 155, 'nfl': 200}  # minutes from kick-off to full time
+LENGTH = {'epl': 115, 'laliga': 115, 'ucl': 115, 'nba': 155, 'nfl': 200, 'f1': 120}  # minutes from kick-off to full time
 d = json.load(open(sys.argv[1])); due = {}
 for f in d['fixtures']:
     if f['state'] == 'postponed' or f.get('vid') or not f.get('ko'): continue

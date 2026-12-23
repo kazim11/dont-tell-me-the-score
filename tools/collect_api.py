@@ -108,6 +108,7 @@ def audit(d):
     ids = list({e['id'] for f in d['fixtures'] for e in f.get('vids') or []})
     info = details(ids); out = {}
     for f in d['fixtures']:
+        if f['sport'] == 'f1': continue  # Formula 1 titles are checked by f1.py's own matcher
         F.d_sport = f['sport']
         vids = f.get('vids') or []
         keep = [e for e in vids if e['id'] in info and (f['sport'] not in SINGLE or info[e['id']]['chid'] in SRC[f['sport']]['ids']) and real_highlight(info[e['id']]['title']) and info[e['id']]['len'] >= FLOOR.get(f['sport'], 120) and (f['sport'] in SINGLE or sides_ok(info[e['id']]['title'], f))]

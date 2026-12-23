@@ -35,6 +35,13 @@
    "colour": "#1f6f3f",
    "short": "NFL",
    "mono": "NFL"
+  },
+  {
+   "key": "f1",
+   "name": "Formula 1",
+   "short": "F1",
+   "mono": "F1",
+   "colour": "#e8590c"
   }
  ],
  "fixtures": [
@@ -14693,6 +14700,235 @@
      "len": 714
     }
    ]
+  },
+  {
+   "id": "f1-2026-11-21-las-vegas-grand-prix-qualifying",
+   "sport": "f1",
+   "date": "2026-11-21",
+   "ko": "2026-11-21T04:00:00Z",
+   "home": "Las Vegas Grand Prix",
+   "away": "Qualifying",
+   "comp": "Formula 1",
+   "state": "done",
+   "vid": "jiBlTDJ-mFw",
+   "season": "2026",
+   "week": 202621,
+   "story": "Round 21 of 23. Las Vegas Street Circuit, USA.",
+   "vids": [
+    {
+     "id": "jiBlTDJ-mFw",
+     "src": "Formula 1",
+     "len": 481,
+     "pub": "2026-11-21T05:51:41Z"
+    },
+    {
+     "id": "cymufTsyEXo",
+     "src": "Sky Sports F1",
+     "len": 289,
+     "pub": "2026-11-21T05:34:15Z"
+    }
+   ]
+  },
+  {
+   "id": "f1-2026-11-22-las-vegas-grand-prix-race",
+   "sport": "f1",
+   "date": "2026-11-22",
+   "ko": "2026-11-22T04:00:00Z",
+   "home": "Las Vegas Grand Prix",
+   "away": "Race",
+   "comp": "Formula 1",
+   "state": "done",
+   "vid": "YHXDPFQAPDw",
+   "season": "2026",
+   "week": 202621,
+   "story": "Round 21 of 23. Las Vegas Street Circuit, USA.",
+   "vids": [
+    {
+     "id": "YHXDPFQAPDw",
+     "src": "Sky Sports F1",
+     "len": 1733,
+     "pub": "2026-11-22T12:28:27Z"
+    },
+    {
+     "id": "Vyk_6bNm7lo",
+     "src": "Formula 1",
+     "len": 494,
+     "pub": "2026-11-22T07:03:23Z"
+    }
+   ]
+  },
+  {
+   "id": "f1-2026-11-28-qatar-grand-prix-qualifying",
+   "sport": "f1",
+   "date": "2026-11-28",
+   "ko": "2026-11-28T18:00:00Z",
+   "home": "Qatar Grand Prix",
+   "away": "Qualifying",
+   "comp": "Formula 1",
+   "state": "done",
+   "vid": "XgIpc_kWIwo",
+   "season": "2026",
+   "week": 202622,
+   "story": "Round 22 of 23. Lusail International Circuit, Qatar.",
+   "vids": [
+    {
+     "id": "XgIpc_kWIwo",
+     "src": "Formula 1",
+     "len": 498,
+     "pub": "2026-11-28T19:52:43Z"
+    },
+    {
+     "id": "lBEXnJOf1lE",
+     "src": "Sky Sports F1",
+     "len": 403,
+     "pub": "2026-11-28T19:43:49Z"
+    }
+   ]
+  },
+  {
+   "id": "f1-2026-11-29-qatar-grand-prix-race",
+   "sport": "f1",
+   "date": "2026-11-29",
+   "ko": "2026-11-29T16:00:00Z",
+   "home": "Qatar Grand Prix",
+   "away": "Race",
+   "comp": "Formula 1",
+   "state": "done",
+   "vid": "Az0dntQ0Umk",
+   "season": "2026",
+   "week": 202622,
+   "story": "Round 22 of 23. Lusail International Circuit, Qatar.",
+   "vids": [
+    {
+     "id": "Az0dntQ0Umk",
+     "src": "Sky Sports F1",
+     "len": 1038,
+     "pub": "2026-11-29T18:32:23Z"
+    },
+    {
+     "id": "G_FfByX4QBI",
+     "src": "Formula 1",
+     "len": 490,
+     "pub": "2026-11-29T18:38:49Z"
+    }
+   ]
+  },
+  {
+   "id": "f1-2026-12-05-abu-dhabi-grand-prix-qualifying",
+   "sport": "f1",
+   "date": "2026-12-05",
+   "ko": "2026-12-05T14:00:00Z",
+   "home": "Abu Dhabi Grand Prix",
+   "away": "Qualifying",
+   "comp": "Formula 1",
+   "state": "done",
+   "vid": "slwwnfLeQyM",
+   "season": "2026",
+   "week": 202623,
+   "story": "Round 23 of 23. Yas Marina Circuit, United Arab Emirates.",
+   "vids": [
+    {
+     "id": "slwwnfLeQyM",
+     "src": "Formula 1",
+     "len": 481,
+     "pub": "2026-12-05T15:44:26Z"
+    },
+    {
+     "id": "nqzO1bYCESU",
+     "src": "Sky Sports F1",
+     "len": 396,
+     "pub": "2026-12-05T15:40:16Z"
+    }
+   ]
+  },
+  {
+   "id": "f1-2026-12-06-abu-dhabi-grand-prix-race",
+   "sport": "f1",
+   "date": "2026-12-06",
+   "ko": "2026-12-06T13:00:00Z",
+   "home": "Abu Dhabi Grand Prix",
+   "away": "Race",
+   "comp": "Formula 1",
+   "state": "done",
+   "vid": "elY3Uy4AwdY",
+   "season": "2026",
+   "week": 202623,
+   "story": "Round 23 of 23. Yas Marina Circuit, United Arab Emirates.",
+   "vids": [
+    {
+     "id": "elY3Uy4AwdY",
+     "src": "Sky Sports F1",
+     "len": 1369,
+     "pub": "2026-12-06T16:29:59Z"
+    },
+    {
+     "id": "gYVEQWkpIMA",
+     "src": "Formula 1",
+     "len": 492,
+     "pub": "2026-12-06T15:27:19Z"
+    }
+   ]
+  },
+  {
+   "id": "f1-2027-03-12-bahrain-grand-prix-sprint-qualifying",
+   "sport": "f1",
+   "date": "2027-03-12",
+   "ko": "2027-03-12T15:30:00Z",
+   "home": "Bahrain Grand Prix",
+   "away": "Sprint Qualifying",
+   "comp": "Formula 1",
+   "state": "pre",
+   "vid": "",
+   "season": "2027",
+   "week": 202701,
+   "story": "Round 1 of 24. Bahrain International Circuit, Bahrain. A sprint weekend.",
+   "vids": []
+  },
+  {
+   "id": "f1-2027-03-13-bahrain-grand-prix-sprint",
+   "sport": "f1",
+   "date": "2027-03-13",
+   "ko": "2027-03-13T12:00:00Z",
+   "home": "Bahrain Grand Prix",
+   "away": "Sprint",
+   "comp": "Formula 1",
+   "state": "pre",
+   "vid": "",
+   "season": "2027",
+   "week": 202701,
+   "story": "Round 1 of 24. Bahrain International Circuit, Bahrain. A sprint weekend.",
+   "vids": []
+  },
+  {
+   "id": "f1-2027-03-13-bahrain-grand-prix-qualifying",
+   "sport": "f1",
+   "date": "2027-03-13",
+   "ko": "2027-03-13T16:00:00Z",
+   "home": "Bahrain Grand Prix",
+   "away": "Qualifying",
+   "comp": "Formula 1",
+   "state": "pre",
+   "vid": "",
+   "season": "2027",
+   "week": 202701,
+   "story": "Round 1 of 24. Bahrain International Circuit, Bahrain. A sprint weekend.",
+   "vids": []
+  },
+  {
+   "id": "f1-2027-03-14-bahrain-grand-prix-race",
+   "sport": "f1",
+   "date": "2027-03-14",
+   "ko": "2027-03-14T15:00:00Z",
+   "home": "Bahrain Grand Prix",
+   "away": "Race",
+   "comp": "Formula 1",
+   "state": "pre",
+   "vid": "",
+   "season": "2027",
+   "week": 202701,
+   "story": "Round 1 of 24. Bahrain International Circuit, Bahrain. A sprint weekend.",
+   "vids": [],
+   "big": 1
   }
  ],
  "teams": {

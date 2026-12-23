@@ -8,7 +8,7 @@ LITE = '--lite' in sys.argv  # test-branch pushes: cheap run (newest uploads onl
 SPORTS = next((a.split('=', 1)[1] for a in sys.argv if a.startswith('--sports=')), None)  # fast lane: only these leagues are due  # fast lane: only flips, new NBA games at night, videos (newest 50 uploads), ratings if a game finished
 here = os.path.dirname(os.path.abspath(__file__)); data = os.path.abspath(sys.argv[1])
 API = "https://site.api.espn.com/apis/site/v2/sports/"
-PATH = {'epl': 'soccer/eng.1', 'laliga': 'soccer/esp.1', 'ucl': 'soccer/uefa.champions', 'nba': 'basketball/nba', 'nfl': 'football/nfl'}
+PATH = {'epl': 'soccer/eng.1', 'laliga': 'soccer/esp.1', 'ucl': 'soccer/uefa.champions', 'nba': 'basketball/nba', 'nfl': 'football/nfl', 'f1': 'racing/f1'}
 
 def get(u):
     with urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"}), timeout=30) as r:
@@ -32,6 +32,7 @@ def run(*cmd, quiet=False):
 # 1. finished / postponed
 d = json.load(open(data)); today = datetime.date.today().isoformat(); cache = {}; kos = 0; flipped = {'done': 0, 'postponed': 0}
 for f in d['fixtures']:
+    if f['sport'] == 'f1': continue  # Formula 1 sessions are refreshed by f1.py (step 1c)
     if not ((f['state'] == 'pre' and f['date'] <= today) or not f.get('ko')): continue  # also fills in missing kick-off times
     key = (f['sport'], f['date'])
     if key not in cache:
@@ -56,6 +57,13 @@ if not FAST:
     et0 = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=5)).date()
     new = nfl.build(d['fixtures'], et0, et0 + datetime.timedelta(days=21)); d['fixtures'] += new; added['nfl'] = len(new)
     added['nfl stories'] = nfl.refresh_stories(d['fixtures'])
+import f1  # Formula 1: new rounds (the next one, and any within 30 days) and session states, from ESPN's F1 scoreboard
+if not FAST:
+    try: a1, c1 = f1.sync(d['fixtures'], datetime.date.today()); added['f1'] = a1
+    except BaseException as e: print('f1 fixtures skipped:', type(e).__name__)
+else:
+    try: f1.sync(d['fixtures'], datetime.date.today())  # fast lane: states only (new rounds wait for the full run)
+    except BaseException as e: print('f1 states skipped:', type(e).__name__)
 json.dump(d, open(data, 'w'), ensure_ascii=False, indent=1)
 if not FAST: n = football.build_nba_upcoming(d['fixtures']); d['fixtures'] += n; added['nba'] = len(n)
 json.dump(d, open(data, 'w'), ensure_ascii=False, indent=1)
@@ -69,8 +77,16 @@ print(nba_out or 'NBA step skipped')
 
 # 3. highlights, 4. ratings (score.py prints drama figures, so its output is discarded)
 cflags = ['--depth=50', '--no-second'] if (FAST or LITE) else []
-if FAST and SPORTS == '': out = ''; print('no league due: YouTube not called')  # fast lane with only the overnight NBA window
-else: out = run(os.path.join(here, 'collect_api.py'), data, *([SPORTS] if FAST and SPORTS else []), '--write', *cflags)
+SP2 = ','.join(x for x in (SPORTS or '').split(',') if x and x != 'f1')  # f1 has its own linker (f1.py), collect_api knows only the team leagues
+if FAST and SP2 == '': out = ''; print('no team league due: YouTube not called' if SPORTS != '' else 'no league due: YouTube not called')  # fast lane with only the overnight NBA window, or only Formula 1
+else: out = run(os.path.join(here, 'collect_api.py'), data, *([SP2] if FAST and SP2 else []), '--write', *cflags)
+if not FAST or 'f1' in (SPORTS or '').split(','):  # Formula 1 highlights: Sky Sports F1 and FORMULA 1, only sessions finished in the last 48 hours; counts only
+    try:
+        dd = json.load(open(data)); n1, u1 = f1.link(dd['fixtures'], depth=50)
+        json.dump(dd, open(data, 'w'), ensure_ascii=False, indent=1); print('f1 sessions linked', n1, 'YouTube units', u1)
+    except SystemExit as e:
+        print('f1 video step skipped (YouTube quota or error)')
+    except BaseException as e: print('f1 video step skipped:', type(e).__name__)
 for l in out.splitlines():
     if l.startswith(('YouTube units', 'units spent', 'second sources')): print(l)  # counts only
 if not (FAST or LITE):  # measured upload delay per league, for the app's expected highlights time (units only for newly finished games)

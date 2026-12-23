@@ -30,6 +30,7 @@ def candidates(data, today):
     end = today + datetime.timedelta(days=WINDOW_DAYS)
     out = {}
     for f in data["fixtures"]:
+        if f["sport"] == "f1": continue  # Formula 1 big marks are set by f1.py (opener, finale, marquee circuits)
         if f["state"] == "pre" and not f.get("vid") and today - datetime.timedelta(days=1) <= day(f["date"]) <= end:
             out.setdefault(f["sport"], []).append(f)
     return out
