@@ -20,6 +20,9 @@ SLUG = {'Qualifying': 'qualifying', 'Sprint Qualifying': 'sprint-qualifying', 'S
 SPONSORS = ['Qatar Airways', 'Heineken', 'Aramco', 'Gulf Air', 'STC', 'Crypto.com', 'Lenovo', 'MSC Cruises', 'Moët & Chandon', 'AWS', 'Pirelli',
             'Tag Heuer', 'Singapore Airlines', 'Etihad Airways', 'Louis Vuitton', 'Hard Rock', 'Rolex', 'Emirates', 'Allwyn', 'Ray-Ban', 'Mastercard',
             'Qatar']  # title sponsors ESPN puts in front of the Grand Prix name ('Qatar Airways Qatar Grand Prix' keeps its place name)
+CC = {'Australia': 'au', 'Austria': 'at', 'Azerbaijan': 'az', 'Bahrain': 'bh', 'Belgium': 'be', 'Brazil': 'br', 'Britain': 'gb', 'Canada': 'ca', 'China': 'cn',
+      'Hungary': 'hu', 'Italy': 'it', 'Japan': 'jp', 'Malaysia': 'my', 'Mexico': 'mx', 'Monaco': 'mc', 'Netherlands': 'nl', 'Portugal': 'pt', 'Qatar': 'qa',
+      'Saudi Arabia': 'sa', 'Singapore': 'sg', 'Spain': 'es', 'Türkiye': 'tr', 'USA': 'us', 'United Arab Emirates': 'ae'}  # host country -> flag file logos/flags/xx.svg
 MARQUEE = {'monaco', 'british', 'italian', 'belgian'}  # circuits with a big name; with the opener and the finale, these Races get the Big game mark
 
 def get(u):
@@ -66,6 +69,8 @@ def sessions_of(rnd, total, e):
         story = f"Round {rnd} of {total}." + (f" {place}." if place else '') + (' A sprint weekend.' if sprint else '')
         f = {'id': f"f1-{date}-{plain(gp).replace(' ', '-')}-{SLUG[sess]}", 'sport': 'f1', 'date': date, 'ko': ko.strftime('%Y-%m-%dT%H:%M:%SZ'),
              'home': gp, 'away': sess, 'comp': 'Formula 1', 'state': state, 'vid': '', 'season': str(year), 'week': year * 100 + rnd, 'story': story, 'vids': []}
+        cc = CC.get((circ.get('address') or {}).get('country'))
+        if cc: f['cc'] = cc
         if sess == 'Race' and state == 'pre' and (rnd == 1 or rnd == total or any(m in key_of(gp).split() for m in MARQUEE)): f['big'] = 1
         out.append(f)
     return sorted(out, key=lambda f: f['ko'])
@@ -91,6 +96,7 @@ def sync(fixtures, today, backfill=0):
                 h = have[f['id']]
                 if f['state'] != h['state'] and h['state'] != 'done': h['state'] = f['state']; flipped += 1
                 if f['ko'] != h['ko']: h['ko'] = f['ko']
+                if f.get('cc') and not h.get('cc'): h['cc'] = f['cc']
                 if f.get('big') and h['state'] == 'pre' and not h.get('vid'): h['big'] = 1
                 elif h.get('big') and (h['state'] != 'pre' or h.get('vid')): h.pop('big', None)
             elif id(x) in want:

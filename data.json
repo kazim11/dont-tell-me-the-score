@@ -14676,7 +14676,8 @@
      "len": 289,
      "pub": "2026-11-21T05:34:15Z"
     }
-   ]
+   ],
+   "cc": "us"
   },
   {
    "id": "f1-2026-11-22-las-vegas-grand-prix-race",
@@ -14704,7 +14705,8 @@
      "len": 494,
      "pub": "2026-11-22T07:03:23Z"
     }
-   ]
+   ],
+   "cc": "us"
   },
   {
    "id": "f1-2026-11-28-qatar-grand-prix-qualifying",
@@ -14732,7 +14734,8 @@
      "len": 403,
      "pub": "2026-11-28T19:43:49Z"
     }
-   ]
+   ],
+   "cc": "qa"
   },
   {
    "id": "f1-2026-11-29-qatar-grand-prix-race",
@@ -14760,7 +14763,8 @@
      "len": 490,
      "pub": "2026-11-29T18:38:49Z"
     }
-   ]
+   ],
+   "cc": "qa"
   },
   {
    "id": "f1-2026-12-05-abu-dhabi-grand-prix-qualifying",
@@ -14788,7 +14792,8 @@
      "len": 396,
      "pub": "2026-12-05T15:40:16Z"
     }
-   ]
+   ],
+   "cc": "ae"
   },
   {
    "id": "f1-2026-12-06-abu-dhabi-grand-prix-race",
@@ -14816,7 +14821,8 @@
      "len": 492,
      "pub": "2026-12-06T15:27:19Z"
     }
-   ]
+   ],
+   "cc": "ae"
   },
   {
    "id": "f1-2027-03-12-bahrain-grand-prix-sprint-qualifying",
@@ -14831,7 +14837,8 @@
    "season": "2027",
    "week": 202701,
    "story": "Round 1 of 24. Bahrain International Circuit, Bahrain. A sprint weekend.",
-   "vids": []
+   "vids": [],
+   "cc": "bh"
   },
   {
    "id": "f1-2027-03-13-bahrain-grand-prix-sprint",
@@ -14846,7 +14853,8 @@
    "season": "2027",
    "week": 202701,
    "story": "Round 1 of 24. Bahrain International Circuit, Bahrain. A sprint weekend.",
-   "vids": []
+   "vids": [],
+   "cc": "bh"
   },
   {
    "id": "f1-2027-03-13-bahrain-grand-prix-qualifying",
@@ -14861,7 +14869,8 @@
    "season": "2027",
    "week": 202701,
    "story": "Round 1 of 24. Bahrain International Circuit, Bahrain. A sprint weekend.",
-   "vids": []
+   "vids": [],
+   "cc": "bh"
   },
   {
    "id": "f1-2027-03-14-bahrain-grand-prix-race",
@@ -14877,7 +14886,8 @@
    "week": 202701,
    "story": "Round 1 of 24. Bahrain International Circuit, Bahrain. A sprint weekend.",
    "vids": [],
-   "big": 1
+   "big": 1,
+   "cc": "bh"
   },
   {
    "id": "epl-2027-02-05-leeds-united",
