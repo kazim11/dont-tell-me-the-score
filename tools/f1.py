@@ -71,6 +71,7 @@ def sessions_of(rnd, total, e):
              'home': gp, 'away': sess, 'comp': 'Formula 1', 'state': state, 'vid': '', 'season': str(year), 'week': year * 100 + rnd, 'story': story, 'vids': []}
         cc = CC.get((circ.get('address') or {}).get('country'))
         if cc: f['cc'] = cc
+        if state == 'pre': f['tv'] = ['Sky Sports F1']  # every session is live on Sky Sports F1 in the UK
         if sess == 'Race' and state == 'pre' and (rnd == 1 or rnd == total or any(m in key_of(gp).split() for m in MARQUEE)): f['big'] = 1
         out.append(f)
     return sorted(out, key=lambda f: f['ko'])
@@ -96,6 +97,8 @@ def sync(fixtures, today, backfill=0):
                 h = have[f['id']]
                 if f['state'] != h['state'] and h['state'] != 'done': h['state'] = f['state']; flipped += 1
                 if f['ko'] != h['ko']: h['ko'] = f['ko']
+                if f.get('tv') and h['state'] == 'pre': h['tv'] = f['tv']
+                elif h['state'] != 'pre': h.pop('tv', None)
                 if f.get('cc') and not h.get('cc'): h['cc'] = f['cc']
                 if f.get('big') and h['state'] == 'pre' and not h.get('vid'): h['big'] = 1
                 elif h.get('big') and (h['state'] != 'pre' or h.get('vid')): h.pop('big', None)
