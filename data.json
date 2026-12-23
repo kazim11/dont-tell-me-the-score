@@ -14889,7 +14889,10 @@
    "week": 202701,
    "story": "Round 1 of 24. Bahrain International Circuit, Bahrain. A sprint weekend.",
    "vids": [],
-   "cc": "bh"
+   "cc": "bh",
+   "tv": [
+    "Sky Sports F1"
+   ]
   },
   {
    "id": "f1-2027-03-13-bahrain-grand-prix-sprint",
@@ -14905,7 +14908,10 @@
    "week": 202701,
    "story": "Round 1 of 24. Bahrain International Circuit, Bahrain. A sprint weekend.",
    "vids": [],
-   "cc": "bh"
+   "cc": "bh",
+   "tv": [
+    "Sky Sports F1"
+   ]
   },
   {
    "id": "f1-2027-03-13-bahrain-grand-prix-qualifying",
@@ -14921,7 +14927,10 @@
    "week": 202701,
    "story": "Round 1 of 24. Bahrain International Circuit, Bahrain. A sprint weekend.",
    "vids": [],
-   "cc": "bh"
+   "cc": "bh",
+   "tv": [
+    "Sky Sports F1"
+   ]
   },
   {
    "id": "f1-2027-03-14-bahrain-grand-prix-race",
@@ -14938,7 +14947,10 @@
    "story": "Round 1 of 24. Bahrain International Circuit, Bahrain. A sprint weekend.",
    "vids": [],
    "big": 1,
-   "cc": "bh"
+   "cc": "bh",
+   "tv": [
+    "Sky Sports F1"
+   ]
   },
   {
    "id": "epl-2027-02-05-leeds-united",
