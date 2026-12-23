@@ -14723,7 +14723,9 @@
      "url": "https://www.youtube.com/watch?v=jiBlTDJ-mFw",
      "len": 481
     }
-   ]
+   ],
+   "rating": 1,
+   "score": 3.3
   },
   {
    "id": "f1-2026-11-22-las-vegas-grand-prix-race",
@@ -14753,7 +14755,9 @@
      "url": "https://www.youtube.com/watch?v=Vyk_6bNm7lo",
      "len": 494
     }
-   ]
+   ],
+   "rating": 4,
+   "score": 8.9
   },
   {
    "id": "f1-2026-11-28-qatar-grand-prix-qualifying",
@@ -14783,7 +14787,9 @@
      "url": "https://www.youtube.com/watch?v=XgIpc_kWIwo",
      "len": 498
     }
-   ]
+   ],
+   "rating": 2,
+   "score": 4.3
   },
   {
    "id": "f1-2026-11-29-qatar-grand-prix-race",
@@ -14813,7 +14819,9 @@
      "url": "https://www.youtube.com/watch?v=G_FfByX4QBI",
      "len": 490
     }
-   ]
+   ],
+   "rating": 3,
+   "score": 7.0
   },
   {
    "id": "f1-2026-12-05-abu-dhabi-grand-prix-qualifying",
@@ -14843,7 +14851,9 @@
      "url": "https://www.youtube.com/watch?v=slwwnfLeQyM",
      "len": 481
     }
-   ]
+   ],
+   "rating": 3,
+   "score": 7.3
   },
   {
    "id": "f1-2026-12-06-abu-dhabi-grand-prix-race",
@@ -14873,7 +14883,9 @@
      "url": "https://www.youtube.com/watch?v=gYVEQWkpIMA",
      "len": 492
     }
-   ]
+   ],
+   "rating": 5,
+   "score": 9.0
   },
   {
    "id": "f1-2027-03-12-bahrain-grand-prix-sprint-qualifying",

@@ -87,6 +87,10 @@ if not FAST or 'f1' in (SPORTS or '').split(','):  # Formula 1 highlights: Sky S
     except SystemExit as e:
         print('f1 video step skipped (YouTube quota or error)')
     except BaseException as e: print('f1 video step skipped:', type(e).__name__)
+if not FAST:  # Formula 1 watch score: OpenF1 counts (overtakes, safety cars, gaps), never results; counts only
+    try:
+        import f1score; print('f1 watch score', f1score.run(data, True))
+    except BaseException as e: print('f1 watch score skipped:', type(e).__name__)
 for l in out.splitlines():
     if l.startswith(('YouTube units', 'units spent', 'second sources')): print(l)  # counts only
 if not (FAST or LITE):  # measured upload delay per league, for the app's expected highlights time (units only for newly finished games)
