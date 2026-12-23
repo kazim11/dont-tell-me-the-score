@@ -9,26 +9,33 @@
 <title>Don't Tell Me the Score</title>
 <link rel="icon" type="image/png" sizes="32x32" href="brand/favicon-32.png">
 <link rel="apple-touch-icon" href="brand/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#1c1c1e" id="tc">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Score">
 <script>try{const t=JSON.parse(localStorage.getItem("sfh-theme")||"null");document.documentElement.dataset.theme=t||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark")}catch(e){}</script>
-<meta name="claude:search" content="Don't Tell Me the Score: a personal app-style page for watching La Liga and NBA highlights without seeing scores. Grouped fixture lists by day, team crests, a built-in player that hides titles and thumbnails, warm dark editorial look with serif headlines and brass accents.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://www.youtube.com">
 <link rel="dns-prefetch" href="https://i.ytimg.com">
 <link rel="preload" href="https://www.youtube.com/iframe_api" as="script">
 
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=Newsreader:ital,wght@1,500&display=swap" rel="stylesheet">
-<style>
+<link rel="preload" href="fonts/space-grotesk-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/space-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:"Space Grotesk";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/space-grotesk-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Space Grotesk";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/space-grotesk-latin-500-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Space Grotesk";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/space-grotesk-latin-600-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Space Grotesk";font-style:normal;font-weight:700;font-display:swap;src:url(fonts/space-grotesk-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Space Mono";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/space-mono-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Space Mono";font-style:normal;font-weight:700;font-display:swap;src:url(fonts/space-mono-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Newsreader";font-style:italic;font-weight:500;font-display:swap;src:url(fonts/newsreader-latin-500-italic.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
 :root{color-scheme:dark;
 --bg:#1c1c1e;--card:#2c2c2e;--raise:#3a3a3c;--ink:#ffffff;--mute:#d1d1d6;--faint:#aeaeb2;
 --line:rgba(255,255,255,.22);--fill:rgba(255,255,255,.12);--hover:rgba(255,255,255,.07);
 --glass:rgba(28,28,30,.86);--gold:#e3bf6a;--brass:#b08d47;--ox:#7a2a26;--ok:#7f9a6a;--focus:#c4a052;
 --r:6px;--ease:cubic-bezier(.25,.6,.3,1);--c:var(--gold)}
 :root[data-theme=light]{color-scheme:light;
---bg:#f4eee3;--card:#fbf7ef;--raise:#fffdf8;--ink:#1d1712;--mute:#6b5f50;--faint:#968a78;
+--bg:#f4eee3;--card:#fbf7ef;--raise:#fffdf8;--ink:#1d1712;--mute:#6b5f50;--faint:#6f6354;
 --line:rgba(70,48,24,.14);--fill:rgba(70,48,24,.06);--hover:rgba(70,48,24,.035);
---glass:rgba(244,238,227,.86);--gold:#94702a;--brass:#a8843e;--ok:#4f7a3c;--focus:#94702a}
+--glass:rgba(244,238,227,.86);--gold:#7d5f1c;--brass:#7d6228;--ok:#46703a;--focus:#94702a}
 :root[data-theme=light] .seg .thumb{box-shadow:inset 0 0 0 1px rgba(148,112,42,.45),0 1px 2px rgba(70,48,24,.08)}
 :root[data-theme=light] .sw input::after{background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.2)}
 :root[data-theme=light] .sw input:checked::after{background:var(--gold)}
@@ -374,13 +381,13 @@ body.dock #pl.on::before{content:"";position:absolute;left:-1px;top:0;bottom:0;w
 #cover .pb svg{width:38px;height:38px;margin-left:6px;fill:var(--gold);transition:fill .4s}
 @media(max-width:480px){#cover .pb{width:96px;height:96px}#cover .pb svg{width:34px;height:34px}}
 #cover:hover .pb{background:var(--gold)}#cover:hover .pb svg{fill:#14100d}
-#nxt{margin-top:4px;min-height:42px;padding:0 20px;border-radius:99px;border:1px solid var(--gold);background:none;color:var(--gold);font:600 13px "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.04em;cursor:pointer;position:relative;z-index:5}
+#nxt{margin-top:4px;min-height:44px;padding:0 20px;border-radius:99px;border:1px solid var(--gold);background:none;color:var(--gold);font:600 13px "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.04em;cursor:pointer;position:relative;z-index:5}
 #nxt:hover{background:var(--gold);color:#14100d}
 #coverMsg{font:italic 17px "Space Grotesk",system-ui,sans-serif;color:var(--mute);max-width:min(90%,520px);overflow-wrap:anywhere}
 #keys{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 22px;padding:14px 16px calc(14px + env(safe-area-inset-bottom));font:500 12px/1.6 "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.03em;color:var(--faint)}
 #keys kbd{font:inherit;color:var(--mute);border:1px solid var(--line);border-radius:5px;padding:1px 7px;margin-right:2px}
 @media(hover:none){#keys{display:none}}
-#pl .top button{min-height:42px;min-width:56px;padding:0 16px;border-radius:99px;border:1px solid var(--line);background:none;color:var(--ink);cursor:pointer;font-size:13px;font-weight:600;letter-spacing:.04em;transition:border-color .3s,color .3s,background .3s}
+#pl .top button{min-height:44px;min-width:56px;padding:0 16px;border-radius:99px;border:1px solid var(--line);background:none;color:var(--ink);cursor:pointer;font-size:13px;font-weight:600;letter-spacing:.04em;transition:border-color .3s,color .3s,background .3s}
 #pl .top button:hover{border-color:var(--gold);color:var(--gold)}
 #src{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:8px;padding:14px 16px 0;max-width:900px;margin:0 auto;width:100%}
 #src[hidden]{display:none}
@@ -474,7 +481,7 @@ body:not(.dock):not(.pin) #pl{--ink:#eee4d3;--mute:#a3957f;--faint:#6f6354;--lin
  body.pin #src .lab{display:none}
  body.pin #src .srow{flex:none}
  body.pin #src .srow:has(.xt){max-width:min(78vw,300px)}
- body.pin #src button{min-height:40px;padding:4px 14px}
+ body.pin #src button{min-height:44px;padding:4px 14px}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 /* with reduce motion on, opening a league from home still fades in softly (no movement) */
@@ -770,7 +777,7 @@ body.pin #src .srow{flex:1 0 auto;border:0;border-radius:4px;background:none;col
 body.pin #src .srow.on{background:var(--ink);border:0;box-shadow:0 1px 3px rgba(0,0,0,.2)}
 body.pin #src .srow.on button,body.pin #src .srow.on b,body.pin #src .srow.on span,body.pin #src .srow.on .xl{color:var(--bg)!important}
 body.pin #src .srow:not(.on) b{color:var(--mute)}
-body.pin #src button{min-height:40px;padding:4px 10px;color:var(--ink)}
+body.pin #src button{min-height:44px;padding:4px 10px;color:var(--ink)}
 body.pin #src .srow b{font:700 12px "Space Mono",ui-monospace,Menlo,monospace}
 body.pin #src .srow span{color:var(--mute)}
 body.pin #src .xl{width:34px;color:var(--mute)}
@@ -921,7 +928,9 @@ html:root .sa .sa-row .fire.r5,html:root .lb .sa-row .fire.r5{color:#14566e}html
 .hbm.hcs .hb-go{height:42px;width:auto;flex:none;padding:0 18px 0 12px;font-size:15px;min-width:0}.hbm.hcs .hb-go svg{width:20px;height:20px}
 @media(max-width:820px){.hbm.hcs .hm-r{flex-wrap:nowrap}.hbm.hcs .hb-go{flex:none;min-width:0}}
 .hbm.hcs{flex:0 0 100%;margin:0;scroll-snap-align:start;box-sizing:border-box;min-width:0}
-.hcd{display:flex;justify-content:center;gap:0;margin-top:6px}.hcd button{width:26px;height:26px;border:0;background:none;padding:0;display:grid;place-items:center;cursor:pointer}.hcd i{display:block;width:6px;height:6px;border-radius:3px;background:var(--line);transition:width .3s,background .3s}.hcd .on i{width:18px;background:var(--gold)}.hcd button:focus-visible{outline:2px solid var(--focus);outline-offset:1px;border-radius:6px}
+.skip{position:absolute;left:12px;top:-60px;z-index:1000;background:var(--gold);color:#000;padding:10px 16px;border-radius:8px;font-weight:600;text-decoration:none}.skip:focus{top:max(12px,env(safe-area-inset-top))}
+main:focus{outline:none}
+.hcd{display:flex;justify-content:center;gap:0;margin-top:6px}.hcd button{width:26px;height:26px;border:0;background:none;padding:0;display:grid;place-items:center;cursor:pointer}.hcd i{display:block;width:6px;height:6px;border-radius:3px;background:var(--line);transition:width .3s,background .3s}.hcd .on i{width:18px;background:var(--gold)}.hcd .hcp{margin-left:6px;color:var(--faint)}.hcd .hcp:hover{color:var(--ink)}.hcd .hcp .pl{display:none}.hcd .hcp[aria-pressed=true] .pl{display:block}.hcd .hcp[aria-pressed=true] .pp{display:none}.hcd button:focus-visible{outline:2px solid var(--focus);outline-offset:1px;border-radius:6px}
 /* medium and compact versions of the full-width hero */
 .hbm{grid-template-columns:1fr auto;align-items:center;gap:24px;padding:22px 26px;border-radius:20px}
 .hbm .hm-l{display:grid;gap:12px;min-width:0}.hm-t{display:flex;align-items:center;gap:16px;min-width:0}
@@ -941,6 +950,7 @@ if(window.animOn)document.querySelectorAll('style').forEach(t=>{t.textContent=t.
 </script>
 </head>
 <body>
+<a class="skip" href="#out">Skip to the games</a>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="f-en" viewBox="0 0 30 20"><rect width="30" height="20" fill="#fff"/><rect x="12.5" width="5" height="20" fill="#ce1124"/><rect y="7.5" width="30" height="5" fill="#ce1124"/></symbol><symbol id="f-es" viewBox="0 0 30 20"><rect width="30" height="20" fill="#aa151b"/><rect y="5" width="30" height="10" fill="#f1bf00"/></symbol><symbol id="f-us" viewBox="0 0 30 20"><rect width="30" height="20" fill="#fff"/><rect y="0.00" width="30" height="1.54" fill="#b22234"/><rect y="3.08" width="30" height="1.54" fill="#b22234"/><rect y="6.15" width="30" height="1.54" fill="#b22234"/><rect y="9.23" width="30" height="1.54" fill="#b22234"/><rect y="12.31" width="30" height="1.54" fill="#b22234"/><rect y="15.38" width="30" height="1.54" fill="#b22234"/><rect y="18.46" width="30" height="1.54" fill="#b22234"/><rect width="13" height="10.8" fill="#3c3b6e"/><circle cx="2.0" cy="1.2" r=".5" fill="#fff"/><circle cx="4.8" cy="1.2" r=".5" fill="#fff"/><circle cx="7.6" cy="1.2" r=".5" fill="#fff"/><circle cx="10.4" cy="1.2" r=".5" fill="#fff"/><circle cx="3.4" cy="2.8" r=".5" fill="#fff"/><circle cx="6.2" cy="2.8" r=".5" fill="#fff"/><circle cx="9.0" cy="2.8" r=".5" fill="#fff"/><circle cx="11.8" cy="2.8" r=".5" fill="#fff"/><circle cx="2.0" cy="4.4" r=".5" fill="#fff"/><circle cx="4.8" cy="4.4" r=".5" fill="#fff"/><circle cx="7.6" cy="4.4" r=".5" fill="#fff"/><circle cx="10.4" cy="4.4" r=".5" fill="#fff"/><circle cx="3.4" cy="6.0" r=".5" fill="#fff"/><circle cx="6.2" cy="6.0" r=".5" fill="#fff"/><circle cx="9.0" cy="6.0" r=".5" fill="#fff"/><circle cx="11.8" cy="6.0" r=".5" fill="#fff"/><circle cx="2.0" cy="7.6" r=".5" fill="#fff"/><circle cx="4.8" cy="7.6" r=".5" fill="#fff"/><circle cx="7.6" cy="7.6" r=".5" fill="#fff"/><circle cx="10.4" cy="7.6" r=".5" fill="#fff"/></symbol><symbol id="f-eu" viewBox="0 0 30 20"><rect width="30" height="20" fill="#039"/><circle cx="15.00" cy="4.00" r=".95" fill="#fc0"/><circle cx="18.00" cy="4.80" r=".95" fill="#fc0"/><circle cx="20.20" cy="7.00" r=".95" fill="#fc0"/><circle cx="21.00" cy="10.00" r=".95" fill="#fc0"/><circle cx="20.20" cy="13.00" r=".95" fill="#fc0"/><circle cx="18.00" cy="15.20" r=".95" fill="#fc0"/><circle cx="15.00" cy="16.00" r=".95" fill="#fc0"/><circle cx="12.00" cy="15.20" r=".95" fill="#fc0"/><circle cx="9.80" cy="13.00" r=".95" fill="#fc0"/><circle cx="9.00" cy="10.00" r=".95" fill="#fc0"/><circle cx="9.80" cy="7.00" r=".95" fill="#fc0"/><circle cx="12.00" cy="4.80" r=".95" fill="#fc0"/></symbol></defs></svg><header class="bar" id="bar"><i id="bk" aria-hidden="true"></i><div class="wrap">
 <button id="lgBtn" type="button" aria-label="Leagues" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg></button>
 <a class="brand" href="#" aria-label="Don't Tell Me the Score, home"><span class="appicon" aria-hidden="true"><svg class="mark" viewBox="22.123046875 44 165.75390625 100" aria-hidden="true"><g fill="currentColor" transform="translate(28.123046875 124)"><path transform="translate(0.00 0) scale(0.03516 -0.03516)" d="M572 -22Q370 -22 238.5 64.0Q107 150 78 306L357 354Q400 198 581 198Q667 198 716.5 230.5Q766 263 766 313Q766 398 622 428L429 468Q107 534 107 785Q107 946 236.0 1039.0Q365 1132 577 1132Q776 1132 894.0 1051.0Q1012 970 1043 834L777 787Q759 844 711.0 880.5Q663 917 581 917Q507 917 457.0 885.5Q407 854 407 804Q407 762 439.5 732.5Q472 703 551 687L752 647Q1072 582 1072 345Q1072 235 1008.0 152.5Q944 70 831.0 24.0Q718 -22 572 -22Z"/><path transform="translate(38.92 0) scale(0.03516 -0.03516)" d="M428 647V0H128V1490H422V904Q471 1013 555.0 1072.5Q639 1132 763 1132Q937 1132 1042.5 1020.0Q1148 908 1148 711V0H847V659Q847 763 793.5 822.0Q740 881 645 881Q549 881 488.5 819.5Q428 758 428 647Z"/><path transform="translate(82.34 0) scale(0.03516 -0.03516)" d="M428 647V0H128V1490H422V904Q471 1013 555.0 1072.5Q639 1132 763 1132Q937 1132 1042.5 1020.0Q1148 908 1148 711V0H847V659Q847 763 793.5 822.0Q740 881 645 881Q549 881 488.5 819.5Q428 758 428 647Z"/></g><circle cx="163.876953125" cy="117" r="8" fill="var(--gold)"/></svg></span><span>Don't Tell Me <em>the Score</em></span></a>
@@ -961,12 +971,12 @@ if(window.animOn)document.querySelectorAll('style').forEach(t=>{t.textContent=t.
 <label class="sw"><input type="checkbox" id="showR" role="switch">Ratings</label>
 </div>
 </div>
-<main id="out"></main>
+<main id="out" tabindex="-1"></main>
 <noscript><p style="padding:24px;font:16px/1.5 system-ui,sans-serif;color:#888">This page needs JavaScript to show the games. Please turn it on and reload.</p></noscript>
 </div>
 <footer>
 <details><summary>Animations</summary><p><label class="sw"><input type="checkbox" id="animOn" role="switch">Always play animations</label></p><p id="animNote"></p></details>
-<details id="chg"><summary>Version <span id="ver">1.37.8</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.38.0</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 </footer>
@@ -1120,15 +1130,16 @@ function carousel(){ /* up to four slides: 1 the biggest game live now or starti
  const up=fx.filter(f=>notYet(f)&&f.sport!=='f1'&&f.id!==soon?.id&&hypeOf(f)>0).sort(byHype)[0];
  if(up)sl.push(hbSlide(up,'Biggest game coming up','up'));
  if(!sl.length)return'';
- return`<div class="hcar" role="region" aria-roledescription="carousel" aria-label="Spotlight"><div class="hct">${sl.join('')}</div>${sl.length>1?`<div class="hcd">${sl.map((_,i)=>`<button type="button" class="${i?'':'on'}" data-hc="${i}" aria-label="Slide ${i+1} of ${sl.length}"><i></i></button>`).join('')}</div>`:''}</div>`}
-/* swipe or tap the dots; it moves on by itself every 3 seconds until you touch it, and never moves for people who ask for less motion */
-let carT=0,carPause=0;
-function initCar(){const c=document.querySelector('#out .hcar'),t=c?.querySelector('.hct');if(!t)return;const d=[...c.querySelectorAll('.hcd button')],n=d.length;if(n<2)return;
+ return`<div class="hcar" role="region" aria-roledescription="carousel" aria-label="Spotlight"><div class="hct">${sl.join('')}</div>${sl.length>1?`<div class="hcd">${sl.map((_,i)=>`<button type="button" class="${i?'':'on'}" data-hc="${i}" aria-label="Slide ${i+1} of ${sl.length}"><i></i></button>`).join('')}<button type="button" class="hcp" aria-pressed="false" aria-label="Pause automatic slides"><svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path class="pp" d="M3 2h2v8H3zM7 2h2v8H7z" fill="currentColor"/><path class="pl" d="M3 2l7 4-7 4z" fill="currentColor"/></svg></button></div>`:''}</div>`}
+/* swipe or tap the dots; it moves on by itself every 3 seconds until you touch it or press pause, and never moves for people who ask for less motion */
+let carT=0,carPause=0,carOff=0;
+function initCar(){const c=document.querySelector('#out .hcar'),t=c?.querySelector('.hct');if(!t)return;const d=[...c.querySelectorAll('.hcd button[data-hc]')],n=d.length,pb=c.querySelector('.hcp');if(n<2)return;
+ if(pb)pb.addEventListener('click',()=>{carOff=!carOff;pb.setAttribute('aria-pressed',carOff?'true':'false');pb.setAttribute('aria-label',carOff?'Play automatic slides':'Pause automatic slides')});
  const cur=()=>Math.round(t.scrollLeft/t.clientWidth),go=i=>t.scrollTo({left:i*t.clientWidth,behavior:reduceMotion()?'auto':'smooth'}),mark=()=>{const i=cur();d.forEach((b,k)=>b.classList.toggle('on',k===i))};
  t.addEventListener('scroll',()=>{clearTimeout(t._m);t._m=setTimeout(mark,60)},{passive:true});
  d.forEach(b=>b.addEventListener('click',()=>{carPause=Date.now()+12e3;go(+b.dataset.hc)}));
  const hold=()=>{carPause=Date.now()+12e3};['pointerdown','touchstart','wheel','focusin','mouseenter'].forEach(e=>c.addEventListener(e,hold,{passive:true}));
- clearInterval(carT);carT=setInterval(()=>{if(!document.body.contains(c)){clearInterval(carT);return}if(document.hidden||reduceMotion()||Date.now()<carPause)return;go((cur()+1)%n)},3000)}
+ clearInterval(carT);carT=setInterval(()=>{if(!document.body.contains(c)){clearInterval(carT);return}if(document.hidden||reduceMotion()||carOff||Date.now()<carPause)return;go((cur()+1)%n)},3000)}
 const DN={ucl:'UEFA Champions League'},dn=s=>DN[s.key]||s.name,brandC=s=>s.key==='ucl'?'#2f5bc4':s.colour;
 const REGION={epl:'England',laliga:'Spain',ucl:'Europe',nba:'United States',nfl:'United States',f1:'World championship'};
 const SOON=[{n:'FA Cup',d:'England',c:'#9b1b30',f:'en'},{n:'UEFA Nations League',d:'International',c:'#0d6b8a',f:'eu'}];
@@ -1552,6 +1563,8 @@ document.addEventListener('click',e=>{const a=e.target.closest('a[data-yt]');if(
 document.getElementById('ytc').addEventListener('click',()=>w.close());
 document.getElementById('ytg').addEventListener('click',()=>{setTimeout(()=>w.close(),0)});  /* a real link, so iPhone opens it natively (window.open can fail or reload the page there) */
 w.addEventListener('click',e=>{if(e.target===w)w.close()})});
+
+if('serviceWorker' in navigator&&location.protocol==='https:')addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
 </script>
 <dialog id="ytw" aria-labelledby="ytwT"><h2 id="ytwT">Opens another site, may show spoilers</h2><p id="ytwP"></p><div class="yb"><button type="button" id="ytc">Cancel</button><a class="xcta go" id="ytg" target="_blank" rel="noopener" href="https://www.youtube.com/">Continue to YouTube</a></div></dialog>
 </body>
