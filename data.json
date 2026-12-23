@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T04:30:31Z",
+ "updated": "2026-12-23T04:45:42Z",
  "sports": [
   {
    "key": "laliga",
@@ -9551,10 +9551,17 @@
    "away": "Detroit Pistons",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "6lFPeed42kU",
    "season": "2026-27",
    "story": "Detroit Pistons visit Oklahoma City Thunder. Records before tip-off: Oklahoma City Thunder 15-13 and Detroit Pistons 16-12. Head-to-head: First meeting of the season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "6lFPeed42kU",
+     "src": "Gametime Highlights",
+     "len": 595,
+     "pub": "2026-12-23T04:39:22Z"
+    }
+   ],
    "rating": 3,
    "score": 6.7
   },
