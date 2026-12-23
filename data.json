@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T20:46:43Z",
+ "updated": "2026-12-23T20:59:10Z",
  "sports": [
   {
    "key": "laliga",
@@ -7062,7 +7062,9 @@
    "story": "Everton visit Anfield.",
    "vids": [],
    "tv": [
-    "TNT Sports"
+    "TNT Sports",
+    "Singapore - StarHub",
+    "PL TV"
    ],
    "hype": 62
   },
@@ -7081,7 +7083,11 @@
    "num": 2,
    "story": "Ipswich Town visit Villa Park.",
    "vids": [],
-   "hype": 42
+   "hype": 42,
+   "tv": [
+    "PL TV",
+    "Singapore - StarHub"
+   ]
   },
   {
    "id": "epl-2027-01-30-newcastle-united",
@@ -7098,7 +7104,12 @@
    "num": 3,
    "story": "Brighton & Hove Albion visit St. James' Park.",
    "vids": [],
-   "hype": 41
+   "hype": 41,
+   "tv": [
+    "Singapore - StarHub",
+    "Ireland - Premier Sports",
+    "PL TV"
+   ]
   },
   {
    "id": "epl-2027-01-30-chelsea",
@@ -7116,7 +7127,9 @@
    "story": "Nottingham Forest visit Stamford Bridge.",
    "vids": [],
    "tv": [
-    "Sky Sports"
+    "Sky Sports",
+    "Singapore - StarHub",
+    "PL TV"
    ],
    "hype": 51
   },
@@ -7136,7 +7149,9 @@
    "story": "Fulham visit Vitality Stadium.",
    "vids": [],
    "tv": [
-    "Sky Sports"
+    "Singapore - StarHub",
+    "Sky Sports",
+    "PL TV"
    ],
    "hype": 10
   },
@@ -7156,7 +7171,9 @@
    "story": "Leeds United visit Coventry Building Society Arena.",
    "vids": [],
    "tv": [
-    "Sky Sports"
+    "Singapore - StarHub",
+    "Sky Sports",
+    "PL TV"
    ],
    "hype": 31
   },
@@ -7176,6 +7193,8 @@
    "story": "Crystal Palace visit The MKM Stadium.",
    "vids": [],
    "tv": [
+    "PL TV",
+    "Singapore - StarHub",
     "Sky Sports"
    ],
    "hype": 40
@@ -7196,7 +7215,9 @@
    "story": "Sunderland visit Tottenham Hotspur Stadium.",
    "vids": [],
    "tv": [
-    "Sky Sports"
+    "Sky Sports",
+    "PL TV",
+    "Singapore - StarHub"
    ],
    "hype": 14
   },
@@ -7217,6 +7238,8 @@
    "vids": [],
    "big": 1,
    "tv": [
+    "Singapore - StarHub",
+    "PL TV",
     "Sky Sports"
    ],
    "hype": 83
@@ -7237,7 +7260,9 @@
    "story": "Manchester United visit Gtech Community Stadium.",
    "vids": [],
    "tv": [
-    "Sky Sports"
+    "PL TV",
+    "Sky Sports",
+    "Singapore - StarHub"
    ],
    "hype": 54
   },
@@ -7256,7 +7281,11 @@
    "num": 2,
    "story": "Hull City visit American Express Stadium.",
    "vids": [],
-   "hype": 30
+   "hype": 30,
+   "tv": [
+    "Singapore - StarHub",
+    "PL TV"
+   ]
   },
   {
    "id": "epl-2027-02-06-crystal-palace",
@@ -7273,7 +7302,11 @@
    "num": 3,
    "story": "Coventry City visit Selhurst Park.",
    "vids": [],
-   "hype": 48
+   "hype": 48,
+   "tv": [
+    "PL TV",
+    "Singapore - StarHub"
+   ]
   },
   {
    "id": "epl-2027-02-06-ipswich-town",
@@ -7292,7 +7325,9 @@
    "vids": [],
    "hype": 24,
    "tv": [
-    "TNT Sports"
+    "PL TV",
+    "TNT Sports",
+    "Singapore - StarHub"
    ]
   },
   {
@@ -7313,6 +7348,8 @@
    "big": 1,
    "hype": 72,
    "tv": [
+    "PL TV",
+    "Singapore - StarHub",
     "Sky Sports"
    ]
   },
@@ -7331,7 +7368,11 @@
    "num": 9,
    "story": "Brentford visit The City Ground.",
    "vids": [],
-   "hype": 29
+   "hype": 29,
+   "tv": [
+    "PL TV",
+    "Singapore - StarHub"
+   ]
   },
   {
    "id": "epl-2027-02-06-sunderland",
@@ -7348,7 +7389,11 @@
    "num": 10,
    "story": "Aston Villa visit Stadium of Light.",
    "vids": [],
-   "hype": 33
+   "hype": 33,
+   "tv": [
+    "Singapore - StarHub",
+    "PL TV"
+   ]
   },
   {
    "id": "epl-2027-02-10-coventry-city",
@@ -14911,7 +14956,9 @@
    "story": "AFC Bournemouth visit Elland Road.",
    "vids": [],
    "tv": [
-    "Sky Sports"
+    "Singapore - StarHub",
+    "Sky Sports",
+    "PL TV"
    ],
    "hype": 22
   },
@@ -14931,6 +14978,8 @@
    "story": "Newcastle United visit Hill Dickinson Stadium.",
    "vids": [],
    "tv": [
+    "PL TV",
+    "Singapore - StarHub",
     "Sky Sports"
    ],
    "hype": 31
@@ -14951,6 +15000,8 @@
    "story": "Manchester City visit Craven Cottage.",
    "vids": [],
    "tv": [
+    "Singapore - StarHub",
+    "PL TV",
     "Sky Sports"
    ],
    "hype": 44
@@ -14971,6 +15022,8 @@
    "story": "Liverpool visit Emirates Stadium.",
    "vids": [],
    "tv": [
+    "Singapore - StarHub",
+    "PL TV",
     "Sky Sports"
    ],
    "hype": 68
