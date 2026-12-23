@@ -149,9 +149,14 @@ def link(fixtures, all_=False, depth=50):
             if not (MIN_LEN <= v['len'] <= MAX_LEN) or v['live'] != 'none' or not uk_ok(v) or i in blocked: continue
             if not session_of(v['title'], f): continue
             if v['src'] not in best or v['len'] > best[v['src']][1]['len']: best[v['src']] = (i, v)
-        if best:
-            vids = sorted(({'id': i, 'src': v['src'], 'len': v['len'], 'pub': v['pub'].replace('+00:00', 'Z')} for i, v in best.values()), key=lambda e: -e['len'])
-            f['vids'] = vids; f['vid'] = vids[0]['id']; f.pop('big', None); n += 1
+        if best:  # a video YouTube's own embed page says can play in the app goes in vids; the rest open on YouTube (ext), like the NFL
+            vids, ext = [], []
+            for i, v in sorted(best.values(), key=lambda x: -x[1]['len']):
+                if ytapi.embed_ok(i): vids.append({'id': i, 'src': v['src'], 'len': v['len'], 'pub': v['pub'].replace('+00:00', 'Z')})
+                else: ext.append({'src': v['src'], 'url': 'https://www.youtube.com/watch?v=' + i, 'len': v['len']})
+            f['vids'] = vids; f['vid'] = vids[0]['id'] if vids else ''
+            if ext: f['ext'] = ext
+            f.pop('big', None); n += 1
     return n, ytapi.UNITS - u0
 
 if __name__ == '__main__':
