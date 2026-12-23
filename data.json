@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:32:45Z",
+ "updated": "2026-12-23T20:29:29Z",
  "sports": [
   {
    "key": "laliga",
@@ -105,9 +105,9 @@
    "week": 16,
    "num": 2,
    "season": "2026-27",
-   "rating": 4,
+   "rating": 3,
    "story": "Levante host Alavés at the Ciutat de València. Table: Levante are 18th on 12 points, in the drop zone, and Alavés are 9th on 20 in mid-table. Head-to-head: Last 5 meetings, Levante won 1, Alavés won 2, 2 drawn. Most recent, February 2026: Levante won.",
-   "score": 8.0,
+   "score": 7.9,
    "vid": "oqOG1vlsDHY",
    "vids": [
     {
@@ -138,7 +138,7 @@
    "season": "2026-27",
    "rating": 4,
    "story": "Barcelona visit La Rosaleda as leaders. Table: Málaga are bottom on 5 points, while Barcelona top the league on 45. The biggest gap in the division, first against last. Head-to-head: Last 5 meetings, Málaga won 1, Barcelona won 3, 1 draw. Most recent, March 2018: Barcelona won.",
-   "score": 8.9,
+   "score": 8.0,
    "vid": "HsNS4223-gg",
    "vids": [
     {
@@ -169,7 +169,7 @@
    "season": "2026-27",
    "rating": 2,
    "story": "Racing Santander, one of the ten founding clubs of La Liga, travel to the Benito Villamarín. Table: Betis are 4th on 30 points, holding a Champions League place, and Racing are 10th on 20. Head-to-head: Last 5 meetings, Real Betis won 4, 1 draw. Most recent, December 2018: Real Betis won.",
-   "score": 5.1,
+   "score": 4.6,
    "ko": "2026-12-12T20:00:00Z",
    "vids": [
     {
@@ -200,7 +200,7 @@
    "season": "2026-27",
    "rating": 2,
    "story": "Villarreal welcome Rayo Vallecano to the Estadio de la Cerámica. Table: Villarreal are 8th on 21 points and Rayo 13th on 18, with only three points between them. Head-to-head: Last 5 meetings, Villarreal won 3, Rayo Vallecano won 1, 1 draw. Most recent, May 2026: Rayo Vallecano won.",
-   "score": 4.4,
+   "score": 4.0,
    "vid": "xsM-clkyf8c",
    "vids": [
     {
@@ -229,9 +229,9 @@
    "week": 16,
    "num": 6,
    "season": "2026-27",
-   "rating": 5,
+   "rating": 4,
    "story": "Valencia make the trip to the Metropolitano. Table: Atlético are 3rd on 34 points, chasing the top two, and Valencia are 15th on 16, keen to stay clear of the bottom three. Head-to-head: Last 5 meetings, Atlético Madrid won 5. Most recent, May 2026: Atlético Madrid won.",
-   "score": 9.0,
+   "score": 8.9,
    "vid": "xp3-4_XX6Wg",
    "vids": [
     {
@@ -261,9 +261,9 @@
    "week": 16,
    "num": 7,
    "season": "2026-27",
-   "rating": 2,
+   "rating": 3,
    "story": "Athletic Club travel to Riazor, Deportivo's home on the Atlantic seafront. Table: Deportivo are 12th on 18 points and Athletic 7th on 23, eyeing a European place. Head-to-head: Last 5 meetings, Deportivo La Coruña won 1, Athletic Club won 3, 1 draw. Most recent, April 2018: Deportivo La Coruña won.",
-   "score": 4.8,
+   "score": 6.8,
    "vids": [
     {
      "id": "Y29cR5vm5Co",
@@ -294,7 +294,7 @@
    "season": "2026-27",
    "rating": 3,
    "story": "Osasuna visit the Bernabéu. Table: Real Madrid are 2nd on 37 points, chasing Barcelona at the top, and Osasuna are 12th on 19. Head-to-head: Last 5 meetings, Real Madrid won 3, Osasuna won 1, 1 draw. Most recent, February 2026: Osasuna won.",
-   "score": 7.9,
+   "score": 7.5,
    "vids": [
     {
      "id": "eFlzdKct01o",
@@ -402,7 +402,7 @@
    ],
    "vid": "jyed6Cke-VM",
    "rating": 2,
-   "score": 5.9
+   "score": 5.0
   },
   {
    "sport": "laliga",
@@ -451,8 +451,8 @@
     }
    ],
    "vid": "r8jZPhz2x6o",
-   "rating": 3,
-   "score": 7.5
+   "rating": 2,
+   "score": 5.6
   },
   {
    "sport": "laliga",
@@ -477,7 +477,7 @@
    ],
    "vid": "mW3jn8k9kRQ",
    "rating": 3,
-   "score": 6.8
+   "score": 6.0
   },
   {
    "sport": "laliga",
@@ -533,7 +533,7 @@
    ],
    "vid": "5_aUFsZqpNk",
    "rating": 2,
-   "score": 4.0
+   "score": 4.3
   },
   {
    "sport": "laliga",
@@ -575,8 +575,8 @@
    "story": "Getafe's Coliseum sits in the southern suburbs of Madrid. Levante, the other club in Valencia, make the trip inland. Table: a relegation six-pointer. Levante are 17th on 13 points, and Getafe are in the bottom three. Head-to-head: Last 5 meetings, Getafe won 1, Levante won 2, 2 drawn. Most recent, April 2026: Levante won.",
    "vids": [],
    "vid": "",
-   "rating": 3,
-   "score": 6.0
+   "rating": 2,
+   "score": 5.9
   },
   {
    "sport": "laliga",
@@ -584,7 +584,7 @@
    "home": "Athletic Club",
    "away": "Real Betis",
    "comp": "La Liga",
-   "state": "pre",
+   "state": "done",
    "ko": "2026-12-21T19:00:00Z",
    "id": "laliga-2026-12-21-athletic-club",
    "week": 17,
@@ -593,8 +593,8 @@
    "story": "Monday night football at San Mamés. Athletic famously pick players only from the Basque Country, which makes every season a test of their homegrown model. Real Betis visit from Seville. Table: Betis are 4th on 31 points, holding the last Champions League place. Athletic are 7th on 24. Head-to-head: Last 5 meetings, Athletic Club won 2, Real Betis won 1, 2 drawn. Most recent, March 2026: Athletic Club won.",
    "vids": [],
    "vid": "",
-   "big": 1,
-   "hype": 45
+   "rating": 5,
+   "score": 9.0
   },
   {
    "sport": "nba",
@@ -608,7 +608,7 @@
    "season": "2026-27",
    "rating": 5,
    "story": "The Wizards visit TD Garden. Records before tip-off: Boston 18-8, among the East's best, and Washington 9-17. Head-to-head: Season series Celtics lead 2-0 before tip-off; Celtics won the last meeting in December 2026.",
-   "score": 9.1,
+   "score": 9.2,
    "vids": [
     {
      "id": "TXNwIgaWXaI",
@@ -654,7 +654,7 @@
    "season": "2026-27",
    "rating": 1,
    "story": "The Clippers visit Spectrum Center in a meeting of two teams near the bottom. Records before tip-off: Charlotte 7-17 and the Clippers 5-19. Head-to-head: Season series Clippers lead 1-0 before tip-off; Clippers won the last meeting in November 2026.",
-   "score": 2.0,
+   "score": 2.2,
    "vids": [
     {
      "id": "YOLmL-Qs5GQ",
@@ -677,7 +677,7 @@
    "season": "2026-27",
    "rating": 1,
    "story": "Utah come to the United Center. Records before tip-off: Chicago 10-15 and Utah 7-20, both trying to turn their seasons around. Head-to-head: First meeting of the season.",
-   "score": 2.5,
+   "score": 2.6,
    "vids": [
     {
      "id": "TGowvIyzVUw",
@@ -699,7 +699,7 @@
    "season": "2026-27",
    "rating": 2,
    "story": "Phoenix visit Little Caesars Arena. Records before tip-off: Detroit 15-10, in the East playoff picture, and Phoenix 11-14. Head-to-head: First meeting of the season.",
-   "score": 4.9,
+   "score": 4.8,
    "vid": "nvci52pEHBE",
    "vids": [
     {
@@ -723,7 +723,7 @@
    "season": "2026-27",
    "rating": 1,
    "story": "Milwaukee visit Toyota Center. Records before tip-off: Houston 19-7, near the top of the West, and Milwaukee 5-22. Head-to-head: Season series Rockets lead 1-0 before tip-off; Rockets won the last meeting in October 2026.",
-   "score": 2.8,
+   "score": 2.9,
    "vids": [
     {
      "id": "oGLu2CEqmVA",
@@ -745,7 +745,7 @@
    "season": "2026-27",
    "rating": 1,
    "story": "Golden State head to Gainbridge Fieldhouse. Records before tip-off: Indiana 10-15 and Golden State 14-11. Head-to-head: First meeting of the season.",
-   "score": 2.6,
+   "score": 2.7,
    "vid": "ksCsv6ObS30",
    "vids": [
     {
@@ -769,7 +769,7 @@
    "season": "2026-27",
    "rating": 5,
    "story": "Miami visit FedExForum in a meeting of two winning teams. Records before tip-off: Memphis 18-9 and Miami 17-8. Head-to-head: First meeting of the season.",
-   "score": 9.3,
+   "score": 9.4,
    "vids": [
     {
      "id": "Uyc3o1aEmxA",
@@ -815,7 +815,7 @@
    "season": "2026-27",
    "rating": 3,
    "story": "The Knicks visit Smoothie King Center. Records before tip-off: New Orleans 8-19 and New York 14-12. Head-to-head: First meeting of the season.",
-   "score": 7.8,
+   "score": 7.9,
    "vids": [
     {
      "id": "iPUSkpcsmYg",
@@ -860,7 +860,7 @@
    "season": "2026-27",
    "rating": 1,
    "story": "Cleveland visit Kia Center for an Eastern Conference game. Records before tip-off: Orlando 13-11 and Cleveland 10-16. Head-to-head: Season series Magic lead 1-0 before tip-off; Magic won the last meeting in December 2026.",
-   "score": 3.4,
+   "score": 3.5,
    "vid": "E2QwU8UG-gs",
    "vids": [
     {
@@ -916,7 +916,7 @@
    ],
    "vid": "Xij3gvPkkjE",
    "rating": 1,
-   "score": 3.6
+   "score": 3.9
   },
   {
    "sport": "nba",
@@ -939,7 +939,7 @@
    ],
    "vid": "pNxjVaIrA14",
    "rating": 3,
-   "score": 7.5
+   "score": 7.6
   },
   {
    "sport": "nba",
@@ -962,7 +962,7 @@
    ],
    "vid": "JzvfqvC2iMs",
    "rating": 3,
-   "score": 7.3
+   "score": 7.2
   },
   {
    "sport": "nba",
@@ -1008,7 +1008,7 @@
    ],
    "vid": "S-bAAt7FE9g",
    "rating": 4,
-   "score": 8.7
+   "score": 8.9
   },
   {
    "sport": "nba",
@@ -1031,7 +1031,7 @@
    ],
    "vid": "eQi3s6WRvfQ",
    "rating": 3,
-   "score": 6.3
+   "score": 6.2
   },
   {
    "sport": "nba",
@@ -1054,7 +1054,7 @@
    ],
    "vid": "DCHPn8s-uK8",
    "rating": 2,
-   "score": 4.4
+   "score": 4.3
   },
   {
    "sport": "nba",
@@ -1077,7 +1077,7 @@
    ],
    "vid": "02c6FGAsr1E",
    "rating": 3,
-   "score": 6.4
+   "score": 6.5
   },
   {
    "sport": "nba",
@@ -1100,7 +1100,7 @@
    ],
    "vid": "1EvZTtmrXlQ",
    "rating": 2,
-   "score": 4.8
+   "score": 4.7
   },
   {
    "sport": "nba",
@@ -1146,7 +1146,7 @@
    ],
    "vid": "OhnmYXMV0vE",
    "rating": 2,
-   "score": 5.4
+   "score": 5.5
   },
   {
    "sport": "nba",
@@ -1169,7 +1169,7 @@
    ],
    "vid": "d4CnoPTCuuQ",
    "rating": 2,
-   "score": 5.4
+   "score": 5.6
   },
   {
    "sport": "nba",
@@ -1192,7 +1192,7 @@
    ],
    "vid": "k_BdNV96iy0",
    "rating": 4,
-   "score": 8.1
+   "score": 8.2
   },
   {
    "sport": "nba",
@@ -1238,7 +1238,7 @@
    ],
    "vid": "_FPzkUgGnHw",
    "rating": 3,
-   "score": 7.5
+   "score": 7.7
   },
   {
    "sport": "nba",
@@ -1727,7 +1727,7 @@
    "story": "Brentford visit Craven Cottage. This is a West London derby. Table: Fulham are 16th on 13 points and Brentford are 6th on 22. Head-to-head: Last 5 meetings, Fulham won 3, 2 drawn. Most recent, April 2026: a draw.",
    "num": 1,
    "rating": 2,
-   "score": 4.6,
+   "score": 4.3,
    "vids": [
     {
      "id": "VHh5iRImTiw",
@@ -1864,7 +1864,7 @@
    "story": "Everton visit American Express Stadium. Table: Brighton & Hove Albion are 5th on 24 points and Everton are 13th on 18. Head-to-head: Last 5 meetings, Brighton & Hove Albion won 1, Everton won 2, 2 drawn. Most recent, January 2026: a draw.",
    "num": 6,
    "rating": 2,
-   "score": 4.4,
+   "score": 4.5,
    "vids": [
     {
      "id": "JfIOeL7mJnc",
@@ -1934,7 +1934,7 @@
    "story": "Aston Villa visit Coventry Building Society Arena. Table: Coventry City are 15th on 15 points and Aston Villa are 12th on 19. Head-to-head: One previous meeting, September 2026: Aston Villa won.",
    "num": 8,
    "rating": 3,
-   "score": 6.2,
+   "score": 6.5,
    "vids": [
     {
      "id": "ABDt8BrBzow",
@@ -2062,7 +2062,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.7,
+   "score": 7.0,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -2272,7 +2272,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.3,
+   "score": 5.2,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -2353,17 +2353,21 @@
    "home": "Chelsea",
    "away": "Aston Villa",
    "comp": "Premier League",
-   "state": "pre",
+   "state": "done",
    "vid": "",
    "season": "2026-27",
    "week": 16,
    "story": "Aston Villa visit Stamford Bridge. Table: Chelsea are 8th on 23 points and Aston Villa are 9th on 22. Head-to-head: Last 5 meetings, Chelsea won 2, Aston Villa won 2, 1 draw. Most recent, March 2026: Chelsea won.",
    "num": 10,
-   "big": 1,
-   "tv": [
-    "Sky Sports"
+   "ext": [
+    {
+     "src": "BBC iPlayer",
+     "url": "https://www.bbc.co.uk/iplayer/episode/m00362n0",
+     "len": 600
+    }
    ],
-   "hype": 74
+   "rating": 2,
+   "score": 4.7
   },
   {
    "id": "ucl-2027-01-19-bodoglimt",
@@ -2417,7 +2421,7 @@
    "week": 7,
    "story": "AS Roma visit OPAP Arena. Table: in the 36-team league phase, AEK Athens are 33rd on 4 points, outside the knockout places, and AS Roma are 29th on 6, outside the knockout places. Head-to-head: Last 2 meetings, 2 drawn. Most recent, November 2002: a draw.",
    "num": 3,
-   "hype": 34,
+   "hype": 33,
    "tv": [
     "TNT Sports"
    ]
@@ -2436,7 +2440,7 @@
    "week": 7,
    "story": "Borussia Dortmund visit Villa Park. Table: in the 36-team league phase, Aston Villa are 10th on 10 points, in the play-off places, and Borussia Dortmund are 6th on 13, in the top eight, on course for the last 16. Head-to-head: One previous meeting, August 2024: Borussia Dortmund won.",
    "num": 4,
-   "hype": 52,
+   "hype": 56,
    "tv": [
     "TNT Sports"
    ]
@@ -2474,7 +2478,7 @@
    "week": 7,
    "story": "Liverpool visit San Siro. Table: in the 36-team league phase, Internazionale are 13th on 9 points, in the play-off places, and Liverpool are 7th on 12, in the top eight, on course for the last 16. Head-to-head: Last 5 meetings, Internazionale won 1, Liverpool won 4. Most recent, December 2025: Liverpool won.",
    "num": 6,
-   "hype": 79,
+   "hype": 77,
    "tv": [
     "TNT Sports"
    ]
@@ -2493,7 +2497,7 @@
    "week": 7,
    "story": "Slovan Bratislava visit Decathlon Arena - Stade Pierre-Mauroy. Table: in the 36-team league phase, Lille are 27th on 7 points, outside the knockout places, and Slovan Bratislava are 36th on 0, outside the knockout places. Head-to-head: Last 2 meetings, Lille won 1, 1 draw. Most recent, November 2023: a draw.",
    "num": 7,
-   "hype": 14,
+   "hype": 15,
    "tv": [
     "TNT Sports"
    ]
@@ -2665,7 +2669,7 @@
    "week": 7,
    "story": "Arsenal visit Estadio La Cartuja. Table: in the 36-team league phase, Real Betis are 5th on 13 points, in the top eight, on course for the last 16, and Arsenal are 9th on 11, in the play-off places. Head-to-head: One previous meeting, August 2026: Real Betis won.",
    "num": 16,
-   "hype": 44,
+   "hype": 40,
    "tv": [
     "TNT Sports"
    ]
@@ -2723,7 +2727,7 @@
    "story": "Ipswich Town visit Coventry Building Society Arena. Table: Coventry City are 16th on 12 points and Ipswich Town are 15th on 12. Head-to-head: Last 5 meetings, Ipswich Town won 5. Most recent, December 2025: Ipswich Town won.",
    "num": 1,
    "rating": 1,
-   "score": 2.5,
+   "score": 2.8,
    "vids": [
     {
      "id": "JkUqJbGTTfA",
@@ -2747,8 +2751,8 @@
    "week": 13,
    "story": "Crystal Palace visit Stamford Bridge. This is a London derby. Table: Chelsea are 11th on 16 points and Crystal Palace are 20th on 7. Head-to-head: Last 5 meetings, Chelsea won 2, 3 drawn. Most recent, January 2026: Chelsea won.",
    "num": 2,
-   "rating": 4,
-   "score": 8.0,
+   "rating": 3,
+   "score": 7.9,
    "vids": [
     {
      "id": "KiKsF7pZyp0",
@@ -2810,7 +2814,7 @@
    "story": "Sunderland visit Anfield. Table: Liverpool are 4th on 22 points and Sunderland are 18th on 9. Head-to-head: Last 5 meetings, Liverpool won 3, 2 drawn. Most recent, July 2026: Liverpool won.",
    "num": 4,
    "rating": 3,
-   "score": 7.4,
+   "score": 7.2,
    "vids": [
     {
      "id": "hRdVoQOVDlg",
@@ -2835,7 +2839,7 @@
    "story": "Leeds United visit Etihad Stadium. Table: Manchester City are 2nd on 23 points and Leeds United are 7th on 20. Head-to-head: Last 5 meetings, Manchester City won 5. Most recent, February 2026: Manchester City won.",
    "num": 5,
    "rating": 2,
-   "score": 5.5,
+   "score": 5.6,
    "vids": [
     {
      "id": "_SU3kzPwNQc",
@@ -2885,7 +2889,7 @@
    "story": "Everton visit Villa Park. Table: Aston Villa are 13th on 15 points and Everton are 10th on 17. Head-to-head: Last 5 meetings, Aston Villa won 2, Everton won 1, 2 drawn. Most recent, January 2026: Everton won.",
    "num": 7,
    "rating": 3,
-   "score": 7.2,
+   "score": 6.2,
    "vids": [
     {
      "id": "TyaZREYiOas",
@@ -2910,7 +2914,7 @@
    "story": "Arsenal visit Gtech Community Stadium. This is a London derby. Table: Brentford are 6th on 20 points and Arsenal are 1st on 29. Head-to-head: Last 5 meetings, Arsenal won 3, 2 drawn. Most recent, February 2026: a draw.",
    "num": 8,
    "rating": 3,
-   "score": 7.9,
+   "score": 7.6,
    "vids": [
     {
      "id": "l1sh5Wbc97U",
@@ -2984,8 +2988,8 @@
    "week": 14,
    "story": "Liverpool visit Stamford Bridge. Table: Chelsea are 9th on 19 points and Liverpool are 3rd on 25. Head-to-head: Last 5 meetings, Chelsea won 2, Liverpool won 2, 1 draw. Most recent, October 2026: Liverpool won.",
    "num": 1,
-   "rating": 3,
-   "score": 7.0,
+   "rating": 4,
+   "score": 8.4,
    "vids": [
     {
      "id": "8iuPVFsovyw",
@@ -3010,7 +3014,7 @@
    "story": "Hull City visit Vitality Stadium. Table: AFC Bournemouth are 5th on 22 points and Hull City are 11th on 18. Head-to-head: Last 5 meetings, AFC Bournemouth won 1, Hull City won 3, 1 draw. Most recent, January 2022: Hull City won.",
    "num": 2,
    "rating": 1,
-   "score": 2.8,
+   "score": 2.5,
    "vids": [
     {
      "id": "YapgMGlHXLc",
@@ -3035,7 +3039,7 @@
    "story": "Crystal Palace visit Villa Park. Table: Aston Villa are 12th on 18 points and Crystal Palace are 20th on 7. Head-to-head: Last 5 meetings, Crystal Palace won 3, 2 drawn. Most recent, January 2026: a draw.",
    "num": 3,
    "rating": 3,
-   "score": 7.7,
+   "score": 7.4,
    "vids": [
     {
      "id": "91p4SgNZ1ZQ",
@@ -3066,7 +3070,7 @@
    "story": "Ipswich Town visit Elland Road. Table: Leeds United are 7th on 20 points and Ipswich Town are 17th on 12. Head-to-head: Last 5 meetings, Leeds United won 3, Ipswich Town won 2. Most recent, December 2023: Leeds United won.",
    "num": 4,
    "rating": 3,
-   "score": 6.5,
+   "score": 6.7,
    "vids": [
     {
      "id": "nx5jTxjOFgQ",
@@ -3091,7 +3095,7 @@
    "story": "Coventry City visit Old Trafford. Table: Manchester United are 19th on 8 points and Coventry City are 14th on 15. Head-to-head: Last 2 meetings, Manchester United won 1, Coventry City won 1. Most recent, April 2024: Manchester United won.",
    "num": 5,
    "rating": 2,
-   "score": 4.8,
+   "score": 4.9,
    "vids": [
     {
      "id": "1xmuhIapujI",
@@ -3147,7 +3151,7 @@
    "story": "Manchester City visit Gtech Community Stadium. Table: Brentford are 6th on 21 points and Manchester City are 2nd on 26. Head-to-head: Last 5 meetings, Manchester City won 4, 1 draw. Most recent, May 2026: Manchester City won.",
    "num": 7,
    "rating": 4,
-   "score": 8.4,
+   "score": 8.2,
    "vids": [
     {
      "id": "yhukQhrH0Qc",
@@ -3172,7 +3176,7 @@
    "story": "Fulham visit Hill Dickinson Stadium. Table: Everton are 13th on 17 points and Fulham are 16th on 12. Head-to-head: Last 5 meetings, Everton won 3, 2 drawn. Most recent, February 2026: Everton won.",
    "num": 8,
    "rating": 4,
-   "score": 8.2,
+   "score": 8.0,
    "vids": [
     {
      "id": "PAmpOJ7VRMA",
@@ -3197,7 +3201,7 @@
    "story": "Sunderland visit St. James' Park. This is the Tyne-Wear derby. Table: Newcastle United are 10th on 19 points and Sunderland are 18th on 9. Head-to-head: Last 5 meetings, Newcastle United won 1, Sunderland won 3, 1 draw. Most recent, March 2026: Sunderland won.",
    "num": 9,
    "rating": 2,
-   "score": 5.1,
+   "score": 5.4,
    "vids": [
     {
      "id": "yYOmHSv4Oog",
@@ -3222,7 +3226,7 @@
    "story": "Arsenal visit Tottenham Hotspur Stadium. This is the North London derby. Table: Tottenham Hotspur are 8th on 19 points and Arsenal are 1st on 30. Head-to-head: Last 5 meetings, Tottenham Hotspur won 1, Arsenal won 4. Most recent, February 2026: Arsenal won.",
    "num": 10,
    "rating": 3,
-   "score": 7.6,
+   "score": 7.7,
    "vids": [
     {
      "id": "duFn_kbPavM",
@@ -3252,7 +3256,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.2,
+   "score": 8.3,
    "ko": "2026-12-04T00:30:00Z"
   },
   {
@@ -3275,7 +3279,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.6,
+   "score": 4.7,
    "ko": "2026-12-04T01:00:00Z"
   },
   {
@@ -3298,7 +3302,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.8,
+   "score": 5.9,
    "ko": "2026-12-04T03:00:00Z"
   },
   {
@@ -3321,7 +3325,7 @@
     }
    ],
    "rating": 5,
-   "score": 9.7,
+   "score": 9.8,
    "ko": "2026-12-05T00:00:00Z"
   },
   {
@@ -3344,7 +3348,7 @@
     }
    ],
    "rating": 5,
-   "score": 9.4,
+   "score": 9.5,
    "ko": "2026-12-05T02:30:00Z"
   },
   {
@@ -3367,7 +3371,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.8,
+   "score": 8.7,
    "ko": "2026-12-06T00:30:00Z"
   },
   {
@@ -3390,7 +3394,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.0,
+   "score": 6.8,
    "ko": "2026-12-06T03:00:00Z"
   },
   {
@@ -3413,7 +3417,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.7,
+   "score": 4.9,
    "ko": "2026-12-06T20:30:00Z"
   },
   {
@@ -3436,7 +3440,7 @@
     }
    ],
    "rating": 1,
-   "score": 2.3,
+   "score": 2.4,
    "ko": "2026-12-06T22:00:00Z"
   },
   {
@@ -3458,8 +3462,8 @@
      "pub": "2026-12-07T02:14:22Z"
     }
    ],
-   "rating": 1,
-   "score": 3.9,
+   "rating": 2,
+   "score": 4.1,
    "ko": "2026-12-06T23:00:00Z"
   },
   {
@@ -3482,7 +3486,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.5,
+   "score": 6.4,
    "ko": "2026-12-06T23:00:00Z"
   },
   {
@@ -3504,8 +3508,8 @@
      "pub": "2026-12-07T03:07:54Z"
     }
    ],
-   "rating": 3,
-   "score": 7.8,
+   "rating": 4,
+   "score": 8.1,
    "ko": "2026-12-07T00:00:00Z"
   },
   {
@@ -3528,7 +3532,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.6,
+   "score": 7.8,
    "ko": "2026-12-07T00:00:00Z"
   },
   {
@@ -3551,7 +3555,7 @@
     }
    ],
    "rating": 1,
-   "score": 2.2,
+   "score": 2.3,
    "ko": "2026-12-07T02:00:00Z"
   },
   {
@@ -3574,7 +3578,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.6,
+   "score": 5.5,
    "ko": "2026-12-08T00:00:00Z"
   },
   {
@@ -3620,7 +3624,7 @@
     }
    ],
    "rating": 1,
-   "score": 2.7,
+   "score": 2.8,
    "ko": "2026-12-08T01:00:00Z"
   },
   {
@@ -3642,8 +3646,8 @@
      "pub": "2026-12-08T03:49:01Z"
     }
    ],
-   "rating": 3,
-   "score": 7.9,
+   "rating": 4,
+   "score": 8.0,
    "ko": "2026-12-08T01:00:00Z"
   },
   {
@@ -3666,7 +3670,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.1,
+   "score": 7.0,
    "ko": "2026-12-09T00:00:00Z"
   },
   {
@@ -3689,7 +3693,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.4,
+   "score": 6.3,
    "ko": "2026-12-09T02:30:00Z"
   },
   {
@@ -3712,7 +3716,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.9,
+   "score": 5.0,
    "ko": "2026-12-11T00:00:00Z"
   },
   {
@@ -3735,7 +3739,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.8,
+   "score": 7.0,
    "ko": "2026-12-11T00:00:00Z"
   },
   {
@@ -3758,7 +3762,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.7,
+   "score": 7.6,
    "ko": "2026-12-11T00:00:00Z"
   },
   {
@@ -3780,8 +3784,8 @@
      "pub": "2026-12-11T02:42:57Z"
     }
    ],
-   "rating": 3,
-   "score": 6.0,
+   "rating": 2,
+   "score": 5.8,
    "ko": "2026-12-11T00:00:00Z"
   },
   {
@@ -3804,7 +3808,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.0,
+   "score": 8.1,
    "ko": "2026-12-11T00:30:00Z"
   },
   {
@@ -3827,7 +3831,7 @@
     }
    ],
    "rating": 1,
-   "score": 3.3,
+   "score": 3.4,
    "ko": "2026-12-11T00:30:00Z"
   },
   {
@@ -3850,7 +3854,7 @@
     }
    ],
    "rating": 1,
-   "score": 3.5,
+   "score": 3.6,
    "ko": "2026-12-11T01:00:00Z"
   },
   {
@@ -3896,7 +3900,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.3,
+   "score": 4.4,
    "ko": "2026-12-11T02:00:00Z"
   },
   {
@@ -3919,7 +3923,7 @@
     }
    ],
    "rating": 1,
-   "score": 3.2,
+   "score": 3.3,
    "ko": "2026-12-11T03:00:00Z"
   },
   {
@@ -3965,7 +3969,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.4,
+   "score": 8.5,
    "ko": "2026-12-11T03:00:00Z"
   },
   {
@@ -3981,7 +3985,7 @@
    "story": "Houston Rockets visit LA Clippers. Records before tip-off: LA Clippers 5-17 and Houston Rockets 18-5. Head-to-head: Second meeting of the season.",
    "vids": [],
    "rating": 1,
-   "score": 3.0,
+   "score": 3.1,
    "ko": "2026-12-11T03:30:00Z"
   },
   {
@@ -4050,7 +4054,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.0,
+   "score": 7.1,
    "ko": "2026-12-13T00:00:00Z"
   },
   {
@@ -4096,7 +4100,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.2,
+   "score": 6.3,
    "ko": "2026-12-13T01:00:00Z"
   },
   {
@@ -4142,7 +4146,7 @@
     }
    ],
    "rating": 1,
-   "score": 2.9,
+   "score": 3.0,
    "ko": "2026-12-13T02:00:00Z"
   },
   {
@@ -4165,7 +4169,7 @@
     }
    ],
    "rating": 1,
-   "score": 2.1,
+   "score": 2.3,
    "ko": "2026-12-13T02:30:00Z"
   },
   {
@@ -4187,8 +4191,8 @@
      "pub": "2026-12-13T06:31:06Z"
     }
    ],
-   "rating": 4,
-   "score": 8.9,
+   "rating": 5,
+   "score": 9.0,
    "ko": "2026-12-13T03:00:00Z"
   },
   {
@@ -4210,8 +4214,8 @@
      "pub": "2026-12-13T23:26:25Z"
     }
    ],
-   "rating": 2,
-   "score": 5.9,
+   "rating": 3,
+   "score": 6.1,
    "ko": "2026-12-13T20:00:00Z"
   },
   {
@@ -4234,7 +4238,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.5,
+   "score": 5.7,
    "ko": "2026-12-13T20:30:00Z"
   },
   {
@@ -4279,8 +4283,8 @@
      "pub": "2026-12-14T02:00:02Z"
     }
    ],
-   "rating": 2,
-   "score": 5.7,
+   "rating": 3,
+   "score": 6.0,
    "ko": "2026-12-13T23:00:00Z"
   },
   {
@@ -4326,7 +4330,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.1,
+   "score": 4.2,
    "ko": "2026-12-14T02:00:00Z"
   },
   {
@@ -4395,7 +4399,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.0,
+   "score": 5.1,
    "ko": "2026-12-15T00:00:00Z"
   },
   {
@@ -4418,7 +4422,7 @@
     }
    ],
    "rating": 1,
-   "score": 3.1,
+   "score": 3.2,
    "ko": "2026-12-15T00:30:00Z"
   },
   {
@@ -4441,7 +4445,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.6,
+   "score": 7.8,
    "ko": "2026-12-15T01:00:00Z"
   },
   {
@@ -4487,7 +4491,7 @@
     }
    ],
    "rating": 5,
-   "score": 9.0,
+   "score": 9.1,
    "ko": "2026-12-15T01:00:00Z"
   },
   {
@@ -4602,7 +4606,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.5,
+   "score": 8.8,
    "ko": "2026-12-16T01:00:00Z"
   },
   {
@@ -4625,7 +4629,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.1,
+   "score": 6.2,
    "ko": "2026-12-16T04:00:00Z"
   },
   {
@@ -4646,7 +4650,7 @@
    "tv": [
     "TNT Sports"
    ],
-   "hype": 44
+   "hype": 52
   },
   {
    "id": "epl-2026-12-26-everton",
@@ -4663,7 +4667,7 @@
    "num": 2,
    "story": "Sunderland visit Hill Dickinson Stadium.",
    "vids": [],
-   "hype": 22
+   "hype": 24
   },
   {
    "id": "epl-2026-12-26-fulham",
@@ -4680,7 +4684,7 @@
    "num": 3,
    "story": "Brighton & Hove Albion visit Craven Cottage.",
    "vids": [],
-   "hype": 21
+   "hype": 23
   },
   {
    "id": "epl-2026-12-26-ipswich-town",
@@ -4697,7 +4701,7 @@
    "num": 4,
    "story": "Brentford visit Portman Road.",
    "vids": [],
-   "hype": 38
+   "hype": 41
   },
   {
    "id": "epl-2026-12-26-tottenham-hotspur",
@@ -4714,7 +4718,7 @@
    "num": 5,
    "story": "AFC Bournemouth visit Tottenham Hotspur Stadium.",
    "vids": [],
-   "hype": 24
+   "hype": 26
   },
   {
    "id": "epl-2026-12-26-hull-city",
@@ -4734,7 +4738,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 34
+   "hype": 36
   },
   {
    "id": "epl-2026-12-26-newcastle-united",
@@ -4755,7 +4759,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 72
+   "hype": 75
   },
   {
    "id": "epl-2026-12-27-coventry-city",
@@ -4775,7 +4779,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 48
+   "hype": 50
   },
   {
    "id": "epl-2026-12-27-manchester-united",
@@ -4795,7 +4799,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 35
+   "hype": 38
   },
   {
    "id": "epl-2026-12-27-crystal-palace",
@@ -4815,7 +4819,8 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 64
+   "hype": 67,
+   "big": 1
   },
   {
    "id": "epl-2026-12-29-hull-city",
@@ -4835,7 +4840,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 35
+   "hype": 29
   },
   {
    "id": "epl-2026-12-29-tottenham-hotspur",
@@ -4855,7 +4860,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 30
+   "hype": 33
   },
   {
    "id": "epl-2026-12-29-everton",
@@ -4872,11 +4877,10 @@
    "num": 3,
    "story": "Manchester City visit Hill Dickinson Stadium.",
    "vids": [],
-   "big": 1,
    "tv": [
     "Sky Sports"
    ],
-   "hype": 59
+   "hype": 62
   },
   {
    "id": "epl-2026-12-30-coventry-city",
@@ -4896,7 +4900,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 39
+   "hype": 42
   },
   {
    "id": "epl-2026-12-30-crystal-palace",
@@ -4916,7 +4920,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 33
+   "hype": 36
   },
   {
    "id": "epl-2026-12-30-fulham",
@@ -4956,7 +4960,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 50
+   "hype": 49
   },
   {
    "id": "epl-2026-12-30-newcastle-united",
@@ -4996,7 +5000,8 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 57
+   "hype": 66,
+   "big": 1
   },
   {
    "id": "epl-2026-12-30-ipswich-town",
@@ -5090,7 +5095,7 @@
    "num": 4,
    "story": "Crystal Palace visit Gtech Community Stadium.",
    "vids": [],
-   "hype": 52
+   "hype": 53
   },
   {
    "id": "epl-2027-01-02-liverpool",
@@ -5161,7 +5166,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 40
+   "hype": 34
   },
   {
    "id": "epl-2027-01-03-chelsea",
@@ -5199,11 +5204,10 @@
    "num": 10,
    "story": "Tottenham Hotspur visit Etihad Stadium.",
    "vids": [],
-   "big": 1,
    "tv": [
     "Sky Sports"
    ],
-   "hype": 65
+   "hype": 66
   },
   {
    "id": "epl-2027-01-05-arsenal",
@@ -5223,7 +5227,8 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 70
+   "hype": 70,
+   "big": 1
   },
   {
    "id": "epl-2027-01-05-brighton-hove-albion",
@@ -5243,7 +5248,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 23
+   "hype": 24
   },
   {
    "id": "epl-2027-01-05-everton",
@@ -5263,7 +5268,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 45
+   "hype": 39
   },
   {
    "id": "epl-2027-01-05-nottingham-forest",
@@ -5283,7 +5288,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 15
+   "hype": 14
   },
   {
    "id": "epl-2027-01-05-sunderland",
@@ -5363,7 +5368,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 30
+   "hype": 31
   },
   {
    "id": "epl-2027-01-06-leeds-united",
@@ -5384,7 +5389,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 76
+   "hype": 77
   },
   {
    "id": "epl-2027-01-07-manchester-united",
@@ -5438,7 +5443,7 @@
    "num": 2,
    "story": "Valencia visit Estadi Ciutat de València.",
    "vids": [],
-   "hype": 46
+   "hype": 47
   },
   {
    "id": "laliga-2027-01-02-real-sociedad",
@@ -5490,7 +5495,7 @@
    "num": 5,
    "story": "Sevilla visit Estadio de la Cerámica.",
    "vids": [],
-   "hype": 79
+   "hype": 60
   },
   {
    "id": "laliga-2027-01-03-real-madrid",
@@ -5507,7 +5512,7 @@
    "num": 6,
    "story": "Getafe visit Santiago Bernabéu.",
    "vids": [],
-   "hype": 67
+   "hype": 69
   },
   {
    "id": "laliga-2027-01-03-malaga",
@@ -5524,7 +5529,7 @@
    "num": 7,
    "story": "Elche visit La Rosaleda.",
    "vids": [],
-   "hype": 44
+   "hype": 43
   },
   {
    "id": "laliga-2027-01-03-racing-santander",
@@ -5541,7 +5546,7 @@
    "num": 8,
    "story": "Athletic Club visit El Sardineros.",
    "vids": [],
-   "hype": 39
+   "hype": 47
   },
   {
    "id": "laliga-2027-01-03-celta-vigo",
@@ -5575,7 +5580,7 @@
    "num": 10,
    "story": "Alavés visit Estadio La Cartuja.",
    "vids": [],
-   "hype": 48
+   "hype": 45
   },
   {
    "id": "laliga-2027-01-08-elche",
@@ -5627,23 +5632,6 @@
    "story": "Rayo Vallecano visit Riazor.",
    "vids": [],
    "hype": 34
-  },
-  {
-   "id": "laliga-2027-01-09-valencia",
-   "sport": "laliga",
-   "date": "2027-01-09",
-   "ko": "2027-01-09T17:30:00Z",
-   "home": "Valencia",
-   "away": "Málaga",
-   "comp": "La Liga",
-   "state": "pre",
-   "vid": "",
-   "season": "2026-27",
-   "week": 19,
-   "num": 4,
-   "story": "Málaga visit Mestalla Stadium.",
-   "vids": [],
-   "hype": 21
   },
   {
    "id": "laliga-2027-01-09-real-madrid",
@@ -5701,7 +5689,7 @@
    "story": "Kansas City Chiefs visit Paycor Stadium. Records before kick-off: Cincinnati Bengals 8-4 and Kansas City Chiefs 9-3.",
    "vids": [],
    "rating": 3,
-   "score": 7.4,
+   "score": 7.3,
    "ext": [
     {
      "src": "YouTube",
@@ -5749,7 +5737,7 @@
    "story": "Tennessee Titans visit Ford Field. Records before kick-off: Detroit Lions 9-3 and Tennessee Titans 2-10.",
    "vids": [],
    "rating": 2,
-   "score": 5.5,
+   "score": 5.4,
    "ext": [
     {
      "src": "YouTube",
@@ -5869,7 +5857,7 @@
    "story": "New Orleans Saints visit Bank of America Stadium. Records before kick-off: Carolina Panthers 6-6 and New Orleans Saints 3-9.",
    "vids": [],
    "rating": 2,
-   "score": 4.8,
+   "score": 4.7,
    "ext": [
     {
      "src": "YouTube",
@@ -6037,7 +6025,7 @@
    "story": "San Francisco 49ers visit SoFi Stadium. Records before kick-off: Los Angeles Chargers 2-11 and San Francisco 49ers 12-1.",
    "vids": [],
    "rating": 3,
-   "score": 6.2,
+   "score": 6.1,
    "ext": [
     {
      "src": "YouTube",
@@ -6236,7 +6224,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.8
+   "score": 6.7
   },
   {
    "id": "nfl-2026-12-20-carolina-panthers",
@@ -6284,7 +6272,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.4
+   "score": 6.3
   },
   {
    "id": "nfl-2026-12-20-arizona-cardinals",
@@ -6331,8 +6319,8 @@
      "len": 1024
     }
    ],
-   "rating": 5,
-   "score": 9.0
+   "rating": 4,
+   "score": 8.9
   },
   {
    "id": "nfl-2026-12-20-los-angeles-rams",
@@ -6356,7 +6344,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.5
+   "score": 6.4
   },
   {
    "id": "nfl-2026-12-20-minnesota-vikings",
@@ -6390,16 +6378,21 @@
    "home": "Kansas City Chiefs",
    "away": "New England Patriots",
    "comp": "NFL",
-   "state": "pre",
+   "state": "done",
    "vid": "",
    "season": "2026",
    "week": 15,
    "story": "New England Patriots visit Arrowhead Stadium. Records before kick-off: Kansas City Chiefs 9-4 and New England Patriots 7-6.",
    "vids": [],
-   "tv": [
-    "Sky Sports Main Event",
-    "Sky Sports NFL"
-   ]
+   "ext": [
+    {
+     "src": "YouTube",
+     "url": "https://www.youtube.com/watch?v=twapPFezhe0",
+     "len": 887
+    }
+   ],
+   "rating": 5,
+   "score": 9.3
   },
   {
    "id": "nfl-2026-12-24-philadelphia-eagles",
@@ -6413,7 +6406,7 @@
    "vid": "",
    "season": "2026",
    "week": 16,
-   "story": "Houston Texans visit Lincoln Financial Field.",
+   "story": "Houston Texans visit Lincoln Financial Field. Records before kick-off: Philadelphia Eagles 4-10 and Houston Texans 5-9.",
    "vids": [],
    "tv": [
     "Sky Sports Main Event",
@@ -6432,7 +6425,7 @@
    "vid": "",
    "season": "2026",
    "week": 16,
-   "story": "Green Bay Packers visit Soldier Field.",
+   "story": "Green Bay Packers visit Soldier Field. Records before kick-off: Chicago Bears 11-3 and Green Bay Packers 8-6.",
    "vids": []
   },
   {
@@ -6447,7 +6440,7 @@
    "vid": "",
    "season": "2026",
    "week": 16,
-   "story": "Buffalo Bills visit Empower Field at Mile High.",
+   "story": "Buffalo Bills visit Empower Field at Mile High. Records before kick-off: Denver Broncos 11-3 and Buffalo Bills 12-2.",
    "vids": []
   },
   {
@@ -6462,7 +6455,7 @@
    "vid": "",
    "season": "2026",
    "week": 16,
-   "story": "Los Angeles Rams visit Lumen Field.",
+   "story": "Los Angeles Rams visit Lumen Field. Records before kick-off: Seattle Seahawks 9-5 and Los Angeles Rams 8-6.",
    "vids": []
   },
   {
@@ -6477,7 +6470,7 @@
    "vid": "",
    "season": "2026",
    "week": 16,
-   "story": "Cincinnati Bengals visit Lucas Oil Stadium.",
+   "story": "Cincinnati Bengals visit Lucas Oil Stadium. Records before kick-off: Indianapolis Colts 4-10 and Cincinnati Bengals 9-5.",
    "vids": []
   },
   {
@@ -6492,7 +6485,7 @@
    "vid": "",
    "season": "2026",
    "week": 16,
-   "story": "Washington Commanders visit U.S. Bank Stadium.",
+   "story": "Washington Commanders visit U.S. Bank Stadium. Records before kick-off: Minnesota Vikings 10-4 and Washington Commanders 6-7-1.",
    "vids": []
   },
   {
@@ -6507,7 +6500,7 @@
    "vid": "",
    "season": "2026",
    "week": 16,
-   "story": "Tampa Bay Buccaneers visit Mercedes-Benz Stadium.",
+   "story": "Tampa Bay Buccaneers visit Mercedes-Benz Stadium. Records before kick-off: Atlanta Falcons 4-10 and Tampa Bay Buccaneers 5-9.",
    "vids": []
   },
   {
@@ -6522,7 +6515,7 @@
    "vid": "",
    "season": "2026",
    "week": 16,
-   "story": "Los Angeles Chargers visit Hard Rock Stadium.",
+   "story": "Los Angeles Chargers visit Hard Rock Stadium. Records before kick-off: Miami Dolphins 1-13 and Los Angeles Chargers 2-12.",
    "vids": []
   },
   {
@@ -6537,7 +6530,7 @@
    "vid": "",
    "season": "2026",
    "week": 16,
-   "story": "Arizona Cardinals visit Caesars Superdome.",
+   "story": "Arizona Cardinals visit Caesars Superdome. Records before kick-off: New Orleans Saints 4-10 and Arizona Cardinals 4-10.",
    "vids": []
   },
   {
@@ -6552,7 +6545,7 @@
    "vid": "",
    "season": "2026",
    "week": 16,
-   "story": "New England Patriots visit MetLife Stadium.",
+   "story": "New England Patriots visit MetLife Stadium. Records before kick-off: New York Jets 5-9 and New England Patriots 8-6.",
    "vids": []
   },
   {
@@ -6567,7 +6560,7 @@
    "vid": "",
    "season": "2026",
    "week": 16,
-   "story": "Carolina Panthers visit Acrisure Stadium.",
+   "story": "Carolina Panthers visit Acrisure Stadium. Records before kick-off: Pittsburgh Steelers 8-5-1 and Carolina Panthers 8-6.",
    "vids": []
   },
   {
@@ -6582,7 +6575,7 @@
    "vid": "",
    "season": "2026",
    "week": 16,
-   "story": "Cleveland Browns visit M&T Bank Stadium.",
+   "story": "Cleveland Browns visit M&T Bank Stadium. Records before kick-off: Baltimore Ravens 4-9-1 and Cleveland Browns 8-6.",
    "vids": []
   },
   {
@@ -6597,7 +6590,7 @@
    "vid": "",
    "season": "2026",
    "week": 16,
-   "story": "Tennessee Titans visit Allegiant Stadium.",
+   "story": "Tennessee Titans visit Allegiant Stadium. Records before kick-off: Las Vegas Raiders 5-9 and Tennessee Titans 3-11.",
    "vids": []
   },
   {
@@ -6612,7 +6605,7 @@
    "vid": "",
    "season": "2026",
    "week": 16,
-   "story": "San Francisco 49ers visit Arrowhead Stadium.",
+   "story": "San Francisco 49ers visit Arrowhead Stadium. Records before kick-off: Kansas City Chiefs 9-5 and San Francisco 49ers 13-1.",
    "vids": []
   },
   {
@@ -6627,7 +6620,7 @@
    "vid": "",
    "season": "2026",
    "week": 16,
-   "story": "Jacksonville Jaguars visit AT&T Stadium.",
+   "story": "Jacksonville Jaguars visit AT&T Stadium. Records before kick-off: Dallas Cowboys 5-9 and Jacksonville Jaguars 10-4.",
    "vids": [],
    "tv": [
     "Sky Sports Main Event",
@@ -6646,7 +6639,7 @@
    "vid": "",
    "season": "2026",
    "week": 16,
-   "story": "New York Giants visit Ford Field.",
+   "story": "New York Giants visit Ford Field. Records before kick-off: Detroit Lions 11-3 and New York Giants 8-5-1.",
    "vids": [],
    "tv": [
     "Sky Sports Main Event",
@@ -6690,7 +6683,7 @@
    "tv": [
     "TNT Sports"
    ],
-   "hype": 32
+   "hype": 33
   },
   {
    "id": "epl-2027-01-16-chelsea",
@@ -6707,7 +6700,7 @@
    "num": 2,
    "story": "Sunderland visit Stamford Bridge.",
    "vids": [],
-   "hype": 44
+   "hype": 42
   },
   {
    "id": "epl-2027-01-16-hull-city",
@@ -6795,7 +6788,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 59
+   "hype": 61
   },
   {
    "id": "epl-2027-01-17-afc-bournemouth",
@@ -6815,7 +6808,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 24
+   "hype": 25
   },
   {
    "id": "epl-2027-01-17-tottenham-hotspur",
@@ -6835,7 +6828,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 37
+   "hype": 36
   },
   {
    "id": "epl-2027-01-18-brentford",
@@ -6873,7 +6866,7 @@
    "num": 1,
    "story": "Aston Villa visit Craven Cottage.",
    "vids": [],
-   "hype": 27
+   "hype": 28
   },
   {
    "id": "epl-2027-01-23-ipswich-town",
@@ -6890,7 +6883,7 @@
    "num": 2,
    "story": "Hull City visit Portman Road.",
    "vids": [],
-   "hype": 22
+   "hype": 23
   },
   {
    "id": "epl-2027-01-23-arsenal",
@@ -7051,7 +7044,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 60
+   "hype": 58
   },
   {
    "id": "epl-2027-01-30-liverpool",
@@ -7088,7 +7081,7 @@
    "num": 2,
    "story": "Ipswich Town visit Villa Park.",
    "vids": [],
-   "hype": 39
+   "hype": 42
   },
   {
    "id": "epl-2027-01-30-newcastle-united",
@@ -7125,7 +7118,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 45
+   "hype": 51
   },
   {
    "id": "epl-2027-01-31-afc-bournemouth",
@@ -7145,7 +7138,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 9
+   "hype": 10
   },
   {
    "id": "epl-2027-01-31-coventry-city",
@@ -7205,7 +7198,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 15
+   "hype": 14
   },
   {
    "id": "epl-2027-01-31-manchester-city",
@@ -7226,7 +7219,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 84
+   "hype": 83
   },
   {
    "id": "epl-2027-02-01-brentford",
@@ -7247,23 +7240,6 @@
     "Sky Sports"
    ],
    "hype": 54
-  },
-  {
-   "id": "epl-2027-02-06-arsenal",
-   "sport": "epl",
-   "date": "2027-02-06",
-   "ko": "2027-02-06T15:00:00Z",
-   "home": "Arsenal",
-   "away": "Liverpool",
-   "comp": "Premier League",
-   "state": "pre",
-   "vid": "",
-   "season": "2026-27",
-   "week": 24,
-   "num": 1,
-   "story": "Liverpool visit Emirates Stadium.",
-   "vids": [],
-   "hype": 68
   },
   {
    "id": "epl-2027-02-06-brighton-hove-albion",
@@ -7300,40 +7276,6 @@
    "hype": 48
   },
   {
-   "id": "epl-2027-02-06-everton",
-   "sport": "epl",
-   "date": "2027-02-06",
-   "ko": "2027-02-06T15:00:00Z",
-   "home": "Everton",
-   "away": "Newcastle United",
-   "comp": "Premier League",
-   "state": "pre",
-   "vid": "",
-   "season": "2026-27",
-   "week": 24,
-   "num": 4,
-   "story": "Newcastle United visit Hill Dickinson Stadium.",
-   "vids": [],
-   "hype": 30
-  },
-  {
-   "id": "epl-2027-02-06-fulham",
-   "sport": "epl",
-   "date": "2027-02-06",
-   "ko": "2027-02-06T15:00:00Z",
-   "home": "Fulham",
-   "away": "Manchester City",
-   "comp": "Premier League",
-   "state": "pre",
-   "vid": "",
-   "season": "2026-27",
-   "week": 24,
-   "num": 5,
-   "story": "Manchester City visit Craven Cottage.",
-   "vids": [],
-   "hype": 43
-  },
-  {
    "id": "epl-2027-02-06-ipswich-town",
    "sport": "epl",
    "date": "2027-02-06",
@@ -7348,24 +7290,10 @@
    "num": 6,
    "story": "Tottenham Hotspur visit Portman Road.",
    "vids": [],
-   "hype": 23
-  },
-  {
-   "id": "epl-2027-02-06-leeds-united",
-   "sport": "epl",
-   "date": "2027-02-06",
-   "ko": "2027-02-06T15:00:00Z",
-   "home": "Leeds United",
-   "away": "AFC Bournemouth",
-   "comp": "Premier League",
-   "state": "pre",
-   "vid": "",
-   "season": "2026-27",
-   "week": 24,
-   "num": 7,
-   "story": "AFC Bournemouth visit Elland Road.",
-   "vids": [],
-   "hype": 22
+   "hype": 24,
+   "tv": [
+    "TNT Sports"
+   ]
   },
   {
    "id": "epl-2027-02-06-manchester-united",
@@ -7383,7 +7311,10 @@
    "story": "Chelsea visit Old Trafford.",
    "vids": [],
    "big": 1,
-   "hype": 72
+   "hype": 72,
+   "tv": [
+    "Sky Sports"
+   ]
   },
   {
    "id": "epl-2027-02-06-nottingham-forest",
@@ -7417,24 +7348,7 @@
    "num": 10,
    "story": "Aston Villa visit Stadium of Light.",
    "vids": [],
-   "hype": 32
-  },
-  {
-   "id": "epl-2027-02-10-aston-villa",
-   "sport": "epl",
-   "date": "2027-02-10",
-   "ko": "2027-02-10T20:00:00Z",
-   "home": "Aston Villa",
-   "away": "AFC Bournemouth",
-   "comp": "Premier League",
-   "state": "pre",
-   "vid": "",
-   "season": "2026-27",
-   "week": 25,
-   "num": 1,
-   "story": "AFC Bournemouth visit Villa Park.",
-   "vids": [],
-   "hype": 40
+   "hype": 33
   },
   {
    "id": "epl-2027-02-10-coventry-city",
@@ -7451,24 +7365,10 @@
    "num": 2,
    "story": "Liverpool visit Coventry Building Society Arena.",
    "vids": [],
-   "hype": 39
-  },
-  {
-   "id": "epl-2027-02-10-crystal-palace",
-   "sport": "epl",
-   "date": "2027-02-10",
-   "ko": "2027-02-10T20:00:00Z",
-   "home": "Crystal Palace",
-   "away": "Brentford",
-   "comp": "Premier League",
-   "state": "pre",
-   "vid": "",
-   "season": "2026-27",
-   "week": 25,
-   "num": 3,
-   "story": "Brentford visit Selhurst Park.",
-   "vids": [],
-   "hype": 52
+   "hype": 39,
+   "tv": [
+    "TNT Sports"
+   ]
   },
   {
    "id": "epl-2027-02-10-everton",
@@ -7485,7 +7385,10 @@
    "num": 4,
    "story": "Leeds United visit Hill Dickinson Stadium.",
    "vids": [],
-   "hype": 27
+   "hype": 27,
+   "tv": [
+    "TNT Sports"
+   ]
   },
   {
    "id": "epl-2027-02-10-fulham",
@@ -7502,58 +7405,10 @@
    "num": 5,
    "story": "Nottingham Forest visit Craven Cottage.",
    "vids": [],
-   "hype": 4
-  },
-  {
-   "id": "epl-2027-02-10-hull-city",
-   "sport": "epl",
-   "date": "2027-02-10",
-   "ko": "2027-02-10T20:00:00Z",
-   "home": "Hull City",
-   "away": "Sunderland",
-   "comp": "Premier League",
-   "state": "pre",
-   "vid": "",
-   "season": "2026-27",
-   "week": 25,
-   "num": 6,
-   "story": "Sunderland visit The MKM Stadium.",
-   "vids": [],
-   "hype": 14
-  },
-  {
-   "id": "epl-2027-02-10-ipswich-town",
-   "sport": "epl",
-   "date": "2027-02-10",
-   "ko": "2027-02-10T20:00:00Z",
-   "home": "Ipswich Town",
-   "away": "Arsenal",
-   "comp": "Premier League",
-   "state": "pre",
-   "vid": "",
-   "season": "2026-27",
-   "week": 25,
-   "num": 7,
-   "story": "Arsenal visit Portman Road.",
-   "vids": [],
-   "hype": 47
-  },
-  {
-   "id": "epl-2027-02-10-manchester-united",
-   "sport": "epl",
-   "date": "2027-02-10",
-   "ko": "2027-02-10T20:00:00Z",
-   "home": "Manchester United",
-   "away": "Brighton & Hove Albion",
-   "comp": "Premier League",
-   "state": "pre",
-   "vid": "",
-   "season": "2026-27",
-   "week": 25,
-   "num": 8,
-   "story": "Brighton & Hove Albion visit Old Trafford.",
-   "vids": [],
-   "hype": 52
+   "hype": 4,
+   "tv": [
+    "TNT Sports"
+   ]
   },
   {
    "id": "epl-2027-02-10-newcastle-united",
@@ -7571,7 +7426,10 @@
    "story": "Chelsea visit St. James' Park.",
    "vids": [],
    "big": 1,
-   "hype": 70
+   "hype": 70,
+   "tv": [
+    "TNT Sports"
+   ]
   },
   {
    "id": "epl-2027-02-10-tottenham-hotspur",
@@ -7588,7 +7446,10 @@
    "num": 10,
    "story": "Manchester City visit Tottenham Hotspur Stadium.",
    "vids": [],
-   "hype": 65
+   "hype": 66,
+   "tv": [
+    "TNT Sports"
+   ]
   },
   {
    "id": "laliga-2027-01-10-alaves",
@@ -7623,7 +7484,7 @@
    "num": 7,
    "story": "Real Betis visit RCDE Stadium.",
    "vids": [],
-   "hype": 30
+   "hype": 28
   },
   {
    "id": "laliga-2027-01-10-athletic-club",
@@ -7640,7 +7501,7 @@
    "num": 8,
    "story": "Villarreal visit San Mamés.",
    "vids": [],
-   "hype": 49
+   "hype": 50
   },
   {
    "id": "laliga-2027-01-10-osasuna",
@@ -7657,7 +7518,7 @@
    "num": 9,
    "story": "Barcelona visit El Sadar.",
    "vids": [],
-   "hype": 71
+   "hype": 72
   },
   {
    "id": "laliga-2027-01-11-sevilla",
@@ -7674,7 +7535,7 @@
    "num": 10,
    "story": "Celta Vigo visit Ramón Sánchez Pizjuán Stadium.",
    "vids": [],
-   "hype": 27
+   "hype": 28
   },
   {
    "id": "laliga-2027-01-17-atletico-madrid",
@@ -7743,7 +7604,7 @@
    "num": 4,
    "story": "Athletic Club visit Estadio Coliseum.",
    "vids": [],
-   "hype": 18
+   "hype": 26
   },
   {
    "id": "laliga-2027-01-17-levante",
@@ -7828,7 +7689,7 @@
    "num": 9,
    "story": "Deportivo visit Estadio La Cartuja.",
    "vids": [],
-   "hype": 44
+   "hype": 41
   },
   {
    "id": "laliga-2027-01-17-villarreal",
@@ -7845,7 +7706,7 @@
    "num": 10,
    "story": "Alavés visit Estadio de la Cerámica.",
    "vids": [],
-   "hype": 51
+   "hype": 43
   },
   {
    "id": "laliga-2027-01-24-alaves",
@@ -7862,7 +7723,7 @@
    "num": 1,
    "story": "Barcelona visit Mendizorrotza.",
    "vids": [],
-   "hype": 75
+   "hype": 74
   },
   {
    "id": "laliga-2027-01-24-athletic-club",
@@ -7879,7 +7740,7 @@
    "num": 2,
    "story": "Levante visit San Mamés.",
    "vids": [],
-   "hype": 25
+   "hype": 33
   },
   {
    "id": "laliga-2027-01-24-deportivo",
@@ -7913,7 +7774,7 @@
    "num": 4,
    "story": "Rayo Vallecano visit Estadio Martínez Valero.",
    "vids": [],
-   "hype": 16
+   "hype": 17
   },
   {
    "id": "laliga-2027-01-24-espanyol",
@@ -7930,7 +7791,7 @@
    "num": 5,
    "story": "Villarreal visit RCDE Stadium.",
    "vids": [],
-   "hype": 27
+   "hype": 28
   },
   {
    "id": "laliga-2027-01-24-getafe",
@@ -7982,7 +7843,7 @@
    "story": "Real Betis visit Santiago Bernabéu.",
    "vids": [],
    "big": 1,
-   "hype": 91
+   "hype": 89
   },
   {
    "id": "laliga-2027-01-24-real-sociedad",
@@ -8033,7 +7894,7 @@
    "num": 1,
    "story": "Espanyol visit Riyadh Air Metropolitano.",
    "vids": [],
-   "hype": 37
+   "hype": 38
   },
   {
    "id": "laliga-2027-01-31-barcelona",
@@ -8101,7 +7962,7 @@
    "num": 5,
    "story": "Alavés visit La Rosaleda.",
    "vids": [],
-   "hype": 31
+   "hype": 32
   },
   {
    "id": "laliga-2027-01-31-osasuna",
@@ -8153,7 +8014,7 @@
    "num": 8,
    "story": "Elche visit Estadio La Cartuja.",
    "vids": [],
-   "hype": 32
+   "hype": 30
   },
   {
    "id": "laliga-2027-01-31-sevilla",
@@ -8170,7 +8031,7 @@
    "num": 9,
    "story": "Athletic Club visit Ramón Sánchez Pizjuán Stadium.",
    "vids": [],
-   "hype": 56
+   "hype": 76
   },
   {
    "id": "laliga-2027-01-31-villarreal",
@@ -8187,7 +8048,7 @@
    "num": 10,
    "story": "Racing Santander visit Estadio de la Cerámica.",
    "vids": [],
-   "hype": 48
+   "hype": 41
   },
   {
    "id": "laliga-2027-02-07-alaves",
@@ -8204,7 +8065,7 @@
    "num": 1,
    "story": "Celta Vigo visit Mendizorrotza.",
    "vids": [],
-   "hype": 11
+   "hype": 12
   },
   {
    "id": "laliga-2027-02-07-athletic-club",
@@ -8221,7 +8082,7 @@
    "num": 2,
    "story": "Osasuna visit San Mamés.",
    "vids": [],
-   "hype": 49
+   "hype": 58
   },
   {
    "id": "laliga-2027-02-07-deportivo",
@@ -8272,7 +8133,7 @@
    "num": 5,
    "story": "Rayo Vallecano visit RCDE Stadium.",
    "vids": [],
-   "hype": 19
+   "hype": 20
   },
   {
    "id": "laliga-2027-02-07-getafe",
@@ -8289,7 +8150,7 @@
    "num": 6,
    "story": "Villarreal visit Estadio Coliseum.",
    "vids": [],
-   "hype": 26
+   "hype": 19
   },
   {
    "id": "laliga-2027-02-07-real-betis",
@@ -8307,7 +8168,7 @@
    "story": "Sevilla visit Estadio La Cartuja.",
    "vids": [],
    "big": 1,
-   "hype": 87
+   "hype": 85
   },
   {
    "id": "laliga-2027-02-07-valencia",
@@ -8358,7 +8219,7 @@
    "num": 2,
    "story": "Deportivo visit Estadio Martínez Valero.",
    "vids": [],
-   "hype": 13
+   "hype": 14
   },
   {
    "id": "laliga-2027-02-14-levante",
@@ -8375,7 +8236,7 @@
    "num": 3,
    "story": "Málaga visit Estadi Ciutat de València.",
    "vids": [],
-   "hype": 52
+   "hype": 51
   },
   {
    "id": "laliga-2027-02-14-osasuna",
@@ -8392,7 +8253,7 @@
    "num": 4,
    "story": "Atlético Madrid visit El Sadar.",
    "vids": [],
-   "hype": 49
+   "hype": 48
   },
   {
    "id": "laliga-2027-02-14-racing-santander",
@@ -8426,7 +8287,8 @@
    "num": 6,
    "story": "Athletic Club visit Santiago Bernabéu.",
    "vids": [],
-   "hype": 67
+   "hype": 83,
+   "big": 1
   },
   {
    "id": "laliga-2027-02-14-real-sociedad",
@@ -8443,7 +8305,7 @@
    "num": 7,
    "story": "Real Betis visit Reale Arena.",
    "vids": [],
-   "hype": 66
+   "hype": 57
   },
   {
    "id": "laliga-2027-02-14-sevilla",
@@ -8460,7 +8322,7 @@
    "num": 8,
    "story": "Espanyol visit Ramón Sánchez Pizjuán Stadium.",
    "vids": [],
-   "hype": 32
+   "hype": 34
   },
   {
    "id": "laliga-2027-02-14-valencia",
@@ -8477,7 +8339,7 @@
    "num": 9,
    "story": "Alavés visit Mestalla Stadium.",
    "vids": [],
-   "hype": 23
+   "hype": 24
   },
   {
    "id": "laliga-2027-02-14-villarreal",
@@ -8494,8 +8356,7 @@
    "num": 10,
    "story": "Barcelona visit Estadio de la Cerámica.",
    "vids": [],
-   "big": 1,
-   "hype": 99
+   "hype": 82
   },
   {
    "id": "ucl-2027-01-27-arsenal",
@@ -8552,7 +8413,7 @@
    "num": 3,
    "story": "Fenerbahce visit Riyadh Air Metropolitano.",
    "vids": [],
-   "hype": 36,
+   "hype": 37,
    "tv": [
     "TNT Sports"
    ]
@@ -8593,7 +8454,7 @@
    "num": 5,
    "story": "Real Betis visit Allianz Arena.",
    "vids": [],
-   "hype": 61,
+   "hype": 57,
    "tv": [
     "TNT Sports"
    ]
@@ -8613,7 +8474,7 @@
    "num": 6,
    "story": "AEK Athens visit Signal Iduna Park.",
    "vids": [],
-   "hype": 35,
+   "hype": 32,
    "tv": [
     "TNT Sports"
    ]
@@ -8693,7 +8554,7 @@
    "num": 10,
    "story": "Lens visit Anfield.",
    "vids": [],
-   "hype": 64,
+   "hype": 65,
    "tv": [
     "TNT Sports"
    ]
@@ -8713,7 +8574,7 @@
    "num": 11,
    "story": "Sporting CP visit Etihad Stadium.",
    "vids": [],
-   "hype": 59,
+   "hype": 64,
    "tv": [
     "TNT Sports"
    ]
@@ -8753,7 +8614,7 @@
    "num": 13,
    "story": "Galatasaray visit Parc des Princes.",
    "vids": [],
-   "hype": 73,
+   "hype": 72,
    "tv": [
     "TNT Sports"
    ]
@@ -8813,7 +8674,7 @@
    "num": 16,
    "story": "Aston Villa visit Fortuna Arena.",
    "vids": [],
-   "hype": 35,
+   "hype": 37,
    "tv": [
     "TNT Sports"
    ]
@@ -8853,7 +8714,7 @@
    "num": 18,
    "story": "Manchester United visit Estadio de la Cerámica.",
    "vids": [],
-   "hype": 59,
+   "hype": 60,
    "tv": [
     "TNT Sports"
    ]
@@ -9066,10 +8927,7 @@
    "season": "2026",
    "week": 17,
    "story": "Philadelphia Eagles visit Levi's Stadium.",
-   "vids": [],
-   "tv": [
-    "Sky Sports NFL"
-   ]
+   "vids": []
   },
   {
    "id": "nfl-2027-01-04-green-bay-packers",
@@ -9084,11 +8942,7 @@
    "season": "2026",
    "week": 17,
    "story": "Houston Texans visit Lambeau Field.",
-   "vids": [],
-   "tv": [
-    "Sky Sports Main Event",
-    "Sky Sports NFL"
-   ]
+   "vids": []
   },
   {
    "id": "nba-2026-12-19-dallas-mavericks",
@@ -9111,7 +8965,7 @@
     }
    ],
    "rating": 1,
-   "score": 2.4
+   "score": 2.5
   },
   {
    "id": "nba-2026-12-19-denver-nuggets",
@@ -9134,7 +8988,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.2
+   "score": 8.4
   },
   {
    "id": "nba-2026-12-20-brooklyn-nets",
@@ -9180,7 +9034,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.4
+   "score": 8.6
   },
   {
    "id": "nba-2026-12-20-memphis-grizzlies",
@@ -9203,7 +9057,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.3
+   "score": 6.4
   },
   {
    "id": "nba-2026-12-20-cleveland-cavaliers",
@@ -9249,7 +9103,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.7
+   "score": 4.6
   },
   {
    "id": "nba-2026-12-20-atlanta-hawks",
@@ -9341,7 +9195,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.5
+   "score": 4.6
   },
   {
    "id": "nba-2026-12-20-la-clippers",
@@ -9364,7 +9218,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.6
+   "score": 5.7
   },
   {
    "id": "nba-2026-12-21-charlotte-hornets",
@@ -9374,12 +9228,20 @@
    "home": "Charlotte Hornets",
    "away": "Philadelphia 76ers",
    "comp": "NBA",
-   "state": "pre",
-   "vid": "",
+   "state": "done",
+   "vid": "QDed-79ApaA",
    "season": "2026-27",
-   "story": "Philadelphia 76ers visit Spectrum Center.",
-   "vids": [],
-   "hype": 32
+   "story": "Philadelphia 76ers visit Charlotte Hornets. Records before tip-off: Charlotte Hornets 9-18 and Philadelphia 76ers 19-9. Head-to-head: Second meeting of the season.",
+   "vids": [
+    {
+     "id": "QDed-79ApaA",
+     "src": "Gametime Highlights",
+     "len": 585,
+     "pub": "2026-12-22T02:34:31Z"
+    }
+   ],
+   "rating": 2,
+   "score": 5.4
   },
   {
    "id": "nba-2026-12-21-cleveland-cavaliers",
@@ -9389,12 +9251,20 @@
    "home": "Cleveland Cavaliers",
    "away": "New York Knicks",
    "comp": "NBA",
-   "state": "pre",
-   "vid": "",
+   "state": "done",
+   "vid": "PLsEE45Qt8U",
    "season": "2026-27",
-   "story": "New York Knicks visit Rocket Arena.",
-   "vids": [],
-   "hype": 59
+   "story": "New York Knicks visit Cleveland Cavaliers. Records before tip-off: Cleveland Cavaliers 12-17 and New York Knicks 15-13. Head-to-head: Meeting number 4 this season.",
+   "vids": [
+    {
+     "id": "PLsEE45Qt8U",
+     "src": "Gametime Highlights",
+     "len": 596,
+     "pub": "2026-12-22T03:01:16Z"
+    }
+   ],
+   "rating": 2,
+   "score": 5.3
   },
   {
    "id": "nba-2026-12-21-orlando-magic",
@@ -9404,12 +9274,20 @@
    "home": "Orlando Magic",
    "away": "Sacramento Kings",
    "comp": "NBA",
-   "state": "pre",
-   "vid": "",
+   "state": "done",
+   "vid": "PjRLotFTT1c",
    "season": "2026-27",
-   "story": "Sacramento Kings visit Kia Center.",
-   "vids": [],
-   "hype": 7
+   "story": "Sacramento Kings visit Orlando Magic. Records before tip-off: Orlando Magic 14-13 and Sacramento Kings 4-23. Head-to-head: Second meeting of the season.",
+   "vids": [
+    {
+     "id": "PjRLotFTT1c",
+     "src": "Gametime Highlights",
+     "len": 593,
+     "pub": "2026-12-22T03:16:59Z"
+    }
+   ],
+   "rating": 1,
+   "score": 2.1
   },
   {
    "id": "nba-2026-12-21-brooklyn-nets",
@@ -9419,12 +9297,20 @@
    "home": "Brooklyn Nets",
    "away": "Portland Trail Blazers",
    "comp": "NBA",
-   "state": "pre",
-   "vid": "",
+   "state": "done",
+   "vid": "vF6ytsYiwG0",
    "season": "2026-27",
-   "story": "Portland Trail Blazers visit Barclays Center.",
-   "vids": [],
-   "hype": 32
+   "story": "Portland Trail Blazers visit Brooklyn Nets. Records before tip-off: Brooklyn Nets 10-18 and Portland Trail Blazers 17-11. Head-to-head: First meeting of the season.",
+   "vids": [
+    {
+     "id": "vF6ytsYiwG0",
+     "src": "Gametime Highlights",
+     "len": 583,
+     "pub": "2026-12-22T03:41:40Z"
+    }
+   ],
+   "rating": 1,
+   "score": 3.6
   },
   {
    "id": "nba-2026-12-21-miami-heat",
@@ -9434,12 +9320,20 @@
    "home": "Miami Heat",
    "away": "Chicago Bulls",
    "comp": "NBA",
-   "state": "pre",
-   "vid": "",
+   "state": "done",
+   "vid": "fpcHY6bPaEA",
    "season": "2026-27",
-   "story": "Chicago Bulls visit Kaseya Center.",
-   "vids": [],
-   "hype": 53
+   "story": "Chicago Bulls visit Miami Heat. Records before tip-off: Miami Heat 19-9 and Chicago Bulls 12-16. Head-to-head: Second meeting of the season.",
+   "vids": [
+    {
+     "id": "fpcHY6bPaEA",
+     "src": "Gametime Highlights",
+     "len": 588,
+     "pub": "2026-12-22T03:50:31Z"
+    }
+   ],
+   "rating": 3,
+   "score": 7.5
   },
   {
    "id": "nba-2026-12-21-minnesota-timberwolves",
@@ -9449,12 +9343,20 @@
    "home": "Minnesota Timberwolves",
    "away": "Phoenix Suns",
    "comp": "NBA",
-   "state": "pre",
-   "vid": "",
+   "state": "done",
+   "vid": "huWLufobNYE",
    "season": "2026-27",
-   "story": "Phoenix Suns visit Target Center.",
-   "vids": [],
-   "hype": 49
+   "story": "Phoenix Suns visit Minnesota Timberwolves. Records before tip-off: Minnesota Timberwolves 20-9 and Phoenix Suns 14-14. Head-to-head: Second meeting of the season.",
+   "vids": [
+    {
+     "id": "huWLufobNYE",
+     "src": "Gametime Highlights",
+     "len": 583,
+     "pub": "2026-12-22T05:35:18Z"
+    }
+   ],
+   "rating": 3,
+   "score": 7.5
   },
   {
    "id": "nba-2026-12-21-new-orleans-pelicans",
@@ -9464,12 +9366,20 @@
    "home": "New Orleans Pelicans",
    "away": "Memphis Grizzlies",
    "comp": "NBA",
-   "state": "pre",
-   "vid": "",
+   "state": "done",
+   "vid": "GTw0Sl_bN0o",
    "season": "2026-27",
-   "story": "Memphis Grizzlies visit Smoothie King Center.",
-   "vids": [],
-   "hype": 32
+   "story": "Memphis Grizzlies visit New Orleans Pelicans. Records before tip-off: New Orleans Pelicans 8-22 and Memphis Grizzlies 19-11. Head-to-head: Meeting number 3 this season.",
+   "vids": [
+    {
+     "id": "GTw0Sl_bN0o",
+     "src": "Gametime Highlights",
+     "len": 587,
+     "pub": "2026-12-22T04:02:47Z"
+    }
+   ],
+   "rating": 2,
+   "score": 4.4
   },
   {
    "id": "nba-2026-12-21-san-antonio-spurs",
@@ -9479,12 +9389,20 @@
    "home": "San Antonio Spurs",
    "away": "Milwaukee Bucks",
    "comp": "NBA",
-   "state": "pre",
-   "vid": "",
+   "state": "done",
+   "vid": "1ZfjXA47E7o",
    "season": "2026-27",
-   "story": "Milwaukee Bucks visit Frost Bank Center.",
-   "vids": [],
-   "hype": 32
+   "story": "Milwaukee Bucks visit San Antonio Spurs. Records before tip-off: San Antonio Spurs 24-7 and Milwaukee Bucks 5-25. Head-to-head: Second meeting of the season.",
+   "vids": [
+    {
+     "id": "1ZfjXA47E7o",
+     "src": "Gametime Highlights",
+     "len": 589,
+     "pub": "2026-12-22T04:23:16Z"
+    }
+   ],
+   "rating": 2,
+   "score": 4.8
   },
   {
    "id": "nba-2026-12-21-los-angeles-lakers",
@@ -9494,12 +9412,20 @@
    "home": "Los Angeles Lakers",
    "away": "Indiana Pacers",
    "comp": "NBA",
-   "state": "pre",
-   "vid": "",
+   "state": "done",
+   "vid": "oAQ-ONdafHc",
    "season": "2026-27",
-   "story": "Indiana Pacers visit crypto.com Arena.",
-   "vids": [],
-   "hype": 43
+   "story": "Indiana Pacers visit Los Angeles Lakers. Records before tip-off: Los Angeles Lakers 22-6 and Indiana Pacers 12-16. Head-to-head: First meeting of the season.",
+   "vids": [
+    {
+     "id": "oAQ-ONdafHc",
+     "src": "Gametime Highlights",
+     "len": 577,
+     "pub": "2026-12-22T05:28:00Z"
+    }
+   ],
+   "rating": 3,
+   "score": 7.3
   },
   {
    "id": "nba-2026-12-21-la-clippers",
@@ -9509,12 +9435,20 @@
    "home": "LA Clippers",
    "away": "Denver Nuggets",
    "comp": "NBA",
-   "state": "pre",
-   "vid": "",
+   "state": "done",
+   "vid": "MjUqP7jr9RI",
    "season": "2026-27",
-   "story": "Denver Nuggets visit Intuit Dome.",
-   "vids": [],
-   "hype": 7
+   "story": "Denver Nuggets visit LA Clippers. Records before tip-off: LA Clippers 5-22 and Denver Nuggets 14-12. Head-to-head: First meeting of the season.",
+   "vids": [
+    {
+     "id": "MjUqP7jr9RI",
+     "src": "Gametime Highlights",
+     "len": 588,
+     "pub": "2026-12-22T06:27:59Z"
+    }
+   ],
+   "rating": 1,
+   "score": 2.0
   },
   {
    "id": "nba-2026-12-22-washington-wizards",
@@ -9524,12 +9458,20 @@
    "home": "Washington Wizards",
    "away": "Toronto Raptors",
    "comp": "NBA",
-   "state": "pre",
-   "vid": "",
+   "state": "done",
+   "vid": "n6PErFAE_so",
    "season": "2026-27",
-   "story": "Toronto Raptors visit Capital One Arena.",
-   "vids": [],
-   "hype": 7
+   "story": "Toronto Raptors visit Washington Wizards. Records before tip-off: Washington Wizards 10-19 and Toronto Raptors 12-16. Head-to-head: Meeting number 3 this season.",
+   "vids": [
+    {
+     "id": "n6PErFAE_so",
+     "src": "Gametime Highlights",
+     "len": 594,
+     "pub": "2026-12-23T03:23:49Z"
+    }
+   ],
+   "rating": 2,
+   "score": 5.6
   },
   {
    "id": "nba-2026-12-22-oklahoma-city-thunder",
@@ -9539,16 +9481,20 @@
    "home": "Oklahoma City Thunder",
    "away": "Detroit Pistons",
    "comp": "NBA",
-   "state": "pre",
-   "vid": "",
+   "state": "done",
+   "vid": "6lFPeed42kU",
    "season": "2026-27",
-   "story": "Detroit Pistons visit Paycom Center.",
-   "vids": [],
-   "hype": 64,
-   "tv": [
-    "Sky Sports Main Event",
-    "Sky Sports+"
-   ]
+   "story": "Detroit Pistons visit Oklahoma City Thunder. Records before tip-off: Oklahoma City Thunder 15-13 and Detroit Pistons 16-12. Head-to-head: First meeting of the season.",
+   "vids": [
+    {
+     "id": "6lFPeed42kU",
+     "src": "Gametime Highlights",
+     "len": 595,
+     "pub": "2026-12-23T04:39:22Z"
+    }
+   ],
+   "rating": 3,
+   "score": 6.7
   },
   {
    "id": "nba-2026-12-22-golden-state-warriors",
@@ -9558,15 +9504,20 @@
    "home": "Golden State Warriors",
    "away": "Dallas Mavericks",
    "comp": "NBA",
-   "state": "pre",
-   "vid": "",
+   "state": "done",
+   "vid": "MKzJAKs34gQ",
    "season": "2026-27",
-   "story": "Dallas Mavericks visit Chase Center.",
-   "vids": [],
-   "hype": 70,
-   "tv": [
-    "Sky Sports Main Event"
-   ]
+   "story": "Dallas Mavericks visit Golden State Warriors. Records before tip-off: Golden State Warriors 15-13 and Dallas Mavericks 16-11. Head-to-head: Second meeting of the season.",
+   "vids": [
+    {
+     "id": "MKzJAKs34gQ",
+     "src": "Gametime Highlights",
+     "len": 594,
+     "pub": "2026-12-23T06:03:07Z"
+    }
+   ],
+   "rating": 3,
+   "score": 7.7
   },
   {
    "id": "laliga-2026-12-20-deportivo",
@@ -9591,7 +9542,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.5
+   "score": 5.3
   },
   {
    "id": "nfl-2027-01-10-buffalo-bills",
@@ -9846,7 +9797,7 @@
    "season": "2026-27",
    "story": "Detroit Pistons visit State Farm Arena.",
    "vids": [],
-   "hype": 49
+   "hype": 47
   },
   {
    "id": "nba-2026-12-23-orlando-magic",
@@ -9891,8 +9842,7 @@
    "season": "2026-27",
    "story": "Portland Trail Blazers visit TD Garden.",
    "vids": [],
-   "big": 1,
-   "hype": 84
+   "hype": 56
   },
   {
    "id": "nba-2026-12-23-brooklyn-nets",
@@ -9907,7 +9857,7 @@
    "season": "2026-27",
    "story": "San Antonio Spurs visit Barclays Center.",
    "vids": [],
-   "hype": 32
+   "hype": 31
   },
   {
    "id": "nba-2026-12-23-miami-heat",
@@ -9922,7 +9872,7 @@
    "season": "2026-27",
    "story": "Chicago Bulls visit Kaseya Center.",
    "vids": [],
-   "hype": 53
+   "hype": 50
   },
   {
    "id": "nba-2026-12-23-new-york-knicks",
@@ -9952,8 +9902,7 @@
    "season": "2026-27",
    "story": "Houston Rockets visit Xfinity Mobile Arena.",
    "vids": [],
-   "big": 1,
-   "hype": 97
+   "hype": 93
   },
   {
    "id": "nba-2026-12-23-memphis-grizzlies",
@@ -9968,7 +9917,7 @@
    "season": "2026-27",
    "story": "Toronto Raptors visit FedExForum.",
    "vids": [],
-   "hype": 32
+   "hype": 31
   },
   {
    "id": "nba-2026-12-23-milwaukee-bucks",
@@ -9983,7 +9932,7 @@
    "season": "2026-27",
    "story": "Minnesota Timberwolves visit Fiserv Forum.",
    "vids": [],
-   "hype": 32
+   "hype": 31
   },
   {
    "id": "nba-2026-12-23-new-orleans-pelicans",
@@ -10028,7 +9977,7 @@
    "season": "2026-27",
    "story": "Denver Nuggets visit crypto.com Arena.",
    "vids": [],
-   "hype": 80
+   "hype": 77
   },
   {
    "id": "nba-2026-12-23-sacramento-kings",
@@ -10043,7 +9992,7 @@
    "season": "2026-27",
    "story": "Dallas Mavericks visit Golden 1 Center.",
    "vids": [],
-   "hype": 7
+   "hype": 31
   },
   {
    "id": "nba-2026-12-23-la-clippers",
@@ -10098,7 +10047,7 @@
    "story": "New England Patriots visit Lumen Field.",
    "vids": [],
    "rating": 3,
-   "score": 7.5,
+   "score": 7.4,
    "ext": [
     {
      "src": "YouTube",
@@ -10122,7 +10071,7 @@
    "story": "San Francisco 49ers visit Melbourne Cricket Ground.",
    "vids": [],
    "rating": 3,
-   "score": 6.1,
+   "score": 6.0,
    "ext": [
     {
      "src": "YouTube",
@@ -10146,7 +10095,7 @@
    "story": "Tampa Bay Buccaneers visit Paycor Stadium.",
    "vids": [],
    "rating": 2,
-   "score": 5.8,
+   "score": 5.7,
    "ext": [
     {
      "src": "YouTube",
@@ -10482,7 +10431,7 @@
    "story": "Detroit Lions visit Highmark Stadium. Records before kick-off: Buffalo Bills 1-0 and Detroit Lions 1-0.",
    "vids": [],
    "rating": 3,
-   "score": 7.7,
+   "score": 7.6,
    "ext": [
     {
      "src": "YouTube",
@@ -10554,7 +10503,7 @@
    "story": "Philadelphia Eagles visit Nissan Stadium. Records before kick-off: Tennessee Titans 0-1 and Philadelphia Eagles 1-0.",
    "vids": [],
    "rating": 3,
-   "score": 7.8,
+   "score": 7.7,
    "ext": [
     {
      "src": "YouTube",
@@ -10602,7 +10551,7 @@
    "story": "Green Bay Packers visit MetLife Stadium. Records before kick-off: New York Jets 1-0 and Green Bay Packers 0-1.",
    "vids": [],
    "rating": 4,
-   "score": 8.3,
+   "score": 8.2,
    "ext": [
     {
      "src": "YouTube",
@@ -10811,7 +10760,7 @@
    "story": "Indianapolis Colts visit Arrowhead Stadium. Records before kick-off: Kansas City Chiefs 1-0 and Indianapolis Colts 0-1.",
    "vids": [],
    "rating": 5,
-   "score": 9.2,
+   "score": 9.1,
    "ext": [
     {
      "src": "YouTube",
@@ -10859,7 +10808,7 @@
    "story": "Atlanta Falcons visit Lambeau Field. Records before kick-off: Green Bay Packers 1-1 and Atlanta Falcons 0-2.",
    "vids": [],
    "rating": 2,
-   "score": 4.6,
+   "score": 4.5,
    "ext": [
     {
      "src": "YouTube",
@@ -11027,7 +10976,7 @@
    "story": "Cincinnati Bengals visit Acrisure Stadium. Records before kick-off: Pittsburgh Steelers 1-1 and Cincinnati Bengals 2-0.",
    "vids": [],
    "rating": 4,
-   "score": 8.7,
+   "score": 8.6,
    "ext": [
     {
      "src": "YouTube",
@@ -11195,7 +11144,7 @@
    "story": "Los Angeles Rams visit Empower Field at Mile High. Records before kick-off: Denver Broncos 1-1 and Los Angeles Rams 1-1.",
    "vids": [],
    "rating": 4,
-   "score": 8.5,
+   "score": 8.4,
    "ext": [
     {
      "src": "YouTube",
@@ -11291,7 +11240,7 @@
    "story": "New England Patriots visit Highmark Stadium. Records before kick-off: Buffalo Bills 3-0 and New England Patriots 1-2.",
    "vids": [],
    "rating": 5,
-   "score": 9.1,
+   "score": 9.0,
    "ext": [
     {
      "src": "YouTube",
@@ -11579,7 +11528,7 @@
    "story": "Detroit Lions visit Bank of America Stadium. Records before kick-off: Carolina Panthers 1-2 and Detroit Lions 2-1.",
    "vids": [],
    "rating": 3,
-   "score": 7.0,
+   "score": 6.9,
    "ext": [
     {
      "src": "YouTube",
@@ -11771,7 +11720,7 @@
    "story": "Minnesota Vikings visit Caesars Superdome. Records before kick-off: New Orleans Saints 1-3 and Minnesota Vikings 4-0.",
    "vids": [],
    "rating": 2,
-   "score": 5.1
+   "score": 5.0
   },
   {
    "id": "nfl-2026-10-11-new-york-jets",
@@ -11908,7 +11857,7 @@
    "story": "San Francisco 49ers visit Lumen Field. Records before kick-off: Seattle Seahawks 3-1 and San Francisco 49ers 4-0.",
    "vids": [],
    "rating": 5,
-   "score": 9.6,
+   "score": 9.5,
    "ext": [
     {
      "src": "YouTube",
@@ -11932,7 +11881,7 @@
    "story": "Baltimore Ravens visit Mercedes-Benz Stadium. Records before kick-off: Atlanta Falcons 2-2 and Baltimore Ravens 3-1.",
    "vids": [],
    "rating": 4,
-   "score": 8.4,
+   "score": 8.3,
    "ext": [
     {
      "src": "YouTube",
@@ -11980,7 +11929,7 @@
    "story": "Seattle Seahawks visit Empower Field at Mile High. Records before kick-off: Denver Broncos 3-2 and Seattle Seahawks 3-2.",
    "vids": [],
    "rating": 5,
-   "score": 9.3,
+   "score": 9.2,
    "ext": [
     {
      "src": "YouTube",
@@ -12004,7 +11953,7 @@
    "story": "Houston Texans visit Wembley Stadium. Records before kick-off: Jacksonville Jaguars 4-1 and Houston Texans 1-4.",
    "vids": [],
    "rating": 4,
-   "score": 8.2,
+   "score": 8.1,
    "ext": [
     {
      "src": "YouTube",
@@ -12052,7 +12001,7 @@
    "story": "Baltimore Ravens visit Huntington Bank Field. Records before kick-off: Cleveland Browns 3-2 and Baltimore Ravens 4-1.",
    "vids": [],
    "rating": 5,
-   "score": 9.5,
+   "score": 9.6,
    "ext": [
     {
      "src": "YouTube",
@@ -12100,7 +12049,7 @@
    "story": "New York Jets visit Gillette Stadium. Records before kick-off: New England Patriots 3-2 and New York Jets 2-3.",
    "vids": [],
    "rating": 3,
-   "score": 7.1,
+   "score": 7.0,
    "ext": [
     {
      "src": "YouTube",
@@ -12172,7 +12121,7 @@
    "story": "Pittsburgh Steelers visit Raymond James Stadium. Records before kick-off: Tampa Bay Buccaneers 1-4 and Pittsburgh Steelers 3-2.",
    "vids": [],
    "rating": 4,
-   "score": 8.6,
+   "score": 8.5,
    "ext": [
     {
      "src": "YouTube",
@@ -12220,7 +12169,7 @@
    "story": "Los Angeles Chargers visit Arrowhead Stadium. Records before kick-off: Kansas City Chiefs 4-0 and Los Angeles Chargers 0-5.",
    "vids": [],
    "rating": 2,
-   "score": 4.4,
+   "score": 4.3,
    "ext": [
     {
      "src": "YouTube",
@@ -12268,7 +12217,7 @@
    "story": "Dallas Cowboys visit Lambeau Field. Records before kick-off: Green Bay Packers 3-2 and Dallas Cowboys 2-3.",
    "vids": [],
    "rating": 2,
-   "score": 5.9,
+   "score": 5.8,
    "ext": [
     {
      "src": "YouTube",
@@ -12363,8 +12312,8 @@
    "week": 7,
    "story": "San Francisco 49ers visit Mercedes-Benz Stadium. Records before kick-off: Atlanta Falcons 2-4 and San Francisco 49ers 6-0.",
    "vids": [],
-   "rating": 3,
-   "score": 6.0,
+   "rating": 2,
+   "score": 5.9,
    "ext": [
     {
      "src": "YouTube",
@@ -12436,7 +12385,7 @@
    "story": "Miami Dolphins visit MetLife Stadium. Records before kick-off: New York Jets 2-4 and Miami Dolphins 0-5.",
    "vids": [],
    "rating": 3,
-   "score": 6.9,
+   "score": 6.8,
    "ext": [
     {
      "src": "YouTube",
@@ -12627,8 +12576,8 @@
    "week": 7,
    "story": "Dallas Cowboys visit Lincoln Financial Field. Records before kick-off: Philadelphia Eagles 2-4 and Dallas Cowboys 2-4.",
    "vids": [],
-   "rating": 4,
-   "score": 8.0,
+   "rating": 3,
+   "score": 7.8,
    "ext": [
     {
      "src": "YouTube",
@@ -12652,7 +12601,7 @@
    "story": "Carolina Panthers visit Lambeau Field. Records before kick-off: Green Bay Packers 4-3 and Carolina Panthers 3-3.",
    "vids": [],
    "rating": 3,
-   "score": 6.3,
+   "score": 6.2,
    "ext": [
     {
      "src": "YouTube",
@@ -12748,7 +12697,7 @@
    "story": "Minnesota Vikings visit Ford Field. Records before kick-off: Detroit Lions 4-2 and Minnesota Vikings 6-0.",
    "vids": [],
    "rating": 4,
-   "score": 8.9,
+   "score": 8.8,
    "ext": [
     {
      "src": "YouTube",
@@ -12916,7 +12865,7 @@
    "story": "New England Patriots visit Hard Rock Stadium. Records before kick-off: Miami Dolphins 1-5 and New England Patriots 4-3.",
    "vids": [],
    "rating": 3,
-   "score": 7.6,
+   "score": 7.5,
    "ext": [
     {
      "src": "YouTube",
@@ -12940,7 +12889,7 @@
    "story": "Philadelphia Eagles visit Northwest Stadium. Records before kick-off: Washington Commanders 1-4-1 and Philadelphia Eagles 2-5.",
    "vids": [],
    "rating": 3,
-   "score": 6.6,
+   "score": 6.5,
    "ext": [
     {
      "src": "YouTube",
@@ -13132,7 +13081,7 @@
    "story": "New York Giants visit Lincoln Financial Field. Records before kick-off: Philadelphia Eagles 2-6 and New York Giants 4-2-1.",
    "vids": [],
    "rating": 3,
-   "score": 6.7,
+   "score": 6.6,
    "ext": [
     {
      "src": "YouTube",
@@ -13300,7 +13249,7 @@
    "story": "Tampa Bay Buccaneers visit Soldier Field. Records before kick-off: Chicago Bears 6-2 and Tampa Bay Buccaneers 3-5.",
    "vids": [],
    "rating": 3,
-   "score": 7.3,
+   "score": 7.2,
    "ext": [
     {
      "src": "YouTube",
@@ -13516,7 +13465,7 @@
    "story": "Carolina Panthers visit Caesars Superdome. Records before kick-off: New Orleans Saints 3-5 and Carolina Panthers 3-5.",
    "vids": [],
    "rating": 4,
-   "score": 8.1,
+   "score": 8.0,
    "ext": [
     {
      "src": "YouTube",
@@ -13876,7 +13825,7 @@
    "story": "New York Jets visit SoFi Stadium. Records before kick-off: Los Angeles Chargers 1-8 and New York Jets 2-8.",
    "vids": [],
    "rating": 2,
-   "score": 5.7,
+   "score": 5.6,
    "ext": [
     {
      "src": "YouTube",
@@ -14020,7 +13969,7 @@
    "story": "Chicago Bears visit Ford Field. Records before kick-off: Detroit Lions 8-2 and Chicago Bears 8-2.",
    "vids": [],
    "rating": 5,
-   "score": 9.9,
+   "score": 10.0,
    "ext": [
     {
      "src": "YouTube",
@@ -14140,7 +14089,7 @@
    "story": "New York Giants visit Lucas Oil Stadium. Records before kick-off: Indianapolis Colts 3-8 and New York Giants 6-3-1.",
    "vids": [],
    "rating": 3,
-   "score": 7.2,
+   "score": 7.1,
    "ext": [
     {
      "src": "YouTube",
@@ -14212,7 +14161,7 @@
    "story": "Tennessee Titans visit EverBank Stadium. Records before kick-off: Jacksonville Jaguars 7-3 and Tennessee Titans 1-9.",
    "vids": [],
    "rating": 2,
-   "score": 5.3,
+   "score": 5.2,
    "ext": [
     {
      "src": "YouTube",
@@ -14308,7 +14257,7 @@
    "story": "Seattle Seahawks visit Levi's Stadium. Records before kick-off: San Francisco 49ers 9-1 and Seattle Seahawks 6-4.",
    "vids": [],
    "rating": 5,
-   "score": 10.0,
+   "score": 9.9,
    "ext": [
     {
      "src": "YouTube",
@@ -14644,7 +14593,7 @@
    "story": "Buffalo Bills visit Gillette Stadium. Records before kick-off: New England Patriots 6-5 and Buffalo Bills 10-1.",
    "vids": [],
    "rating": 4,
-   "score": 8.8,
+   "score": 8.7,
    "ext": [
     {
      "src": "YouTube",
@@ -14929,6 +14878,785 @@
    "story": "Round 1 of 24. Bahrain International Circuit, Bahrain. A sprint weekend.",
    "vids": [],
    "big": 1
+  },
+  {
+   "id": "epl-2027-02-05-leeds-united",
+   "sport": "epl",
+   "date": "2027-02-05",
+   "ko": "2027-02-05T20:00:00Z",
+   "home": "Leeds United",
+   "away": "AFC Bournemouth",
+   "comp": "Premier League",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 24,
+   "num": 11,
+   "story": "AFC Bournemouth visit Elland Road.",
+   "vids": [],
+   "tv": [
+    "Sky Sports"
+   ],
+   "hype": 22
+  },
+  {
+   "id": "epl-2027-02-07-everton",
+   "sport": "epl",
+   "date": "2027-02-07",
+   "ko": "2027-02-07T14:00:00Z",
+   "home": "Everton",
+   "away": "Newcastle United",
+   "comp": "Premier League",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 25,
+   "num": 11,
+   "story": "Newcastle United visit Hill Dickinson Stadium.",
+   "vids": [],
+   "tv": [
+    "Sky Sports"
+   ],
+   "hype": 31
+  },
+  {
+   "id": "epl-2027-02-07-fulham",
+   "sport": "epl",
+   "date": "2027-02-07",
+   "ko": "2027-02-07T14:00:00Z",
+   "home": "Fulham",
+   "away": "Manchester City",
+   "comp": "Premier League",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 25,
+   "num": 12,
+   "story": "Manchester City visit Craven Cottage.",
+   "vids": [],
+   "tv": [
+    "Sky Sports"
+   ],
+   "hype": 44
+  },
+  {
+   "id": "epl-2027-02-07-arsenal",
+   "sport": "epl",
+   "date": "2027-02-07",
+   "ko": "2027-02-07T16:30:00Z",
+   "home": "Arsenal",
+   "away": "Liverpool",
+   "comp": "Premier League",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 25,
+   "num": 13,
+   "story": "Liverpool visit Emirates Stadium.",
+   "vids": [],
+   "tv": [
+    "Sky Sports"
+   ],
+   "hype": 68
+  },
+  {
+   "id": "epl-2027-02-09-aston-villa",
+   "sport": "epl",
+   "date": "2027-02-09",
+   "ko": "2027-02-09T19:30:00Z",
+   "home": "Aston Villa",
+   "away": "AFC Bournemouth",
+   "comp": "Premier League",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 26,
+   "num": 1,
+   "story": "AFC Bournemouth visit Villa Park.",
+   "vids": [],
+   "tv": [
+    "TNT Sports"
+   ],
+   "hype": 34
+  },
+  {
+   "id": "epl-2027-02-09-crystal-palace",
+   "sport": "epl",
+   "date": "2027-02-09",
+   "ko": "2027-02-09T19:30:00Z",
+   "home": "Crystal Palace",
+   "away": "Brentford",
+   "comp": "Premier League",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 26,
+   "num": 2,
+   "story": "Brentford visit Selhurst Park.",
+   "vids": [],
+   "tv": [
+    "TNT Sports"
+   ],
+   "hype": 53,
+   "big": 1
+  },
+  {
+   "id": "epl-2027-02-09-hull-city",
+   "sport": "epl",
+   "date": "2027-02-09",
+   "ko": "2027-02-09T19:30:00Z",
+   "home": "Hull City",
+   "away": "Sunderland",
+   "comp": "Premier League",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 26,
+   "num": 3,
+   "story": "Sunderland visit The MKM Stadium.",
+   "vids": [],
+   "tv": [
+    "TNT Sports"
+   ],
+   "hype": 14
+  },
+  {
+   "id": "epl-2027-02-09-manchester-united",
+   "sport": "epl",
+   "date": "2027-02-09",
+   "ko": "2027-02-09T20:15:00Z",
+   "home": "Manchester United",
+   "away": "Brighton & Hove Albion",
+   "comp": "Premier League",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 26,
+   "num": 4,
+   "story": "Brighton & Hove Albion visit Old Trafford.",
+   "vids": [],
+   "tv": [
+    "TNT Sports"
+   ],
+   "hype": 52
+  },
+  {
+   "id": "epl-2027-02-11-ipswich-town",
+   "sport": "epl",
+   "date": "2027-02-11",
+   "ko": "2027-02-11T20:00:00Z",
+   "home": "Ipswich Town",
+   "away": "Arsenal",
+   "comp": "Premier League",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 26,
+   "num": 5,
+   "story": "Arsenal visit Portman Road.",
+   "vids": [],
+   "tv": [
+    "TNT Sports"
+   ],
+   "hype": 47
+  },
+  {
+   "id": "epl-2027-02-20-arsenal",
+   "sport": "epl",
+   "date": "2027-02-20",
+   "ko": "2027-02-20T12:30:00Z",
+   "home": "Arsenal",
+   "away": "Fulham",
+   "comp": "Premier League",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 27,
+   "num": 1,
+   "story": "Fulham visit Emirates Stadium.",
+   "vids": [],
+   "tv": [
+    "TNT Sports"
+   ],
+   "hype": 33
+  },
+  {
+   "id": "epl-2027-02-20-afc-bournemouth",
+   "sport": "epl",
+   "date": "2027-02-20",
+   "ko": "2027-02-20T15:00:00Z",
+   "home": "AFC Bournemouth",
+   "away": "Crystal Palace",
+   "comp": "Premier League",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 27,
+   "num": 2,
+   "story": "Crystal Palace visit Vitality Stadium.",
+   "vids": [],
+   "hype": 33
+  },
+  {
+   "id": "epl-2027-02-20-brentford",
+   "sport": "epl",
+   "date": "2027-02-20",
+   "ko": "2027-02-20T15:00:00Z",
+   "home": "Brentford",
+   "away": "Coventry City",
+   "comp": "Premier League",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 27,
+   "num": 3,
+   "story": "Coventry City visit Gtech Community Stadium.",
+   "vids": [],
+   "hype": 40
+  },
+  {
+   "id": "epl-2027-02-20-chelsea",
+   "sport": "epl",
+   "date": "2027-02-20",
+   "ko": "2027-02-20T15:00:00Z",
+   "home": "Chelsea",
+   "away": "Ipswich Town",
+   "comp": "Premier League",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 27,
+   "num": 4,
+   "story": "Ipswich Town visit Stamford Bridge.",
+   "vids": [],
+   "hype": 45
+  },
+  {
+   "id": "epl-2027-02-20-leeds-united",
+   "sport": "epl",
+   "date": "2027-02-20",
+   "ko": "2027-02-20T15:00:00Z",
+   "home": "Leeds United",
+   "away": "Aston Villa",
+   "comp": "Premier League",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 27,
+   "num": 5,
+   "story": "Aston Villa visit Elland Road.",
+   "vids": [],
+   "hype": 50
+  },
+  {
+   "id": "epl-2027-02-20-sunderland",
+   "sport": "epl",
+   "date": "2027-02-20",
+   "ko": "2027-02-20T15:00:00Z",
+   "home": "Sunderland",
+   "away": "Everton",
+   "comp": "Premier League",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 27,
+   "num": 6,
+   "story": "Everton visit Stadium of Light.",
+   "vids": [],
+   "hype": 22
+  },
+  {
+   "id": "epl-2027-02-20-manchester-city",
+   "sport": "epl",
+   "date": "2027-02-20",
+   "ko": "2027-02-20T17:30:00Z",
+   "home": "Manchester City",
+   "away": "Newcastle United",
+   "comp": "Premier League",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 27,
+   "num": 7,
+   "story": "Newcastle United visit Etihad Stadium.",
+   "vids": [],
+   "tv": [
+    "Sky Sports"
+   ],
+   "hype": 72,
+   "big": 1
+  },
+  {
+   "id": "epl-2027-02-21-liverpool",
+   "sport": "epl",
+   "date": "2027-02-21",
+   "ko": "2027-02-21T14:00:00Z",
+   "home": "Liverpool",
+   "away": "Hull City",
+   "comp": "Premier League",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 27,
+   "num": 8,
+   "story": "Hull City visit Anfield.",
+   "vids": [],
+   "tv": [
+    "Sky Sports"
+   ],
+   "hype": 33
+  },
+  {
+   "id": "epl-2027-02-21-nottingham-forest",
+   "sport": "epl",
+   "date": "2027-02-21",
+   "ko": "2027-02-21T16:30:00Z",
+   "home": "Nottingham Forest",
+   "away": "Manchester United",
+   "comp": "Premier League",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 27,
+   "num": 9,
+   "story": "Manchester United visit The City Ground.",
+   "vids": [],
+   "tv": [
+    "Sky Sports"
+   ],
+   "hype": 36
+  },
+  {
+   "id": "laliga-2027-01-10-valencia",
+   "sport": "laliga",
+   "date": "2027-01-10",
+   "ko": "2027-01-10T15:15:00Z",
+   "home": "Valencia",
+   "away": "Málaga",
+   "comp": "La Liga",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 20,
+   "num": 11,
+   "story": "Málaga visit Mestalla Stadium.",
+   "vids": [],
+   "hype": 22
+  },
+  {
+   "id": "laliga-2027-02-21-alaves",
+   "sport": "laliga",
+   "date": "2027-02-21",
+   "ko": "2027-02-21T20:00:00Z",
+   "home": "Alavés",
+   "away": "Racing Santander",
+   "comp": "La Liga",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 25,
+   "num": 1,
+   "story": "Racing Santander visit Mendizorrotza.",
+   "vids": [],
+   "hype": 47
+  },
+  {
+   "id": "laliga-2027-02-21-athletic-club",
+   "sport": "laliga",
+   "date": "2027-02-21",
+   "ko": "2027-02-21T20:00:00Z",
+   "home": "Athletic Club",
+   "away": "Celta Vigo",
+   "comp": "La Liga",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 25,
+   "num": 2,
+   "story": "Celta Vigo visit San Mamés.",
+   "vids": [],
+   "hype": 20
+  },
+  {
+   "id": "laliga-2027-02-21-atletico-madrid",
+   "sport": "laliga",
+   "date": "2027-02-21",
+   "ko": "2027-02-21T20:00:00Z",
+   "home": "Atlético Madrid",
+   "away": "Elche",
+   "comp": "La Liga",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 25,
+   "num": 3,
+   "story": "Elche visit Riyadh Air Metropolitano.",
+   "vids": [],
+   "hype": 40
+  },
+  {
+   "id": "laliga-2027-02-21-barcelona",
+   "sport": "laliga",
+   "date": "2027-02-21",
+   "ko": "2027-02-21T20:00:00Z",
+   "home": "Barcelona",
+   "away": "Levante",
+   "comp": "La Liga",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 25,
+   "num": 4,
+   "story": "Levante visit Spotify Camp Nou.",
+   "vids": [],
+   "hype": 69
+  },
+  {
+   "id": "laliga-2027-02-21-deportivo",
+   "sport": "laliga",
+   "date": "2027-02-21",
+   "ko": "2027-02-21T20:00:00Z",
+   "home": "Deportivo",
+   "away": "Real Sociedad",
+   "comp": "La Liga",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 25,
+   "num": 5,
+   "story": "Real Sociedad visit Riazor.",
+   "vids": [],
+   "hype": 40
+  },
+  {
+   "id": "laliga-2027-02-21-espanyol",
+   "sport": "laliga",
+   "date": "2027-02-21",
+   "ko": "2027-02-21T20:00:00Z",
+   "home": "Espanyol",
+   "away": "Osasuna",
+   "comp": "La Liga",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 25,
+   "num": 6,
+   "story": "Osasuna visit RCDE Stadium.",
+   "vids": [],
+   "hype": 12
+  },
+  {
+   "id": "laliga-2027-02-21-malaga",
+   "sport": "laliga",
+   "date": "2027-02-21",
+   "ko": "2027-02-21T20:00:00Z",
+   "home": "Málaga",
+   "away": "Real Betis",
+   "comp": "La Liga",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 25,
+   "num": 7,
+   "story": "Real Betis visit La Rosaleda.",
+   "vids": [],
+   "hype": 66
+  },
+  {
+   "id": "laliga-2027-02-21-rayo-vallecano",
+   "sport": "laliga",
+   "date": "2027-02-21",
+   "ko": "2027-02-21T20:00:00Z",
+   "home": "Rayo Vallecano",
+   "away": "Getafe",
+   "comp": "La Liga",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 25,
+   "num": 8,
+   "story": "Getafe visit Estadio de Vallecas.",
+   "vids": [],
+   "hype": 12
+  },
+  {
+   "id": "laliga-2027-02-21-sevilla",
+   "sport": "laliga",
+   "date": "2027-02-21",
+   "ko": "2027-02-21T20:00:00Z",
+   "home": "Sevilla",
+   "away": "Real Madrid",
+   "comp": "La Liga",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 25,
+   "num": 9,
+   "story": "Real Madrid visit Ramón Sánchez Pizjuán Stadium.",
+   "vids": [],
+   "hype": 92,
+   "big": 1
+  },
+  {
+   "id": "laliga-2027-02-21-villarreal",
+   "sport": "laliga",
+   "date": "2027-02-21",
+   "ko": "2027-02-21T20:00:00Z",
+   "home": "Villarreal",
+   "away": "Valencia",
+   "comp": "La Liga",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 25,
+   "num": 10,
+   "story": "Valencia visit Estadio de la Cerámica.",
+   "vids": [],
+   "hype": 49
+  },
+  {
+   "id": "nfl-2027-01-02-jacksonville-jaguars",
+   "sport": "nfl",
+   "date": "2027-01-02",
+   "ko": "2027-01-02T21:30:00Z",
+   "home": "Jacksonville Jaguars",
+   "away": "Washington Commanders",
+   "comp": "NFL",
+   "state": "pre",
+   "vid": "",
+   "season": "2026",
+   "week": 17,
+   "story": "Washington Commanders visit EverBank Stadium.",
+   "vids": []
+  },
+  {
+   "id": "nfl-2027-01-02-los-angeles-chargers",
+   "sport": "nfl",
+   "date": "2027-01-02",
+   "ko": "2027-01-03T01:00:00Z",
+   "home": "Los Angeles Chargers",
+   "away": "Kansas City Chiefs",
+   "comp": "NFL",
+   "state": "pre",
+   "vid": "",
+   "season": "2026",
+   "week": 17,
+   "story": "Kansas City Chiefs visit SoFi Stadium.",
+   "vids": []
+  },
+  {
+   "id": "nba-2026-12-25-new-york-knicks",
+   "sport": "nba",
+   "date": "2026-12-25",
+   "ko": "2026-12-25T17:00:00Z",
+   "home": "New York Knicks",
+   "away": "San Antonio Spurs",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "San Antonio Spurs visit Madison Square Garden.",
+   "vids": [],
+   "tv": [
+    "Sky Sports+"
+   ],
+   "hype": 77
+  },
+  {
+   "id": "nba-2026-12-25-boston-celtics",
+   "sport": "nba",
+   "date": "2026-12-25",
+   "ko": "2026-12-25T19:30:00Z",
+   "home": "Boston Celtics",
+   "away": "Miami Heat",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "Miami Heat visit TD Garden.",
+   "vids": [],
+   "tv": [
+    "Sky Sports+"
+   ],
+   "hype": 98,
+   "big": 1
+  },
+  {
+   "id": "nba-2026-12-25-los-angeles-lakers",
+   "sport": "nba",
+   "date": "2026-12-25",
+   "ko": "2026-12-25T22:00:00Z",
+   "home": "Los Angeles Lakers",
+   "away": "Philadelphia 76ers",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "Philadelphia 76ers visit crypto.com Arena.",
+   "vids": [],
+   "tv": [
+    "Sky Sports+"
+   ],
+   "hype": 98,
+   "big": 1
+  },
+  {
+   "id": "nba-2026-12-25-minnesota-timberwolves",
+   "sport": "nba",
+   "date": "2026-12-25",
+   "ko": "2026-12-26T01:00:00Z",
+   "home": "Minnesota Timberwolves",
+   "away": "Oklahoma City Thunder",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "Oklahoma City Thunder visit Target Center.",
+   "vids": [],
+   "tv": [
+    "Sky Sports+"
+   ],
+   "hype": 70
+  },
+  {
+   "id": "nba-2026-12-25-golden-state-warriors",
+   "sport": "nba",
+   "date": "2026-12-25",
+   "ko": "2026-12-26T03:30:00Z",
+   "home": "Golden State Warriors",
+   "away": "Denver Nuggets",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "Denver Nuggets visit Chase Center.",
+   "vids": [],
+   "tv": [
+    "Sky Sports Main Event",
+    "Sky Sports Mix",
+    "Sky Sports+"
+   ],
+   "hype": 65
+  },
+  {
+   "id": "nba-2026-12-26-washington-wizards",
+   "sport": "nba",
+   "date": "2026-12-26",
+   "ko": "2026-12-26T18:00:00Z",
+   "home": "Washington Wizards",
+   "away": "Portland Trail Blazers",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "Portland Trail Blazers visit Capital One Arena.",
+   "vids": [],
+   "hype": 7
+  },
+  {
+   "id": "nba-2026-12-26-atlanta-hawks",
+   "sport": "nba",
+   "date": "2026-12-26",
+   "ko": "2026-12-26T20:30:00Z",
+   "home": "Atlanta Hawks",
+   "away": "Charlotte Hornets",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "Charlotte Hornets visit State Farm Arena.",
+   "vids": [],
+   "hype": 31
+  },
+  {
+   "id": "nba-2026-12-26-utah-jazz",
+   "sport": "nba",
+   "date": "2026-12-26",
+   "ko": "2026-12-26T22:00:00Z",
+   "home": "Utah Jazz",
+   "away": "Indiana Pacers",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "Indiana Pacers visit Delta Center.",
+   "vids": [],
+   "hype": 7
+  },
+  {
+   "id": "nba-2026-12-26-brooklyn-nets",
+   "sport": "nba",
+   "date": "2026-12-26",
+   "ko": "2026-12-26T23:00:00Z",
+   "home": "Brooklyn Nets",
+   "away": "New Orleans Pelicans",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "New Orleans Pelicans visit Barclays Center.",
+   "vids": [],
+   "hype": 7
+  },
+  {
+   "id": "nba-2026-12-26-orlando-magic",
+   "sport": "nba",
+   "date": "2026-12-26",
+   "ko": "2026-12-27T00:00:00Z",
+   "home": "Orlando Magic",
+   "away": "Toronto Raptors",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "Toronto Raptors visit Kia Center.",
+   "vids": [],
+   "hype": 7
+  },
+  {
+   "id": "nba-2026-12-26-chicago-bulls",
+   "sport": "nba",
+   "date": "2026-12-26",
+   "ko": "2026-12-27T01:00:00Z",
+   "home": "Chicago Bulls",
+   "away": "Detroit Pistons",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "Detroit Pistons visit United Center.",
+   "vids": [],
+   "hype": 43
+  },
+  {
+   "id": "nba-2026-12-26-dallas-mavericks",
+   "sport": "nba",
+   "date": "2026-12-26",
+   "ko": "2026-12-27T01:00:00Z",
+   "home": "Dallas Mavericks",
+   "away": "Phoenix Suns",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "Phoenix Suns visit American Airlines Center.",
+   "vids": [],
+   "hype": 47
+  },
+  {
+   "id": "nba-2026-12-26-la-clippers",
+   "sport": "nba",
+   "date": "2026-12-26",
+   "ko": "2026-12-27T03:30:00Z",
+   "home": "LA Clippers",
+   "away": "Memphis Grizzlies",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "Memphis Grizzlies visit Intuit Dome.",
+   "vids": [],
+   "hype": 31
   }
  ],
  "teams": {
@@ -15133,18 +15861,6 @@
    "len": 3660,
    "date": "2026-11-28",
    "expires": "2026-12-29"
-  },
-  {
-   "url": "https://www.bbc.co.uk/iplayer/episode/m0034qg1",
-   "len": 2940,
-   "date": "2026-11-22",
-   "expires": "2026-12-22"
-  },
-  {
-   "url": "https://www.bbc.co.uk/iplayer/episode/m0034qyj",
-   "len": 5220,
-   "date": "2026-11-21",
-   "expires": "2026-12-22"
   }
  ],
  "hl": {
