@@ -54,6 +54,11 @@ jobs:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           YOUTUBE_API_KEY_2: ${{ secrets.YOUTUBE_API_KEY_2 }}
         run: python3 -I tools/test_matching.py data.json
+      - name: Test branch only: catch up with live highlights first
+        if: github.ref == 'refs/heads/test' && steps.mode.outputs.run == 'true'
+        run: |
+          git fetch -q origin main && git show origin/main:data.json > /tmp/main-data.json
+          python3 -I tools/merge_main_vids.py data.json /tmp/main-data.json
       - name: Update data.json
         if: steps.mode.outputs.run == 'true'
         env:

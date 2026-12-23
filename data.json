@@ -423,6 +423,12 @@
      "src": "Premier Sports",
      "len": 300,
      "pub": "2026-12-19T17:38:05Z"
+    },
+    {
+     "id": "7K99QqkCvVk",
+     "src": "RCD Espanyol de Barcelona",
+     "len": 182,
+     "pub": "2026-12-19T22:00:18Z"
     }
    ],
    "vid": "OkwpHfDi9Yw",
@@ -529,6 +535,12 @@
      "src": "Premier Sports",
      "len": 248,
      "pub": "2026-12-20T17:25:23Z"
+    },
+    {
+     "id": "2PQW2RqNT2c",
+     "src": "RC Celta",
+     "len": 198,
+     "pub": "2026-12-20T22:00:15Z"
     }
    ],
    "vid": "5_aUFsZqpNk",
@@ -573,8 +585,21 @@
    "num": 8,
    "season": "2026-27",
    "story": "Getafe's Coliseum sits in the southern suburbs of Madrid. Levante, the other club in Valencia, make the trip inland. Table: a relegation six-pointer. Levante are 17th on 13 points, and Getafe are in the bottom three. Head-to-head: Last 5 meetings, Getafe won 1, Levante won 2, 2 drawn. Most recent, April 2026: Levante won.",
-   "vids": [],
-   "vid": "",
+   "vids": [
+    {
+     "id": "akqTYW4B_-Y",
+     "src": "Getafe C.F.",
+     "len": 301,
+     "pub": "2026-12-21T12:29:57Z"
+    },
+    {
+     "id": "a81ff0mfamk",
+     "src": "Levante UD",
+     "len": 180,
+     "pub": "2026-12-21T08:48:16Z"
+    }
+   ],
+   "vid": "akqTYW4B_-Y",
    "rating": 2,
    "score": 5.9
   },
@@ -591,8 +616,15 @@
    "num": 10,
    "season": "2026-27",
    "story": "Monday night football at San Mamés. Athletic famously pick players only from the Basque Country, which makes every season a test of their homegrown model. Real Betis visit from Seville. Table: Betis are 4th on 31 points, holding the last Champions League place. Athletic are 7th on 24. Head-to-head: Last 5 meetings, Athletic Club won 2, Real Betis won 1, 2 drawn. Most recent, March 2026: Athletic Club won.",
-   "vids": [],
-   "vid": "",
+   "vids": [
+    {
+     "id": "th3kTsI3B20",
+     "src": "Athletic Club",
+     "len": 179,
+     "pub": "2026-12-21T22:41:58Z"
+    }
+   ],
+   "vid": "th3kTsI3B20",
    "rating": 5,
    "score": 9.0
   },
@@ -1815,6 +1847,12 @@
      "src": "Sky Sports Premier League",
      "len": 196,
      "pub": "2026-12-12T20:14:43Z"
+    },
+    {
+     "id": "vzFtX1wyCSA",
+     "src": "Man City",
+     "len": 137,
+     "pub": "2026-12-12T22:05:51Z"
     }
    ]
   },
@@ -2205,6 +2243,12 @@
      "src": "Liverpool FC",
      "len": 120,
      "pub": "2026-12-19T22:00:02Z"
+    },
+    {
+     "id": "hTmFH5x741k",
+     "src": "Liverpool FC",
+     "len": 600,
+     "pub": "2026-12-21T00:00:16Z"
     }
    ],
    "rating": 5,
@@ -2237,6 +2281,12 @@
      "src": "Sky Sports Premier League",
      "len": 183,
      "pub": "2026-12-20T16:14:38Z"
+    },
+    {
+     "id": "Tp4xTWFcYgs",
+     "src": "Ipswich Town FC",
+     "len": 121,
+     "pub": "2026-12-21T00:00:04Z"
     }
    ],
    "rating": 2,
@@ -2269,6 +2319,12 @@
      "src": "Sky Sports Premier League",
      "len": 195,
      "pub": "2026-12-20T16:32:45Z"
+    },
+    {
+     "id": "BXD5sF19W1M",
+     "src": "Everton Football Club",
+     "len": 146,
+     "pub": "2026-12-20T22:00:32Z"
     }
    ],
    "rating": 2,
@@ -2301,6 +2357,12 @@
      "src": "Sky Sports Premier League",
      "len": 197,
      "pub": "2026-12-20T16:31:06Z"
+    },
+    {
+     "id": "xXnedSH0xzE",
+     "src": "Sunderland AFC",
+     "len": 138,
+     "pub": "2026-12-20T22:00:16Z"
     }
    ],
    "rating": 4,
@@ -2333,6 +2395,12 @@
      "src": "Sky Sports Premier League",
      "len": 179,
      "pub": "2026-12-20T18:52:34Z"
+    },
+    {
+     "id": "q8cYJ7AG1v8",
+     "src": "Manchester United",
+     "len": 127,
+     "pub": "2026-12-20T22:00:18Z"
     }
    ],
    "rating": 5,
@@ -2354,7 +2422,7 @@
    "away": "Aston Villa",
    "comp": "Premier League",
    "state": "done",
-   "vid": "",
+   "vid": "RZPvOMSgzcA",
    "season": "2026-27",
    "week": 16,
    "story": "Aston Villa visit Stamford Bridge. Table: Chelsea are 8th on 23 points and Aston Villa are 9th on 22. Head-to-head: Last 5 meetings, Chelsea won 2, Aston Villa won 2, 1 draw. Most recent, March 2026: Chelsea won.",
@@ -2367,7 +2435,21 @@
     }
    ],
    "rating": 2,
-   "score": 4.7
+   "score": 4.7,
+   "vids": [
+    {
+     "id": "RZPvOMSgzcA",
+     "src": "Sky Sports Premier League",
+     "len": 200,
+     "pub": "2026-12-21T22:32:16Z"
+    },
+    {
+     "id": "Bok8A8zRau0",
+     "src": "Chelsea Football Club",
+     "len": 122,
+     "pub": "2026-12-22T00:01:02Z"
+    }
+   ]
   },
   {
    "id": "ucl-2027-01-19-bodoglimt",
@@ -9584,6 +9666,12 @@
      "src": "Premier Sports",
      "len": 429,
      "pub": "2026-12-20T22:08:13Z"
+    },
+    {
+     "id": "nb_sMHQ9xt4",
+     "src": "Sky Sports Football",
+     "len": 125,
+     "pub": "2026-12-21T07:18:30Z"
     }
    ],
    "rating": 2,

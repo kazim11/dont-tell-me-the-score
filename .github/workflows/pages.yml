@@ -62,6 +62,8 @@ jobs:
               echo "test data.json: using main's"
             else
               echo "test data.json: using the test branch's own"
+              # the test copy must never show fewer highlights than live: top it up from main (adds only, never removes)
+              python3 -I test/tools/merge_main_vids.py _site/test/data.json main/data.json
             fi
             # mark it as a test copy and keep it out of search engines
             sed -i 's|<title>|<meta name="robots" content="noindex"><title>TEST · |' _site/test/index.html
