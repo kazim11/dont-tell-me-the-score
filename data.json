@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T20:59:10Z",
+ "updated": "2026-12-23T21:12:52Z",
  "sports": [
   {
    "key": "laliga",
@@ -423,6 +423,12 @@
      "src": "Premier Sports",
      "len": 300,
      "pub": "2026-12-19T17:38:05Z"
+    },
+    {
+     "id": "7K99QqkCvVk",
+     "src": "RCD Espanyol de Barcelona",
+     "len": 182,
+     "pub": "2026-12-19T22:00:18Z"
     }
    ],
    "vid": "OkwpHfDi9Yw",
@@ -529,6 +535,12 @@
      "src": "Premier Sports",
      "len": 248,
      "pub": "2026-12-20T17:25:23Z"
+    },
+    {
+     "id": "2PQW2RqNT2c",
+     "src": "RC Celta",
+     "len": 198,
+     "pub": "2026-12-20T22:00:15Z"
     }
    ],
    "vid": "5_aUFsZqpNk",
@@ -573,8 +585,21 @@
    "num": 8,
    "season": "2026-27",
    "story": "Getafe's Coliseum sits in the southern suburbs of Madrid. Levante, the other club in Valencia, make the trip inland. Table: a relegation six-pointer. Levante are 17th on 13 points, and Getafe are in the bottom three. Head-to-head: Last 5 meetings, Getafe won 1, Levante won 2, 2 drawn. Most recent, April 2026: Levante won.",
-   "vids": [],
-   "vid": "",
+   "vids": [
+    {
+     "id": "akqTYW4B_-Y",
+     "src": "Getafe C.F.",
+     "len": 301,
+     "pub": "2026-12-21T12:29:57Z"
+    },
+    {
+     "id": "a81ff0mfamk",
+     "src": "Levante UD",
+     "len": 180,
+     "pub": "2026-12-21T08:48:16Z"
+    }
+   ],
+   "vid": "akqTYW4B_-Y",
    "rating": 2,
    "score": 5.9
   },
@@ -591,8 +616,15 @@
    "num": 10,
    "season": "2026-27",
    "story": "Monday night football at San Mamés. Athletic famously pick players only from the Basque Country, which makes every season a test of their homegrown model. Real Betis visit from Seville. Table: Betis are 4th on 31 points, holding the last Champions League place. Athletic are 7th on 24. Head-to-head: Last 5 meetings, Athletic Club won 2, Real Betis won 1, 2 drawn. Most recent, March 2026: Athletic Club won.",
-   "vids": [],
-   "vid": "",
+   "vids": [
+    {
+     "id": "th3kTsI3B20",
+     "src": "Athletic Club",
+     "len": 179,
+     "pub": "2026-12-21T22:41:58Z"
+    }
+   ],
+   "vid": "th3kTsI3B20",
    "rating": 5,
    "score": 9.0
   },
@@ -1815,6 +1847,12 @@
      "src": "Sky Sports Premier League",
      "len": 196,
      "pub": "2026-12-12T20:14:43Z"
+    },
+    {
+     "id": "vzFtX1wyCSA",
+     "src": "Man City",
+     "len": 137,
+     "pub": "2026-12-12T22:05:51Z"
     }
    ]
   },
@@ -2205,6 +2243,12 @@
      "src": "Liverpool FC",
      "len": 120,
      "pub": "2026-12-19T22:00:02Z"
+    },
+    {
+     "id": "hTmFH5x741k",
+     "src": "Liverpool FC",
+     "len": 600,
+     "pub": "2026-12-21T00:00:16Z"
     }
    ],
    "rating": 5,
@@ -2237,6 +2281,12 @@
      "src": "Sky Sports Premier League",
      "len": 183,
      "pub": "2026-12-20T16:14:38Z"
+    },
+    {
+     "id": "Tp4xTWFcYgs",
+     "src": "Ipswich Town FC",
+     "len": 121,
+     "pub": "2026-12-21T00:00:04Z"
     }
    ],
    "rating": 2,
@@ -2269,6 +2319,12 @@
      "src": "Sky Sports Premier League",
      "len": 195,
      "pub": "2026-12-20T16:32:45Z"
+    },
+    {
+     "id": "BXD5sF19W1M",
+     "src": "Everton Football Club",
+     "len": 146,
+     "pub": "2026-12-20T22:00:32Z"
     }
    ],
    "rating": 2,
@@ -2301,6 +2357,12 @@
      "src": "Sky Sports Premier League",
      "len": 197,
      "pub": "2026-12-20T16:31:06Z"
+    },
+    {
+     "id": "xXnedSH0xzE",
+     "src": "Sunderland AFC",
+     "len": 138,
+     "pub": "2026-12-20T22:00:16Z"
     }
    ],
    "rating": 4,
@@ -2333,6 +2395,12 @@
      "src": "Sky Sports Premier League",
      "len": 179,
      "pub": "2026-12-20T18:52:34Z"
+    },
+    {
+     "id": "q8cYJ7AG1v8",
+     "src": "Manchester United",
+     "len": 127,
+     "pub": "2026-12-20T22:00:18Z"
     }
    ],
    "rating": 5,
@@ -2354,7 +2422,7 @@
    "away": "Aston Villa",
    "comp": "Premier League",
    "state": "done",
-   "vid": "",
+   "vid": "RZPvOMSgzcA",
    "season": "2026-27",
    "week": 16,
    "story": "Aston Villa visit Stamford Bridge. Table: Chelsea are 8th on 23 points and Aston Villa are 9th on 22. Head-to-head: Last 5 meetings, Chelsea won 2, Aston Villa won 2, 1 draw. Most recent, March 2026: Chelsea won.",
@@ -2367,7 +2435,21 @@
     }
    ],
    "rating": 2,
-   "score": 4.7
+   "score": 4.7,
+   "vids": [
+    {
+     "id": "RZPvOMSgzcA",
+     "src": "Sky Sports Premier League",
+     "len": 200,
+     "pub": "2026-12-21T22:32:16Z"
+    },
+    {
+     "id": "Bok8A8zRau0",
+     "src": "Chelsea Football Club",
+     "len": 122,
+     "pub": "2026-12-22T00:01:02Z"
+    }
+   ]
   },
   {
    "id": "ucl-2027-01-19-bodoglimt",
@@ -6681,7 +6763,9 @@
    "story": "Everton visit Coventry Building Society Arena.",
    "vids": [],
    "tv": [
-    "TNT Sports"
+    "TNT Sports",
+    "Singapore - StarHub",
+    "PL TV"
    ],
    "hype": 33
   },
@@ -6700,7 +6784,11 @@
    "num": 2,
    "story": "Sunderland visit Stamford Bridge.",
    "vids": [],
-   "hype": 42
+   "hype": 42,
+   "tv": [
+    "PL TV",
+    "Singapore - StarHub"
+   ]
   },
   {
    "id": "epl-2027-01-16-hull-city",
@@ -6717,7 +6805,11 @@
    "num": 3,
    "story": "Arsenal visit The MKM Stadium.",
    "vids": [],
-   "hype": 43
+   "hype": 43,
+   "tv": [
+    "PL TV",
+    "Singapore - StarHub"
+   ]
   },
   {
    "id": "epl-2027-01-16-liverpool",
@@ -6734,7 +6826,12 @@
    "num": 4,
    "story": "Crystal Palace visit Anfield.",
    "vids": [],
-   "hype": 56
+   "hype": 56,
+   "tv": [
+    "PL TV",
+    "Ireland - Premier Sports",
+    "Singapore - StarHub"
+   ]
   },
   {
    "id": "epl-2027-01-16-manchester-city",
@@ -6751,7 +6848,11 @@
    "num": 5,
    "story": "Nottingham Forest visit Etihad Stadium.",
    "vids": [],
-   "hype": 50
+   "hype": 50,
+   "tv": [
+    "Singapore - StarHub",
+    "PL TV"
+   ]
   },
   {
    "id": "epl-2027-01-16-newcastle-united",
@@ -6768,7 +6869,11 @@
    "num": 6,
    "story": "Fulham visit St. James' Park.",
    "vids": [],
-   "hype": 20
+   "hype": 20,
+   "tv": [
+    "Singapore - StarHub",
+    "PL TV"
+   ]
   },
   {
    "id": "epl-2027-01-16-aston-villa",
@@ -6786,6 +6891,8 @@
    "story": "Manchester United visit Villa Park.",
    "vids": [],
    "tv": [
+    "PL TV",
+    "Singapore - StarHub",
     "Sky Sports"
    ],
    "hype": 61
@@ -6806,7 +6913,9 @@
    "story": "Ipswich Town visit Vitality Stadium.",
    "vids": [],
    "tv": [
-    "Sky Sports"
+    "Sky Sports",
+    "PL TV",
+    "Singapore - StarHub"
    ],
    "hype": 25
   },
@@ -6826,6 +6935,8 @@
    "story": "Leeds United visit Tottenham Hotspur Stadium.",
    "vids": [],
    "tv": [
+    "PL TV",
+    "Singapore - StarHub",
     "Sky Sports"
    ],
    "hype": 36
@@ -6847,6 +6958,8 @@
    "vids": [],
    "big": 1,
    "tv": [
+    "Singapore - StarHub",
+    "PL TV",
     "Sky Sports"
    ],
    "hype": 64
@@ -6866,7 +6979,12 @@
    "num": 1,
    "story": "Aston Villa visit Craven Cottage.",
    "vids": [],
-   "hype": 28
+   "hype": 28,
+   "tv": [
+    "Singapore - StarHub",
+    "PL TV",
+    "Ireland - Premier Sports"
+   ]
   },
   {
    "id": "epl-2027-01-23-ipswich-town",
@@ -6883,7 +7001,11 @@
    "num": 2,
    "story": "Hull City visit Portman Road.",
    "vids": [],
-   "hype": 23
+   "hype": 23,
+   "tv": [
+    "Singapore - StarHub",
+    "PL TV"
+   ]
   },
   {
    "id": "epl-2027-01-23-arsenal",
@@ -6901,7 +7023,9 @@
    "story": "Newcastle United visit Emirates Stadium.",
    "vids": [],
    "tv": [
-    "Sky Sports"
+    "Sky Sports",
+    "Singapore - StarHub",
+    "PL TV"
    ],
    "hype": 60
   },
@@ -6922,6 +7046,8 @@
    "vids": [],
    "big": 1,
    "tv": [
+    "Singapore - StarHub",
+    "PL TV",
     "TNT Sports"
    ],
    "hype": 86
@@ -6942,7 +7068,9 @@
    "story": "Tottenham Hotspur visit Selhurst Park.",
    "vids": [],
    "tv": [
-    "Sky Sports"
+    "Singapore - StarHub",
+    "Sky Sports",
+    "PL TV"
    ],
    "hype": 39
   },
@@ -6962,7 +7090,9 @@
    "story": "Brentford visit Hill Dickinson Stadium.",
    "vids": [],
    "tv": [
-    "Sky Sports"
+    "Sky Sports",
+    "PL TV",
+    "Singapore - StarHub"
    ],
    "hype": 33
   },
@@ -6982,6 +7112,8 @@
    "story": "AFC Bournemouth visit The City Ground.",
    "vids": [],
    "tv": [
+    "Singapore - StarHub",
+    "PL TV",
     "Sky Sports"
    ],
    "hype": 18
@@ -7002,7 +7134,9 @@
    "story": "Coventry City visit Stadium of Light.",
    "vids": [],
    "tv": [
-    "Sky Sports"
+    "PL TV",
+    "Sky Sports",
+    "Singapore - StarHub"
    ],
    "hype": 26
   },
@@ -7022,6 +7156,8 @@
    "story": "Liverpool visit Old Trafford.",
    "vids": [],
    "tv": [
+    "PL TV",
+    "Singapore - StarHub",
     "Sky Sports"
    ],
    "hype": 77
@@ -7042,7 +7178,9 @@
    "story": "Chelsea visit Elland Road.",
    "vids": [],
    "tv": [
-    "Sky Sports"
+    "Sky Sports",
+    "PL TV",
+    "Singapore - StarHub"
    ],
    "hype": 58
   },
@@ -7062,9 +7200,7 @@
    "story": "Everton visit Anfield.",
    "vids": [],
    "tv": [
-    "TNT Sports",
-    "Singapore - StarHub",
-    "PL TV"
+    "TNT Sports"
    ],
    "hype": 62
   },
@@ -7083,11 +7219,7 @@
    "num": 2,
    "story": "Ipswich Town visit Villa Park.",
    "vids": [],
-   "hype": 42,
-   "tv": [
-    "PL TV",
-    "Singapore - StarHub"
-   ]
+   "hype": 42
   },
   {
    "id": "epl-2027-01-30-newcastle-united",
@@ -7104,12 +7236,7 @@
    "num": 3,
    "story": "Brighton & Hove Albion visit St. James' Park.",
    "vids": [],
-   "hype": 41,
-   "tv": [
-    "Singapore - StarHub",
-    "Ireland - Premier Sports",
-    "PL TV"
-   ]
+   "hype": 41
   },
   {
    "id": "epl-2027-01-30-chelsea",
@@ -7127,9 +7254,7 @@
    "story": "Nottingham Forest visit Stamford Bridge.",
    "vids": [],
    "tv": [
-    "Sky Sports",
-    "Singapore - StarHub",
-    "PL TV"
+    "Sky Sports"
    ],
    "hype": 51
   },
@@ -7149,9 +7274,7 @@
    "story": "Fulham visit Vitality Stadium.",
    "vids": [],
    "tv": [
-    "Singapore - StarHub",
-    "Sky Sports",
-    "PL TV"
+    "Sky Sports"
    ],
    "hype": 10
   },
@@ -7171,9 +7294,7 @@
    "story": "Leeds United visit Coventry Building Society Arena.",
    "vids": [],
    "tv": [
-    "Singapore - StarHub",
-    "Sky Sports",
-    "PL TV"
+    "Sky Sports"
    ],
    "hype": 31
   },
@@ -7193,8 +7314,6 @@
    "story": "Crystal Palace visit The MKM Stadium.",
    "vids": [],
    "tv": [
-    "PL TV",
-    "Singapore - StarHub",
     "Sky Sports"
    ],
    "hype": 40
@@ -7215,9 +7334,7 @@
    "story": "Sunderland visit Tottenham Hotspur Stadium.",
    "vids": [],
    "tv": [
-    "Sky Sports",
-    "PL TV",
-    "Singapore - StarHub"
+    "Sky Sports"
    ],
    "hype": 14
   },
@@ -7238,8 +7355,6 @@
    "vids": [],
    "big": 1,
    "tv": [
-    "Singapore - StarHub",
-    "PL TV",
     "Sky Sports"
    ],
    "hype": 83
@@ -7260,9 +7375,7 @@
    "story": "Manchester United visit Gtech Community Stadium.",
    "vids": [],
    "tv": [
-    "PL TV",
-    "Sky Sports",
-    "Singapore - StarHub"
+    "Sky Sports"
    ],
    "hype": 54
   },
@@ -7281,11 +7394,7 @@
    "num": 2,
    "story": "Hull City visit American Express Stadium.",
    "vids": [],
-   "hype": 30,
-   "tv": [
-    "Singapore - StarHub",
-    "PL TV"
-   ]
+   "hype": 30
   },
   {
    "id": "epl-2027-02-06-crystal-palace",
@@ -7302,11 +7411,7 @@
    "num": 3,
    "story": "Coventry City visit Selhurst Park.",
    "vids": [],
-   "hype": 48,
-   "tv": [
-    "PL TV",
-    "Singapore - StarHub"
-   ]
+   "hype": 48
   },
   {
    "id": "epl-2027-02-06-ipswich-town",
@@ -7325,9 +7430,7 @@
    "vids": [],
    "hype": 24,
    "tv": [
-    "PL TV",
-    "TNT Sports",
-    "Singapore - StarHub"
+    "TNT Sports"
    ]
   },
   {
@@ -7348,8 +7451,6 @@
    "big": 1,
    "hype": 72,
    "tv": [
-    "PL TV",
-    "Singapore - StarHub",
     "Sky Sports"
    ]
   },
@@ -7368,11 +7469,7 @@
    "num": 9,
    "story": "Brentford visit The City Ground.",
    "vids": [],
-   "hype": 29,
-   "tv": [
-    "PL TV",
-    "Singapore - StarHub"
-   ]
+   "hype": 29
   },
   {
    "id": "epl-2027-02-06-sunderland",
@@ -7389,11 +7486,7 @@
    "num": 10,
    "story": "Aston Villa visit Stadium of Light.",
    "vids": [],
-   "hype": 33,
-   "tv": [
-    "Singapore - StarHub",
-    "PL TV"
-   ]
+   "hype": 33
   },
   {
    "id": "epl-2027-02-10-coventry-city",
@@ -9584,6 +9677,12 @@
      "src": "Premier Sports",
      "len": 429,
      "pub": "2026-12-20T22:08:13Z"
+    },
+    {
+     "id": "nb_sMHQ9xt4",
+     "src": "Sky Sports Football",
+     "len": 125,
+     "pub": "2026-12-21T07:18:30Z"
     }
    ],
    "rating": 2,
@@ -14723,7 +14822,9 @@
      "url": "https://www.youtube.com/watch?v=jiBlTDJ-mFw",
      "len": 481
     }
-   ]
+   ],
+   "rating": 1,
+   "score": 3.3
   },
   {
    "id": "f1-2026-11-22-las-vegas-grand-prix-race",
@@ -14753,7 +14854,9 @@
      "url": "https://www.youtube.com/watch?v=Vyk_6bNm7lo",
      "len": 494
     }
-   ]
+   ],
+   "rating": 4,
+   "score": 8.9
   },
   {
    "id": "f1-2026-11-28-qatar-grand-prix-qualifying",
@@ -14783,7 +14886,9 @@
      "url": "https://www.youtube.com/watch?v=XgIpc_kWIwo",
      "len": 498
     }
-   ]
+   ],
+   "rating": 2,
+   "score": 4.3
   },
   {
    "id": "f1-2026-11-29-qatar-grand-prix-race",
@@ -14813,7 +14918,9 @@
      "url": "https://www.youtube.com/watch?v=G_FfByX4QBI",
      "len": 490
     }
-   ]
+   ],
+   "rating": 3,
+   "score": 7.0
   },
   {
    "id": "f1-2026-12-05-abu-dhabi-grand-prix-qualifying",
@@ -14843,7 +14950,9 @@
      "url": "https://www.youtube.com/watch?v=slwwnfLeQyM",
      "len": 481
     }
-   ]
+   ],
+   "rating": 3,
+   "score": 7.3
   },
   {
    "id": "f1-2026-12-06-abu-dhabi-grand-prix-race",
@@ -14873,7 +14982,9 @@
      "url": "https://www.youtube.com/watch?v=gYVEQWkpIMA",
      "len": 492
     }
-   ]
+   ],
+   "rating": 5,
+   "score": 9.0
   },
   {
    "id": "f1-2027-03-12-bahrain-grand-prix-sprint-qualifying",
@@ -14968,9 +15079,7 @@
    "story": "AFC Bournemouth visit Elland Road.",
    "vids": [],
    "tv": [
-    "Singapore - StarHub",
-    "Sky Sports",
-    "PL TV"
+    "Sky Sports"
    ],
    "hype": 22
   },
@@ -14990,8 +15099,6 @@
    "story": "Newcastle United visit Hill Dickinson Stadium.",
    "vids": [],
    "tv": [
-    "PL TV",
-    "Singapore - StarHub",
     "Sky Sports"
    ],
    "hype": 31
@@ -15012,8 +15119,6 @@
    "story": "Manchester City visit Craven Cottage.",
    "vids": [],
    "tv": [
-    "Singapore - StarHub",
-    "PL TV",
     "Sky Sports"
    ],
    "hype": 44
@@ -15034,8 +15139,6 @@
    "story": "Liverpool visit Emirates Stadium.",
    "vids": [],
    "tv": [
-    "Singapore - StarHub",
-    "PL TV",
     "Sky Sports"
    ],
    "hype": 68
