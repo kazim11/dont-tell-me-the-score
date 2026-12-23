@@ -4736,7 +4736,7 @@
    "num": 2,
    "story": "Sunderland visit Hill Dickinson Stadium.",
    "vids": [],
-   "hype": 22
+   "hype": 24
   },
   {
    "id": "epl-2026-12-26-fulham",
@@ -4753,7 +4753,7 @@
    "num": 3,
    "story": "Brighton & Hove Albion visit Craven Cottage.",
    "vids": [],
-   "hype": 21
+   "hype": 23
   },
   {
    "id": "epl-2026-12-26-ipswich-town",
@@ -4770,7 +4770,7 @@
    "num": 4,
    "story": "Brentford visit Portman Road.",
    "vids": [],
-   "hype": 38
+   "hype": 41
   },
   {
    "id": "epl-2026-12-26-tottenham-hotspur",
@@ -4787,7 +4787,7 @@
    "num": 5,
    "story": "AFC Bournemouth visit Tottenham Hotspur Stadium.",
    "vids": [],
-   "hype": 23
+   "hype": 26
   },
   {
    "id": "epl-2026-12-26-hull-city",
@@ -4807,7 +4807,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 33
+   "hype": 36
   },
   {
    "id": "epl-2026-12-26-newcastle-united",
@@ -4848,7 +4848,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 48
+   "hype": 50
   },
   {
    "id": "epl-2026-12-27-manchester-united",
@@ -4868,7 +4868,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 35
+   "hype": 38
   },
   {
    "id": "epl-2026-12-27-crystal-palace",
@@ -4888,7 +4888,8 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 64
+   "hype": 66,
+   "big": 1
   },
   {
    "id": "epl-2026-12-29-hull-city",
@@ -4908,7 +4909,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 27
+   "hype": 29
   },
   {
    "id": "epl-2026-12-29-tottenham-hotspur",
@@ -4928,7 +4929,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 30
+   "hype": 32
   },
   {
    "id": "epl-2026-12-29-everton",
@@ -4948,7 +4949,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 60
+   "hype": 62
   },
   {
    "id": "epl-2026-12-30-coventry-city",
@@ -4968,7 +4969,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 40
+   "hype": 42
   },
   {
    "id": "epl-2026-12-30-crystal-palace",
@@ -4988,7 +4989,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 33
+   "hype": 36
   },
   {
    "id": "epl-2026-12-30-fulham",
