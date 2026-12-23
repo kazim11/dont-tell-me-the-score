@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:15:24Z",
+ "updated": "2026-12-23T06:30:34Z",
  "sports": [
   {
    "key": "laliga",
@@ -9574,10 +9574,17 @@
    "away": "Dallas Mavericks",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "MKzJAKs34gQ",
    "season": "2026-27",
    "story": "Dallas Mavericks visit Golden State Warriors. Records before tip-off: Golden State Warriors 15-13 and Dallas Mavericks 16-11. Head-to-head: Second meeting of the season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "MKzJAKs34gQ",
+     "src": "Gametime Highlights",
+     "len": 594,
+     "pub": "2026-12-23T06:03:07Z"
+    }
+   ],
    "tv": [
     "Sky Sports Main Event"
    ],
