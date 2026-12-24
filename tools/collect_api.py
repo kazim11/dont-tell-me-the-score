@@ -6,7 +6,7 @@ short ones sit below long ones; fixtures[].vid = the first. No fallback to other
 import sys, os, json, datetime, re
 here = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, here)
 import ytapi
-from ytapi import playlist_ids, details, uk_ok, embed_ok, region_ok
+from ytapi import playlist_ids, details, uk_ok, embed_ok, region_ok, is_short
 try: BLOCKED = set(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'uk_blocked.json'))))
 except Exception: BLOCKED = set()  # IDs that failed (error 100/101/150) on Kazim's UK device, from uk-check.html
 import find as F
@@ -111,7 +111,7 @@ def audit(d):
         if f['sport'] == 'f1': continue  # Formula 1 titles are checked by f1.py's own matcher
         F.d_sport = f['sport']
         vids = f.get('vids') or []
-        keep = [e for e in vids if e['id'] in info and (f['sport'] not in SINGLE or info[e['id']]['chid'] in SRC[f['sport']]['ids']) and real_highlight(info[e['id']]['title']) and info[e['id']]['len'] >= FLOOR.get(f['sport'], 120) and (f['sport'] in SINGLE or sides_ok(info[e['id']]['title'], f))]
+        keep = [e for e in vids if e['id'] in info and not is_short(e['id'], info[e['id']]['len']) and (f['sport'] not in SINGLE or info[e['id']]['chid'] in SRC[f['sport']]['ids']) and real_highlight(info[e['id']]['title']) and info[e['id']]['len'] >= FLOOR.get(f['sport'], 120) and (f['sport'] in SINGLE or sides_ok(info[e['id']]['title'], f))]
         for e in keep: e['pub'] = info[e['id']]['pub'].replace('+00:00', 'Z')  # upload time (UTC), used for the app's 'New' flag; no extra quota
         if len(keep) != len(vids):
             out[f['sport']] = out.get(f['sport'], 0) + len(vids) - len(keep)
