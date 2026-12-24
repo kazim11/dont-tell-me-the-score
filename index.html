@@ -495,7 +495,7 @@ body:not(.dock):not(.pin) #pl{--ink:#eee4d3;--mute:#a3957f;--faint:#6f6354;--lin
 .tl-top{display:flex;justify-content:space-between;align-items:flex-start;gap:6px}
 .tl-cr{display:flex;gap:4px}
 .tlc{width:30px;height:30px;border-radius:50%;background:#fffdf8;display:grid;place-items:center;font:700 10px "Space Mono",ui-monospace,Menlo,monospace;color:#1d1712;overflow:hidden;flex:none}
-.tlc.f1s{padding:0}.tlc.f1s img{width:100%;height:100%;object-fit:cover;display:block}
+.f1sep{display:none}@media(min-width:561px){.f1sep{display:inline}}.hc.f1s{padding:0}.hc.f1s img{width:100%;height:100%;object-fit:cover}.tlc.f1s{padding:0}.tlc.f1s img{width:100%;height:100%;object-fit:cover;display:block}
 .tlc img{width:24px;height:24px;object-fit:contain}
 .tl .tl-chk{height:22px;width:22px;padding:0;gap:0;justify-content:center;border:1.5px solid currentColor;border-radius:5px;background:transparent;color:inherit}
 .tl .tl-chk .box{width:100%;height:100%;border:0;border-radius:3px}
@@ -976,7 +976,7 @@ if(window.animOn)document.querySelectorAll('style').forEach(t=>{t.textContent=t.
 </div>
 <footer>
 <details><summary>Animations</summary><p><label class="sw"><input type="checkbox" id="animOn" role="switch">Always play animations</label></p><p id="animNote"></p></details>
-<details id="chg"><summary>Version <span id="ver">1.40.0</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.41.0</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 <details><summary>Legal notice</summary><p>Don't Tell Me the Score is an independent, unofficial, personal project. It is not affiliated with, endorsed by or sponsored by any league, club, broadcaster, ESPN or YouTube.</p><p>All team names, crests, logos and other trade marks belong to their owners and appear only to identify teams. Fixture information comes from third party sources and may be wrong or out of date. Highlight videos are embedded from YouTube, where they stay the property of the channels that published them, and are shown under YouTube's own terms.</p><p>The app is provided as it is, with no promise that it is accurate, complete or always available, and no liability for any loss from using it. This notice is general information, not legal advice.</p></details>
@@ -1113,15 +1113,16 @@ const dStr=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
 const wkWin=n=>{const m=monUK(),a=new Date(m),b=new Date(m);a.setDate(a.getDate()-7*n);b.setDate(b.getDate()-1);return[dStr(a),dStr(b)]};
 const pickBest=(g,n)=>{const[a,b]=wkWin(n);let w=g.filter(f=>ukDate(f)>=a&&ukDate(f)<=b);if(!w.length){const last=g.map(ukDate).sort().pop(),d=toDate(last);d.setDate(d.getDate()-(7*n-1));w=g.filter(f=>ukDate(f)>=dStr(d))}
  const pool=w.filter(f=>!watched.has(f.id)).length?w.filter(f=>!watched.has(f.id)):w;return pool.sort((x,y)=>y.score-x.score||(y.ko||y.date).localeCompare(x.ko||x.date))[0]}
+const F1flag=(f,c)=>/^[a-z]{2}$/.test(f.cc||'')?`<span class="${c} f1s"><img src="logos/flags/${f.cc}.svg" alt="" decoding="async"></span>`:`<span class="${c}">F1</span>`;
 const bigC=(sp,t)=>{const u=teams[sp]?.[t];return u?`<span class="hc"><img src="${esc(u)}" alt="" decoding="async"></span>`:`<span class="hc">${esc(initials(t))}</span>`};
 const hypeOf=f=>Number.isFinite(f.hype)?f.hype:f.big?60:0;
 const inHrs=f=>{const m=Math.max(0,Math.round((Date.parse(f.ko)-Date.now())/6e4)),h=Math.floor(m/60);return h?h+'h '+m%60+'m':m+' min'};
 const hbGo=(f,ok)=>ok?`<button class="hb-go" data-play="${esc(f.id)}" aria-label="Watch ${esc(vt(f))}">${TLPLAY}<span>Watch</span></button>`:`<a class="hb-go" href="#${esc(f.sport)}" aria-label="Open ${esc(vt(f))}"><span>View game</span></a>`;
 /* one slide of the home carousel. mode: 'done' (watch score and Watch button), 'soon' (live or about to start), 'up' (biggest game coming up) */
-const hbSlide=(f,eb,mode)=>{const s=sports.find(x=>x.key===f.sport),[h,a]=vs(f);let rt,go;
+const hbSlide=(f,eb,mode)=>{const s=sports.find(x=>x.key===f.sport),[h,a]=f.sport==='f1'?[f.home,f.away]:vs(f),sep=f.sport==='f1'?'·':'v';let rt,go;
  if(mode==='done'){const r=Math.max(1,Math.min(5,f.rating|0)),sc=Math.max(0,Math.min(10,f.score));rt=`<div class="hb-rt r${r}"><span class="hb-wl">Watch score</span><span class="hb-sc"><b>${sc.toFixed(1)}</b><i aria-hidden="true">${RE[r-1]}</i></span><span class="hb-vd">${RL[r-1]}</span>${holes(sc)}</div>`;go=hbGo(f,f.vid||isExt(f))}
  else{rt=`<div class="hb-rt"><span class="hb-wl">${f.big?lg(f.sport).big:'Hype'}</span><span class="hb-sc"><b aria-hidden="true">⚡</b></span><span class="hb-vd">${mode==='soon'?(liveNow(f)?'Live now':lg(f.sport).ko+' in '+inHrs(f)):esc(tlWhen(f))+(f.ko?' · '+esc(ukClock(f.ko))+' UK':'')}</span></div>`;go=hbGo(f,false)}
- return`<section class="hb hbm hcs" style="--c:${esc(brandC(s))}"><div class="hm-l"><span class="hb-eb"><u></u>${esc(eb)}</span><div class="hm-t"><div class="hb-cr">${bigC(f.sport,h)}${bigC(f.sport,a)}</div><h2 class="hb-nm"><span>${esc(h)}</span><em>v</em><span>${esc(a)}</span></h2></div><span class="hb-lg">${esc(dn(s))}</span></div><div class="hm-r">${rt}${go}</div></section>`};
+ return`<section class="hb hbm hcs" style="--c:${esc(brandC(s))}"><div class="hm-l"><span class="hb-eb"><u></u>${esc(eb)}</span><div class="hm-t"><div class="hb-cr">${f.sport==='f1'?F1flag(f,'hc'):bigC(f.sport,h)+bigC(f.sport,a)}</div><h2 class="hb-nm"><span>${esc(h)}</span><em${f.sport==='f1'?' class="f1sep"':''}>${sep}</em><span>${esc(a)}</span></h2></div><span class="hb-lg">${esc(dn(s))}</span></div><div class="hm-r">${rt}${go}</div></section>`};
 const rated=f=>f.rating&&Number.isFinite(f.score);
 const byHype=(x,y)=>hypeOf(y)-hypeOf(x)||Date.parse(x.ko||x.date)-Date.parse(y.ko||y.date);
 function carousel(){ /* up to four slides: 1 the biggest game live now or starting within 3 hours, 2 last week's best football game, 3 the best non-football game, 4 the biggest game coming up. Slides with nothing to show are left out */
@@ -1129,7 +1130,7 @@ function carousel(){ /* up to four slides: 1 the biggest game live now or starti
  const soon=fx.filter(f=>f.state!=='postponed'&&f.ko&&(liveNow(f)||(notYet(f)&&Date.parse(f.ko)-now<=3*36e5))&&f.sport!=='f1').sort(byHype)[0];
  if(soon)sl.push(hbSlide(soon,liveNow(soon)?'Live now':'Starting soon','soon'));
  if(opts.showR){const g=fx.filter(f=>['epl','laliga','ucl'].includes(f.sport)&&f.vid&&played(f)&&rated(f));if(g.length)sl.push(hbSlide(pickBest(g,1),'Spotlight','done'));
-  const o=['nba','nfl'].map(leagueSpot).filter(Boolean).sort((x,y)=>y.score-x.score)[0];if(o)sl.push(hbSlide(o,'Spotlight · '+(o.sport==='nba'?'Basketball':'American football'),'done'))}
+  const o=['nba','nfl','f1'].map(leagueSpot).filter(Boolean).sort((x,y)=>y.score-x.score)[0];if(o)sl.push(hbSlide(o,'Spotlight · '+({nba:'Basketball',nfl:'American football',f1:'Formula 1'}[o.sport]),'done'))}
  const up=fx.filter(f=>notYet(f)&&f.sport!=='f1'&&f.id!==soon?.id&&hypeOf(f)>0).sort(byHype)[0];
  if(up)sl.push(hbSlide(up,'Biggest game coming up','up'));
  if(!sl.length)return'';
@@ -1146,9 +1147,12 @@ function initCar(){const c=document.querySelector('#out .hcar'),t=c?.querySelect
 const DN={ucl:'UEFA Champions League'},dn=s=>DN[s.key]||s.name,brandC=s=>s.key==='ucl'?'#2f5bc4':s.colour;
 const REGION={epl:'England',laliga:'Spain',ucl:'Europe',nba:'United States',nfl:'United States',f1:'World championship'};
 const SOON=[{n:'FA Cup',d:'England',c:'#9b1b30',f:'en'},{n:'UEFA Nations League',d:'International',c:'#0d6b8a',f:'eu'}];
-function leagueSpot(k){ if(k==='f1')return null; /* best rated game with a video from the last complete matchday (football and NFL, a matchday is complete when every game in it has been played, postponed games aside) or, for the NBA, the last full Monday to Sunday week. Needs Ratings on */
+function leagueSpot(k){ /* best rated game with a video from the last complete matchday (football and NFL, a matchday is complete when every game in it has been played, postponed games aside) or, for the NBA, the last full Monday to Sunday week. Needs Ratings on */
  const all=fx.filter(f=>f.sport===k);let day;
- if(k==='nba'){const[a,b]=wkWin(1);day=all.filter(f=>ukDate(f)>=a&&ukDate(f)<=b)}
+ if(k==='f1'){ /* the two most recent complete rounds (every session played or postponed) */
+  const by={};all.forEach(f=>{if(f.week)(by[f.week]??=[]).push(f)});
+  const ws=Object.keys(by).map(Number).filter(n=>by[n].some(played)&&by[n].every(f=>played(f)||f.state==='postponed')).sort((x,y)=>y-x).slice(0,2);day=ws.flatMap(w=>by[w])}
+ else if(k==='nba'){const[a,b]=wkWin(1);day=all.filter(f=>ukDate(f)>=a&&ukDate(f)<=b)}
  else{const by={};all.forEach(f=>{if(f.week)(by[f.week]??=[]).push(f)});
   const w=Object.keys(by).map(Number).filter(n=>by[n].some(played)&&by[n].every(f=>played(f)||f.state==='postponed')).sort((x,y)=>y-x)[0];day=w?by[w]:[]}
  let g=day.filter(f=>(f.vid||f.ext?.length)&&played(f)&&f.rating&&Number.isFinite(f.score));if(!g.length)g=day.filter(f=>played(f)&&f.rating&&Number.isFinite(f.score)); /* no highlight links yet: still show the game, without a play button */ if(!g.length)return null;
@@ -1158,7 +1162,7 @@ const spotGo=f=>{const[h,a]=vs(f),nm=esc(h)+' v '+esc(a);
  if(f.vid||isExt(f))return`<button class="tl-pb sa-pb" data-play="${esc(f.id)}" aria-label="Watch ${nm}">${TLPLAY}</button>`;
  if(f.ext?.length)return`<a class="tl-pb sa-pb tl-ext" data-yt="1" href="${esc(f.ext[0].url)}" target="_blank" rel="noopener" aria-label="Open ${nm} on ${esc(f.ext[0].src)} (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>`;
  return`<span class="sa-soon">Highlights soon</span>`};
-const spotStrip=f=>{const[h,a]=vs(f);return`<div class="sa-strip"><span class="sa-eb">Spotlight</span><div class="sa-row"><span class="sa-cr">${tlCrest(f.sport,h)}${tlCrest(f.sport,a)}</span><span class="sa-nm"><b>${esc(h)}</b><em>v</em><b>${esc(a)}</b></span>${rating(f)}${spotGo(f)}</div></div>`};
+const spotStrip=f=>{const F=f.sport==='f1',[h,a]=F?[f.home,f.away]:vs(f);return`<div class="sa-strip"><span class="sa-eb">Spotlight</span><div class="sa-row"><span class="sa-cr">${F?F1flag(f,'tlc'):tlCrest(f.sport,h)+tlCrest(f.sport,a)}</span><span class="sa-nm"><b>${esc(h)}</b><em${F?' class="f1sep"':''}>${F?'·':'v'}</em><b>${esc(a)}</b></span>${rating(f)}${spotGo(f)}</div></div>`};
 function leagueBanner(k){ /* same strip as the home league cards, shown above the games on a league page. Desktop only (CSS), needs Ratings on */
  const o=$('out');o.querySelector('.lb')?.remove();if(!opts.showR||$('q').value.trim()||(opts.teams[k]||[]).length)return;
  const f=leagueSpot(k);if(!f)return;const s=sports.find(x=>x.key===k),g=o.querySelector('.grp'),h=`<div class="lb" style="--c:${esc(brandC(s))}">${spotStrip(f)}</div>`;
