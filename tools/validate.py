@@ -13,6 +13,7 @@ WORDS = re.compile(r"\b(won|win|wins|winner|beat|beats|defeat|defeated|lost|loss
 for i, f in newf.items():
     for x in f.get('ext', []):
         if not re.fullmatch(r'https://www\.bbc\.co\.uk/iplayer/episode/\w+|https://www\.youtube\.com/watch\?v=[\w-]{11}', str(x.get('url', ''))) or not set(x) <= {'src', 'url', 'len'}: bad.append('bad external link')
+    if any(x.get('len', 999) <= 60 for x in f.get('vids', [])): bad.append('a Short is linked')  # Shorts are never a source (Kazim, 24 Dec); updater also checks /shorts/ per video
     if set(f) - keys: bad.append('unknown field in a fixture')
     if 'tv' in f and not (isinstance(f['tv'], list) and f['tv'] and all(isinstance(x, str) and 0 < len(x) < 40 for x in f['tv'])): bad.append('bad tv field')
     if any(not set(x) <= {'id', 'src', 'len', 'pub'} or ('pub' in x and not re.fullmatch(r'\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ', str(x['pub']))) for x in f.get('vids', [])): bad.append('bad video entry')

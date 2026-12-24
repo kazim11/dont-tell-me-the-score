@@ -1,5 +1,5 @@
 """YouTube Data API v3 helpers. Key comes from env YOUTUBE_API_KEY (never print or log it)."""
-import os, json, re, urllib.request, urllib.parse
+import os, json, re, urllib.request, urllib.error, urllib.parse
 KEYS = [k for k in (os.environ.get('YOUTUBE_API_KEY', ''), os.environ.get('YOUTUBE_API_KEY_2', '')) if k]  # the second key is a spare for when the first runs out
 KEY = KEYS[0] if KEYS else ''
 UNITS = 0       # quota units this process has spent (list and videos calls cost 1 each); printed as a count only
@@ -49,15 +49,33 @@ def details(ids):
         d = api('videos', part='snippet,contentDetails,status', id=','.join(ids[i:i + 50]))
         for v in d.get('items', []):
             rr = v['contentDetails'].get('regionRestriction', {})
-            out[v['id']] = dict(title=v['snippet']['title'], ch=v['snippet']['channelTitle'], chid=v['snippet']['channelId'],
+            out[v['id']] = dict(id=v['id'], title=v['snippet']['title'], ch=v['snippet']['channelTitle'], chid=v['snippet']['channelId'],
                                 pub=v['snippet']['publishedAt'], len=iso_secs(v['contentDetails'].get('duration')),
                                 embeddable=v['status'].get('embeddable', False), privacy=v['status']['privacyStatus'],
                                 allowed=rr.get('allowed'), blocked=rr.get('blocked'),
                                 live=v['snippet'].get('liveBroadcastContent', 'none'))
     return out
 
+_short = {}
+def is_short(vid, secs=None):
+    """True for a YouTube Short (Kazim 24 Dec: Shorts are never a source). Shorts run up to 3 minutes, so length alone is not enough:
+    youtube.com/shorts/ID answers 200 for a Short and redirects (303) to the normal watch page for any other video. Only videos of
+    3 minutes or less are asked. A network error counts as not a Short, so a real highlight is never dropped by a bad connection."""
+    if secs is not None and secs <= 60: return True
+    if secs is not None and secs > 181: return False
+    if vid not in _short:
+        class NoRedirect(urllib.request.HTTPRedirectHandler):
+            def redirect_request(self, *a, **k): return None
+        try:
+            r = urllib.request.build_opener(NoRedirect).open(urllib.request.Request('https://www.youtube.com/shorts/' + vid, method='HEAD', headers={'User-Agent': 'Mozilla/5.0'}), timeout=20)
+            _short[vid] = r.status == 200
+        except urllib.error.HTTPError as e: _short[vid] = e.code == 200
+        except Exception: _short[vid] = False
+    return _short[vid]
+
 def uk_ok(v):
-    """What the API can prove: embeddable, public, and not region-restricted away from GB."""
+    """What the API can prove: embeddable, public, not a Short, and not region-restricted away from GB."""
+    if is_short(v.get('id', ''), v.get('len')): return False
     if not v['embeddable'] or v['privacy'] != 'public': return False
     if v['allowed'] is not None and 'GB' not in v['allowed']: return False
     if v['blocked'] and 'GB' in v['blocked']: return False
