@@ -6,42 +6,48 @@
    "name": "La Liga",
    "colour": "#c8102e",
    "short": "La Liga",
-   "mono": "LL"
+   "mono": "LL",
+   "logo": "logos/leagues/laliga.png"
   },
   {
    "key": "epl",
    "name": "Premier League",
    "short": "Prem",
    "colour": "#3d195b",
-   "mono": "PL"
+   "mono": "PL",
+   "logo": "logos/leagues/epl.png"
   },
   {
    "key": "ucl",
    "name": "Champions League",
    "short": "UCL",
    "colour": "#1b3c8c",
-   "mono": "UCL"
+   "mono": "UCL",
+   "logo": "logos/leagues/ucl.png"
   },
   {
    "key": "nba",
    "name": "NBA",
    "colour": "#1d428a",
    "short": "NBA",
-   "mono": "NBA"
+   "mono": "NBA",
+   "logo": "logos/leagues/nba.png"
   },
   {
    "key": "nfl",
    "name": "NFL",
    "colour": "#1f6f3f",
    "short": "NFL",
-   "mono": "NFL"
+   "mono": "NFL",
+   "logo": "logos/leagues/nfl.png"
   },
   {
    "key": "f1",
    "name": "Formula 1",
    "short": "F1",
    "mono": "F1",
-   "colour": "#e8590c"
+   "colour": "#e8590c",
+   "logo": "logos/leagues/f1.png"
   }
  ],
  "fixtures": [
