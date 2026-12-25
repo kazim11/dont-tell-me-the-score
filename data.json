@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T20:15:23Z",
+ "updated": "2026-12-25T20:54:01Z",
  "sports": [
   {
    "key": "laliga",
@@ -15685,7 +15685,7 @@
    "state": "done",
    "vid": "3BoZkHHDy7U",
    "season": "2026-27",
-   "story": "San Antonio Spurs visit Madison Square Garden.",
+   "story": "San Antonio Spurs visit New York Knicks. Records before tip-off: New York Knicks 15-15 and San Antonio Spurs 26-7. Head-to-head: First meeting of the season.",
    "vids": [
     {
      "id": "3BoZkHHDy7U",
@@ -15693,9 +15693,6 @@
      "len": 583,
      "pub": "2026-12-25T19:52:31Z"
     }
-   ],
-   "tv": [
-    "Sky Sports+"
    ],
    "rating": 5,
    "score": 9.1
@@ -17224,6 +17221,10 @@
    "nfl-2026-12-24-philadelphia-eagles": [
     1,
     "NFL"
+   ],
+   "nba-2026-12-25-new-york-knicks": [
+    18,
+    "Gametime Highlights"
    ]
   },
   "epl": {
@@ -17271,14 +17272,14 @@
    }
   },
   "nba": {
-   "min": 34,
-   "p25": 20,
+   "min": 33,
+   "p25": 19,
    "p75": 46,
-   "n": 130,
+   "n": 131,
    "src": {
     "Gametime Highlights": {
-     "min": 34,
-     "n": 130
+     "min": 33,
+     "n": 131
     }
    }
   },
