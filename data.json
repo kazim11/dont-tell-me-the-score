@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T18:15:28Z",
+ "updated": "2026-12-25T19:16:45Z",
  "sports": [
   {
    "key": "laliga",
@@ -5502,7 +5502,7 @@
    "num": 1,
    "story": "Atlético Madrid visit Estadio de Vallecas.",
    "vids": [],
-   "hype": 72
+   "hype": 73
   },
   {
    "id": "laliga-2027-01-02-levante",
@@ -5571,7 +5571,7 @@
    "num": 5,
    "story": "Sevilla visit Estadio de la Cerámica.",
    "vids": [],
-   "hype": 59
+   "hype": 60
   },
   {
    "id": "laliga-2027-01-03-real-madrid",
@@ -5588,7 +5588,7 @@
    "num": 6,
    "story": "Getafe visit Santiago Bernabéu.",
    "vids": [],
-   "hype": 68
+   "hype": 69
   },
   {
    "id": "laliga-2027-01-03-malaga",
@@ -5622,7 +5622,7 @@
    "num": 8,
    "story": "Athletic Club visit El Sardineros.",
    "vids": [],
-   "hype": 46
+   "hype": 47
   },
   {
    "id": "laliga-2027-01-03-celta-vigo",
@@ -5673,7 +5673,7 @@
    "num": 2,
    "story": "Racing Santander visit Riyadh Air Metropolitano.",
    "vids": [],
-   "hype": 55
+   "hype": 56
   },
   {
    "id": "laliga-2027-01-09-deportivo",
@@ -5690,7 +5690,7 @@
    "num": 3,
    "story": "Rayo Vallecano visit Riazor.",
    "vids": [],
-   "hype": 33
+   "hype": 34
   },
   {
    "id": "laliga-2027-01-09-real-madrid",
@@ -5707,7 +5707,7 @@
    "num": 5,
    "story": "Levante visit Santiago Bernabéu.",
    "vids": [],
-   "hype": 56
+   "hype": 57
   },
   {
    "id": "nfl-2026-12-10-new-england-patriots",
@@ -7668,7 +7668,7 @@
    "num": 4,
    "story": "Athletic Club visit Estadio Coliseum.",
    "vids": [],
-   "hype": 25
+   "hype": 26
   },
   {
    "id": "laliga-2027-01-17-levante",
@@ -7719,7 +7719,7 @@
    "num": 7,
    "story": "Osasuna visit El Sardineros.",
    "vids": [],
-   "hype": 40
+   "hype": 41
   },
   {
    "id": "laliga-2027-01-17-rayo-vallecano",
@@ -7736,7 +7736,7 @@
    "num": 8,
    "story": "Sevilla visit Estadio de Vallecas.",
    "vids": [],
-   "hype": 46
+   "hype": 47
   },
   {
    "id": "laliga-2027-01-17-real-betis",
@@ -7838,7 +7838,7 @@
    "num": 4,
    "story": "Rayo Vallecano visit Estadio Martínez Valero.",
    "vids": [],
-   "hype": 16
+   "hype": 17
   },
   {
    "id": "laliga-2027-01-24-espanyol",
@@ -7855,7 +7855,7 @@
    "num": 5,
    "story": "Villarreal visit RCDE Stadium.",
    "vids": [],
-   "hype": 27
+   "hype": 28
   },
   {
    "id": "laliga-2027-01-24-getafe",
@@ -7889,7 +7889,7 @@
    "num": 7,
    "story": "Celta Vigo visit El Sardineros.",
    "vids": [],
-   "hype": 18
+   "hype": 19
   },
   {
    "id": "laliga-2027-01-24-real-madrid",
@@ -7958,7 +7958,7 @@
    "num": 1,
    "story": "Espanyol visit Riyadh Air Metropolitano.",
    "vids": [],
-   "hype": 37
+   "hype": 38
   },
   {
    "id": "laliga-2027-01-31-barcelona",
@@ -8009,7 +8009,7 @@
    "num": 4,
    "story": "Real Sociedad visit Estadi Ciutat de València.",
    "vids": [],
-   "hype": 37
+   "hype": 38
   },
   {
    "id": "laliga-2027-01-31-malaga",
@@ -8026,7 +8026,7 @@
    "num": 5,
    "story": "Alavés visit La Rosaleda.",
    "vids": [],
-   "hype": 31
+   "hype": 32
   },
   {
    "id": "laliga-2027-01-31-osasuna",
@@ -8129,7 +8129,7 @@
    "num": 1,
    "story": "Celta Vigo visit Mendizorrotza.",
    "vids": [],
-   "hype": 11
+   "hype": 12
   },
   {
    "id": "laliga-2027-02-07-athletic-club",
@@ -8249,7 +8249,7 @@
    "num": 8,
    "story": "Racing Santander visit Mestalla Stadium.",
    "vids": [],
-   "hype": 37
+   "hype": 38
   },
   {
    "id": "laliga-2027-02-14-celta-vigo",
@@ -8334,7 +8334,7 @@
    "num": 5,
    "story": "Getafe visit El Sardineros.",
    "vids": [],
-   "hype": 20
+   "hype": 21
   },
   {
    "id": "laliga-2027-02-14-real-madrid",
@@ -8351,7 +8351,7 @@
    "num": 6,
    "story": "Athletic Club visit Santiago Bernabéu.",
    "vids": [],
-   "hype": 82,
+   "hype": 83,
    "big": 1
   },
   {
@@ -15471,7 +15471,7 @@
    "num": 11,
    "story": "Málaga visit Mestalla Stadium.",
    "vids": [],
-   "hype": 21
+   "hype": 22
   },
   {
    "id": "laliga-2027-02-21-alaves",
@@ -15522,7 +15522,7 @@
    "num": 3,
    "story": "Elche visit Riyadh Air Metropolitano.",
    "vids": [],
-   "hype": 39
+   "hype": 40
   },
   {
    "id": "laliga-2027-02-21-barcelona",
@@ -15556,7 +15556,7 @@
    "num": 5,
    "story": "Real Sociedad visit Riazor.",
    "vids": [],
-   "hype": 39
+   "hype": 40
   },
   {
    "id": "laliga-2027-02-21-espanyol",
@@ -15573,7 +15573,7 @@
    "num": 6,
    "story": "Osasuna visit RCDE Stadium.",
    "vids": [],
-   "hype": 11
+   "hype": 12
   },
   {
    "id": "laliga-2027-02-21-malaga",
@@ -15607,7 +15607,7 @@
    "num": 8,
    "story": "Getafe visit Estadio de Vallecas.",
    "vids": [],
-   "hype": 11
+   "hype": 12
   },
   {
    "id": "laliga-2027-02-21-sevilla",
@@ -16152,6 +16152,23 @@
     "Sky Sports+",
     "Sky Sports Main Event"
    ]
+  },
+  {
+   "id": "laliga-2027-01-08-elche",
+   "sport": "laliga",
+   "date": "2027-01-08",
+   "ko": "2027-01-08T20:00:00Z",
+   "home": "Elche",
+   "away": "Getafe",
+   "comp": "La Liga",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 19,
+   "num": 11,
+   "story": "Getafe visit Estadio Martínez Valero.",
+   "vids": [],
+   "hype": 27
   }
  ],
  "teams": {
@@ -17316,7 +17333,7 @@
    "🏆 Barcelona lead the table."
   ],
   "laliga:19": [
-   "⚽ Matchday 19 starts Saturday 9 January.",
+   "⚽ Matchday 19 starts Friday 8 January.",
    "🔥 Alavés (9th) v Real Sociedad (8th), Sunday 1pm.",
    "⭐ Also: Osasuna (14th) v Barcelona (1st), Sunday 8pm.",
    "🏆 Barcelona lead the table."
