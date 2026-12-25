@@ -114,7 +114,7 @@ def football_like(sport, label, games, pos):
         return (0 if both5 else 1 if derby(sport, f['home'], f['away']) else 2, -hype(f), f['ko'])
     top = sorted(games, key=key)[:2]
     first = uk(min(g['ko'] for g in games))
-    lines = [f"{ICON[sport]} {label} kicks off {day_long(first)}."]
+    lines = [f"{ICON[sport]} {label} starts {day_long(first)}."]
     lead = ''
     for i, f in enumerate(top):
         k = key(f)[0]
@@ -155,6 +155,15 @@ def run(data):
             groups.setdefault((f['sport'], w), []).append(f)
     pos = {s: ranks(s) for s in FOOT}
     out, seen = {}, {}
+    last = {}
+    for f in data['fixtures']:
+        if f['sport'] in ICON and f.get('ko') and wk_of(f) is not None:
+            g = last.setdefault((f['sport'], wk_of(f)), [0, True])
+            g[0] = max(g[0], datetime.datetime.fromisoformat(f['ko'].replace('Z', '+00:00')).timestamp()); g[1] &= f['state'] != 'pre'
+    for key, v in data.get('preview', {}).items():  # a matchday that has started keeps the text it had (positions stay frozen), until 3 days after its last game
+        s_, w_ = key.split(':'); g = last.get((s_, int(w_)))
+        if g and (s_, int(w_)) in started and not (g[1] and g[0] < now.timestamp() - 3 * 86400):
+            out[key] = v
     for (s, w), g in sorted(groups.items(), key=lambda kv: min(x['ko'] for x in kv[1])):
         t0 = datetime.datetime.fromisoformat(min(x['ko'] for x in g).replace('Z', '+00:00'))
         if (s, w) in started or t0 <= now or seen.get(s, 0) >= 2:  # the next two matchdays of each sport, however far away
