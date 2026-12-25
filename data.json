@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T11:20:41Z",
+ "updated": "2026-12-25T14:56:54Z",
  "sports": [
   {
    "key": "laliga",
@@ -16130,10 +16130,10 @@
    "season": "2026-27",
    "story": "Cleveland Cavaliers visit TD Garden.",
    "vids": [],
+   "hype": 63,
    "tv": [
     "Sky Sports+"
-   ],
-   "hype": 63
+   ]
   },
   {
    "id": "nba-2026-12-28-phoenix-suns",
@@ -16163,12 +16163,12 @@
    "season": "2026-27",
    "story": "Minnesota Timberwolves visit Ball Arena.",
    "vids": [],
+   "hype": 70,
+   "big": 1,
    "tv": [
     "Sky Sports+",
     "Sky Sports Main Event"
-   ],
-   "hype": 70,
-   "big": 1
+   ]
   }
  ],
  "teams": {
