@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T14:15:25Z",
+ "updated": "2026-12-25T14:48:48Z",
  "sports": [
   {
    "key": "laliga",
@@ -6484,10 +6484,6 @@
    "week": 16,
    "story": "Houston Texans visit Lincoln Financial Field. Records before kick-off: Philadelphia Eagles 4-10 and Houston Texans 5-9.",
    "vids": [],
-   "tv": [
-    "Sky Sports Main Event",
-    "Sky Sports NFL"
-   ],
    "rating": 3,
    "score": 7.7,
    "ext": [
@@ -15708,7 +15704,7 @@
    "season": "2026-27",
    "story": "San Antonio Spurs visit Madison Square Garden.",
    "vids": [],
-   "hype": 77,
+   "hype": 78,
    "tv": [
     "Sky Sports+"
    ]
@@ -15764,7 +15760,7 @@
    "season": "2026-27",
    "story": "Oklahoma City Thunder visit Target Center.",
    "vids": [],
-   "hype": 69,
+   "hype": 70,
    "tv": [
     "Sky Sports+"
    ]
@@ -15782,7 +15778,7 @@
    "season": "2026-27",
    "story": "Denver Nuggets visit Chase Center.",
    "vids": [],
-   "hype": 64,
+   "hype": 63,
    "tv": [
     "Sky Sports Main Event",
     "Sky Sports Mix",
@@ -15817,7 +15813,7 @@
    "season": "2026-27",
    "story": "Charlotte Hornets visit State Farm Arena.",
    "vids": [],
-   "hype": 28
+   "hype": 26
   },
   {
    "id": "nba-2026-12-26-utah-jazz",
@@ -15892,7 +15888,7 @@
    "season": "2026-27",
    "story": "Phoenix Suns visit American Airlines Center.",
    "vids": [],
-   "hype": 47
+   "hype": 46
   },
   {
    "id": "nba-2026-12-26-la-clippers",
@@ -15907,7 +15903,7 @@
    "season": "2026-27",
    "story": "Memphis Grizzlies visit Intuit Dome.",
    "vids": [],
-   "hype": 28
+   "hype": 26
   },
   {
    "id": "epl-2027-02-22-brighton-hove-albion",
@@ -15939,7 +15935,7 @@
    "season": "2026-27",
    "story": "Oklahoma City Thunder visit Toyota Center (Houston).",
    "vids": [],
-   "hype": 47
+   "hype": 46
   },
   {
    "id": "nba-2026-12-27-cleveland-cavaliers",
@@ -16029,7 +16025,7 @@
    "season": "2026-27",
    "story": "Portland Trail Blazers visit Little Caesars Arena.",
    "vids": [],
-   "hype": 28
+   "hype": 26
   },
   {
    "id": "nba-2026-12-27-san-antonio-spurs",
@@ -16044,7 +16040,7 @@
    "season": "2026-27",
    "story": "Atlanta Hawks visit Frost Bank Center.",
    "vids": [],
-   "hype": 74
+   "hype": 75
   },
   {
    "id": "nba-2026-12-27-denver-nuggets",
@@ -16074,7 +16070,7 @@
    "season": "2026-27",
    "story": "Minnesota Timberwolves visit Chase Center.",
    "vids": [],
-   "hype": 54
+   "hype": 53
   },
   {
    "id": "nba-2026-12-27-la-clippers",
@@ -16089,7 +16085,7 @@
    "season": "2026-27",
    "story": "Philadelphia 76ers visit Intuit Dome.",
    "vids": [],
-   "hype": 28
+   "hype": 26
   },
   {
    "id": "nba-2026-12-27-los-angeles-lakers",
@@ -16105,6 +16101,74 @@
    "story": "Memphis Grizzlies visit crypto.com Arena.",
    "vids": [],
    "hype": 82
+  },
+  {
+   "id": "nba-2026-12-28-toronto-raptors",
+   "sport": "nba",
+   "date": "2026-12-28",
+   "ko": "2026-12-29T00:30:00Z",
+   "home": "Toronto Raptors",
+   "away": "New Orleans Pelicans",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "New Orleans Pelicans visit Scotiabank Arena.",
+   "vids": [],
+   "hype": 8
+  },
+  {
+   "id": "nba-2026-12-28-boston-celtics",
+   "sport": "nba",
+   "date": "2026-12-28",
+   "ko": "2026-12-29T01:00:00Z",
+   "home": "Boston Celtics",
+   "away": "Cleveland Cavaliers",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "Cleveland Cavaliers visit TD Garden.",
+   "vids": [],
+   "tv": [
+    "Sky Sports+"
+   ],
+   "hype": 63
+  },
+  {
+   "id": "nba-2026-12-28-phoenix-suns",
+   "sport": "nba",
+   "date": "2026-12-28",
+   "ko": "2026-12-29T02:00:00Z",
+   "home": "Phoenix Suns",
+   "away": "Golden State Warriors",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "Golden State Warriors visit Mortgage Matchup Center.",
+   "vids": [],
+   "hype": 36
+  },
+  {
+   "id": "nba-2026-12-28-denver-nuggets",
+   "sport": "nba",
+   "date": "2026-12-28",
+   "ko": "2026-12-29T03:30:00Z",
+   "home": "Denver Nuggets",
+   "away": "Minnesota Timberwolves",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "Minnesota Timberwolves visit Ball Arena.",
+   "vids": [],
+   "tv": [
+    "Sky Sports+",
+    "Sky Sports Main Event"
+   ],
+   "hype": 70,
+   "big": 1
   }
  ],
  "teams": {
@@ -17148,6 +17212,10 @@
    "nba-2026-12-23-la-clippers": [
     5,
     "Gametime Highlights"
+   ],
+   "nfl-2026-12-24-philadelphia-eagles": [
+    1,
+    "NFL"
    ]
   },
   "epl": {
@@ -17208,17 +17276,17 @@
   },
   "nfl": {
    "min": 60,
-   "p25": 15,
+   "p25": 1,
    "p75": 15,
-   "n": 1,
+   "n": 2,
    "src": {
     "NFL": {
-     "min": 15,
-     "n": 1
+     "min": 8,
+     "n": 2
     }
    },
    "est": true,
-   "med": 15
+   "med": 8
   },
   "ucl": {
    "min": 21,
