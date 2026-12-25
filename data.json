@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:15:23Z",
+ "updated": "2026-12-25T23:27:47Z",
  "sports": [
   {
    "key": "laliga",
@@ -15717,7 +15717,7 @@
    "state": "done",
    "vid": "VsLFq1pOZfo",
    "season": "2026-27",
-   "story": "Miami Heat visit TD Garden.",
+   "story": "Miami Heat visit Boston Celtics. Records before tip-off: Boston Celtics 23-8 and Miami Heat 20-10. Head-to-head: First meeting of the season.",
    "vids": [
     {
      "id": "VsLFq1pOZfo",
@@ -15725,9 +15725,6 @@
      "len": 574,
      "pub": "2026-12-25T22:04:37Z"
     }
-   ],
-   "tv": [
-    "Sky Sports+"
    ],
    "rating": 3,
    "score": 6.6
@@ -17242,6 +17239,14 @@
    "nba-2026-12-25-new-york-knicks": [
     18,
     "Gametime Highlights"
+   ],
+   "nba-2026-12-25-boston-celtics": [
+    0,
+    "Gametime Highlights"
+   ],
+   "nfl-2026-12-25-chicago-bears": [
+    5,
+    "NFL"
    ]
   },
   "epl": {
@@ -17292,11 +17297,11 @@
    "min": 33,
    "p25": 19,
    "p75": 46,
-   "n": 131,
+   "n": 132,
    "src": {
     "Gametime Highlights": {
      "min": 33,
-     "n": 131
+     "n": 132
     }
    }
   },
@@ -17304,15 +17309,15 @@
    "min": 60,
    "p25": 1,
    "p75": 15,
-   "n": 2,
+   "n": 3,
    "src": {
     "NFL": {
-     "min": 8,
-     "n": 2
+     "min": 5,
+     "n": 3
     }
    },
    "est": true,
-   "med": 8
+   "med": 5
   },
   "ucl": {
    "min": 21,
