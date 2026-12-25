@@ -22,7 +22,7 @@ def slug(t):
 
 def run(*cmd, quiet=False):
     r = subprocess.run([sys.executable, '-I', *cmd], capture_output=True, text=True, cwd=here)
-    if r.returncode == 3 and ('collect_api' in cmd[0] or 'hl_delay' in cmd[0]):  # every YouTube key is out of quota: skip the video step, keep the rest
+    if r.returncode == 3 and ('collect_api' in cmd[0] or 'hl_delay' in cmd[0] or 'regions' in cmd[0]):  # every YouTube key is out of quota: skip the video step, keep the rest
         print('YouTube quota used up: video step skipped until 08:00 UK'); return ''
     if r.returncode:  # only the last line of the error is shown (error type, never data)
         last = (r.stderr.strip().splitlines() or [''])[-1][:160]
@@ -91,6 +91,8 @@ if not FAST:  # Formula 1 watch score: OpenF1 counts (overtakes, safety cars, ga
     try:
         import f1score; print('f1 watch score', f1score.run(data, True))
     except BaseException as e: print('f1 watch score skipped:', type(e).__name__)
+if not (FAST and SP2 == ''):  # country tags and US-only sources (25 Dec 2026, UK / US switch); counts only
+    for l in run(os.path.join(here, 'regions.py'), data, '--write').splitlines(): print(l)
 for l in out.splitlines():
     if l.startswith(('YouTube units', 'units spent', 'second sources')): print(l)  # counts only
 if not (FAST or LITE):  # measured upload delay per league, for the app's expected highlights time (units only for newly finished games)

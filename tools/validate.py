@@ -23,7 +23,7 @@ for i, f in newf.items():
     if any(x.get('len', 999) <= 60 for x in f.get('vids', [])): bad.append('a Short is linked')  # Shorts are never a source (Kazim, 24 Dec); updater also checks /shorts/ per video
     if set(f) - keys: bad.append('unknown field in a fixture')
     if 'tv' in f and not (isinstance(f['tv'], list) and f['tv'] and all(isinstance(x, str) and 0 < len(x) < 40 for x in f['tv'])): bad.append('bad tv field')
-    if any(not set(x) <= {'id', 'src', 'len', 'pub'} or ('pub' in x and not re.fullmatch(r'\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ', str(x['pub']))) for x in f.get('vids', [])): bad.append('bad video entry')
+    if any(not set(x) <= {'id', 'src', 'len', 'pub', 'no'} or ('no' in x and not (isinstance(x['no'], list) and all(re.fullmatch(r'[A-Z]{2}', str(c)) for c in x['no']))) or ('pub' in x and not re.fullmatch(r'\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ', str(x['pub']))) for x in f.get('vids', [])): bad.append('bad video entry')
     if f['state'] not in ('pre', 'done', 'postponed'): bad.append('bad state')
     if 'big' in f and f['big'] != 1: bad.append('bad big mark')
     if 'hype' in f and not (isinstance(f['hype'], int) and 0 <= f['hype'] <= 100): bad.append('bad hype')

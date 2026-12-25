@@ -36,6 +36,9 @@ NICE = {'GAMETIME HIGHLIGHTS': 'Gametime Highlights'}
 try: MANUAL = json.load(open(os.path.join(here, 'manual_vids.json')))  # {fixture id: [video ids Kazim gave us]}; kept even a little over the length cap
 except Exception: MANUAL = {}
 
+def uk_vids(f): return [e for e in (f.get('vids') or []) if 'GB' not in e.get('no', [])]  # sources UK viewers can play (US-only ones carry no:['GB'], tools/regions.py)
+def us_only(f): return [e for e in (f.get('vids') or []) if 'GB' in e.get('no', [])]  # kept as they are by every UK pass
+
 def load_pool(sport, depth=400):
     ids = []
     skip = set(SRC[sport].get('only_playlist_ids', []))  # channels read through the playlist only
@@ -137,11 +140,12 @@ def second_pass(d, only, depth, everything=False):
         if not everything and datetime.datetime.now(datetime.timezone.utc) - ko > datetime.timedelta(hours=48): continue  # Kazim 21 Dec: second sources are only searched for 48 hours after the game; after that one source is final
         vids = list(f.get('vids') or [])
         if f.get('vid') and not vids: vids = [{'id': f['vid'], 'src': '?', 'len': 0}]
-        have = {e['src'] for e in vids}
+        vids = [e for e in vids if 'GB' not in e.get('no', [])] + us_only(f) if f.get('vids') else vids
+        have = {e['src'] for e in vids if 'GB' not in e.get('no', [])}
         if len(have) >= 2: continue
         def add(chids, label, deep=100):
             for chid in chids:
-                if len({e['src'] for e in vids}) >= 2 and label == 'team': return
+                if len({e['src'] for e in vids if 'GB' not in e.get('no', [])}) >= 2 and label == 'team': return
                 best = None
                 for i, v in pool_of(chid, deep).items():
                     src = NICE.get(v['ch'], v['ch'])
@@ -152,7 +156,7 @@ def second_pass(d, only, depth, everything=False):
                     vids.append({'id': best[0], 'src': NICE.get(best[1]['ch'], best[1]['ch']), 'len': best[1]['len'], 'pub': best[1]['pub'].replace('+00:00', 'Z')}); got[label] = got.get(label, 0) + 1
         F.d_sport = sp
         add(SRC[sp].get('extra_ids', []), 'universal', 150)
-        if len({e['src'] for e in vids}) < 2:
+        if len({e['src'] for e in vids if 'GB' not in e.get('no', [])}) < 2:
             add([teams.get(sp, {}).get(t) for t in (f['home'], f['away']) if teams.get(sp, {}).get(t)], 'team')
         if len(vids) > len(f.get('vids') or []):
             vids.sort(key=lambda e: (e['id'] in BLOCKED, -e['len']))
@@ -176,7 +180,7 @@ if __name__ == '__main__':
         if f['state'] != 'done' or f['sport'] not in only: continue
         ko = datetime.datetime.fromisoformat(f['ko'].replace('Z', '+00:00')) if f.get('ko') else datetime.datetime.fromisoformat(f['date'] + 'T23:59:00+00:00')
         if datetime.datetime.now(datetime.timezone.utc) - ko > datetime.timedelta(hours=48) and '--all' not in sys.argv: continue  # Kazim 21 Dec: only games from the last 48 hours are searched; a game with no video after 48 hours never gets one
-        if (f.get('vid') or any(x.get('src') == 'YouTube' for x in (f.get('ext') or []))) and '--all' not in sys.argv: continue  # Kazim 21 Dec: a game that already has a highlight is never searched again (a short feed read can then never wipe it). --all re-checks everything by hand. #  # NFL external links count as a video: a shallow pool must not wipe them  # shallow (fast) reads only fill games with no video
+        if (uk_vids(f) or (f.get('vid') and not f.get('vids')) or any(x.get('src') == 'YouTube' for x in (f.get('ext') or []))) and '--all' not in sys.argv: continue  # Kazim 21 Dec: a game that already has a highlight is never searched again (a short feed read can then never wipe it). --all re-checks everything by hand. #  # NFL external links count as a video: a shallow pool must not wipe them  # shallow (fast) reads only fill games with no video
         hits = [(i, v) for i, v in pools[f['sport']].items() if match(v, f)]
         if not hits: hits = one_team_fallback(f, pools[f['sport']], d['fixtures'])
         if not hits and f['sport'] == 'nfl' and any(x.get('src') == 'YouTube' for x in (f.get('ext') or [])): continue  # a short or failed feed read (quota switch, old week past the depth) must never wipe an NFL link already found; 21 Dec 2026
@@ -196,6 +200,7 @@ if __name__ == '__main__':
         if ext: f['ext'] = ext
         else: f.pop('ext', None)
         keep.sort(key=lambda e: (e['id'] in BLOCKED, -e['len']))  # known-blocked go last; no bypass, they stay listed
+        keep += us_only(f)  # US-only sources stay (25 Dec)
         f['vids'] = keep; f['vid'] = keep[0]['id'] if keep else ''
         top = keep[0]['len'] // 60 if keep else None
         flag = 'NONE' if not keep else ('SHORT' if keep[0]['len'] < 600 else 'ok')
