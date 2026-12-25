@@ -125,6 +125,8 @@ if not FAST:
     except BaseException as e: print('tv step skipped:', type(e).__name__)
 try: print(run(os.path.join(here, 'hype.py'), data).strip())  # big game marks: counts only
 except BaseException as e: print('hype step skipped:', type(e).__name__)
+try: print(run(os.path.join(here, 'preview.py'), data).strip())  # matchday preview text for upcoming matchdays: counts only
+except BaseException as e: print('preview step skipped:', type(e).__name__)
 left = {s: sum(1 for f in json.load(open(data))['fixtures'] if f['sport'] == s and f['state'] == 'pre' and f['date'] >= today) for s in PATH}
 print('upcoming fixtures in the app', left)
 try: print(run(os.path.join(here, 'audit.py'), data).strip())  # counts only: home/away order and games missing a video
