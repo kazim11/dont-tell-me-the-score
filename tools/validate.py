@@ -2,9 +2,16 @@
 import sys, json, re
 old, new = (json.load(open(p)) for p in sys.argv[1:3])
 bad = []
-if set(old) - set(new) or set(new) - set(old) - {'motd', 'hl'}: bad.append('top-level keys changed')
+if set(old) - set(new) - {'preview'} or set(new) - set(old) - {'motd', 'hl', 'preview'}: bad.append('top-level keys changed')
 for x in new.get('motd', []):
     if not ({'url', 'len', 'date', 'expires'} <= set(x) <= {'url', 'len', 'date', 'expires', 'live'}) or not x['url'].startswith('https://www.bbc.co.uk/iplayer/episode/'): bad.append('bad Match of the Day entry')
+PV = re.compile(r"\b(won|win|wins|winner|beat|beats|defeat|defeated|lost|loss|comeback|thriller|upset|final score|scored|goal|goals|form|unbeaten|streak|points)\b", re.I)
+pv = new.get('preview', {})
+if not isinstance(pv, dict): bad.append('bad preview')
+else:
+    for k, v in pv.items():
+        if not re.fullmatch(r'[a-z0-9]+:\d+', k) or not isinstance(v, list) or not 1 <= len(v) <= 4 or any(not isinstance(x, str) or len(x) > 140 for x in v): bad.append('bad preview entry')
+        elif any(PV.search(x) for x in v): bad.append('result wording in a preview')
 keys = set().union(*[set(f) for f in old['fixtures']]) | {'ext', 'big', 'tv', 'hype'}
 oldf = {f['id']: f for f in old['fixtures']}; newf = {f['id']: f for f in new['fixtures']}
 if any(oldf[i]['state'] != 'pre' for i in set(oldf) - set(newf)): bad.append('a played game was removed')  # moved or cancelled upcoming games may go

@@ -17051,5 +17051,67 @@
     }
    }
   }
+ },
+ "preview": {
+  "epl:17": [
+   "⚽ Matchweek 17 kicks off Saturday 26 December.",
+   "🔥 Newcastle United (8th) v Manchester City (2nd), Saturday 8pm.",
+   "⭐ Also: Crystal Palace (18th) v Arsenal (1st), Sunday 7pm.",
+   "🏆 Arsenal lead the table."
+  ],
+  "epl:18": [
+   "⚽ Matchweek 18 kicks off Tuesday 29 December.",
+   "🔥 Aston Villa (7th) v Liverpool (4th), Wednesday 8:15pm.",
+   "⭐ Also: Everton (14th) v Manchester City (2nd), Tuesday 8:15pm.",
+   "📺 Highlights land after full time."
+  ],
+  "epl:19": [
+   "⚽ Matchweek 19 kicks off Friday 1 January.",
+   "🔥 Chelsea (10th) v Newcastle United (8th), Sunday 2pm.",
+   "⭐ Also: Manchester City (2nd) v Tottenham Hotspur (12th), Sunday 4:30pm.",
+   "📺 Highlights land after full time."
+  ],
+  "epl:20": [
+   "⚽ Matchweek 20 kicks off Tuesday 5 January.",
+   "🔥 Leeds United (5th) v Manchester City (2nd), a top five clash, Wednesday 8:15pm.",
+   "⭐ Also: Arsenal (1st) v Brentford (6th), Tuesday 7:30pm.",
+   "🏆 Arsenal lead the table."
+  ],
+  "laliga:18": [
+   "⚽ Matchday 18 kicks off Saturday 2 January.",
+   "🔥 Espanyol (10th) v Barcelona (1st), the Barcelona derby, Saturday 8pm.",
+   "⭐ Also: Rayo Vallecano (11th) v Atlético Madrid (3rd), a Madrid derby, Saturday 1pm.",
+   "🏆 Barcelona lead the table."
+  ],
+  "laliga:19": [
+   "⚽ Matchday 19 kicks off Friday 8 January.",
+   "🔥 Alavés (9th) v Real Sociedad (8th), Sunday 1pm.",
+   "⭐ Also: Osasuna (14th) v Barcelona (1st), Sunday 8pm.",
+   "🏆 Barcelona lead the table."
+  ],
+  "laliga:20": [
+   "⚽ Matchday 20 kicks off Sunday 10 January.",
+   "🔥 Atlético Madrid (3rd) v Real Sociedad (8th), Sunday 8pm.",
+   "⭐ Also: Barcelona (1st) v Elche (19th), Sunday 8pm.",
+   "🏆 Barcelona lead the table."
+  ],
+  "nba:11": [
+   "🏀 Week 11 kicks off Monday 28 December.",
+   "🔥 Memphis Grizzlies at Los Angeles Lakers, Monday 2am.",
+   "⭐ Also: Atlanta Hawks at San Antonio Spurs, Monday 12am.",
+   "📺 Highlights land after full time."
+  ],
+  "nfl:17": [
+   "🏈 Week 17 kicks off Friday 1 January.",
+   "🔥 New York Giants at Dallas Cowboys, a divisional rivalry, Sunday 6pm.",
+   "⭐ Also: Baltimore Ravens at Cincinnati Bengals, Friday 1:15am.",
+   "📺 Highlights land after full time."
+  ],
+  "nfl:18": [
+   "🏈 Week 18 kicks off Sunday 10 January.",
+   "🔥 Las Vegas Raiders at Kansas City Chiefs, a divisional rivalry, Sunday 5am.",
+   "⭐ Also: Philadelphia Eagles at New York Giants, a divisional rivalry, Sunday 5am.",
+   "📺 Highlights land after full time."
+  ]
  }
 }
