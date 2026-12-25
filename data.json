@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T03:23:00Z",
+ "updated": "2026-12-25T05:00:45Z",
  "sports": [
   {
    "key": "laliga",
@@ -6483,7 +6483,14 @@
     "Sky Sports NFL"
    ],
    "rating": 3,
-   "score": 7.7
+   "score": 7.7,
+   "ext": [
+    {
+     "src": "YouTube",
+     "url": "https://www.youtube.com/watch?v=RgYkDUNpU20",
+     "len": 884
+    }
+   ]
   },
   {
    "id": "nfl-2026-12-25-chicago-bears",
