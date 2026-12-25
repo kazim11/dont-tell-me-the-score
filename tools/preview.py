@@ -11,7 +11,6 @@ UK = zoneinfo.ZoneInfo('Europe/London')
 FOOT = {'laliga': 'esp.1', 'epl': 'eng.1', 'ucl': 'uefa.champions'}
 ICON = {'laliga': '⚽', 'epl': '⚽', 'ucl': '⚽', 'nba': '🏀', 'nfl': '🏈', 'f1': '🏎️'}
 LABEL = {'laliga': 'Matchday', 'epl': 'Matchweek', 'ucl': 'Matchday', 'nfl': 'Week', 'nba': 'Week'}
-HORIZON_DAYS = 21
 NBA_W0 = datetime.date(2026, 10, 19)
 VISITOR_FIRST = {'nba', 'nfl'}  # US style: the visiting team is named first
 DERBIES = {  # pairs of clubs, plus how to describe the game; kept by hand because ESPN does not label derbies
@@ -130,7 +129,7 @@ def football_like(sport, label, games, pos):
 
 def f1_lines(games):
     gp = games[0]['home']
-    m = re.match(r'Round (\d+) of (\d+)\. ([^.]+\.?[^.]*)\.', games[0].get('story', ''))
+    m = re.match(r'Round (\d+) of (\d+)\. ([^.]+)\.', games[0].get('story', ''))
     first = uk(min(g['ko'] for g in games))
     lines = [f"🏎️ {gp} weekend starts {day_long(first)}."]
     if m:
@@ -144,7 +143,6 @@ def f1_lines(games):
 
 def run(data):
     now = datetime.datetime.now(datetime.timezone.utc)
-    horizon = now + datetime.timedelta(days=HORIZON_DAYS)
     groups, started = {}, set()
     for f in data['fixtures']:
         if f['state'] != 'pre' and f['sport'] in ICON and f.get('ko') and wk_of(f) is not None:
@@ -156,11 +154,12 @@ def run(data):
         if w is not None:
             groups.setdefault((f['sport'], w), []).append(f)
     pos = {s: ranks(s) for s in FOOT}
-    out = {}
-    for (s, w), g in sorted(groups.items()):
+    out, seen = {}, {}
+    for (s, w), g in sorted(groups.items(), key=lambda kv: min(x['ko'] for x in kv[1])):
         t0 = datetime.datetime.fromisoformat(min(x['ko'] for x in g).replace('Z', '+00:00'))
-        if (s, w) in started or not now < t0 <= horizon:
+        if (s, w) in started or t0 <= now or seen.get(s, 0) >= 2:  # the next two matchdays of each sport, however far away
             continue
+        seen[s] = seen.get(s, 0) + 1
         if s == 'f1':
             out[f'{s}:{w}'] = f1_lines(g)
             continue
