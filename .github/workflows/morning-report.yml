@@ -1,0 +1,38 @@
+# Morning health check report: one GitHub issue a day (counts only, never teams, titles or results).
+# 07:30 UTC = 07:30 UK in winter, 08:30 in summer time. Yesterday's report issue is closed.
+name: Morning report
+
+on:
+  schedule:
+    - cron: '30 7 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+  actions: read
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build report
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/${{ github.repository }}/actions/runs?per_page=100" > runs.json
+          python3 -I tools/morning.py data.json runs.json
+      - name: Post report, close yesterday's
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create morning-report --color 0E8A16 --description "Daily health check" 2>/dev/null || true
+          for n in $(gh issue list --state open --label morning-report --json number --jq '.[].number'); do
+            gh issue close "$n" --comment "Superseded by today's report." >/dev/null
+          done
+          gh issue create --title "Morning report $(date -u +%-d\ %b\ %Y)" --label morning-report --body-file report.md
