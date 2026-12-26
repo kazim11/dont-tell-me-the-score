@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T06:00:43Z",
+ "updated": "2026-12-26T06:15:30Z",
  "sports": [
   {
    "key": "laliga",
@@ -853,7 +853,7 @@
    "season": "2026-27",
    "rating": 3,
    "story": "The Knicks visit Smoothie King Center. Records before tip-off: New Orleans 8-19 and New York 14-12. Head-to-head: First meeting of the season.",
-   "score": 7.9,
+   "score": 7.8,
    "vids": [
     {
      "id": "iPUSkpcsmYg",
@@ -1161,7 +1161,7 @@
    ],
    "vid": "8LjhGisRBDU",
    "rating": 2,
-   "score": 5.2
+   "score": 5.1
   },
   {
    "sport": "nba",
@@ -1207,7 +1207,7 @@
    ],
    "vid": "d4CnoPTCuuQ",
    "rating": 2,
-   "score": 5.7
+   "score": 5.6
   },
   {
    "sport": "nba",
@@ -1230,7 +1230,7 @@
    ],
    "vid": "k_BdNV96iy0",
    "rating": 4,
-   "score": 8.2
+   "score": 8.3
   },
   {
    "sport": "nba",
@@ -1276,7 +1276,7 @@
    ],
    "vid": "_FPzkUgGnHw",
    "rating": 3,
-   "score": 7.8
+   "score": 7.9
   },
   {
    "sport": "nba",
@@ -1299,7 +1299,7 @@
    ],
    "vid": "H4KvZtaFKVQ",
    "rating": 3,
-   "score": 7.6
+   "score": 7.7
   },
   {
    "id": "ucl-2026-12-08-viking-fk",
@@ -3654,7 +3654,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.6,
+   "score": 5.5,
    "ko": "2026-12-08T00:00:00Z"
   },
   {
@@ -3746,7 +3746,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.2,
+   "score": 7.1,
    "ko": "2026-12-09T00:00:00Z"
   },
   {
@@ -3838,7 +3838,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.7,
+   "score": 7.6,
    "ko": "2026-12-11T00:00:00Z"
   },
   {
@@ -4359,8 +4359,8 @@
      "pub": "2026-12-14T02:00:02Z"
     }
    ],
-   "rating": 3,
-   "score": 6.0,
+   "rating": 2,
+   "score": 5.9,
    "ko": "2026-12-13T23:00:00Z"
   },
   {
@@ -4452,7 +4452,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.3,
+   "score": 8.2,
    "ko": "2026-12-15T00:00:00Z"
   },
   {
@@ -4475,7 +4475,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.1,
+   "score": 5.0,
    "ko": "2026-12-15T00:00:00Z"
   },
   {
@@ -4659,7 +4659,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.1,
+   "score": 7.2,
    "ko": "2026-12-15T03:00:00Z"
   },
   {
@@ -4705,7 +4705,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.2,
+   "score": 6.1,
    "ko": "2026-12-16T04:00:00Z"
   },
   {
@@ -9156,7 +9156,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.4
+   "score": 6.5
   },
   {
    "id": "nba-2026-12-20-cleveland-cavaliers",
@@ -9225,7 +9225,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.9
+   "score": 5.8
   },
   {
    "id": "nba-2026-12-20-new-orleans-pelicans",
@@ -9317,7 +9317,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.8
+   "score": 5.7
   },
   {
    "id": "nba-2026-12-21-charlotte-hornets",
@@ -9363,7 +9363,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.4
+   "score": 5.3
   },
   {
    "id": "nba-2026-12-21-orlando-magic",
@@ -10117,7 +10117,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.5
+   "score": 6.4
   },
   {
    "id": "nba-2026-12-23-new-orleans-pelicans",
@@ -10140,7 +10140,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.5
+   "score": 5.4
   },
   {
    "id": "nba-2026-12-23-phoenix-suns",
@@ -10186,7 +10186,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.3
+   "score": 5.2
   },
   {
    "id": "nba-2026-12-23-sacramento-kings",
@@ -10232,7 +10232,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.1
+   "score": 6.0
   },
   {
    "sport": "nba",
@@ -15812,17 +15812,18 @@
    "home": "Golden State Warriors",
    "away": "Denver Nuggets",
    "comp": "NBA",
-   "state": "pre",
+   "state": "done",
    "vid": "",
    "season": "2026-27",
-   "story": "Denver Nuggets visit Chase Center.",
+   "story": "Denver Nuggets visit Golden State Warriors. Records before tip-off: Golden State Warriors 15-15 and Denver Nuggets 16-12. Head-to-head: Meeting number 3 this season.",
    "vids": [],
-   "hype": 68,
    "tv": [
     "Sky Sports Main Event",
     "Sky Sports Mix",
     "Sky Sports+"
-   ]
+   ],
+   "rating": 3,
+   "score": 6.2
   },
   {
    "id": "nba-2026-12-26-washington-wizards",
@@ -15852,7 +15853,7 @@
    "season": "2026-27",
    "story": "Charlotte Hornets visit State Farm Arena.",
    "vids": [],
-   "hype": 30
+   "hype": 32
   },
   {
    "id": "nba-2026-12-26-utah-jazz",
@@ -15912,7 +15913,7 @@
    "season": "2026-27",
    "story": "Detroit Pistons visit United Center.",
    "vids": [],
-   "hype": 46
+   "hype": 49
   },
   {
    "id": "nba-2026-12-26-dallas-mavericks",
@@ -15927,7 +15928,7 @@
    "season": "2026-27",
    "story": "Phoenix Suns visit American Airlines Center.",
    "vids": [],
-   "hype": 51
+   "hype": 55
   },
   {
    "id": "nba-2026-12-26-la-clippers",
@@ -15942,7 +15943,7 @@
    "season": "2026-27",
    "story": "Memphis Grizzlies visit Intuit Dome.",
    "vids": [],
-   "hype": 30
+   "hype": 32
   },
   {
    "id": "epl-2027-02-22-brighton-hove-albion",
@@ -15974,7 +15975,7 @@
    "season": "2026-27",
    "story": "Oklahoma City Thunder visit Toyota Center (Houston).",
    "vids": [],
-   "hype": 51
+   "hype": 55
   },
   {
    "id": "nba-2026-12-27-cleveland-cavaliers",
@@ -16004,7 +16005,7 @@
    "season": "2026-27",
    "story": "Charlotte Hornets visit Kaseya Center.",
    "vids": [],
-   "hype": 40
+   "hype": 43
   },
   {
    "id": "nba-2026-12-27-new-york-knicks",
@@ -16019,7 +16020,7 @@
    "season": "2026-27",
    "story": "Brooklyn Nets visit Madison Square Garden.",
    "vids": [],
-   "hype": 46
+   "hype": 49
   },
   {
    "id": "nba-2026-12-27-orlando-magic",
@@ -16064,7 +16065,7 @@
    "season": "2026-27",
    "story": "Portland Trail Blazers visit Little Caesars Arena.",
    "vids": [],
-   "hype": 30
+   "hype": 32
   },
   {
    "id": "nba-2026-12-27-san-antonio-spurs",
@@ -16079,7 +16080,7 @@
    "season": "2026-27",
    "story": "Atlanta Hawks visit Frost Bank Center.",
    "vids": [],
-   "hype": 80,
+   "hype": 79,
    "big": 1
   },
   {
@@ -16110,7 +16111,7 @@
    "season": "2026-27",
    "story": "Minnesota Timberwolves visit Chase Center.",
    "vids": [],
-   "hype": 58
+   "hype": 43
   },
   {
    "id": "nba-2026-12-27-la-clippers",
@@ -16125,7 +16126,7 @@
    "season": "2026-27",
    "story": "Philadelphia 76ers visit Intuit Dome.",
    "vids": [],
-   "hype": 30
+   "hype": 32
   },
   {
    "id": "nba-2026-12-27-los-angeles-lakers",
@@ -16140,7 +16141,7 @@
    "season": "2026-27",
    "story": "Memphis Grizzlies visit crypto.com Arena.",
    "vids": [],
-   "hype": 86,
+   "hype": 85,
    "big": 1
   },
   {
@@ -16171,7 +16172,7 @@
    "season": "2026-27",
    "story": "Cleveland Cavaliers visit TD Garden.",
    "vids": [],
-   "hype": 68,
+   "hype": 69,
    "tv": [
     "Sky Sports+"
    ]
@@ -16189,7 +16190,7 @@
    "season": "2026-27",
    "story": "Golden State Warriors visit Mortgage Matchup Center.",
    "vids": [],
-   "hype": 40
+   "hype": 24
   },
   {
    "id": "nba-2026-12-28-denver-nuggets",
