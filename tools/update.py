@@ -121,7 +121,8 @@ for _f in json.load(open(data))['fixtures']:  # second-source report: counts per
 print('sources per played game (none, one, two or more):', {k: tuple(v) for k, v in _c.items()})
 print('videos checked', len(flags), 'without a video', flags.count('NONE'), 'short only', flags.count('SHORT'))
 if not FAST or flipped['done'] or 'new games 0' not in nba_out.replace('NBA step skipped', 'new games 0'):
-    run(os.path.join(here, 'score.py'), data, '--write')
+    try: run(os.path.join(here, 'score.py'), data, '--write')
+    except SystemExit as e: print('rating step skipped, links are kept:', str(e)[:120])  # 26 Dec 2026: a network blip in this step must never throw away the videos already found
 if not FAST:
     try: print(run(os.path.join(here, 'tv.py'), data, '--write').strip())  # UK TV channels for upcoming Premier League games: counts only
     except BaseException as e: print('tv step skipped:', type(e).__name__)
