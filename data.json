@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T03:15:54Z",
+ "updated": "2026-12-26T03:22:23Z",
  "sports": [
   {
    "key": "laliga",
@@ -9010,7 +9010,10 @@
    "season": "2026",
    "week": 17,
    "story": "Philadelphia Eagles visit Levi's Stadium.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "Sky Sports NFL"
+   ]
   },
   {
    "id": "nfl-2027-01-04-green-bay-packers",
@@ -9025,7 +9028,11 @@
    "season": "2026",
    "week": 17,
    "story": "Houston Texans visit Lambeau Field.",
-   "vids": []
+   "vids": [],
+   "tv": [
+    "Sky Sports Main Event",
+    "Sky Sports NFL"
+   ]
   },
   {
    "id": "nba-2026-12-19-dallas-mavericks",
@@ -15759,9 +15766,6 @@
      "pub": "2026-12-26T00:46:08Z"
     }
    ],
-   "tv": [
-    "Sky Sports+"
-   ],
    "rating": 4,
    "score": 8.2
   },
@@ -17265,6 +17269,14 @@
    "nfl-2026-12-25-chicago-bears": [
     5,
     "NFL"
+   ],
+   "nba-2026-12-25-los-angeles-lakers": [
+    11,
+    "Gametime Highlights"
+   ],
+   "nfl-2026-12-25-denver-broncos": [
+    50,
+    "NFL"
    ]
   },
   "epl": {
@@ -17315,27 +17327,27 @@
    "min": 33,
    "p25": 19,
    "p75": 46,
-   "n": 132,
+   "n": 133,
    "src": {
     "Gametime Highlights": {
      "min": 33,
-     "n": 132
+     "n": 133
     }
    }
   },
   "nfl": {
    "min": 60,
-   "p25": 1,
-   "p75": 15,
-   "n": 3,
+   "p25": 5,
+   "p75": 50,
+   "n": 4,
    "src": {
     "NFL": {
-     "min": 5,
-     "n": 3
+     "min": 10,
+     "n": 4
     }
    },
    "est": true,
-   "med": 5
+   "med": 10
   },
   "ucl": {
    "min": 21,
