@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:03:20Z",
+ "updated": "2026-12-26T20:31:41Z",
  "sports": [
   {
    "key": "laliga",
@@ -16829,12 +16829,12 @@
    "season": "2026-27",
    "story": "Miami Heat visit American Airlines Center.",
    "vids": [],
+   "hype": 98,
+   "big": 1,
    "tv": [
     "Sky Sports Main Event",
     "Sky Sports+"
-   ],
-   "hype": 98,
-   "big": 1
+   ]
   },
   {
    "id": "nba-2026-12-29-memphis-grizzlies",
@@ -16909,12 +16909,12 @@
    "season": "2026-27",
    "story": "Houston Rockets visit crypto.com Arena.",
    "vids": [],
+   "hype": 98,
+   "big": 1,
    "tv": [
     "Sky Sports Main Event",
     "Sky Sports+"
-   ],
-   "hype": 98,
-   "big": 1
+   ]
   }
  ],
  "teams": {
