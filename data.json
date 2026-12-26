@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:15:28Z",
+ "updated": "2026-12-26T19:16:47Z",
  "sports": [
   {
    "key": "laliga",
@@ -4723,9 +4723,6 @@
    "num": 1,
    "story": "Leeds United visit Villa Park.",
    "vids": [],
-   "tv": [
-    "TNT Sports"
-   ],
    "rating": 2,
    "score": 5.6
   },
@@ -16331,12 +16328,12 @@
    "season": "2026-27",
    "story": "Miami Heat visit American Airlines Center.",
    "vids": [],
+   "hype": 98,
+   "big": 1,
    "tv": [
     "Sky Sports Main Event",
     "Sky Sports+"
-   ],
-   "hype": 98,
-   "big": 1
+   ]
   },
   {
    "id": "nba-2026-12-29-memphis-grizzlies",
@@ -16411,12 +16408,12 @@
    "season": "2026-27",
    "story": "Houston Rockets visit crypto.com Arena.",
    "vids": [],
+   "hype": 98,
+   "big": 1,
    "tv": [
     "Sky Sports Main Event",
     "Sky Sports+"
-   ],
-   "hype": 98,
-   "big": 1
+   ]
   }
  ],
  "teams": {
@@ -17496,17 +17493,33 @@
    "nfl-2026-12-25-seattle-seahawks": [
     10,
     "NFL"
+   ],
+   "epl-2026-12-26-everton": [
+    33,
+    "Sky Sports Premier League"
+   ],
+   "epl-2026-12-26-fulham": [
+    31,
+    "Sky Sports Premier League"
+   ],
+   "epl-2026-12-26-ipswich-town": [
+    27,
+    "Sky Sports Premier League"
+   ],
+   "epl-2026-12-26-tottenham-hotspur": [
+    24,
+    "Sky Sports Premier League"
    ]
   },
   "epl": {
    "min": 28,
    "p25": 24,
    "p75": 38,
-   "n": 40,
+   "n": 44,
    "src": {
     "Sky Sports Premier League": {
      "min": 28,
-     "n": 40
+     "n": 44
     }
    }
   },
