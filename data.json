@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T22:30:44Z",
+ "updated": "2026-12-26T22:45:24Z",
  "sports": [
   {
    "key": "laliga",
@@ -5138,7 +5138,14 @@
     }
    ],
    "rating": 2,
-   "score": 5.8
+   "score": 5.8,
+   "ext": [
+    {
+     "src": "BBC iPlayer",
+     "url": "https://www.bbc.co.uk/iplayer/episode/m0036fkm",
+     "len": 360
+    }
+   ]
   },
   {
    "id": "epl-2026-12-26-everton",
@@ -5175,7 +5182,14 @@
     }
    ],
    "rating": 1,
-   "score": 3.0
+   "score": 3.0,
+   "ext": [
+    {
+     "src": "BBC iPlayer",
+     "url": "https://www.bbc.co.uk/iplayer/episode/m0036q44",
+     "len": 360
+    }
+   ]
   },
   {
    "id": "epl-2026-12-26-fulham",
@@ -5212,7 +5226,14 @@
     }
    ],
    "rating": 2,
-   "score": 4.1
+   "score": 4.1,
+   "ext": [
+    {
+     "src": "BBC iPlayer",
+     "url": "https://www.bbc.co.uk/iplayer/episode/m0036q4c",
+     "len": 480
+    }
+   ]
   },
   {
    "id": "epl-2026-12-26-ipswich-town",
@@ -5249,7 +5270,14 @@
     }
    ],
    "rating": 1,
-   "score": 2.0
+   "score": 2.0,
+   "ext": [
+    {
+     "src": "BBC iPlayer",
+     "url": "https://www.bbc.co.uk/iplayer/episode/m0036q4g",
+     "len": 420
+    }
+   ]
   },
   {
    "id": "epl-2026-12-26-tottenham-hotspur",
@@ -5286,7 +5314,14 @@
     }
    ],
    "rating": 1,
-   "score": 3.7
+   "score": 3.7,
+   "ext": [
+    {
+     "src": "BBC iPlayer",
+     "url": "https://www.bbc.co.uk/iplayer/episode/m0036q7v",
+     "len": 300
+    }
+   ]
   },
   {
    "id": "epl-2026-12-26-hull-city",
@@ -5323,7 +5358,14 @@
     }
    ],
    "rating": 2,
-   "score": 4.6
+   "score": 4.6,
+   "ext": [
+    {
+     "src": "BBC iPlayer",
+     "url": "https://www.bbc.co.uk/iplayer/episode/m0036q89",
+     "len": 600
+    }
+   ]
   },
   {
    "id": "epl-2026-12-26-newcastle-united",
@@ -5334,12 +5376,22 @@
    "away": "Manchester City",
    "comp": "Premier League",
    "state": "done",
-   "vid": "",
+   "vid": "xUkbiy_4Iak",
    "season": "2026-27",
    "week": 17,
    "num": 7,
    "story": "Manchester City visit St. James' Park.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "xUkbiy_4Iak",
+     "src": "Sky Sports Premier League",
+     "len": 194,
+     "pub": "2026-12-26T22:30:28Z",
+     "no": [
+      "US"
+     ]
+    }
+   ],
    "tv": [
     "Sky Sports"
    ],
