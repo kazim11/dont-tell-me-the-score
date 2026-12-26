@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:30:51Z",
+ "updated": "2026-12-26T01:45:58Z",
  "sports": [
   {
    "key": "laliga",
@@ -6517,7 +6517,14 @@
    "story": "Buffalo Bills visit Empower Field at Mile High. Records before kick-off: Denver Broncos 11-3 and Buffalo Bills 12-2.",
    "vids": [],
    "rating": 5,
-   "score": 9.7
+   "score": 9.7,
+   "ext": [
+    {
+     "src": "YouTube",
+     "url": "https://www.youtube.com/watch?v=TXUpESg0_fE",
+     "len": 914
+    }
+   ]
   },
   {
    "id": "nfl-2026-12-25-seattle-seahawks",
