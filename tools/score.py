@@ -1,4 +1,4 @@
-"""Spoiler-free watch score. Prints only fixture id, stakes, drama, total and rating.
+"""Spoiler-free watch score. Prints only counts of games per level (no per-game figures).
 Usage: python3 -I score.py /mnt/project-files/app/data.json [--write]
 """
 import json, sys, re, os, datetime, urllib.request, unicodedata
@@ -57,6 +57,8 @@ def prestige(a, b):
     elif 20 in (ta, tb) and 8 in (ta, tb): p += 10
     return p
 
+SEASON_START = {"laliga": "2026-08-01", "epl": "2026-08-01", "ucl": "2026-09-01"}  # first day to replay for pre-kick-off tables
+NBA_START = "2026-10-15"
 LEAGUE = {"laliga": ("esp.1", LALIGA_DERBIES), "epl": ("eng.1", EPL_DERBIES), "ucl": ("uefa.champions", [])}
 
 NBA_RIVALS = [
@@ -79,7 +81,75 @@ def league_table(code):
         out[e["team"]["id"]] = int(st.get("rank") or 0)
     return out
 
-def soccer_score(comp, table, sport):
+# ---------- table-gap upset (ranking known before kick-off) ----------
+# A side far above its opponent in the table before kick-off that fails to win raises the drama.
+# The size grows with the gap and fades in over the first games of a season, when tables mean little.
+def upset_bonus(gap_frac, played, higher_won, higher_lost, loss_pts=70, draw_pts=35, floor=0.25):
+    """gap_frac: 0-1 size of the table gap before kick-off. Returns extra drama points (0 when the higher side won)."""
+    if higher_won or gap_frac < floor: return 0
+    w = min(1.0, played / 10)
+    return (loss_pts if higher_lost else draw_pts) * gap_frac * w
+
+def replay_soccer(code, start, end):
+    """Table state just before each finished game, rebuilt from earlier games in the season (nothing is saved).
+    Returns {event id: (rank home, rank away, games home, games away, teams ranked)}."""
+    from concurrent.futures import ThreadPoolExecutor
+    d0, d1 = datetime.date.fromisoformat(start), datetime.date.fromisoformat(end)
+    days = [(d0 + datetime.timedelta(n)).strftime("%Y%m%d") for n in range((d1 - d0).days + 1)]
+    def day(x):
+        for _ in range(3):
+            try: return get(f"{API}/soccer/{code}/scoreboard?dates={x}").get("events", [])
+            except Exception: pass
+        return []
+    with ThreadPoolExecutor(8) as ex: evs = [e for r in ex.map(day, days) for e in r]
+    seen, uniq = set(), []
+    for e in sorted(evs, key=lambda e: e["date"]):
+        if e["id"] not in seen: seen.add(e["id"]); uniq.append(e)
+    pts, gp, gd = defaultdict(int), defaultdict(int), defaultdict(int)
+    out = {}
+    def rank():
+        order = sorted(gp, key=lambda t: (-pts[t] / gp[t], -gd[t] / gp[t]))
+        return {t: i + 1 for i, t in enumerate(order)}
+    for e in uniq:
+        comp = e["competitions"][0]; cs = comp["competitors"]
+        if len(cs) != 2 or not e["status"]["type"].get("completed"): continue
+        h, a = sorted(cs, key=lambda c: c["homeAway"] != "home")
+        hid, aid = h["team"]["id"], a["team"]["id"]
+        r = rank()
+        out[e["id"]] = (r.get(hid), r.get(aid), gp[hid], gp[aid], len(r))
+        try: sh, sa = int(h["score"]), int(a["score"])
+        except (KeyError, ValueError): continue
+        for t, f, ag in ((hid, sh, sa), (aid, sa, sh)):
+            gp[t] += 1; gd[t] += f - ag
+            pts[t] += 3 if f > ag else 1 if f == ag else 0
+    return out
+
+def replay_nba(start, end):
+    """Win share of both sides just before each finished game, rebuilt from earlier games (nothing is saved).
+    Returns {event id: (share home, share away, games home, games away)}."""
+    from concurrent.futures import ThreadPoolExecutor
+    d0, d1 = datetime.date.fromisoformat(start), datetime.date.fromisoformat(end)
+    days = [(d0 + datetime.timedelta(n)).strftime("%Y%m%d") for n in range((d1 - d0).days + 1)]
+    def day(x):
+        for _ in range(3):
+            try: return get(f"{API}/basketball/nba/scoreboard?dates={x}").get("events", [])
+            except Exception: pass
+        return []
+    with ThreadPoolExecutor(8) as ex: evs = [e for r in ex.map(day, days) for e in r]
+    w, g, out, seen = defaultdict(int), defaultdict(int), {}, set()
+    for e in sorted(evs, key=lambda e: e["date"]):
+        if e["id"] in seen or not e["status"]["type"].get("completed"): continue
+        seen.add(e["id"])
+        cs = e["competitions"][0]["competitors"]
+        if len(cs) != 2: continue
+        h, a = sorted(cs, key=lambda c: c["homeAway"] != "home")
+        hid, aid = h["team"]["id"], a["team"]["id"]
+        out[e["id"]] = (w[hid] / g[hid] if g[hid] else .5, w[aid] / g[aid] if g[aid] else .5, g[hid], g[aid])
+        for c in (h, a):
+            t = c["team"]["id"]; g[t] += 1; w[t] += 1 if c.get("winner") else 0
+    return out
+
+def soccer_score(comp, table, sport, snap=None):
     h, a = sorted(comp["competitors"], key=lambda c: c["homeAway"] != "home")
     hs, as_ = team_slug(h["team"]), team_slug(a["team"])
     rh, ra = table.get(h["id"], 10), table.get(a["id"], 10)
@@ -132,13 +202,20 @@ def soccer_score(comp, table, sport):
     if margin >= 4: dr -= 8
     if min(g[h['id']], g[a['id']]) >= 1 and total >= 3: dr += 8  # both sides scoring
     if total == 0: dr -= 10
-    # underdog (ranked 6+ places lower) avoided defeat
+    # upset: a side far above the other in the table before kick-off draws or loses
     hw = h.get("winner"); aw = a.get("winner")
-    if (rh - ra >= 6 and not aw) or (ra - rh >= 6 and not hw): dr += 15
+    if snap and snap[0] and snap[1]:
+        rh0, ra0, gh, ga, nt = snap
+        if sport != "ucl" or max(gh, ga) <= 8:
+            hi_is_home = rh0 < ra0
+            hi_won = hw if hi_is_home else aw
+            lo_won = aw if hi_is_home else hw
+            gap = abs(rh0 - ra0) / max(nt - 1, 1)
+            dr += upset_bonus(gap, min(gh, ga), hi_won, bool(lo_won), floor=0.25 if sport != "ucl" else 0.3)
     return st, max(0, dr)
 
 # ---------- NBA ----------
-def nba_score(ev, stakes_only=False):
+def nba_score(ev, stakes_only=False, snap=None):
     comp = ev["competitions"][0]
     h, a = sorted(comp["competitors"], key=lambda c: c["homeAway"] != "home")
     hs, as_ = team_slug(h["team"]), team_slug(a["team"])
@@ -199,6 +276,11 @@ def nba_score(ev, stakes_only=False):
     dr += 20 if winner_def >= 15 else 10 if winner_def >= 10 else 0
     if top_pts >= 40: dr += 10
     if margin > 20: dr -= 15
+    if snap:
+        ph0, gh0, pa0, ga0 = snap
+        diff = abs(ph0 - pa0)
+        hi_won = (fh > fa) == (ph0 >= pa0)
+        dr += upset_bonus(diff, min(gh0, ga0), hi_won, not hi_won, loss_pts=40, draw_pts=0, floor=0.35)
     return st, max(0, dr)
 
 # ---------- NFL ----------
@@ -258,6 +340,11 @@ def nfl_score(ev, rec, wk=None):
     dr += 20 if comeback >= 14 else 10 if comeback >= 10 else 0
     dr += 10 if total >= 60 else 5 if total >= 50 else 0
     if margin >= 24: dr -= 15
+    # upset: the side with the clearly better record before the week loses (needs a few games played)
+    played = lambda c: sum(int(x) for x in (rec.get(c["team"]["displayName"]) or "0-0").split("-"))
+    if abs(ph - pa) >= .2 and wk <= 18 and min(played(h), played(a)) >= 3:
+        hi_won = (hf > af) == (ph > pa)
+        dr += upset_bonus(abs(ph - pa), min(played(h), played(a)), hi_won, not hi_won and hf != af, loss_pts=50, draw_pts=0, floor=0.2)
     return st, max(0, dr)
 
 # Five levels: 5 💎 Don't miss (9.0-10), 4 🔥 Must watch (8.0-8.9), 3 🍿 Worth a watch (6.0-7.9),
@@ -295,6 +382,9 @@ def main():
         lal = [f for f in done if f["sport"] == sport]
         if not lal: continue
         table = league_table(code)
+        dmax = max(f["date"] for f in lal)
+        try: snaps = replay_soccer(code, SEASON_START[sport], dmax)
+        except Exception: snaps = {}
         for date in sorted({f["date"] for f in lal}):
             sb = get(f"{API}/soccer/{code}/scoreboard?dates={date.replace('-', '')}")
             for ev in sb.get("events", []):
@@ -302,15 +392,17 @@ def main():
                 h = next(c for c in comp["competitors"] if c["homeAway"] == "home")
                 fid = f"{sport}-{date}-{team_slug(h['team'])}"
                 if any(f["id"] == fid for f in lal):
-                    res[fid] = soccer_score(comp, table, sport)
+                    res[fid] = soccer_score(comp, table, sport, snaps.get(ev['id']))
     nba = [f for f in done if f["sport"] == "nba"]
+    try: nsnaps = replay_nba(NBA_START, max(f["date"] for f in nba)) if nba else {}
+    except Exception: nsnaps = {}
     for date in sorted({f["date"] for f in nba}):
         sb = get(f"{API}/basketball/nba/scoreboard?dates={date.replace('-', '')}")
         for ev in sb.get("events", []):
             h = next(c for c in ev["competitions"][0]["competitors"] if c["homeAway"] == "home")
             fid = f"nba-{date}-{team_slug(h['team'])}"
             if any(f["id"] == fid for f in nba):
-                res[fid] = nba_score(ev)
+                res[fid] = nba_score(ev, snap=nsnaps.get(ev['id']))
     nfl = [f for f in done if f["sport"] == "nfl"]
     if nfl:
         sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import nfl as N
@@ -328,11 +420,12 @@ def main():
         pct = lambda d: 100.0 * (sum(1 for x in ds if x < d) + .5 * sum(1 for x in ds if x == d)) / len(ds)
         items = [(fid, .4 * s + .6 * pct(d), s) for fid, (s, d) in lg.items()]
         ratings.update(band(items))
+    counts = defaultdict(int)
     for f in done:
         r, sc = ratings.get(f["id"], (None, None))
-        s, d = res.get(f["id"], (None, None))
-        print(f"{f['id']:45s} stakes={s} drama={d} rating={r} score={sc}")
+        counts[r] += 1
         if write and r: f["rating"] = r; f["score"] = sc
+    print("rated games by level:", dict(sorted(counts.items(), key=lambda kv: str(kv[0]))))  # counts only, no per-game figures
     if write:
         json.dump(data, open(path, "w"), ensure_ascii=False, indent=1)
         print("written")
