@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T14:00:24Z",
+ "updated": "2026-12-26T14:13:18Z",
  "sports": [
   {
    "key": "laliga",
@@ -15798,9 +15798,6 @@
      "pub": "2026-12-26T04:04:53Z"
     }
    ],
-   "tv": [
-    "Sky Sports+"
-   ],
    "rating": 5,
    "score": 9.4
   },
@@ -15824,11 +15821,6 @@
      "pub": "2026-12-26T06:07:15Z"
     }
    ],
-   "tv": [
-    "Sky Sports Main Event",
-    "Sky Sports Mix",
-    "Sky Sports+"
-   ],
    "rating": 3,
    "score": 6.2
   },
@@ -15845,7 +15837,7 @@
    "season": "2026-27",
    "story": "Portland Trail Blazers visit Capital One Arena.",
    "vids": [],
-   "hype": 9
+   "hype": 10
   },
   {
    "id": "nba-2026-12-26-atlanta-hawks",
@@ -15875,7 +15867,7 @@
    "season": "2026-27",
    "story": "Indiana Pacers visit Delta Center.",
    "vids": [],
-   "hype": 9
+   "hype": 10
   },
   {
    "id": "nba-2026-12-26-brooklyn-nets",
@@ -15890,7 +15882,7 @@
    "season": "2026-27",
    "story": "New Orleans Pelicans visit Barclays Center.",
    "vids": [],
-   "hype": 9
+   "hype": 10
   },
   {
    "id": "nba-2026-12-26-orlando-magic",
@@ -15905,7 +15897,7 @@
    "season": "2026-27",
    "story": "Toronto Raptors visit Kia Center.",
    "vids": [],
-   "hype": 9
+   "hype": 10
   },
   {
    "id": "nba-2026-12-26-chicago-bulls",
@@ -15935,7 +15927,7 @@
    "season": "2026-27",
    "story": "Phoenix Suns visit American Airlines Center.",
    "vids": [],
-   "hype": 55
+   "hype": 53
   },
   {
    "id": "nba-2026-12-26-la-clippers",
@@ -15982,7 +15974,7 @@
    "season": "2026-27",
    "story": "Oklahoma City Thunder visit Toyota Center (Houston).",
    "vids": [],
-   "hype": 55
+   "hype": 53
   },
   {
    "id": "nba-2026-12-27-cleveland-cavaliers",
@@ -15997,7 +15989,7 @@
    "season": "2026-27",
    "story": "Washington Wizards visit Rocket Arena.",
    "vids": [],
-   "hype": 9
+   "hype": 10
   },
   {
    "id": "nba-2026-12-27-miami-heat",
@@ -16042,7 +16034,7 @@
    "season": "2026-27",
    "story": "Milwaukee Bucks visit Kia Center.",
    "vids": [],
-   "hype": 9
+   "hype": 10
   },
   {
    "id": "nba-2026-12-27-sacramento-kings",
@@ -16057,7 +16049,7 @@
    "season": "2026-27",
    "story": "Utah Jazz visit Golden 1 Center.",
    "vids": [],
-   "hype": 9
+   "hype": 10
   },
   {
    "id": "nba-2026-12-27-detroit-pistons",
@@ -16087,7 +16079,7 @@
    "season": "2026-27",
    "story": "Atlanta Hawks visit Frost Bank Center.",
    "vids": [],
-   "hype": 79,
+   "hype": 76,
    "big": 1
   },
   {
@@ -16103,7 +16095,7 @@
    "season": "2026-27",
    "story": "Indiana Pacers visit Ball Arena.",
    "vids": [],
-   "hype": 9
+   "hype": 10
   },
   {
    "id": "nba-2026-12-27-golden-state-warriors",
@@ -16148,7 +16140,7 @@
    "season": "2026-27",
    "story": "Memphis Grizzlies visit crypto.com Arena.",
    "vids": [],
-   "hype": 85,
+   "hype": 83,
    "big": 1
   },
   {
@@ -16164,7 +16156,7 @@
    "season": "2026-27",
    "story": "New Orleans Pelicans visit Scotiabank Arena.",
    "vids": [],
-   "hype": 9
+   "hype": 10
   },
   {
    "id": "nba-2026-12-28-boston-celtics",
@@ -16179,7 +16171,7 @@
    "season": "2026-27",
    "story": "Cleveland Cavaliers visit TD Garden.",
    "vids": [],
-   "hype": 69,
+   "hype": 67,
    "tv": [
     "Sky Sports+"
    ]
@@ -16212,8 +16204,7 @@
    "season": "2026-27",
    "story": "Minnesota Timberwolves visit Ball Arena.",
    "vids": [],
-   "hype": 75,
-   "big": 1,
+   "hype": 72,
    "tv": [
     "Sky Sports+",
     "Sky Sports Main Event"
@@ -16235,6 +16226,166 @@
    "story": "Getafe visit Estadio Martínez Valero.",
    "vids": [],
    "hype": 27
+  },
+  {
+   "id": "nfl-2027-01-16-tbd",
+   "sport": "nfl",
+   "date": "2027-01-16",
+   "ko": "2027-01-16T05:00:00Z",
+   "home": "TBD",
+   "away": "TBD",
+   "comp": "NFL",
+   "state": "pre",
+   "vid": "",
+   "season": "2026",
+   "week": 19,
+   "story": "TBD visit TBD.",
+   "vids": []
+  },
+  {
+   "id": "nba-2026-12-29-atlanta-hawks",
+   "sport": "nba",
+   "date": "2026-12-29",
+   "ko": "2026-12-30T00:00:00Z",
+   "home": "Atlanta Hawks",
+   "away": "Chicago Bulls",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "Chicago Bulls visit State Farm Arena.",
+   "vids": [],
+   "hype": 43
+  },
+  {
+   "id": "nba-2026-12-29-charlotte-hornets",
+   "sport": "nba",
+   "date": "2026-12-29",
+   "ko": "2026-12-30T00:00:00Z",
+   "home": "Charlotte Hornets",
+   "away": "Orlando Magic",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "Orlando Magic visit Spectrum Center.",
+   "vids": [],
+   "hype": 10
+  },
+  {
+   "id": "nba-2026-12-29-indiana-pacers",
+   "sport": "nba",
+   "date": "2026-12-29",
+   "ko": "2026-12-30T00:00:00Z",
+   "home": "Indiana Pacers",
+   "away": "LA Clippers",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "LA Clippers visit Gainbridge Fieldhouse.",
+   "vids": [],
+   "hype": 10
+  },
+  {
+   "id": "nba-2026-12-29-dallas-mavericks",
+   "sport": "nba",
+   "date": "2026-12-29",
+   "ko": "2026-12-30T01:00:00Z",
+   "home": "Dallas Mavericks",
+   "away": "Miami Heat",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "Miami Heat visit American Airlines Center.",
+   "vids": [],
+   "tv": [
+    "Sky Sports Main Event",
+    "Sky Sports+"
+   ],
+   "hype": 98,
+   "big": 1
+  },
+  {
+   "id": "nba-2026-12-29-memphis-grizzlies",
+   "sport": "nba",
+   "date": "2026-12-29",
+   "ko": "2026-12-30T01:00:00Z",
+   "home": "Memphis Grizzlies",
+   "away": "San Antonio Spurs",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "San Antonio Spurs visit FedExForum.",
+   "vids": [],
+   "hype": 76
+  },
+  {
+   "id": "nba-2026-12-29-oklahoma-city-thunder",
+   "sport": "nba",
+   "date": "2026-12-29",
+   "ko": "2026-12-30T01:00:00Z",
+   "home": "Oklahoma City Thunder",
+   "away": "Milwaukee Bucks",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "Milwaukee Bucks visit Paycom Center.",
+   "vids": [],
+   "hype": 10
+  },
+  {
+   "id": "nba-2026-12-29-portland-trail-blazers",
+   "sport": "nba",
+   "date": "2026-12-29",
+   "ko": "2026-12-30T03:00:00Z",
+   "home": "Portland Trail Blazers",
+   "away": "Brooklyn Nets",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "Brooklyn Nets visit Moda Center.",
+   "vids": [],
+   "hype": 10
+  },
+  {
+   "id": "nba-2026-12-29-sacramento-kings",
+   "sport": "nba",
+   "date": "2026-12-29",
+   "ko": "2026-12-30T03:00:00Z",
+   "home": "Sacramento Kings",
+   "away": "Philadelphia 76ers",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "Philadelphia 76ers visit Golden 1 Center.",
+   "vids": [],
+   "hype": 32
+  },
+  {
+   "id": "nba-2026-12-29-los-angeles-lakers",
+   "sport": "nba",
+   "date": "2026-12-29",
+   "ko": "2026-12-30T03:30:00Z",
+   "home": "Los Angeles Lakers",
+   "away": "Houston Rockets",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "Houston Rockets visit crypto.com Arena.",
+   "vids": [],
+   "tv": [
+    "Sky Sports Main Event",
+    "Sky Sports+"
+   ],
+   "hype": 98,
+   "big": 1
   }
  ],
  "teams": {
@@ -17302,6 +17453,18 @@
    "nfl-2026-12-25-denver-broncos": [
     50,
     "NFL"
+   ],
+   "nba-2026-12-25-minnesota-timberwolves": [
+    30,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-25-golden-state-warriors": [
+    2,
+    "Gametime Highlights"
+   ],
+   "nfl-2026-12-25-seattle-seahawks": [
+    10,
+    "NFL"
    ]
   },
   "epl": {
@@ -17349,26 +17512,26 @@
    }
   },
   "nba": {
-   "min": 33,
-   "p25": 19,
+   "min": 32,
+   "p25": 18,
    "p75": 46,
-   "n": 133,
+   "n": 135,
    "src": {
     "Gametime Highlights": {
-     "min": 33,
-     "n": 133
+     "min": 32,
+     "n": 135
     }
    }
   },
   "nfl": {
    "min": 60,
    "p25": 5,
-   "p75": 50,
-   "n": 4,
+   "p75": 15,
+   "n": 5,
    "src": {
     "NFL": {
      "min": 10,
-     "n": 4
+     "n": 5
     }
    },
    "est": true,
@@ -17390,8 +17553,8 @@
  "preview": {
   "nba:11": [
    "🏀 Week 11 starts Monday 28 December.",
-   "🔥 Memphis Grizzlies at Los Angeles Lakers, Monday 2am.",
-   "⭐ Also: Atlanta Hawks at San Antonio Spurs, Monday 12am.",
+   "🔥 Miami Heat at Dallas Mavericks, Wednesday 1am.",
+   "⭐ Also: Houston Rockets at Los Angeles Lakers, Wednesday 3:30am.",
    "📺 Highlights land after full time."
   ],
   "epl:18": [
