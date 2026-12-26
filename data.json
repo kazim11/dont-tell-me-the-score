@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:15:25Z",
+ "updated": "2026-12-26T21:30:27Z",
  "sports": [
   {
    "key": "laliga",
@@ -16364,10 +16364,17 @@
    "away": "Portland Trail Blazers",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "se71tov2s6o",
    "season": "2026-27",
    "story": "Portland Trail Blazers visit Capital One Arena.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "se71tov2s6o",
+     "src": "Gametime Highlights",
+     "len": 587,
+     "pub": "2026-12-26T21:23:12Z"
+    }
+   ],
    "rating": 2,
    "score": 4.3
   },
