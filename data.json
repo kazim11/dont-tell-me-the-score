@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T23:30:41Z",
+ "updated": "2026-12-26T23:45:22Z",
  "sports": [
   {
    "key": "laliga",
@@ -16457,10 +16457,17 @@
    "away": "Charlotte Hornets",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "dWZwIlVuVrI",
    "season": "2026-27",
    "story": "Charlotte Hornets visit State Farm Arena.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "dWZwIlVuVrI",
+     "src": "Gametime Highlights",
+     "len": 593,
+     "pub": "2026-12-26T23:42:11Z"
+    }
+   ],
    "rating": 3,
    "score": 7.4
   },
