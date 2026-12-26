@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T12:15:21Z",
+ "updated": "2026-12-26T14:00:24Z",
  "sports": [
   {
    "key": "laliga",
@@ -17388,12 +17388,6 @@
   }
  },
  "preview": {
-  "epl:17": [
-   "⚽ Matchweek 17 starts Saturday 26 December.",
-   "🔥 Newcastle United (8th) v Manchester City (2nd), Saturday 8pm.",
-   "⭐ Also: Crystal Palace (18th) v Arsenal (1st), Sunday 7pm.",
-   "🏆 Arsenal lead the table."
-  ],
   "nba:11": [
    "🏀 Week 11 starts Monday 28 December.",
    "🔥 Memphis Grizzlies at Los Angeles Lakers, Monday 2am.",
@@ -17410,6 +17404,12 @@
    "🏈 Week 17 starts Friday 1 January.",
    "🔥 New York Giants at Dallas Cowboys, a divisional rivalry, Sunday 6pm.",
    "⭐ Also: Baltimore Ravens at Cincinnati Bengals, Friday 1:15am.",
+   "📺 Highlights land after full time."
+  ],
+  "epl:19": [
+   "⚽ Matchweek 19 starts Friday 1 January.",
+   "🔥 Chelsea (10th) v Newcastle United (8th), Sunday 2pm.",
+   "⭐ Also: Manchester City (2nd) v Tottenham Hotspur (12th), Sunday 4:30pm.",
    "📺 Highlights land after full time."
   ],
   "laliga:18": [
