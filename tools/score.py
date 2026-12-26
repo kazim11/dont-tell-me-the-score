@@ -84,11 +84,11 @@ def league_table(code):
 # ---------- table-gap upset (ranking known before kick-off) ----------
 # A side far above its opponent in the table before kick-off that fails to win raises the drama.
 # The size grows with the gap and fades in over the first games of a season, when tables mean little.
-def upset_bonus(gap_frac, played, higher_won, higher_lost, loss_pts=70, draw_pts=35, floor=0.25):
+def upset_bonus(gap_frac, played, higher_won, higher_lost, loss_pts=80, draw_pts=60, floor=0.15):
     """gap_frac: 0-1 size of the table gap before kick-off. Returns extra drama points (0 when the higher side won)."""
     if higher_won or gap_frac < floor: return 0
     w = min(1.0, played / 10)
-    return (loss_pts if higher_lost else draw_pts) * gap_frac * w
+    return min((loss_pts if higher_lost else draw_pts) * gap_frac ** .5 * w, 60)  # concave, so a mid-table gap still counts
 
 def replay_soccer(code, start, end):
     """Table state just before each finished game, rebuilt from earlier games in the season (nothing is saved).
@@ -211,7 +211,7 @@ def soccer_score(comp, table, sport, snap=None):
             hi_won = hw if hi_is_home else aw
             lo_won = aw if hi_is_home else hw
             gap = abs(rh0 - ra0) / max(nt - 1, 1)
-            dr += upset_bonus(gap, min(gh, ga), hi_won, bool(lo_won), floor=0.25 if sport != "ucl" else 0.3)
+            dr += upset_bonus(gap, min(gh, ga), hi_won, bool(lo_won), floor=0.15 if sport != "ucl" else 0.2)
     return st, max(0, dr)
 
 # ---------- NBA ----------
