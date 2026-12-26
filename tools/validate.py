@@ -31,6 +31,7 @@ for i, f in newf.items():
     if o is None or o.get('story') != f.get('story'):
         if WORDS.search(f.get('story', '')): bad.append('result wording in a story')
     if o and o['state'] == 'done' and f['state'] != 'done': bad.append('a finished game went back')
+    if o and any(o.get(k) for k in ('vid', 'vids', 'ext')) and not any(f.get(k) for k in ('vid', 'vids', 'ext')): bad.append('an existing highlight link was dropped')  # once linked, never removed (Kazim)
 M = 'January February March April May June July August September October November December'.split()
 for i, f in newf.items():  # a head-to-head line must not reach back to the game's own month: that meeting could be this game
     m = re.search(r'Most recent, ([A-Za-z]+) (\d{4})', f.get('story', ''))
