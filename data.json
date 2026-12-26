@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T04:15:41Z",
+ "updated": "2026-12-26T05:01:02Z",
  "sports": [
   {
    "key": "laliga",
@@ -6541,7 +6541,14 @@
    "story": "Los Angeles Rams visit Lumen Field. Records before kick-off: Seattle Seahawks 9-5 and Los Angeles Rams 8-6.",
    "vids": [],
    "rating": 3,
-   "score": 7.2
+   "score": 7.2,
+   "ext": [
+    {
+     "src": "YouTube",
+     "url": "https://www.youtube.com/watch?v=4S-OBlE3pSU",
+     "len": 910
+    }
+   ]
   },
   {
    "id": "nfl-2026-12-26-indianapolis-colts",
