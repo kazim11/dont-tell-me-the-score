@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T06:15:30Z",
+ "updated": "2026-12-26T06:30:29Z",
  "sports": [
   {
    "key": "laliga",
@@ -15813,10 +15813,17 @@
    "away": "Denver Nuggets",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "tuYbNHG8LTA",
    "season": "2026-27",
    "story": "Denver Nuggets visit Golden State Warriors. Records before tip-off: Golden State Warriors 15-15 and Denver Nuggets 16-12. Head-to-head: Meeting number 3 this season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "tuYbNHG8LTA",
+     "src": "Gametime Highlights",
+     "len": 596,
+     "pub": "2026-12-26T06:07:15Z"
+    }
+   ],
    "tv": [
     "Sky Sports Main Event",
     "Sky Sports Mix",
