@@ -115,6 +115,13 @@ try:  # BBC iPlayer links (Premier League). A change on the BBC page must never 
     print('Match of the Day episodes', len(dd['motd']))
 except BaseException as e:
     print('BBC step skipped:', type(e).__name__)
+try:  # when Match of the Day is on: times and channel only, from the BBC schedule
+    import bbc
+    dd = json.load(open(data)); dd['motd_next'] = bbc.schedule()
+    json.dump(dd, open(data, 'w'), ensure_ascii=False, indent=1)
+    print('Match of the Day airings coming up', len(dd['motd_next']))
+except BaseException as e:
+    print('BBC schedule step skipped:', type(e).__name__)
 _c = {}
 for _f in json.load(open(data))['fixtures']:  # second-source report: counts per league only, never titles or results
     if _f['state'] == 'done': _k = _c.setdefault(_f['sport'], [0, 0, 0]); _k[min(len({e['src'] for e in _f.get('vids') or []}), 2)] += 1
