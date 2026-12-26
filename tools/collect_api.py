@@ -38,10 +38,8 @@ except Exception: MANUAL = {}
 
 def load_pool(sport, depth=400):
     ids = []
-    skip = set(SRC[sport].get('only_playlist_ids', []))  # channels read through the playlist only
-    for cid in SRC[sport]['ids']:
-        if cid not in skip: ids += playlist_ids('UU' + cid[2:], depth)
-    if SRC[sport].get('playlist'): ids += playlist_ids(SRC[sport]['playlist'], depth)
+    for cid in SRC[sport]['ids']:  # Kazim 26 Dec: always read each channel's own uploads, never a playlist
+        ids += playlist_ids('UU' + cid[2:], depth)
     pool = details(list(dict.fromkeys(ids)))
     chids = set(SRC[sport]['ids'])
     return {i: v for i, v in pool.items() if v['chid'] in chids}
