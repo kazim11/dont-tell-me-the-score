@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T04:00:33Z",
+ "updated": "2026-12-26T04:15:41Z",
  "sports": [
   {
    "key": "laliga",
@@ -15778,10 +15778,17 @@
    "away": "Oklahoma City Thunder",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "rQqTppWgtF4",
    "season": "2026-27",
    "story": "Oklahoma City Thunder visit Minnesota Timberwolves. Records before tip-off: Minnesota Timberwolves 21-10 and Oklahoma City Thunder 16-14. Head-to-head: Second meeting of the season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "rQqTppWgtF4",
+     "src": "Gametime Highlights",
+     "len": 595,
+     "pub": "2026-12-26T04:04:53Z"
+    }
+   ],
    "tv": [
     "Sky Sports+"
    ],
