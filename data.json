@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T17:15:23Z",
+ "updated": "2026-12-26T17:30:33Z",
  "sports": [
   {
    "key": "laliga",
@@ -4738,12 +4738,19 @@
    "away": "Sunderland",
    "comp": "Premier League",
    "state": "done",
-   "vid": "",
+   "vid": "WXjk1bDDeCU",
    "season": "2026-27",
    "week": 17,
    "num": 2,
    "story": "Sunderland visit Hill Dickinson Stadium.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "WXjk1bDDeCU",
+     "src": "Sky Sports Premier League",
+     "len": 161,
+     "pub": "2026-12-26T17:27:42Z"
+    }
+   ],
    "rating": 1,
    "score": 3.0
   },
@@ -4756,12 +4763,19 @@
    "away": "Brighton & Hove Albion",
    "comp": "Premier League",
    "state": "done",
-   "vid": "",
+   "vid": "1f1d45PTihA",
    "season": "2026-27",
    "week": 17,
    "num": 3,
    "story": "Brighton & Hove Albion visit Craven Cottage.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "1f1d45PTihA",
+     "src": "Sky Sports Premier League",
+     "len": 191,
+     "pub": "2026-12-26T17:26:23Z"
+    }
+   ],
    "rating": 2,
    "score": 4.3
   },
@@ -4774,12 +4788,19 @@
    "away": "Brentford",
    "comp": "Premier League",
    "state": "done",
-   "vid": "",
+   "vid": "eBvTNBHJGuo",
    "season": "2026-27",
    "week": 17,
    "num": 4,
    "story": "Brentford visit Portman Road.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "eBvTNBHJGuo",
+     "src": "Sky Sports Premier League",
+     "len": 162,
+     "pub": "2026-12-26T17:21:38Z"
+    }
+   ],
    "rating": 1,
    "score": 2.0
   },
@@ -4792,12 +4813,19 @@
    "away": "AFC Bournemouth",
    "comp": "Premier League",
    "state": "done",
-   "vid": "",
+   "vid": "D0ZChP9mO3Y",
    "season": "2026-27",
    "week": 17,
    "num": 5,
    "story": "AFC Bournemouth visit Tottenham Hotspur Stadium.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "D0ZChP9mO3Y",
+     "src": "Sky Sports Premier League",
+     "len": 182,
+     "pub": "2026-12-26T17:19:19Z"
+    }
+   ],
    "rating": 1,
    "score": 3.7
   },
