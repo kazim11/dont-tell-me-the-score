@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:03:48Z",
+ "updated": "2026-12-26T23:33:44Z",
  "sports": [
   {
    "key": "laliga",
@@ -720,7 +720,7 @@
    "season": "2026-27",
    "rating": 3,
    "story": "Dallas head to Barclays Center. Records before tip-off: Brooklyn 9-16 and Dallas 14-10, in the thick of the West playoff race. Head-to-head: Season series Mavericks lead 1-0 before tip-off; Mavericks won the last meeting in November 2026.",
-   "score": 6.5,
+   "score": 6.4,
    "vids": [
     {
      "id": "3XkpDlJQ1XM",
@@ -788,7 +788,7 @@
    "season": "2026-27",
    "rating": 2,
    "story": "Phoenix visit Little Caesars Arena. Records before tip-off: Detroit 15-10, in the East playoff picture, and Phoenix 11-14. Head-to-head: First meeting of the season.",
-   "score": 4.5,
+   "score": 4.4,
    "vid": "nvci52pEHBE",
    "vids": [
     {
@@ -812,7 +812,7 @@
    "season": "2026-27",
    "rating": 1,
    "story": "Milwaukee visit Toyota Center. Records before tip-off: Houston 19-7, near the top of the West, and Milwaukee 5-22. Head-to-head: Season series Rockets lead 1-0 before tip-off; Rockets won the last meeting in October 2026.",
-   "score": 3.9,
+   "score": 3.8,
    "vids": [
     {
      "id": "oGLu2CEqmVA",
@@ -1028,7 +1028,7 @@
    ],
    "vid": "pNxjVaIrA14",
    "rating": 4,
-   "score": 8.5
+   "score": 8.6
   },
   {
    "sport": "nba",
@@ -1143,7 +1143,7 @@
    ],
    "vid": "DCHPn8s-uK8",
    "rating": 2,
-   "score": 4.6
+   "score": 4.5
   },
   {
    "sport": "nba",
@@ -1281,7 +1281,7 @@
    ],
    "vid": "k_BdNV96iy0",
    "rating": 4,
-   "score": 8.2
+   "score": 8.3
   },
   {
    "sport": "nba",
@@ -1350,7 +1350,7 @@
    ],
    "vid": "H4KvZtaFKVQ",
    "rating": 3,
-   "score": 7.5
+   "score": 7.6
   },
   {
    "id": "ucl-2026-12-08-viking-fk",
@@ -1904,7 +1904,7 @@
    "story": "Newcastle United visit Portman Road. Table: Ipswich Town are 17th on 12 points and Newcastle United are 12th on 19. Head-to-head: Last 5 meetings, Ipswich Town won 1, Newcastle United won 3, 1 draw. Most recent, April 2025: Newcastle United won.",
    "num": 2,
    "rating": 1,
-   "score": 2.7,
+   "score": 3.0,
    "vids": [
     {
      "id": "0DGSrNt-w14",
@@ -1941,7 +1941,7 @@
    "story": "Leeds United visit Anfield. Table: Liverpool are 3rd on 25 points and Leeds United are 5th on 23. Head-to-head: Last 5 meetings, Liverpool won 1, Leeds United won 2, 2 drawn. Most recent, August 2026: Leeds United won.",
    "num": 3,
    "rating": 2,
-   "score": 5.6,
+   "score": 5.3,
    "vids": [
     {
      "id": "HPXkPNdYqPU",
@@ -2064,7 +2064,7 @@
    "story": "Everton visit American Express Stadium. Table: Brighton & Hove Albion are 5th on 24 points and Everton are 13th on 18. Head-to-head: Last 5 meetings, Brighton & Hove Albion won 1, Everton won 2, 2 drawn. Most recent, January 2026: a draw.",
    "num": 6,
    "rating": 2,
-   "score": 4.7,
+   "score": 4.3,
    "vids": [
     {
      "id": "JfIOeL7mJnc",
@@ -2158,7 +2158,7 @@
    "story": "Aston Villa visit Coventry Building Society Arena. Table: Coventry City are 15th on 15 points and Aston Villa are 12th on 19. Head-to-head: One previous meeting, September 2026: Aston Villa won.",
    "num": 8,
    "rating": 3,
-   "score": 7.0,
+   "score": 7.1,
    "vids": [
     {
      "id": "ABDt8BrBzow",
@@ -2428,7 +2428,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.5,
+   "score": 5.6,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -2477,8 +2477,8 @@
      ]
     }
    ],
-   "rating": 2,
-   "score": 5.9,
+   "rating": 3,
+   "score": 6.1,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -2628,7 +2628,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.4,
+   "score": 4.6,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -2678,7 +2678,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.7,
+   "score": 6.8,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -2801,7 +2801,7 @@
    "week": 7,
    "story": "Atlético Madrid visit Aspmyra Stadion. Table: in the 36-team league phase, Bodo/Glimt are 28th on 7 points, outside the knockout places, and Atlético Madrid are 19th on 8, in the play-off places. Head-to-head: One previous meeting, January 2026: Bodo/Glimt won.",
    "num": 1,
-   "hype": 31,
+   "hype": 30,
    "tv": [
     "TNT Sports"
    ]
@@ -2858,7 +2858,7 @@
    "week": 7,
    "story": "Borussia Dortmund visit Villa Park. Table: in the 36-team league phase, Aston Villa are 10th on 10 points, in the play-off places, and Borussia Dortmund are 6th on 13, in the top eight, on course for the last 16. Head-to-head: One previous meeting, August 2024: Borussia Dortmund won.",
    "num": 4,
-   "hype": 56,
+   "hype": 55,
    "tv": [
     "TNT Sports"
    ]
@@ -2934,7 +2934,7 @@
    "week": 7,
    "story": "LASK Linz visit Santiago Bernabéu. Table: in the 36-team league phase, Real Madrid are 1st on 18 points, in the top eight, on course for the last 16, and LASK Linz are 22nd on 7, in the play-off places.",
    "num": 8,
-   "hype": 71,
+   "hype": 70,
    "tv": [
     "TNT Sports"
    ]
@@ -3029,7 +3029,7 @@
    "week": 7,
    "story": "Manchester City visit Stade Bollaert-Delelis. Table: in the 36-team league phase, Lens are 30th on 6 points, outside the knockout places, and Manchester City are 11th on 10, in the play-off places.",
    "num": 13,
-   "hype": 59,
+   "hype": 61,
    "tv": [
     "TNT Sports"
    ]
@@ -3145,7 +3145,7 @@
    "story": "Ipswich Town visit Coventry Building Society Arena. Table: Coventry City are 16th on 12 points and Ipswich Town are 15th on 12. Head-to-head: Last 5 meetings, Ipswich Town won 5. Most recent, December 2025: Ipswich Town won.",
    "num": 1,
    "rating": 2,
-   "score": 4.6,
+   "score": 4.7,
    "vids": [
     {
      "id": "JkUqJbGTTfA",
@@ -3173,7 +3173,7 @@
    "story": "Crystal Palace visit Stamford Bridge. This is a London derby. Table: Chelsea are 11th on 16 points and Crystal Palace are 20th on 7. Head-to-head: Last 5 meetings, Chelsea won 2, 3 drawn. Most recent, January 2026: Chelsea won.",
    "num": 2,
    "rating": 3,
-   "score": 7.5,
+   "score": 7.4,
    "vids": [
     {
      "id": "KiKsF7pZyp0",
@@ -3207,7 +3207,7 @@
    "story": "Nottingham Forest visit The MKM Stadium. Table: Hull City are 9th on 17 points and Nottingham Forest are 14th on 12. Head-to-head: Last 5 meetings, Hull City won 1, Nottingham Forest won 3, 1 draw. Most recent, May 2022: a draw.",
    "num": 3,
    "rating": 2,
-   "score": 4.3,
+   "score": 4.4,
    "vids": [
     {
      "id": "zyKFTdDde7o",
@@ -3241,7 +3241,7 @@
    "story": "Sunderland visit Anfield. Table: Liverpool are 4th on 22 points and Sunderland are 18th on 9. Head-to-head: Last 5 meetings, Liverpool won 3, 2 drawn. Most recent, July 2026: Liverpool won.",
    "num": 4,
    "rating": 3,
-   "score": 6.9,
+   "score": 7.0,
    "vids": [
     {
      "id": "hRdVoQOVDlg",
@@ -3268,8 +3268,8 @@
    "week": 13,
    "story": "Leeds United visit Etihad Stadium. Table: Manchester City are 2nd on 23 points and Leeds United are 7th on 20. Head-to-head: Last 5 meetings, Manchester City won 5. Most recent, February 2026: Manchester City won.",
    "num": 5,
-   "rating": 3,
-   "score": 6.1,
+   "rating": 2,
+   "score": 5.9,
    "vids": [
     {
      "id": "_SU3kzPwNQc",
@@ -3353,7 +3353,7 @@
    "story": "Arsenal visit Gtech Community Stadium. This is a London derby. Table: Brentford are 6th on 20 points and Arsenal are 1st on 29. Head-to-head: Last 5 meetings, Arsenal won 3, 2 drawn. Most recent, February 2026: a draw.",
    "num": 8,
    "rating": 3,
-   "score": 7.6,
+   "score": 7.5,
    "vids": [
     {
      "id": "l1sh5Wbc97U",
@@ -3527,7 +3527,7 @@
    "story": "Ipswich Town visit Elland Road. Table: Leeds United are 7th on 20 points and Ipswich Town are 17th on 12. Head-to-head: Last 5 meetings, Leeds United won 3, Ipswich Town won 2. Most recent, December 2023: Leeds United won.",
    "num": 4,
    "rating": 3,
-   "score": 6.6,
+   "score": 6.5,
    "vids": [
     {
      "id": "nx5jTxjOFgQ",
@@ -3583,7 +3583,7 @@
    "story": "Brighton & Hove Albion visit The City Ground. Table: Nottingham Forest are 15th on 13 points and Brighton & Hove Albion are 4th on 23. Head-to-head: Last 5 meetings, Nottingham Forest won 2, Brighton & Hove Albion won 2, 1 draw. Most recent, March 2026: Brighton & Hove Albion won.",
    "num": 6,
    "rating": 1,
-   "score": 3.0,
+   "score": 2.7,
    "vids": [
     {
      "id": "QmpnwaXovC4",
@@ -3617,7 +3617,7 @@
    "story": "Manchester City visit Gtech Community Stadium. Table: Brentford are 6th on 21 points and Manchester City are 2nd on 26. Head-to-head: Last 5 meetings, Manchester City won 4, 1 draw. Most recent, May 2026: Manchester City won.",
    "num": 7,
    "rating": 3,
-   "score": 7.3,
+   "score": 7.6,
    "vids": [
     {
      "id": "yhukQhrH0Qc",
@@ -3734,7 +3734,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.6,
+   "score": 8.7,
    "ko": "2026-12-04T00:30:00Z"
   },
   {
@@ -3757,7 +3757,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.4,
+   "score": 4.3,
    "ko": "2026-12-04T01:00:00Z"
   },
   {
@@ -3940,8 +3940,8 @@
      "pub": "2026-12-07T02:14:22Z"
     }
    ],
-   "rating": 2,
-   "score": 4.0,
+   "rating": 1,
+   "score": 3.9,
    "ko": "2026-12-06T23:00:00Z"
   },
   {
@@ -3987,7 +3987,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.0,
+   "score": 8.1,
    "ko": "2026-12-07T00:00:00Z"
   },
   {
@@ -4010,7 +4010,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.7,
+   "score": 7.8,
    "ko": "2026-12-07T00:00:00Z"
   },
   {
@@ -4125,7 +4125,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.8,
+   "score": 7.9,
    "ko": "2026-12-08T01:00:00Z"
   },
   {
@@ -4285,8 +4285,8 @@
      "pub": "2026-12-11T04:26:18Z"
     }
    ],
-   "rating": 3,
-   "score": 7.9,
+   "rating": 4,
+   "score": 8.0,
    "ko": "2026-12-11T00:30:00Z"
   },
   {
@@ -4309,7 +4309,7 @@
     }
    ],
    "rating": 1,
-   "score": 3.0,
+   "score": 2.9,
    "ko": "2026-12-11T00:30:00Z"
   },
   {
@@ -4332,7 +4332,7 @@
     }
    ],
    "rating": 1,
-   "score": 3.2,
+   "score": 3.1,
    "ko": "2026-12-11T01:00:00Z"
   },
   {
@@ -4378,7 +4378,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.2,
+   "score": 4.1,
    "ko": "2026-12-11T02:00:00Z"
   },
   {
@@ -4401,7 +4401,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.1,
+   "score": 4.0,
    "ko": "2026-12-11T03:00:00Z"
   },
   {
@@ -4486,7 +4486,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.4,
+   "score": 7.5,
    "ko": "2026-12-12T01:00:00Z"
   },
   {
@@ -4532,7 +4532,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.9,
+   "score": 7.0,
    "ko": "2026-12-13T00:00:00Z"
   },
   {
@@ -4555,7 +4555,7 @@
     }
    ],
    "rating": 1,
-   "score": 3.7,
+   "score": 3.6,
    "ko": "2026-12-13T00:30:00Z"
   },
   {
@@ -4624,7 +4624,7 @@
     }
    ],
    "rating": 1,
-   "score": 2.7,
+   "score": 2.6,
    "ko": "2026-12-13T02:00:00Z"
   },
   {
@@ -4670,7 +4670,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.7,
+   "score": 8.6,
    "ko": "2026-12-13T03:00:00Z"
   },
   {
@@ -4739,7 +4739,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.2,
+   "score": 5.1,
    "ko": "2026-12-13T22:00:00Z"
   },
   {
@@ -4831,7 +4831,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.1,
+   "score": 5.0,
    "ko": "2026-12-15T00:00:00Z"
   },
   {
@@ -4854,7 +4854,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.1,
+   "score": 8.2,
    "ko": "2026-12-15T00:00:00Z"
   },
   {
@@ -4900,7 +4900,7 @@
     }
    ],
    "rating": 1,
-   "score": 2.9,
+   "score": 2.8,
    "ko": "2026-12-15T00:30:00Z"
   },
   {
@@ -4946,7 +4946,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.3,
+   "score": 4.2,
    "ko": "2026-12-15T01:00:00Z"
   },
   {
@@ -5061,7 +5061,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.3,
+   "score": 7.4,
    "ko": "2026-12-15T03:00:00Z"
   },
   {
@@ -5145,7 +5145,14 @@
     }
    ],
    "rating": 2,
-   "score": 5.3
+   "score": 5.2,
+   "ext": [
+    {
+     "src": "BBC iPlayer",
+     "url": "https://www.bbc.co.uk/iplayer/episode/m0036fkm",
+     "len": 360
+    }
+   ]
   },
   {
    "id": "epl-2026-12-26-everton",
@@ -5182,7 +5189,14 @@
     }
    ],
    "rating": 1,
-   "score": 2.5
+   "score": 2.5,
+   "ext": [
+    {
+     "src": "BBC iPlayer",
+     "url": "https://www.bbc.co.uk/iplayer/episode/m0036q44",
+     "len": 360
+    }
+   ]
   },
   {
    "id": "epl-2026-12-26-fulham",
@@ -5219,7 +5233,14 @@
     }
    ],
    "rating": 2,
-   "score": 4.0
+   "score": 4.0,
+   "ext": [
+    {
+     "src": "BBC iPlayer",
+     "url": "https://www.bbc.co.uk/iplayer/episode/m0036q4c",
+     "len": 480
+    }
+   ]
   },
   {
    "id": "epl-2026-12-26-ipswich-town",
@@ -5256,7 +5277,14 @@
     }
    ],
    "rating": 1,
-   "score": 2.2
+   "score": 2.2,
+   "ext": [
+    {
+     "src": "BBC iPlayer",
+     "url": "https://www.bbc.co.uk/iplayer/episode/m0036q4g",
+     "len": 420
+    }
+   ]
   },
   {
    "id": "epl-2026-12-26-tottenham-hotspur",
@@ -5293,7 +5321,14 @@
     }
    ],
    "rating": 1,
-   "score": 3.4
+   "score": 3.4,
+   "ext": [
+    {
+     "src": "BBC iPlayer",
+     "url": "https://www.bbc.co.uk/iplayer/episode/m0036q7v",
+     "len": 300
+    }
+   ]
   },
   {
    "id": "epl-2026-12-26-hull-city",
@@ -5330,7 +5365,14 @@
     }
    ],
    "rating": 2,
-   "score": 5.2
+   "score": 5.5,
+   "ext": [
+    {
+     "src": "BBC iPlayer",
+     "url": "https://www.bbc.co.uk/iplayer/episode/m0036q89",
+     "len": 600
+    }
+   ]
   },
   {
    "id": "epl-2026-12-26-newcastle-united",
@@ -5340,18 +5382,41 @@
    "home": "Newcastle United",
    "away": "Manchester City",
    "comp": "Premier League",
-   "state": "pre",
-   "vid": "",
+   "state": "done",
+   "vid": "xUkbiy_4Iak",
    "season": "2026-27",
    "week": 17,
    "num": 7,
    "story": "Manchester City visit St. James' Park.",
-   "vids": [],
-   "big": 1,
-   "tv": [
-    "Sky Sports"
+   "vids": [
+    {
+     "id": "xUkbiy_4Iak",
+     "src": "Sky Sports Premier League",
+     "len": 194,
+     "pub": "2026-12-26T22:30:28Z",
+     "no": [
+      "US"
+     ]
+    },
+    {
+     "id": "5YttXq0fyPg",
+     "src": "NBC Sports",
+     "len": 641,
+     "pub": "2026-12-26T23:06:13Z",
+     "no": [
+      "GB"
+     ]
+    }
    ],
-   "hype": 71
+   "ext": [
+    {
+     "src": "BBC iPlayer",
+     "url": "https://www.bbc.co.uk/iplayer/episode/m0036q8f",
+     "len": 600
+    }
+   ],
+   "rating": 3,
+   "score": 6.7
   },
   {
    "id": "epl-2026-12-27-coventry-city",
@@ -5411,7 +5476,8 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 68
+   "hype": 68,
+   "big": 1
   },
   {
    "id": "epl-2026-12-29-hull-city",
@@ -5451,7 +5517,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 39
+   "hype": 34
   },
   {
    "id": "epl-2026-12-29-everton",
@@ -5471,7 +5537,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 58
+   "hype": 65
   },
   {
    "id": "epl-2026-12-30-coventry-city",
@@ -5491,7 +5557,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 29
+   "hype": 30
   },
   {
    "id": "epl-2026-12-30-crystal-palace",
@@ -5551,7 +5617,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 36
+   "hype": 37
   },
   {
    "id": "epl-2026-12-30-newcastle-united",
@@ -5571,7 +5637,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 28
+   "hype": 27
   },
   {
    "id": "epl-2026-12-30-aston-villa",
@@ -5652,7 +5718,7 @@
    "tv": [
     "TNT Sports"
    ],
-   "hype": 59
+   "hype": 54
   },
   {
    "id": "epl-2027-01-02-arsenal",
@@ -5778,7 +5844,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 72
+   "hype": 71
   },
   {
    "id": "epl-2027-01-03-manchester-city",
@@ -5798,7 +5864,8 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 61
+   "hype": 68,
+   "big": 1
   },
   {
    "id": "epl-2027-01-05-arsenal",
@@ -5838,7 +5905,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 29
+   "hype": 25
   },
   {
    "id": "epl-2027-01-05-everton",
@@ -5878,7 +5945,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 14
+   "hype": 13
   },
   {
    "id": "epl-2027-01-05-sunderland",
@@ -5979,7 +6046,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 75
+   "hype": 77
   },
   {
    "id": "epl-2027-01-07-manchester-united",
@@ -5999,7 +6066,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 58
+   "hype": 57
   },
   {
    "id": "laliga-2027-01-02-rayo-vallecano",
@@ -7374,7 +7441,7 @@
    "num": 5,
    "story": "Nottingham Forest visit Etihad Stadium.",
    "vids": [],
-   "hype": 47
+   "hype": 54
   },
   {
    "id": "epl-2027-01-16-newcastle-united",
@@ -7391,7 +7458,7 @@
    "num": 6,
    "story": "Fulham visit St. James' Park.",
    "vids": [],
-   "hype": 24
+   "hype": 23
   },
   {
    "id": "epl-2027-01-16-aston-villa",
@@ -7472,7 +7539,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 38
+   "hype": 33
   },
   {
    "id": "epl-2027-01-23-fulham",
@@ -7526,7 +7593,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 61
+   "hype": 60
   },
   {
    "id": "epl-2027-01-23-brighton-hove-albion",
@@ -7547,7 +7614,7 @@
    "tv": [
     "TNT Sports"
    ],
-   "hype": 89
+   "hype": 90
   },
   {
    "id": "epl-2027-01-24-crystal-palace",
@@ -7721,7 +7788,7 @@
    "num": 3,
    "story": "Brighton & Hove Albion visit St. James' Park.",
    "vids": [],
-   "hype": 49
+   "hype": 43
   },
   {
    "id": "epl-2027-01-30-chelsea",
@@ -7741,7 +7808,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 52
+   "hype": 53
   },
   {
    "id": "epl-2027-01-31-afc-bournemouth",
@@ -7842,7 +7909,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 87
+   "hype": 89
   },
   {
    "id": "epl-2027-02-01-brentford",
@@ -7879,7 +7946,7 @@
    "num": 2,
    "story": "Hull City visit American Express Stadium.",
    "vids": [],
-   "hype": 35
+   "hype": 31
   },
   {
    "id": "epl-2027-02-06-crystal-palace",
@@ -7913,7 +7980,7 @@
    "num": 6,
    "story": "Tottenham Hotspur visit Portman Road.",
    "vids": [],
-   "hype": 20,
+   "hype": 21,
    "tv": [
     "TNT Sports"
    ]
@@ -7971,7 +8038,7 @@
    "num": 10,
    "story": "Aston Villa visit Stadium of Light.",
    "vids": [],
-   "hype": 39
+   "hype": 40
   },
   {
    "id": "epl-2027-02-10-coventry-city",
@@ -8049,7 +8116,7 @@
    "story": "Chelsea visit St. James' Park.",
    "vids": [],
    "big": 1,
-   "hype": 72,
+   "hype": 71,
    "tv": [
     "TNT Sports"
    ]
@@ -8069,7 +8136,7 @@
    "num": 10,
    "story": "Manchester City visit Tottenham Hotspur Stadium.",
    "vids": [],
-   "hype": 61,
+   "hype": 68,
    "tv": [
     "TNT Sports"
    ]
@@ -9157,7 +9224,7 @@
    "num": 9,
    "story": "FC Porto visit Raiffeisen Arena (Linz).",
    "vids": [],
-   "hype": 32,
+   "hype": 31,
    "tv": [
     "TNT Sports"
    ]
@@ -9197,7 +9264,7 @@
    "num": 11,
    "story": "Sporting CP visit Etihad Stadium.",
    "vids": [],
-   "hype": 64,
+   "hype": 65,
    "tv": [
     "TNT Sports"
    ]
@@ -9641,7 +9708,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.6
+   "score": 7.7
   },
   {
    "id": "nba-2026-12-20-toronto-raptors",
@@ -10124,7 +10191,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.4
+   "score": 6.5
   },
   {
    "id": "nba-2026-12-22-golden-state-warriors",
@@ -10447,7 +10514,7 @@
     }
    ],
    "rating": 1,
-   "score": 3.6
+   "score": 3.5
   },
   {
    "id": "nba-2026-12-23-orlando-magic",
@@ -10493,7 +10560,7 @@
     }
    ],
    "rating": 1,
-   "score": 3.5
+   "score": 3.4
   },
   {
    "id": "nba-2026-12-23-boston-celtics",
@@ -10539,7 +10606,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.0
+   "score": 6.9
   },
   {
    "id": "nba-2026-12-23-miami-heat",
@@ -10562,7 +10629,7 @@
     }
    ],
    "rating": 1,
-   "score": 3.8
+   "score": 3.7
   },
   {
    "id": "nba-2026-12-23-new-york-knicks",
@@ -10585,7 +10652,7 @@
     }
    ],
    "rating": 1,
-   "score": 3.4
+   "score": 3.3
   },
   {
    "id": "nba-2026-12-23-philadelphia-76ers",
@@ -10677,7 +10744,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.3
+   "score": 5.2
   },
   {
    "id": "nba-2026-12-23-phoenix-suns",
@@ -15737,7 +15804,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 31
+   "hype": 30
   },
   {
    "id": "epl-2027-02-07-fulham",
@@ -15757,7 +15824,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 43
+   "hype": 51
   },
   {
    "id": "epl-2027-02-07-arsenal",
@@ -15857,7 +15924,7 @@
    "tv": [
     "TNT Sports"
    ],
-   "hype": 59,
+   "hype": 54,
    "big": 1
   },
   {
@@ -15966,8 +16033,7 @@
    "num": 5,
    "story": "Aston Villa visit Elland Road.",
    "vids": [],
-   "hype": 68,
-   "big": 1
+   "hype": 68
   },
   {
    "id": "epl-2027-02-20-sunderland",
@@ -16004,7 +16070,8 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 68
+   "hype": 73,
+   "big": 1
   },
   {
    "id": "epl-2027-02-21-liverpool",
@@ -16388,10 +16455,17 @@
    "away": "Portland Trail Blazers",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "se71tov2s6o",
    "season": "2026-27",
    "story": "Portland Trail Blazers visit Washington Wizards. Records before tip-off: Washington Wizards 11-20 and Portland Trail Blazers 17-13. Head-to-head: First meeting of the season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "se71tov2s6o",
+     "src": "Gametime Highlights",
+     "len": 587,
+     "pub": "2026-12-26T21:23:12Z"
+    }
+   ],
    "rating": 2,
    "score": 4.8
   },
@@ -16403,12 +16477,13 @@
    "home": "Atlanta Hawks",
    "away": "Charlotte Hornets",
    "comp": "NBA",
-   "state": "pre",
+   "state": "done",
    "vid": "",
    "season": "2026-27",
-   "story": "Charlotte Hornets visit State Farm Arena.",
+   "story": "Charlotte Hornets visit Atlanta Hawks. Records before tip-off: Atlanta Hawks 18-11 and Charlotte Hornets 11-18. Head-to-head: Meeting number 3 this season.",
    "vids": [],
-   "hype": 32
+   "rating": 3,
+   "score": 7.3
   },
   {
    "id": "nba-2026-12-26-utah-jazz",
@@ -16423,7 +16498,7 @@
    "season": "2026-27",
    "story": "Indiana Pacers visit Delta Center.",
    "vids": [],
-   "hype": 9
+   "hype": 10
   },
   {
    "id": "nba-2026-12-26-brooklyn-nets",
@@ -16438,7 +16513,7 @@
    "season": "2026-27",
    "story": "New Orleans Pelicans visit Barclays Center.",
    "vids": [],
-   "hype": 9
+   "hype": 10
   },
   {
    "id": "nba-2026-12-26-orlando-magic",
@@ -16453,7 +16528,7 @@
    "season": "2026-27",
    "story": "Toronto Raptors visit Kia Center.",
    "vids": [],
-   "hype": 9
+   "hype": 10
   },
   {
    "id": "nba-2026-12-26-chicago-bulls",
@@ -16515,7 +16590,7 @@
    "num": 10,
    "story": "Tottenham Hotspur visit American Express Stadium.",
    "vids": [],
-   "hype": 37
+   "hype": 32
   },
   {
    "id": "nba-2026-12-27-houston-rockets",
@@ -16545,7 +16620,7 @@
    "season": "2026-27",
    "story": "Washington Wizards visit Rocket Arena.",
    "vids": [],
-   "hype": 9
+   "hype": 10
   },
   {
    "id": "nba-2026-12-27-miami-heat",
@@ -16560,7 +16635,7 @@
    "season": "2026-27",
    "story": "Charlotte Hornets visit Kaseya Center.",
    "vids": [],
-   "hype": 42
+   "hype": 41
   },
   {
    "id": "nba-2026-12-27-new-york-knicks",
@@ -16590,7 +16665,7 @@
    "season": "2026-27",
    "story": "Milwaukee Bucks visit Kia Center.",
    "vids": [],
-   "hype": 9
+   "hype": 10
   },
   {
    "id": "nba-2026-12-27-sacramento-kings",
@@ -16605,7 +16680,7 @@
    "season": "2026-27",
    "story": "Utah Jazz visit Golden 1 Center.",
    "vids": [],
-   "hype": 9
+   "hype": 10
   },
   {
    "id": "nba-2026-12-27-detroit-pistons",
@@ -16651,7 +16726,7 @@
    "season": "2026-27",
    "story": "Indiana Pacers visit Ball Arena.",
    "vids": [],
-   "hype": 9
+   "hype": 10
   },
   {
    "id": "nba-2026-12-27-golden-state-warriors",
@@ -16666,7 +16741,7 @@
    "season": "2026-27",
    "story": "Minnesota Timberwolves visit Chase Center.",
    "vids": [],
-   "hype": 42
+   "hype": 41
   },
   {
    "id": "nba-2026-12-27-la-clippers",
@@ -16696,7 +16771,7 @@
    "season": "2026-27",
    "story": "Memphis Grizzlies visit crypto.com Arena.",
    "vids": [],
-   "hype": 83,
+   "hype": 82,
    "big": 1
   },
   {
@@ -16712,7 +16787,7 @@
    "season": "2026-27",
    "story": "New Orleans Pelicans visit Scotiabank Arena.",
    "vids": [],
-   "hype": 9
+   "hype": 10
   },
   {
    "id": "nba-2026-12-28-boston-celtics",
@@ -16794,7 +16869,7 @@
    "season": "2026-27",
    "story": "Chicago Bulls visit State Farm Arena.",
    "vids": [],
-   "hype": 42
+   "hype": 41
   },
   {
    "id": "nba-2026-12-29-charlotte-hornets",
@@ -16809,7 +16884,7 @@
    "season": "2026-27",
    "story": "Orlando Magic visit Spectrum Center.",
    "vids": [],
-   "hype": 9
+   "hype": 10
   },
   {
    "id": "nba-2026-12-29-indiana-pacers",
@@ -16824,7 +16899,7 @@
    "season": "2026-27",
    "story": "LA Clippers visit Gainbridge Fieldhouse.",
    "vids": [],
-   "hype": 9
+   "hype": 10
   },
   {
    "id": "nba-2026-12-29-dallas-mavericks",
@@ -16874,7 +16949,7 @@
    "season": "2026-27",
    "story": "Milwaukee Bucks visit Paycom Center.",
    "vids": [],
-   "hype": 9
+   "hype": 10
   },
   {
    "id": "nba-2026-12-29-portland-trail-blazers",
@@ -16889,7 +16964,7 @@
    "season": "2026-27",
    "story": "Brooklyn Nets visit Moda Center.",
    "vids": [],
-   "hype": 9
+   "hype": 10
   },
   {
    "id": "nba-2026-12-29-sacramento-kings",
@@ -17076,6 +17151,13 @@
   }
  },
  "motd": [
+  {
+   "url": "https://www.bbc.co.uk/iplayer/episode/m0035zqm",
+   "len": 5040,
+   "date": "2026-12-26",
+   "expires": "2026-12-27",
+   "live": true
+  },
   {
    "url": "https://www.bbc.co.uk/iplayer/episode/m0035xqv",
    "len": 3840,
@@ -17897,7 +17979,7 @@
   "epl:18": [
    "⚽ Matchweek 18 starts Tuesday 29 December.",
    "🔥 Aston Villa (5th) v Liverpool (4th), a top five clash, Wednesday 8:15pm.",
-   "⭐ Also: Everton (14th) v Manchester City (3rd), Tuesday 8:15pm.",
+   "⭐ Also: Everton (14th) v Manchester City (2nd), Tuesday 8:15pm.",
    "📺 Highlights land after full time."
   ],
   "nfl:17": [
@@ -17909,7 +17991,7 @@
   "epl:19": [
    "⚽ Matchweek 19 starts Friday 1 January.",
    "🔥 Chelsea (10th) v Newcastle United (9th), Sunday 2pm.",
-   "⭐ Also: Manchester City (3rd) v Tottenham Hotspur (11th), Sunday 4:30pm.",
+   "⭐ Also: Manchester City (2nd) v Tottenham Hotspur (11th), Sunday 4:30pm.",
    "📺 Highlights land after full time."
   ],
   "laliga:18": [
