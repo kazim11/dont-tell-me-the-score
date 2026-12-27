@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T04:06:51Z",
+ "updated": "2026-12-27T04:11:31Z",
  "sports": [
   {
    "key": "laliga",
@@ -16575,10 +16575,17 @@
    "away": "Phoenix Suns",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "NEfGQamRgFU",
    "season": "2026-27",
    "story": "Phoenix Suns visit Dallas Mavericks. Records before tip-off: Dallas Mavericks 18-11 and Phoenix Suns 15-15. Head-to-head: Second meeting of the season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "NEfGQamRgFU",
+     "src": "Gametime Highlights",
+     "len": 596,
+     "pub": "2026-12-27T04:08:49Z"
+    }
+   ],
    "rating": 3,
    "score": 6.9
   },
