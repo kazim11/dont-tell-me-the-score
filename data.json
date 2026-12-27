@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T02:06:47Z",
+ "updated": "2026-12-27T02:10:58Z",
  "sports": [
   {
    "key": "laliga",
@@ -16511,10 +16511,17 @@
    "away": "New Orleans Pelicans",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "zL_QNFT4NUs",
    "season": "2026-27",
    "story": "New Orleans Pelicans visit Brooklyn Nets. Records before tip-off: Brooklyn Nets 11-19 and New Orleans Pelicans 8-24. Head-to-head: Meeting number 3 this season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "zL_QNFT4NUs",
+     "src": "Gametime Highlights",
+     "len": 596,
+     "pub": "2026-12-27T02:07:23Z"
+    }
+   ],
    "rating": 3,
    "score": 7.3
   },
