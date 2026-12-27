@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T21:54:15Z",
+ "updated": "2026-12-27T21:58:24Z",
  "sports": [
   {
    "key": "laliga",
@@ -7365,7 +7365,14 @@
    "story": "Cleveland Browns visit M&T Bank Stadium. Records before kick-off: Baltimore Ravens 4-9-1 and Cleveland Browns 8-6.",
    "vids": [],
    "rating": 3,
-   "score": 7.6
+   "score": 7.6,
+   "ext": [
+    {
+     "src": "YouTube",
+     "url": "https://www.youtube.com/watch?v=j6oY1qLPcr4",
+     "len": 1067
+    }
+   ]
   },
   {
    "id": "nfl-2026-12-27-las-vegas-raiders",
