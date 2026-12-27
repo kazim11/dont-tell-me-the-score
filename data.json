@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T22:11:41Z",
+ "updated": "2026-12-27T22:16:30Z",
  "sports": [
   {
    "key": "laliga",
@@ -5465,7 +5465,14 @@
     "Sky Sports"
    ],
    "rating": 2,
-   "score": 5.4
+   "score": 5.4,
+   "ext": [
+    {
+     "src": "BBC iPlayer",
+     "url": "https://www.bbc.co.uk/iplayer/episode/m0036q8g",
+     "len": 600
+    }
+   ]
   },
   {
    "id": "epl-2026-12-27-manchester-united",
@@ -5505,7 +5512,14 @@
     "Sky Sports"
    ],
    "rating": 1,
-   "score": 2.8
+   "score": 2.8,
+   "ext": [
+    {
+     "src": "BBC iPlayer",
+     "url": "https://www.bbc.co.uk/iplayer/episode/m0036q8l",
+     "len": 540
+    }
+   ]
   },
   {
    "id": "epl-2026-12-27-crystal-palace",
@@ -5536,7 +5550,14 @@
     "Sky Sports"
    ],
    "rating": 3,
-   "score": 7.2
+   "score": 7.2,
+   "ext": [
+    {
+     "src": "BBC iPlayer",
+     "url": "https://www.bbc.co.uk/iplayer/episode/m0036q97",
+     "len": 480
+    }
+   ]
   },
   {
    "id": "epl-2026-12-29-hull-city",
