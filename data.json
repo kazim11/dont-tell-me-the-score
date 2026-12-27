@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T01:16:13Z",
+ "updated": "2026-12-27T01:20:28Z",
  "sports": [
   {
    "key": "laliga",
@@ -16488,10 +16488,17 @@
    "away": "Indiana Pacers",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "SUKS4FUUdy4",
    "season": "2026-27",
    "story": "Indiana Pacers visit Utah Jazz. Records before tip-off: Utah Jazz 8-23 and Indiana Pacers 13-17. Head-to-head: First meeting of the season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "SUKS4FUUdy4",
+     "src": "Gametime Highlights",
+     "len": 596,
+     "pub": "2026-12-27T01:16:57Z"
+    }
+   ],
    "rating": 2,
    "score": 5.4
   },
