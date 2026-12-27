@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T06:09:27Z",
+ "updated": "2026-12-27T06:13:41Z",
  "sports": [
   {
    "key": "laliga",
@@ -2378,14 +2378,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.4,
-   "ext": [
-    {
-     "src": "BBC iPlayer",
-     "url": "https://www.bbc.co.uk/iplayer/episode/m00362c1",
-     "len": 480
-    }
-   ]
+   "score": 4.4
   },
   {
    "id": "epl-2026-12-19-leeds-united",
