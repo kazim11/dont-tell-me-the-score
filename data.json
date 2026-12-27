@@ -1120,7 +1120,7 @@
    ],
    "vid": "eQi3s6WRvfQ",
    "rating": 3,
-   "score": 6.2
+   "score": 6.3
   },
   {
    "sport": "nba",
@@ -1258,7 +1258,7 @@
    ],
    "vid": "d4CnoPTCuuQ",
    "rating": 2,
-   "score": 5.6
+   "score": 5.7
   },
   {
    "sport": "nba",
@@ -3957,7 +3957,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.5,
+   "score": 6.6,
    "ko": "2026-12-06T23:00:00Z"
   },
   {
@@ -4256,7 +4256,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.8,
+   "score": 5.9,
    "ko": "2026-12-11T00:00:00Z"
   },
   {
@@ -4525,7 +4525,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.2,
+   "score": 7.3,
    "ko": "2026-12-13T00:00:00Z"
   },
   {
@@ -4754,8 +4754,8 @@
      "pub": "2026-12-14T02:00:02Z"
     }
    ],
-   "rating": 2,
-   "score": 5.9,
+   "rating": 3,
+   "score": 6.0,
    "ko": "2026-12-13T23:00:00Z"
   },
   {
@@ -5054,7 +5054,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.1,
+   "score": 7.2,
    "ko": "2026-12-15T03:00:00Z"
   },
   {
@@ -5100,7 +5100,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.1,
+   "score": 6.2,
    "ko": "2026-12-16T04:00:00Z"
   },
   {
@@ -6517,7 +6517,7 @@
    "story": "Tampa Bay Buccaneers visit M&T Bank Stadium. Records before kick-off: Baltimore Ravens 4-8 and Tampa Bay Buccaneers 4-8.",
    "vids": [],
    "rating": 3,
-   "score": 7.2,
+   "score": 7.3,
    "ext": [
     {
      "src": "YouTube",
@@ -7134,12 +7134,14 @@
    "home": "Indianapolis Colts",
    "away": "Cincinnati Bengals",
    "comp": "NFL",
-   "state": "pre",
+   "state": "done",
    "vid": "",
    "season": "2026",
    "week": 16,
    "story": "Cincinnati Bengals visit Lucas Oil Stadium. Records before kick-off: Indianapolis Colts 4-10 and Cincinnati Bengals 9-5.",
-   "vids": []
+   "vids": [],
+   "rating": 2,
+   "score": 5.0
   },
   {
    "id": "nfl-2026-12-26-minnesota-vikings",
@@ -9893,7 +9895,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.7
+   "score": 5.8
   },
   {
    "id": "nba-2026-12-21-charlotte-hornets",
@@ -10146,7 +10148,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.5
+   "score": 5.6
   },
   {
    "id": "nba-2026-12-22-oklahoma-city-thunder",
@@ -10584,7 +10586,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.0
+   "score": 7.1
   },
   {
    "id": "nba-2026-12-23-miami-heat",
@@ -10653,7 +10655,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.3
+   "score": 6.4
   },
   {
    "id": "nba-2026-12-23-memphis-grizzlies",
@@ -10699,7 +10701,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.4
+   "score": 6.5
   },
   {
    "id": "nba-2026-12-23-new-orleans-pelicans",
@@ -10722,7 +10724,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.4
+   "score": 5.5
   },
   {
    "id": "nba-2026-12-23-phoenix-suns",
@@ -10814,7 +10816,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.0
+   "score": 6.1
   },
   {
    "sport": "nba",
@@ -11190,7 +11192,7 @@
    "story": "Dallas Cowboys visit MetLife Stadium.",
    "vids": [],
    "rating": 2,
-   "score": 5.9,
+   "score": 5.8,
    "ext": [
     {
      "src": "YouTube",
@@ -11399,7 +11401,7 @@
    "story": "New Orleans Saints visit M&T Bank Stadium. Records before kick-off: Baltimore Ravens 1-0 and New Orleans Saints 0-1.",
    "vids": [],
    "rating": 3,
-   "score": 7.3,
+   "score": 7.4,
    "ext": [
     {
      "src": "YouTube",
@@ -11471,7 +11473,7 @@
    "story": "Las Vegas Raiders visit SoFi Stadium. Records before kick-off: Los Angeles Chargers 0-1 and Las Vegas Raiders 1-0.",
    "vids": [],
    "rating": 2,
-   "score": 5.2,
+   "score": 5.3,
    "ext": [
     {
      "src": "YouTube",
@@ -11495,7 +11497,7 @@
    "story": "Washington Commanders visit AT&T Stadium. Records before kick-off: Dallas Cowboys 0-1 and Washington Commanders 0-1.",
    "vids": [],
    "rating": 2,
-   "score": 4.7,
+   "score": 4.6,
    "ext": [
     {
      "src": "YouTube",
@@ -11639,7 +11641,7 @@
    "story": "Los Angeles Chargers visit Highmark Stadium. Records before kick-off: Buffalo Bills 2-0 and Los Angeles Chargers 0-2.",
    "vids": [],
    "rating": 2,
-   "score": 5.4,
+   "score": 5.5,
    "ext": [
     {
      "src": "YouTube",
@@ -11879,7 +11881,7 @@
    "story": "Minnesota Vikings visit Raymond James Stadium. Records before kick-off: Tampa Bay Buccaneers 0-2 and Minnesota Vikings 2-0.",
    "vids": [],
    "rating": 2,
-   "score": 5.0,
+   "score": 5.1,
    "ext": [
     {
      "src": "YouTube",
@@ -12335,7 +12337,7 @@
    "story": "Detroit Lions visit Bank of America Stadium. Records before kick-off: Carolina Panthers 1-2 and Detroit Lions 2-1.",
    "vids": [],
    "rating": 3,
-   "score": 6.8,
+   "score": 6.9,
    "ext": [
     {
      "src": "YouTube",
@@ -12359,7 +12361,7 @@
    "story": "Atlanta Falcons visit Caesars Superdome. Records before kick-off: New Orleans Saints 1-2 and Atlanta Falcons 1-2.",
    "vids": [],
    "rating": 2,
-   "score": 5.5,
+   "score": 5.4,
    "ext": [
     {
      "src": "YouTube",
@@ -12880,7 +12882,7 @@
    "story": "New Orleans Saints visit MetLife Stadium. Records before kick-off: New York Giants 3-1-1 and New Orleans Saints 1-4.",
    "vids": [],
    "rating": 3,
-   "score": 6.9,
+   "score": 6.8,
    "ext": [
     {
      "src": "YouTube",
@@ -13072,7 +13074,7 @@
    "story": "New England Patriots visit Soldier Field. Records before kick-off: Chicago Bears 4-2 and New England Patriots 4-2.",
    "vids": [],
    "rating": 4,
-   "score": 8.3,
+   "score": 8.4,
    "ext": [
     {
      "src": "YouTube",
@@ -13120,7 +13122,7 @@
    "story": "San Francisco 49ers visit Mercedes-Benz Stadium. Records before kick-off: Atlanta Falcons 2-4 and San Francisco 49ers 6-0.",
    "vids": [],
    "rating": 2,
-   "score": 5.8,
+   "score": 5.9,
    "ext": [
     {
      "src": "YouTube",
@@ -13168,7 +13170,7 @@
    "story": "Indianapolis Colts visit U.S. Bank Stadium. Records before kick-off: Minnesota Vikings 5-0 and Indianapolis Colts 2-4.",
    "vids": [],
    "rating": 2,
-   "score": 5.4,
+   "score": 5.5,
    "ext": [
     {
      "src": "YouTube",
@@ -13240,7 +13242,7 @@
    "story": "Cincinnati Bengals visit M&T Bank Stadium. Records before kick-off: Baltimore Ravens 4-2 and Cincinnati Bengals 3-2.",
    "vids": [],
    "rating": 3,
-   "score": 7.4,
+   "score": 7.2,
    "ext": [
     {
      "src": "YouTube",
@@ -13456,7 +13458,7 @@
    "story": "Tennessee Titans visit Paycor Stadium. Records before kick-off: Cincinnati Bengals 4-2 and Tennessee Titans 1-6.",
    "vids": [],
    "rating": 4,
-   "score": 8.4,
+   "score": 8.3,
    "ext": [
     {
      "src": "YouTube",
@@ -13840,7 +13842,7 @@
    "story": "Detroit Lions visit Hard Rock Stadium. Records before kick-off: Miami Dolphins 1-6 and Detroit Lions 5-2.",
    "vids": [],
    "rating": 2,
-   "score": 4.5,
+   "score": 4.4,
    "ext": [
     {
      "src": "YouTube",
@@ -15112,7 +15114,7 @@
    "story": "Carolina Panthers visit Raymond James Stadium. Records before kick-off: Tampa Bay Buccaneers 3-7 and Carolina Panthers 5-5.",
    "vids": [],
    "rating": 2,
-   "score": 4.9,
+   "score": 4.8,
    "ext": [
     {
      "src": "YouTube",
@@ -16478,12 +16480,13 @@
    "home": "Utah Jazz",
    "away": "Indiana Pacers",
    "comp": "NBA",
-   "state": "pre",
+   "state": "done",
    "vid": "",
    "season": "2026-27",
-   "story": "Indiana Pacers visit Delta Center.",
+   "story": "Indiana Pacers visit Utah Jazz. Records before tip-off: Utah Jazz 8-23 and Indiana Pacers 13-17. Head-to-head: First meeting of the season.",
    "vids": [],
-   "hype": 10
+   "rating": 2,
+   "score": 5.4
   },
   {
    "id": "nba-2026-12-26-brooklyn-nets",
@@ -16498,7 +16501,7 @@
    "season": "2026-27",
    "story": "New Orleans Pelicans visit Barclays Center.",
    "vids": [],
-   "hype": 10
+   "hype": 9
   },
   {
    "id": "nba-2026-12-26-orlando-magic",
@@ -16513,7 +16516,7 @@
    "season": "2026-27",
    "story": "Toronto Raptors visit Kia Center.",
    "vids": [],
-   "hype": 10
+   "hype": 9
   },
   {
    "id": "nba-2026-12-26-chicago-bulls",
@@ -16528,7 +16531,7 @@
    "season": "2026-27",
    "story": "Detroit Pistons visit United Center.",
    "vids": [],
-   "hype": 48
+   "hype": 47
   },
   {
    "id": "nba-2026-12-26-dallas-mavericks",
@@ -16558,7 +16561,7 @@
    "season": "2026-27",
    "story": "Memphis Grizzlies visit Intuit Dome.",
    "vids": [],
-   "hype": 32
+   "hype": 31
   },
   {
    "id": "epl-2027-02-22-brighton-hove-albion",
@@ -16605,7 +16608,7 @@
    "season": "2026-27",
    "story": "Washington Wizards visit Rocket Arena.",
    "vids": [],
-   "hype": 10
+   "hype": 9
   },
   {
    "id": "nba-2026-12-27-miami-heat",
@@ -16635,7 +16638,7 @@
    "season": "2026-27",
    "story": "Brooklyn Nets visit Madison Square Garden.",
    "vids": [],
-   "hype": 48
+   "hype": 47
   },
   {
    "id": "nba-2026-12-27-orlando-magic",
@@ -16650,7 +16653,7 @@
    "season": "2026-27",
    "story": "Milwaukee Bucks visit Kia Center.",
    "vids": [],
-   "hype": 10
+   "hype": 9
   },
   {
    "id": "nba-2026-12-27-sacramento-kings",
@@ -16665,7 +16668,7 @@
    "season": "2026-27",
    "story": "Utah Jazz visit Golden 1 Center.",
    "vids": [],
-   "hype": 10
+   "hype": 9
   },
   {
    "id": "nba-2026-12-27-detroit-pistons",
@@ -16680,7 +16683,7 @@
    "season": "2026-27",
    "story": "Portland Trail Blazers visit Little Caesars Arena.",
    "vids": [],
-   "hype": 32
+   "hype": 31
   },
   {
    "id": "nba-2026-12-27-san-antonio-spurs",
@@ -16711,7 +16714,7 @@
    "season": "2026-27",
    "story": "Indiana Pacers visit Ball Arena.",
    "vids": [],
-   "hype": 10
+   "hype": 9
   },
   {
    "id": "nba-2026-12-27-golden-state-warriors",
@@ -16741,7 +16744,7 @@
    "season": "2026-27",
    "story": "Philadelphia 76ers visit Intuit Dome.",
    "vids": [],
-   "hype": 32
+   "hype": 31
   },
   {
    "id": "nba-2026-12-27-los-angeles-lakers",
@@ -16772,7 +16775,7 @@
    "season": "2026-27",
    "story": "New Orleans Pelicans visit Scotiabank Arena.",
    "vids": [],
-   "hype": 10
+   "hype": 9
   },
   {
    "id": "nba-2026-12-28-boston-celtics",
@@ -16805,7 +16808,7 @@
    "season": "2026-27",
    "story": "Golden State Warriors visit Mortgage Matchup Center.",
    "vids": [],
-   "hype": 24
+   "hype": 23
   },
   {
    "id": "nba-2026-12-28-denver-nuggets",
@@ -16886,7 +16889,7 @@
    "season": "2026-27",
    "story": "Orlando Magic visit Spectrum Center.",
    "vids": [],
-   "hype": 10
+   "hype": 9
   },
   {
    "id": "nba-2026-12-29-indiana-pacers",
@@ -16901,7 +16904,7 @@
    "season": "2026-27",
    "story": "LA Clippers visit Gainbridge Fieldhouse.",
    "vids": [],
-   "hype": 10
+   "hype": 9
   },
   {
    "id": "nba-2026-12-29-dallas-mavericks",
@@ -16951,7 +16954,7 @@
    "season": "2026-27",
    "story": "Milwaukee Bucks visit Paycom Center.",
    "vids": [],
-   "hype": 10
+   "hype": 9
   },
   {
    "id": "nba-2026-12-29-portland-trail-blazers",
@@ -16966,7 +16969,7 @@
    "season": "2026-27",
    "story": "Brooklyn Nets visit Moda Center.",
    "vids": [],
-   "hype": 10
+   "hype": 9
   },
   {
    "id": "nba-2026-12-29-sacramento-kings",
@@ -16981,7 +16984,7 @@
    "season": "2026-27",
    "story": "Philadelphia 76ers visit Golden 1 Center.",
    "vids": [],
-   "hype": 32
+   "hype": 31
   },
   {
    "id": "nba-2026-12-29-los-angeles-lakers",
