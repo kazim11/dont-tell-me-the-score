@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T04:15:08Z",
+ "updated": "2026-12-27T04:45:33Z",
  "sports": [
   {
    "key": "laliga",
@@ -7165,7 +7165,14 @@
    "story": "Washington Commanders visit U.S. Bank Stadium. Records before kick-off: Minnesota Vikings 10-4 and Washington Commanders 6-7-1.",
    "vids": [],
    "rating": 3,
-   "score": 6.3
+   "score": 6.3,
+   "ext": [
+    {
+     "src": "YouTube",
+     "url": "https://www.youtube.com/watch?v=Und6KgNjUcM",
+     "len": 800
+    }
+   ]
   },
   {
    "id": "nfl-2026-12-27-atlanta-falcons",
