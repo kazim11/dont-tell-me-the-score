@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T14:19:49Z",
+ "updated": "2026-12-27T14:38:05Z",
  "sports": [
   {
    "key": "laliga",
@@ -5105,12 +5105,21 @@
    "away": "Leeds United",
    "comp": "Premier League",
    "state": "done",
-   "vid": "G-_ZguFL9rM",
+   "vid": "UBu4InaV-7o",
    "season": "2026-27",
    "week": 17,
    "num": 1,
    "story": "Leeds United visit Villa Park.",
    "vids": [
+    {
+     "id": "UBu4InaV-7o",
+     "src": "NBC Sports",
+     "len": 641,
+     "pub": "2026-12-26T15:12:44Z",
+     "no": [
+      "GB"
+     ]
+    },
     {
      "id": "G-_ZguFL9rM",
      "src": "Sky Sports Premier League",
@@ -5121,13 +5130,10 @@
      ]
     },
     {
-     "id": "UBu4InaV-7o",
-     "src": "NBC Sports",
-     "len": 641,
-     "pub": "2026-12-26T15:12:44Z",
-     "no": [
-      "GB"
-     ]
+     "id": "38u4TQ6R00M",
+     "src": "Aston Villa Football Club",
+     "len": 127,
+     "pub": "2026-12-26T22:00:30Z"
     }
    ],
    "rating": 2,
@@ -5149,12 +5155,21 @@
    "away": "Sunderland",
    "comp": "Premier League",
    "state": "done",
-   "vid": "WXjk1bDDeCU",
+   "vid": "bcu4i8dzOjY",
    "season": "2026-27",
    "week": 17,
    "num": 2,
    "story": "Sunderland visit Hill Dickinson Stadium.",
    "vids": [
+    {
+     "id": "bcu4i8dzOjY",
+     "src": "NBC Sports",
+     "len": 628,
+     "pub": "2026-12-26T18:07:55Z",
+     "no": [
+      "GB"
+     ]
+    },
     {
      "id": "WXjk1bDDeCU",
      "src": "Sky Sports Premier League",
@@ -5165,13 +5180,10 @@
      ]
     },
     {
-     "id": "bcu4i8dzOjY",
-     "src": "NBC Sports",
-     "len": 628,
-     "pub": "2026-12-26T18:07:55Z",
-     "no": [
-      "GB"
-     ]
+     "id": "uu24vJMDNr4",
+     "src": "Sunderland AFC",
+     "len": 141,
+     "pub": "2026-12-26T22:00:38Z"
     }
    ],
    "rating": 1,
@@ -5193,12 +5205,21 @@
    "away": "Brighton & Hove Albion",
    "comp": "Premier League",
    "state": "done",
-   "vid": "1f1d45PTihA",
+   "vid": "MtQupzdDL14",
    "season": "2026-27",
    "week": 17,
    "num": 3,
    "story": "Brighton & Hove Albion visit Craven Cottage.",
    "vids": [
+    {
+     "id": "MtQupzdDL14",
+     "src": "NBC Sports",
+     "len": 609,
+     "pub": "2026-12-26T17:47:04Z",
+     "no": [
+      "GB"
+     ]
+    },
     {
      "id": "1f1d45PTihA",
      "src": "Sky Sports Premier League",
@@ -5209,13 +5230,10 @@
      ]
     },
     {
-     "id": "MtQupzdDL14",
-     "src": "NBC Sports",
-     "len": 609,
-     "pub": "2026-12-26T17:47:04Z",
-     "no": [
-      "GB"
-     ]
+     "id": "wVg7yKaaRjM",
+     "src": "Fulham Football Club",
+     "len": 129,
+     "pub": "2026-12-26T22:00:16Z"
     }
    ],
    "rating": 2,
@@ -5237,12 +5255,21 @@
    "away": "Brentford",
    "comp": "Premier League",
    "state": "done",
-   "vid": "eBvTNBHJGuo",
+   "vid": "uJqfxA4k99o",
    "season": "2026-27",
    "week": 17,
    "num": 4,
    "story": "Brentford visit Portman Road.",
    "vids": [
+    {
+     "id": "uJqfxA4k99o",
+     "src": "NBC Sports",
+     "len": 722,
+     "pub": "2026-12-26T18:50:41Z",
+     "no": [
+      "GB"
+     ]
+    },
     {
      "id": "eBvTNBHJGuo",
      "src": "Sky Sports Premier League",
@@ -5253,13 +5280,10 @@
      ]
     },
     {
-     "id": "uJqfxA4k99o",
-     "src": "NBC Sports",
-     "len": 722,
-     "pub": "2026-12-26T18:50:41Z",
-     "no": [
-      "GB"
-     ]
+     "id": "hLfoV9c_xtw",
+     "src": "Brentford Football Club",
+     "len": 125,
+     "pub": "2026-12-26T22:01:31Z"
     }
    ],
    "rating": 1,
@@ -5369,12 +5393,21 @@
    "away": "Manchester City",
    "comp": "Premier League",
    "state": "done",
-   "vid": "xUkbiy_4Iak",
+   "vid": "5YttXq0fyPg",
    "season": "2026-27",
    "week": 17,
    "num": 7,
    "story": "Manchester City visit St. James' Park.",
    "vids": [
+    {
+     "id": "5YttXq0fyPg",
+     "src": "NBC Sports",
+     "len": 641,
+     "pub": "2026-12-26T23:06:13Z",
+     "no": [
+      "GB"
+     ]
+    },
     {
      "id": "xUkbiy_4Iak",
      "src": "Sky Sports Premier League",
@@ -5385,17 +5418,11 @@
      ]
     },
     {
-     "id": "5YttXq0fyPg",
-     "src": "NBC Sports",
-     "len": 641,
-     "pub": "2026-12-26T23:06:13Z",
-     "no": [
-      "GB"
-     ]
+     "id": "bvarMS5Eyd4",
+     "src": "Man City",
+     "len": 137,
+     "pub": "2026-12-27T00:00:23Z"
     }
-   ],
-   "tv": [
-    "Sky Sports"
    ],
    "rating": 3,
    "score": 7.6,
@@ -16649,7 +16676,7 @@
    "season": "2026-27",
    "story": "Oklahoma City Thunder visit Toyota Center (Houston).",
    "vids": [],
-   "hype": 50
+   "hype": 51
   },
   {
    "id": "nba-2026-12-27-cleveland-cavaliers",
@@ -16679,7 +16706,7 @@
    "season": "2026-27",
    "story": "Charlotte Hornets visit Kaseya Center.",
    "vids": [],
-   "hype": 40
+   "hype": 42
   },
   {
    "id": "nba-2026-12-27-new-york-knicks",
@@ -16694,7 +16721,7 @@
    "season": "2026-27",
    "story": "Brooklyn Nets visit Madison Square Garden.",
    "vids": [],
-   "hype": 47
+   "hype": 49
   },
   {
    "id": "nba-2026-12-27-orlando-magic",
@@ -16739,7 +16766,7 @@
    "season": "2026-27",
    "story": "Portland Trail Blazers visit Little Caesars Arena.",
    "vids": [],
-   "hype": 30
+   "hype": 32
   },
   {
    "id": "nba-2026-12-27-san-antonio-spurs",
@@ -16754,7 +16781,8 @@
    "season": "2026-27",
    "story": "Atlanta Hawks visit Frost Bank Center.",
    "vids": [],
-   "hype": 74
+   "hype": 76,
+   "big": 1
   },
   {
    "id": "nba-2026-12-27-denver-nuggets",
@@ -16784,7 +16812,7 @@
    "season": "2026-27",
    "story": "Minnesota Timberwolves visit Chase Center.",
    "vids": [],
-   "hype": 40
+   "hype": 42
   },
   {
    "id": "nba-2026-12-27-la-clippers",
@@ -16799,7 +16827,7 @@
    "season": "2026-27",
    "story": "Philadelphia 76ers visit Intuit Dome.",
    "vids": [],
-   "hype": 30
+   "hype": 32
   },
   {
    "id": "nba-2026-12-27-los-angeles-lakers",
@@ -16845,7 +16873,7 @@
    "season": "2026-27",
    "story": "Cleveland Cavaliers visit TD Garden.",
    "vids": [],
-   "hype": 64,
+   "hype": 66,
    "tv": [
     "Sky Sports+"
    ]
@@ -16878,7 +16906,7 @@
    "season": "2026-27",
    "story": "Minnesota Timberwolves visit Ball Arena.",
    "vids": [],
-   "hype": 69,
+   "hype": 71,
    "tv": [
     "Sky Sports+",
     "Sky Sports Main Event"
@@ -16929,7 +16957,7 @@
    "season": "2026-27",
    "story": "Chicago Bulls visit State Farm Arena.",
    "vids": [],
-   "hype": 40
+   "hype": 42
   },
   {
    "id": "nba-2026-12-29-charlotte-hornets",
@@ -16994,7 +17022,7 @@
    "season": "2026-27",
    "story": "San Antonio Spurs visit FedExForum.",
    "vids": [],
-   "hype": 74
+   "hype": 76
   },
   {
    "id": "nba-2026-12-29-oklahoma-city-thunder",
@@ -17039,7 +17067,7 @@
    "season": "2026-27",
    "story": "Philadelphia 76ers visit Golden 1 Center.",
    "vids": [],
-   "hype": 30
+   "hype": 32
   },
   {
    "id": "nba-2026-12-29-los-angeles-lakers",
@@ -17060,6 +17088,111 @@
     "Sky Sports Main Event",
     "Sky Sports+"
    ]
+  },
+  {
+   "id": "nfl-2027-01-17-tbd",
+   "sport": "nfl",
+   "date": "2027-01-17",
+   "ko": "2027-01-17T05:00:00Z",
+   "home": "TBD",
+   "away": "TBD",
+   "comp": "NFL",
+   "state": "pre",
+   "vid": "",
+   "season": "2026",
+   "week": 19,
+   "story": "TBD visit TBD.",
+   "vids": []
+  },
+  {
+   "id": "nba-2026-12-30-detroit-pistons",
+   "sport": "nba",
+   "date": "2026-12-30",
+   "ko": "2026-12-31T00:00:00Z",
+   "home": "Detroit Pistons",
+   "away": "New Orleans Pelicans",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "New Orleans Pelicans visit Little Caesars Arena.",
+   "vids": [],
+   "hype": 9
+  },
+  {
+   "id": "nba-2026-12-30-toronto-raptors",
+   "sport": "nba",
+   "date": "2026-12-30",
+   "ko": "2026-12-31T00:30:00Z",
+   "home": "Toronto Raptors",
+   "away": "Washington Wizards",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "Washington Wizards visit Scotiabank Arena.",
+   "vids": [],
+   "hype": 9
+  },
+  {
+   "id": "nba-2026-12-30-chicago-bulls",
+   "sport": "nba",
+   "date": "2026-12-30",
+   "ko": "2026-12-31T01:00:00Z",
+   "home": "Chicago Bulls",
+   "away": "Boston Celtics",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "Boston Celtics visit United Center.",
+   "vids": [],
+   "hype": 53
+  },
+  {
+   "id": "nba-2026-12-30-phoenix-suns",
+   "sport": "nba",
+   "date": "2026-12-30",
+   "ko": "2026-12-31T02:00:00Z",
+   "home": "Phoenix Suns",
+   "away": "Philadelphia 76ers",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "Philadelphia 76ers visit Mortgage Matchup Center.",
+   "vids": [],
+   "hype": 32
+  },
+  {
+   "id": "nba-2026-12-30-utah-jazz",
+   "sport": "nba",
+   "date": "2026-12-30",
+   "ko": "2026-12-31T02:00:00Z",
+   "home": "Utah Jazz",
+   "away": "New York Knicks",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "New York Knicks visit Delta Center.",
+   "vids": [],
+   "hype": 23
+  },
+  {
+   "id": "nba-2026-12-30-golden-state-warriors",
+   "sport": "nba",
+   "date": "2026-12-30",
+   "ko": "2026-12-31T03:00:00Z",
+   "home": "Golden State Warriors",
+   "away": "Houston Rockets",
+   "comp": "NBA",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "story": "Houston Rockets visit Chase Center.",
+   "vids": [],
+   "hype": 42
   }
  ],
  "teams": {
@@ -18161,17 +18294,69 @@
    "epl-2026-12-26-tottenham-hotspur": [
     24,
     "Sky Sports Premier League"
+   ],
+   "epl-2026-12-26-aston-villa": [
+    48,
+    "NBC Sports"
+   ],
+   "epl-2026-12-26-hull-city": [
+    22,
+    "Sky Sports Premier League"
+   ],
+   "epl-2026-12-26-newcastle-united": [
+    35,
+    "Sky Sports Premier League"
+   ],
+   "nba-2026-12-26-washington-wizards": [
+    48,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-26-atlanta-hawks": [
+    37,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-26-utah-jazz": [
+    42,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-26-brooklyn-nets": [
+    32,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-26-orlando-magic": [
+    30,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-26-chicago-bulls": [
+    39,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-26-dallas-mavericks": [
+    34,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-26-la-clippers": [
+    42,
+    "Gametime Highlights"
+   ],
+   "nfl-2026-12-26-minnesota-vikings": [
+    0,
+    "NFL"
    ]
   },
   "epl": {
-   "min": 28,
+   "min": 29,
    "p25": 24,
    "p75": 38,
-   "n": 44,
+   "n": 47,
    "src": {
     "Sky Sports Premier League": {
      "min": 28,
-     "n": 44
+     "n": 46
+    },
+    "NBC Sports": {
+     "min": 48,
+     "n": 1
     }
    }
   },
@@ -18208,30 +18393,30 @@
    }
   },
   "nba": {
-   "min": 32,
-   "p25": 18,
+   "min": 33,
+   "p25": 19,
    "p75": 46,
-   "n": 135,
+   "n": 143,
    "src": {
     "Gametime Highlights": {
-     "min": 32,
-     "n": 135
+     "min": 33,
+     "n": 143
     }
    }
   },
   "nfl": {
    "min": 60,
-   "p25": 5,
+   "p25": 1,
    "p75": 15,
-   "n": 5,
+   "n": 6,
    "src": {
     "NFL": {
-     "min": 10,
-     "n": 5
+     "min": 8,
+     "n": 6
     }
    },
    "est": true,
-   "med": 10
+   "med": 8
   },
   "ucl": {
    "min": 21,
