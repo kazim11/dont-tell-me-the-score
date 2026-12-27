@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T23:45:22Z",
+ "updated": "2026-12-27T00:00:38Z",
  "sports": [
   {
    "key": "laliga",
@@ -6079,8 +6079,7 @@
    "num": 1,
    "story": "Atlético Madrid visit Estadio de Vallecas.",
    "vids": [],
-   "hype": 73,
-   "big": 1
+   "hype": 73
   },
   {
    "id": "laliga-2027-01-02-levante",
@@ -16436,7 +16435,7 @@
    "state": "done",
    "vid": "se71tov2s6o",
    "season": "2026-27",
-   "story": "Portland Trail Blazers visit Capital One Arena.",
+   "story": "Portland Trail Blazers visit Washington Wizards. Records before tip-off: Washington Wizards 11-20 and Portland Trail Blazers 17-13. Head-to-head: First meeting of the season.",
    "vids": [
     {
      "id": "se71tov2s6o",
@@ -16459,7 +16458,7 @@
    "state": "done",
    "vid": "dWZwIlVuVrI",
    "season": "2026-27",
-   "story": "Charlotte Hornets visit State Farm Arena.",
+   "story": "Charlotte Hornets visit Atlanta Hawks. Records before tip-off: Atlanta Hawks 18-11 and Charlotte Hornets 11-18. Head-to-head: Meeting number 3 this season.",
    "vids": [
     {
      "id": "dWZwIlVuVrI",
