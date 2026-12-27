@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T23:14:09Z",
+ "updated": "2026-12-27T23:30:27Z",
  "sports": [
   {
    "key": "laliga",
@@ -7306,7 +7306,14 @@
    "story": "Los Angeles Chargers visit Hard Rock Stadium. Records before kick-off: Miami Dolphins 1-13 and Los Angeles Chargers 2-12.",
    "vids": [],
    "rating": 3,
-   "score": 7.2
+   "score": 7.2,
+   "ext": [
+    {
+     "src": "YouTube",
+     "url": "https://www.youtube.com/watch?v=ThtkkfVwkDA",
+     "len": 883
+    }
+   ]
   },
   {
    "id": "nfl-2026-12-27-new-orleans-saints",
