@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T23:01:03Z",
+ "updated": "2026-12-27T23:05:33Z",
  "sports": [
   {
    "key": "laliga",
@@ -973,7 +973,7 @@
    "season": "2026-27",
    "rating": 2,
    "story": "The Spurs, the league's best team, visit Scotiabank Arena. Records before tip-off: Toronto 10-15 and San Antonio 22-5. Head-to-head: Season series Spurs lead 1-0 before tip-off; Spurs won the last meeting in December 2026.",
-   "score": 5.0,
+   "score": 5.1,
    "vids": [
     {
      "id": "JTYdvfEue0s",
@@ -1097,7 +1097,7 @@
    ],
    "vid": "S-bAAt7FE9g",
    "rating": 4,
-   "score": 8.9
+   "score": 8.8
   },
   {
    "sport": "nba",
@@ -1212,7 +1212,7 @@
    ],
    "vid": "8LjhGisRBDU",
    "rating": 2,
-   "score": 5.2
+   "score": 5.1
   },
   {
    "sport": "nba",
@@ -1235,7 +1235,7 @@
    ],
    "vid": "OhnmYXMV0vE",
    "rating": 2,
-   "score": 5.4
+   "score": 5.5
   },
   {
    "sport": "nba",
@@ -3874,7 +3874,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.9,
+   "score": 4.8,
    "ko": "2026-12-06T20:30:00Z"
   },
   {
@@ -3966,7 +3966,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.3,
+   "score": 8.2,
    "ko": "2026-12-07T00:00:00Z"
   },
   {
@@ -4357,7 +4357,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.5,
+   "score": 4.4,
    "ko": "2026-12-11T02:00:00Z"
   },
   {
@@ -4649,7 +4649,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.8,
+   "score": 8.9,
    "ko": "2026-12-13T03:00:00Z"
   },
   {
@@ -4718,7 +4718,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.3,
+   "score": 4.2,
    "ko": "2026-12-13T22:00:00Z"
   },
   {
@@ -4925,7 +4925,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.2,
+   "score": 4.3,
    "ko": "2026-12-15T01:00:00Z"
   },
   {
@@ -9936,7 +9936,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.6
+   "score": 4.5
   },
   {
    "id": "nba-2026-12-20-atlanta-hawks",
@@ -9982,7 +9982,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.5
+   "score": 4.6
   },
   {
    "id": "nba-2026-12-20-boston-celtics",
@@ -10142,8 +10142,8 @@
      "pub": "2026-12-22T03:41:40Z"
     }
    ],
-   "rating": 1,
-   "score": 3.9
+   "rating": 2,
+   "score": 4.0
   },
   {
    "id": "nba-2026-12-21-miami-heat",
@@ -10696,7 +10696,7 @@
     }
    ],
    "rating": 1,
-   "score": 3.8
+   "score": 3.9
   },
   {
    "id": "nba-2026-12-23-boston-celtics",
@@ -10764,8 +10764,8 @@
      "pub": "2026-12-24T03:34:22Z"
     }
    ],
-   "rating": 2,
-   "score": 4.0
+   "rating": 1,
+   "score": 3.8
   },
   {
    "id": "nba-2026-12-23-new-york-knicks",
@@ -16534,7 +16534,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.2
+   "score": 8.3
   },
   {
    "id": "nba-2026-12-25-minnesota-timberwolves",
@@ -16695,7 +16695,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.1
+   "score": 5.2
   },
   {
    "id": "nba-2026-12-26-chicago-bulls",
@@ -16791,12 +16791,13 @@
    "home": "Houston Rockets",
    "away": "Oklahoma City Thunder",
    "comp": "NBA",
-   "state": "pre",
+   "state": "done",
    "vid": "",
    "season": "2026-27",
    "story": "Oklahoma City Thunder visit Toyota Center (Houston).",
    "vids": [],
-   "hype": 51
+   "rating": 2,
+   "score": 4.9
   },
   {
    "id": "nba-2026-12-27-cleveland-cavaliers",
@@ -16826,7 +16827,7 @@
    "season": "2026-27",
    "story": "Charlotte Hornets visit Kaseya Center.",
    "vids": [],
-   "hype": 42
+   "hype": 43
   },
   {
    "id": "nba-2026-12-27-new-york-knicks",
@@ -16841,7 +16842,7 @@
    "season": "2026-27",
    "story": "Brooklyn Nets visit Madison Square Garden.",
    "vids": [],
-   "hype": 49
+   "hype": 50
   },
   {
    "id": "nba-2026-12-27-orlando-magic",
@@ -16932,7 +16933,7 @@
    "season": "2026-27",
    "story": "Minnesota Timberwolves visit Chase Center.",
    "vids": [],
-   "hype": 42
+   "hype": 43
   },
   {
    "id": "nba-2026-12-27-la-clippers",
@@ -17011,7 +17012,7 @@
    "season": "2026-27",
    "story": "Golden State Warriors visit Mortgage Matchup Center.",
    "vids": [],
-   "hype": 23
+   "hype": 24
   },
   {
    "id": "nba-2026-12-28-denver-nuggets",
@@ -17077,7 +17078,7 @@
    "season": "2026-27",
    "story": "Chicago Bulls visit State Farm Arena.",
    "vids": [],
-   "hype": 42
+   "hype": 43
   },
   {
    "id": "nba-2026-12-29-charlotte-hornets",
@@ -17297,7 +17298,7 @@
    "season": "2026-27",
    "story": "New York Knicks visit Delta Center.",
    "vids": [],
-   "hype": 23
+   "hype": 24
   },
   {
    "id": "nba-2026-12-30-golden-state-warriors",
@@ -17312,7 +17313,7 @@
    "season": "2026-27",
    "story": "Houston Rockets visit Chase Center.",
    "vids": [],
-   "hype": 42
+   "hype": 43
   }
  ],
  "teams": {
