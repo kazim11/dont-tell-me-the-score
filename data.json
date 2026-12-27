@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T22:06:35Z",
+ "updated": "2026-12-27T22:11:41Z",
  "sports": [
   {
    "key": "laliga",
@@ -17434,6 +17434,13 @@
   }
  },
  "motd": [
+  {
+   "url": "https://www.bbc.co.uk/iplayer/episode/m0035zc4",
+   "len": 3540,
+   "date": "2026-12-27",
+   "expires": "2026-12-27",
+   "live": true
+  },
   {
    "url": "https://www.bbc.co.uk/iplayer/episode/m0035zqm",
    "len": 5040,
