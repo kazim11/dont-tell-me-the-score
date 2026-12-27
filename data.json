@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T21:15:24Z",
+ "updated": "2026-12-27T21:20:31Z",
  "sports": [
   {
    "key": "laliga",
@@ -5516,12 +5516,22 @@
    "away": "Arsenal",
    "comp": "Premier League",
    "state": "done",
-   "vid": "",
+   "vid": "r7eOMURNVi4",
    "season": "2026-27",
    "week": 17,
    "num": 10,
    "story": "Arsenal visit Selhurst Park.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "r7eOMURNVi4",
+     "src": "Sky Sports Premier League",
+     "len": 186,
+     "pub": "2026-12-27T21:16:10Z",
+     "no": [
+      "US"
+     ]
+    }
+   ],
    "tv": [
     "Sky Sports"
    ],
