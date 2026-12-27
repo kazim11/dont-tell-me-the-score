@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T01:04:59Z",
+ "updated": "2026-12-27T01:08:54Z",
  "sports": [
   {
    "key": "laliga",
@@ -7141,7 +7141,14 @@
    "story": "Cincinnati Bengals visit Lucas Oil Stadium. Records before kick-off: Indianapolis Colts 4-10 and Cincinnati Bengals 9-5.",
    "vids": [],
    "rating": 2,
-   "score": 5.0
+   "score": 5.0,
+   "ext": [
+    {
+     "src": "YouTube",
+     "url": "https://www.youtube.com/watch?v=od_-0cyY_Ec",
+     "len": 847
+    }
+   ]
   },
   {
    "id": "nfl-2026-12-26-minnesota-vikings",
