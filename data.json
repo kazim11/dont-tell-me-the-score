@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T16:21:57Z",
+ "updated": "2026-12-27T16:27:49Z",
  "sports": [
   {
    "key": "laliga",
@@ -5443,12 +5443,22 @@
    "away": "Chelsea",
    "comp": "Premier League",
    "state": "done",
-   "vid": "",
+   "vid": "DgXgxckRdWg",
    "season": "2026-27",
    "week": 17,
    "num": 8,
    "story": "Chelsea visit Coventry Building Society Arena.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "DgXgxckRdWg",
+     "src": "Sky Sports Premier League",
+     "len": 195,
+     "pub": "2026-12-27T16:25:29Z",
+     "no": [
+      "US"
+     ]
+    }
+   ],
    "tv": [
     "Sky Sports"
    ],
