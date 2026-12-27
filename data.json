@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T04:11:31Z",
+ "updated": "2026-12-27T04:15:08Z",
  "sports": [
   {
    "key": "laliga",
@@ -16559,10 +16559,17 @@
    "away": "Detroit Pistons",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "dzyJcQGR3N0",
    "season": "2026-27",
    "story": "Detroit Pistons visit Chicago Bulls. Records before tip-off: Chicago Bulls 13-17 and Detroit Pistons 17-13. Head-to-head: First meeting of the season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "dzyJcQGR3N0",
+     "src": "Gametime Highlights",
+     "len": 589,
+     "pub": "2026-12-27T04:14:00Z"
+    }
+   ],
    "rating": 3,
    "score": 6.6
   },
