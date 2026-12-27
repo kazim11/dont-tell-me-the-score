@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T03:01:50Z",
+ "updated": "2026-12-27T03:05:52Z",
  "sports": [
   {
    "key": "laliga",
@@ -16534,10 +16534,17 @@
    "away": "Toronto Raptors",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "GrTu4rPtgQc",
    "season": "2026-27",
    "story": "Toronto Raptors visit Orlando Magic. Records before tip-off: Orlando Magic 15-14 and Toronto Raptors 12-18. Head-to-head: Meeting number 3 this season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "GrTu4rPtgQc",
+     "src": "Gametime Highlights",
+     "len": 595,
+     "pub": "2026-12-27T03:04:49Z"
+    }
+   ],
    "rating": 2,
    "score": 5.2
   },
