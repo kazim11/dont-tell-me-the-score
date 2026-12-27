@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T20:09:45Z",
+ "updated": "2026-12-27T20:15:49Z",
  "sports": [
   {
    "key": "laliga",
@@ -2664,14 +2664,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.1,
-   "ext": [
-    {
-     "src": "BBC iPlayer",
-     "url": "https://www.bbc.co.uk/iplayer/episode/m00362m1",
-     "len": 720
-    }
-   ]
+   "score": 6.1
   },
   {
    "id": "epl-2026-12-20-arsenal",
