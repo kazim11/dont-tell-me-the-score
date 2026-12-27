@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:45:28Z",
+ "updated": "2026-12-27T19:17:17Z",
  "sports": [
   {
    "key": "laliga",
@@ -18372,17 +18372,25 @@
    "nfl-2026-12-26-minnesota-vikings": [
     0,
     "NFL"
+   ],
+   "epl-2026-12-27-coventry-city": [
+    30,
+    "Sky Sports Premier League"
+   ],
+   "epl-2026-12-27-manchester-united": [
+    19,
+    "Sky Sports Premier League"
    ]
   },
   "epl": {
    "min": 29,
    "p25": 24,
    "p75": 38,
-   "n": 47,
+   "n": 49,
    "src": {
     "Sky Sports Premier League": {
      "min": 28,
-     "n": 46
+     "n": 48
     },
     "NBC Sports": {
      "min": 48,
