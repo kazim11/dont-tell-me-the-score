@@ -99,7 +99,7 @@ def motd(old=None):
         e = x.get('end') or (x['expires'] if len(x['expires']) > 10 else x['expires'] + 'T23:59:59Z')
         t = datetime.datetime.fromisoformat(e.replace('Z', '+00:00'))
         return (t if t.tzinfo else t.replace(tzinfo=datetime.timezone.utc)) > now
-    keep = [{'url': x['url'], 'len': x['len'], 'date': x['date'], 'expires': x['expires'][:10], **({'live': True} if x.get('live') else {})} for x in out.values() if alive(x)]
+    keep = [{'url': x['url'], 'len': x['len'], 'date': x['date'], 'expires': x['expires'][:10], **({'live': True, **({'end': x['end']} if x.get('end') else {})} if x.get('live') else {})} for x in out.values() if alive(x)]
     return sorted(keep, key=lambda x: x['date'], reverse=True)
 
 

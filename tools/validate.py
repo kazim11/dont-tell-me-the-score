@@ -4,7 +4,7 @@ old, new = (json.load(open(p)) for p in sys.argv[1:3])
 bad = []
 if set(old) - set(new) - {'preview'} or set(new) - set(old) - {'motd', 'motd_next', 'hl', 'preview'}: bad.append('top-level keys changed')
 for x in new.get('motd', []):
-    if not ({'url', 'len', 'date', 'expires'} <= set(x) <= {'url', 'len', 'date', 'expires', 'live'}) or not x['url'].startswith('https://www.bbc.co.uk/iplayer/episode/'): bad.append('bad Match of the Day entry')
+    if not ({'url', 'len', 'date', 'expires'} <= set(x) <= {'url', 'len', 'date', 'expires', 'live', 'end'}) or not x['url'].startswith('https://www.bbc.co.uk/iplayer/episode/'): bad.append('bad Match of the Day entry')
 for x in new.get('motd_next', []):
     if set(x) != {'date', 'start', 'ch'} or x['ch'] not in ('BBC One', 'BBC Two') or not re.fullmatch(r'\d{4}-\d\d-\d\d', x['date']) or not re.fullmatch(r'\d{4}-\d\d-\d\dT\d\d:\d\dZ', x['start']): bad.append('bad Match of the Day schedule entry')
 PV = re.compile(r"\b(won|win|wins|winner|beat|beats|defeat|defeated|lost|loss|comeback|thriller|upset|final score|scored|goal|goals|form|unbeaten|streak|points)\b", re.I)
