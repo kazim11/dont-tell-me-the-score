@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T03:56:05Z",
+ "updated": "2026-12-28T04:02:22Z",
  "sports": [
   {
    "key": "laliga",
@@ -1028,7 +1028,7 @@
    ],
    "vid": "pNxjVaIrA14",
    "rating": 3,
-   "score": 7.8
+   "score": 7.7
   },
   {
    "sport": "nba",
@@ -1096,8 +1096,8 @@
     }
    ],
    "vid": "S-bAAt7FE9g",
-   "rating": 4,
-   "score": 8.9
+   "rating": 5,
+   "score": 9.0
   },
   {
    "sport": "nba",
@@ -1281,7 +1281,7 @@
    ],
    "vid": "k_BdNV96iy0",
    "rating": 4,
-   "score": 8.4
+   "score": 8.3
   },
   {
    "sport": "nba",
@@ -4058,7 +4058,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.1,
+   "score": 7.2,
    "ko": "2026-12-08T00:30:00Z"
   },
   {
@@ -4104,7 +4104,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.2,
+   "score": 8.1,
    "ko": "2026-12-08T01:00:00Z"
   },
   {
@@ -4127,7 +4127,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.3,
+   "score": 7.2,
    "ko": "2026-12-09T00:00:00Z"
   },
   {
@@ -4150,7 +4150,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.4,
+   "score": 6.5,
    "ko": "2026-12-09T02:30:00Z"
   },
   {
@@ -4265,7 +4265,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.1,
+   "score": 8.0,
    "ko": "2026-12-11T00:30:00Z"
   },
   {
@@ -4557,7 +4557,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.4,
+   "score": 6.3,
    "ko": "2026-12-13T01:00:00Z"
   },
   {
@@ -4901,8 +4901,8 @@
      "pub": "2026-12-15T04:37:21Z"
     }
    ],
-   "rating": 4,
-   "score": 8.0,
+   "rating": 3,
+   "score": 7.9,
    "ko": "2026-12-15T01:00:00Z"
   },
   {
@@ -5040,7 +5040,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.2,
+   "score": 7.1,
    "ko": "2026-12-15T03:00:00Z"
   },
   {
@@ -9869,7 +9869,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.5
+   "score": 7.4
   },
   {
    "id": "nba-2026-12-20-toronto-raptors",
@@ -10214,7 +10214,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.6
+   "score": 7.5
   },
   {
    "id": "nba-2026-12-21-new-orleans-pelicans",
@@ -10283,7 +10283,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.7
+   "score": 7.6
   },
   {
    "id": "nba-2026-12-21-la-clippers",
@@ -10352,7 +10352,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.9
+   "score": 6.8
   },
   {
    "id": "nba-2026-12-22-golden-state-warriors",
@@ -10375,7 +10375,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.9
+   "score": 7.8
   },
   {
    "id": "laliga-2026-12-20-deportivo",
@@ -10767,7 +10767,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.2
+   "score": 7.1
   },
   {
    "id": "nba-2026-12-23-miami-heat",
@@ -10836,7 +10836,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.3
+   "score": 6.4
   },
   {
    "id": "nba-2026-12-23-memphis-grizzlies",
@@ -10882,7 +10882,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.6
+   "score": 6.5
   },
   {
    "id": "nba-2026-12-23-new-orleans-pelicans",
@@ -16512,8 +16512,8 @@
      "pub": "2026-12-25T19:52:31Z"
     }
    ],
-   "rating": 5,
-   "score": 9.0
+   "rating": 4,
+   "score": 8.9
   },
   {
    "id": "nba-2026-12-25-boston-celtics",
@@ -16559,7 +16559,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.3
+   "score": 8.2
   },
   {
    "id": "nba-2026-12-25-minnesota-timberwolves",
@@ -16766,7 +16766,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.0
+   "score": 6.9
   },
   {
    "id": "nba-2026-12-26-la-clippers",
@@ -16944,7 +16944,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.5
+   "score": 6.4
   },
   {
    "id": "nba-2026-12-27-detroit-pistons",
@@ -17002,12 +17002,20 @@
    "home": "Golden State Warriors",
    "away": "Minnesota Timberwolves",
    "comp": "NBA",
-   "state": "pre",
-   "vid": "",
+   "state": "done",
+   "vid": "WBBF3Js9nN0",
    "season": "2026-27",
-   "story": "Minnesota Timberwolves visit Chase Center.",
-   "vids": [],
-   "hype": 43
+   "story": "Minnesota Timberwolves visit Golden State Warriors. Records before tip-off: Golden State Warriors 15-16 and Minnesota Timberwolves 21-11. Head-to-head: Second meeting of the season.",
+   "vids": [
+    {
+     "id": "WBBF3Js9nN0",
+     "src": "Gametime Highlights",
+     "len": 586,
+     "pub": "2026-12-28T04:01:07Z"
+    }
+   ],
+   "rating": 4,
+   "score": 8.4
   },
   {
    "id": "nba-2026-12-27-la-clippers",
@@ -17022,7 +17030,7 @@
    "season": "2026-27",
    "story": "Philadelphia 76ers visit Intuit Dome.",
    "vids": [],
-   "hype": 34
+   "hype": 35
   },
   {
    "id": "nba-2026-12-27-los-angeles-lakers",
@@ -17037,7 +17045,7 @@
    "season": "2026-27",
    "story": "Memphis Grizzlies visit crypto.com Arena.",
    "vids": [],
-   "hype": 79,
+   "hype": 78,
    "big": 1
   },
   {
@@ -17068,7 +17076,7 @@
    "season": "2026-27",
    "story": "Cleveland Cavaliers visit TD Garden.",
    "vids": [],
-   "hype": 64,
+   "hype": 63,
    "tv": [
     "Sky Sports+"
    ]
@@ -17086,7 +17094,7 @@
    "season": "2026-27",
    "story": "Golden State Warriors visit Mortgage Matchup Center.",
    "vids": [],
-   "hype": 23
+   "hype": 24
   },
   {
    "id": "nba-2026-12-28-denver-nuggets",
@@ -17152,7 +17160,7 @@
    "season": "2026-27",
    "story": "Chicago Bulls visit State Farm Arena.",
    "vids": [],
-   "hype": 23
+   "hype": 24
   },
   {
    "id": "nba-2026-12-29-charlotte-hornets",
@@ -17262,7 +17270,7 @@
    "season": "2026-27",
    "story": "Philadelphia 76ers visit Golden 1 Center.",
    "vids": [],
-   "hype": 34
+   "hype": 35
   },
   {
    "id": "nba-2026-12-29-los-angeles-lakers",
@@ -17342,7 +17350,7 @@
    "season": "2026-27",
    "story": "Boston Celtics visit United Center.",
    "vids": [],
-   "hype": 51
+   "hype": 48
   },
   {
    "id": "nba-2026-12-30-phoenix-suns",
@@ -17357,7 +17365,7 @@
    "season": "2026-27",
    "story": "Philadelphia 76ers visit Mortgage Matchup Center.",
    "vids": [],
-   "hype": 34
+   "hype": 35
   },
   {
    "id": "nba-2026-12-30-utah-jazz",
@@ -17372,7 +17380,7 @@
    "season": "2026-27",
    "story": "New York Knicks visit Delta Center.",
    "vids": [],
-   "hype": 23
+   "hype": 24
   },
   {
    "id": "nba-2026-12-30-golden-state-warriors",
@@ -17387,7 +17395,7 @@
    "season": "2026-27",
    "story": "Houston Rockets visit Chase Center.",
    "vids": [],
-   "hype": 43
+   "hype": 54
   }
  ],
  "teams": {
