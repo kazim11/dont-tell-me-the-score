@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T02:07:52Z",
+ "updated": "2026-12-28T02:12:10Z",
  "sports": [
   {
    "key": "laliga",
@@ -16902,10 +16902,17 @@
    "away": "Milwaukee Bucks",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "-a5OgTZa2zs",
    "season": "2026-27",
    "story": "Milwaukee Bucks visit Orlando Magic. Records before tip-off: Orlando Magic 16-14 and Milwaukee Bucks 5-27. Head-to-head: Second meeting of the season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "-a5OgTZa2zs",
+     "src": "Gametime Highlights",
+     "len": 594,
+     "pub": "2026-12-28T02:09:16Z"
+    }
+   ],
    "rating": 1,
    "score": 2.0
   },
