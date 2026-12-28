@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T04:10:45Z",
+ "updated": "2026-12-28T04:14:22Z",
  "sports": [
   {
    "key": "laliga",
@@ -16955,10 +16955,17 @@
    "away": "Portland Trail Blazers",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "1dL4qwkV6og",
    "season": "2026-27",
    "story": "Portland Trail Blazers visit Detroit Pistons. Records before tip-off: Detroit Pistons 18-13 and Portland Trail Blazers 17-14. Head-to-head: First meeting of the season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "1dL4qwkV6og",
+     "src": "Gametime Highlights",
+     "len": 558,
+     "pub": "2026-12-28T04:12:37Z"
+    }
+   ],
    "rating": 2,
    "score": 4.8
   },
