@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T23:58:01Z",
+ "updated": "2026-12-28T00:15:44Z",
  "sports": [
   {
    "key": "laliga",
@@ -6466,7 +6466,7 @@
    "story": "Tennessee Titans visit Ford Field. Records before kick-off: Detroit Lions 9-3 and Tennessee Titans 2-10.",
    "vids": [],
    "rating": 2,
-   "score": 5.4,
+   "score": 5.5,
    "ext": [
     {
      "src": "YouTube",
@@ -6857,7 +6857,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.5
+   "score": 5.6
   },
   {
    "id": "nfl-2026-12-20-new-york-giants",
@@ -7378,7 +7378,7 @@
    "story": "Carolina Panthers visit Acrisure Stadium. Records before kick-off: Pittsburgh Steelers 8-5-1 and Carolina Panthers 8-6.",
    "vids": [],
    "rating": 2,
-   "score": 5.1,
+   "score": 5.2,
    "ext": [
     {
      "src": "YouTube",
@@ -7419,12 +7419,14 @@
    "home": "Las Vegas Raiders",
    "away": "Tennessee Titans",
    "comp": "NFL",
-   "state": "pre",
+   "state": "done",
    "vid": "",
    "season": "2026",
    "week": 16,
    "story": "Tennessee Titans visit Allegiant Stadium. Records before kick-off: Las Vegas Raiders 5-9 and Tennessee Titans 3-11.",
-   "vids": []
+   "vids": [],
+   "rating": 2,
+   "score": 4.6
   },
   {
    "id": "nfl-2026-12-27-kansas-city-chiefs",
@@ -11042,8 +11044,8 @@
    "week": 1,
    "story": "San Francisco 49ers visit Melbourne Cricket Ground.",
    "vids": [],
-   "rating": 3,
-   "score": 6.0,
+   "rating": 2,
+   "score": 5.9,
    "ext": [
     {
      "src": "YouTube",
@@ -12500,7 +12502,7 @@
    "story": "Detroit Lions visit Bank of America Stadium. Records before kick-off: Carolina Panthers 1-2 and Detroit Lions 2-1.",
    "vids": [],
    "rating": 3,
-   "score": 6.8,
+   "score": 6.9,
    "ext": [
     {
      "src": "YouTube",
@@ -12524,7 +12526,7 @@
    "story": "Atlanta Falcons visit Caesars Superdome. Records before kick-off: New Orleans Saints 1-2 and Atlanta Falcons 1-2.",
    "vids": [],
    "rating": 2,
-   "score": 5.5,
+   "score": 5.4,
    "ext": [
     {
      "src": "YouTube",
@@ -12644,7 +12646,7 @@
    "story": "Cincinnati Bengals visit Hard Rock Stadium. Records before kick-off: Miami Dolphins 0-4 and Cincinnati Bengals 2-2.",
    "vids": [],
    "rating": 2,
-   "score": 4.8,
+   "score": 4.9,
    "ext": [
     {
      "src": "YouTube",
@@ -13045,7 +13047,7 @@
    "story": "New Orleans Saints visit MetLife Stadium. Records before kick-off: New York Giants 3-1-1 and New Orleans Saints 1-4.",
    "vids": [],
    "rating": 3,
-   "score": 6.9,
+   "score": 6.8,
    "ext": [
     {
      "src": "YouTube",
@@ -13141,7 +13143,7 @@
    "story": "Los Angeles Chargers visit Arrowhead Stadium. Records before kick-off: Kansas City Chiefs 4-0 and Los Angeles Chargers 0-5.",
    "vids": [],
    "rating": 2,
-   "score": 4.4,
+   "score": 4.3,
    "ext": [
     {
      "src": "YouTube",
@@ -13284,8 +13286,8 @@
    "week": 7,
    "story": "San Francisco 49ers visit Mercedes-Benz Stadium. Records before kick-off: Atlanta Falcons 2-4 and San Francisco 49ers 6-0.",
    "vids": [],
-   "rating": 2,
-   "score": 5.8,
+   "rating": 3,
+   "score": 6.0,
    "ext": [
     {
      "src": "YouTube",
@@ -13309,7 +13311,7 @@
    "story": "Cleveland Browns visit Nissan Stadium. Records before kick-off: Tennessee Titans 1-5 and Cleveland Browns 4-2.",
    "vids": [],
    "rating": 3,
-   "score": 7.3,
+   "score": 7.4,
    "ext": [
     {
      "src": "YouTube",
@@ -13405,7 +13407,7 @@
    "story": "Cincinnati Bengals visit M&T Bank Stadium. Records before kick-off: Baltimore Ravens 4-2 and Cincinnati Bengals 3-2.",
    "vids": [],
    "rating": 3,
-   "score": 7.4,
+   "score": 7.3,
    "ext": [
     {
      "src": "YouTube",
@@ -14821,7 +14823,7 @@
    "story": "Las Vegas Raiders visit Empower Field at Mile High. Records before kick-off: Denver Broncos 7-2 and Las Vegas Raiders 4-6.",
    "vids": [],
    "rating": 2,
-   "score": 5.2,
+   "score": 5.3,
    "ext": [
     {
      "src": "YouTube",
@@ -15349,7 +15351,7 @@
    "story": "Jacksonville Jaguars visit Soldier Field. Records before kick-off: Chicago Bears 9-2 and Jacksonville Jaguars 8-3.",
    "vids": [],
    "rating": 2,
-   "score": 5.9,
+   "score": 5.8,
    "ext": [
     {
      "src": "YouTube",
@@ -16801,7 +16803,7 @@
    "state": "done",
    "vid": "",
    "season": "2026-27",
-   "story": "Oklahoma City Thunder visit Toyota Center (Houston).",
+   "story": "Oklahoma City Thunder visit Houston Rockets. Records before tip-off: Houston Rockets 22-8 and Oklahoma City Thunder 17-14. Head-to-head: Second meeting of the season.",
    "vids": [],
    "rating": 2,
    "score": 4.9
