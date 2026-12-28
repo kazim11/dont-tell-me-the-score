@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T14:16:25Z",
+ "updated": "2026-12-28T15:47:19Z",
  "sports": [
   {
    "key": "laliga",
@@ -18817,6 +18817,10 @@
    "nba-2026-12-27-los-angeles-lakers": [
     17,
     "Gametime Highlights"
+   ],
+   "nfl-2026-12-27-dallas-cowboys": [
+    20,
+    "NFL"
    ]
   },
   "epl": {
@@ -18882,16 +18886,16 @@
   "nfl": {
    "min": 60,
    "p25": 1,
-   "p75": 15,
-   "n": 6,
+   "p75": 20,
+   "n": 7,
    "src": {
     "NFL": {
-     "min": 8,
-     "n": 6
+     "min": 10,
+     "n": 7
     }
    },
    "est": true,
-   "med": 8
+   "med": 10
   },
   "ucl": {
    "min": 21,
