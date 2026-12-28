@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T06:16:30Z",
+ "updated": "2026-12-28T06:20:47Z",
  "sports": [
   {
    "key": "laliga",
@@ -2707,14 +2707,7 @@
     }
    ],
    "rating": 5,
-   "score": 9.7,
-   "ext": [
-    {
-     "src": "BBC iPlayer",
-     "url": "https://www.bbc.co.uk/iplayer/episode/m0035xqv",
-     "len": 3840
-    }
-   ]
+   "score": 9.7
   },
   {
    "id": "epl-2026-12-21-chelsea",
