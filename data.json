@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T02:03:32Z",
+ "updated": "2026-12-28T02:07:52Z",
  "sports": [
   {
    "key": "laliga",
@@ -16840,10 +16840,17 @@
    "away": "Washington Wizards",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "2au7h1FaPHI",
    "season": "2026-27",
    "story": "Washington Wizards visit Cleveland Cavaliers. Records before tip-off: Cleveland Cavaliers 14-17 and Washington Wizards 12-20. Head-to-head: Meeting number 3 this season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "2au7h1FaPHI",
+     "src": "Gametime Highlights",
+     "len": 591,
+     "pub": "2026-12-28T02:04:06Z"
+    }
+   ],
    "rating": 2,
    "score": 4.9
   },
