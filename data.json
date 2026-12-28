@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T04:45:32Z",
+ "updated": "2026-12-28T05:00:34Z",
  "sports": [
   {
    "key": "laliga",
@@ -17042,10 +17042,17 @@
    "away": "Philadelphia 76ers",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "tp5HUaz9JXo",
    "season": "2026-27",
    "story": "Philadelphia 76ers visit LA Clippers. Records before tip-off: LA Clippers 6-24 and Philadelphia 76ers 20-11. Head-to-head: First meeting of the season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "tp5HUaz9JXo",
+     "src": "Gametime Highlights",
+     "len": 595,
+     "pub": "2026-12-28T04:56:34Z"
+    }
+   ],
    "rating": 4,
    "score": 8.4
   },
@@ -17058,10 +17065,17 @@
    "away": "Memphis Grizzlies",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "q4nVLAnqDQo",
    "season": "2026-27",
    "story": "Memphis Grizzlies visit Los Angeles Lakers. Records before tip-off: Los Angeles Lakers 23-8 and Memphis Grizzlies 22-11. Head-to-head: Second meeting of the season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "q4nVLAnqDQo",
+     "src": "Gametime Highlights",
+     "len": 591,
+     "pub": "2026-12-28T04:52:06Z"
+    }
+   ],
    "rating": 4,
    "score": 8.2
   },
