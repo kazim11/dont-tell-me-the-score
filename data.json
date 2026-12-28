@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T04:24:50Z",
+ "updated": "2026-12-28T04:28:25Z",
  "sports": [
   {
    "key": "laliga",
@@ -720,7 +720,7 @@
    "season": "2026-27",
    "rating": 3,
    "story": "Dallas head to Barclays Center. Records before tip-off: Brooklyn 9-16 and Dallas 14-10, in the thick of the West playoff race. Head-to-head: Season series Mavericks lead 1-0 before tip-off; Mavericks won the last meeting in November 2026.",
-   "score": 6.8,
+   "score": 6.7,
    "vids": [
     {
      "id": "3XkpDlJQ1XM",
@@ -788,7 +788,7 @@
    "season": "2026-27",
    "rating": 2,
    "story": "Phoenix visit Little Caesars Arena. Records before tip-off: Detroit 15-10, in the East playoff picture, and Phoenix 11-14. Head-to-head: First meeting of the season.",
-   "score": 4.8,
+   "score": 4.7,
    "vid": "nvci52pEHBE",
    "vids": [
     {
@@ -902,9 +902,9 @@
    "vid": "iPUSkpcsmYg",
    "id": "nba-2026-12-16-new-orleans-pelicans",
    "season": "2026-27",
-   "rating": 4,
+   "rating": 3,
    "story": "The Knicks visit Smoothie King Center. Records before tip-off: New Orleans 8-19 and New York 14-12. Head-to-head: First meeting of the season.",
-   "score": 8.1,
+   "score": 7.9,
    "vids": [
     {
      "id": "iPUSkpcsmYg",
@@ -1028,7 +1028,7 @@
    ],
    "vid": "pNxjVaIrA14",
    "rating": 3,
-   "score": 7.7
+   "score": 7.6
   },
   {
    "sport": "nba",
@@ -1051,7 +1051,7 @@
    ],
    "vid": "JzvfqvC2iMs",
    "rating": 3,
-   "score": 7.4
+   "score": 7.3
   },
   {
    "sport": "nba",
@@ -1074,7 +1074,7 @@
    ],
    "vid": "7t5YwdWWtf8",
    "rating": 2,
-   "score": 5.4
+   "score": 5.3
   },
   {
    "sport": "nba",
@@ -1096,8 +1096,8 @@
     }
    ],
    "vid": "S-bAAt7FE9g",
-   "rating": 5,
-   "score": 9.0
+   "rating": 4,
+   "score": 8.9
   },
   {
    "sport": "nba",
@@ -1120,7 +1120,7 @@
    ],
    "vid": "eQi3s6WRvfQ",
    "rating": 3,
-   "score": 6.3
+   "score": 6.2
   },
   {
    "sport": "nba",
@@ -1166,7 +1166,7 @@
    ],
    "vid": "02c6FGAsr1E",
    "rating": 3,
-   "score": 6.8
+   "score": 6.7
   },
   {
    "sport": "nba",
@@ -1327,7 +1327,7 @@
    ],
    "vid": "_FPzkUgGnHw",
    "rating": 4,
-   "score": 8.2
+   "score": 8.0
   },
   {
    "sport": "nba",
@@ -1350,7 +1350,7 @@
    ],
    "vid": "H4KvZtaFKVQ",
    "rating": 3,
-   "score": 7.8
+   "score": 7.7
   },
   {
    "id": "ucl-2026-12-08-viking-fk",
@@ -3713,7 +3713,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.6,
+   "score": 8.5,
    "ko": "2026-12-04T00:30:00Z"
   },
   {
@@ -3851,7 +3851,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.0,
+   "score": 6.9,
    "ko": "2026-12-06T03:00:00Z"
   },
   {
@@ -3943,7 +3943,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.6,
+   "score": 6.5,
    "ko": "2026-12-06T23:00:00Z"
   },
   {
@@ -3966,7 +3966,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.3,
+   "score": 8.2,
    "ko": "2026-12-07T00:00:00Z"
   },
   {
@@ -3989,7 +3989,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.2,
+   "score": 8.1,
    "ko": "2026-12-07T00:00:00Z"
   },
   {
@@ -4035,7 +4035,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.6,
+   "score": 5.5,
    "ko": "2026-12-08T00:00:00Z"
   },
   {
@@ -4058,7 +4058,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.2,
+   "score": 7.1,
    "ko": "2026-12-08T00:30:00Z"
   },
   {
@@ -4103,8 +4103,8 @@
      "pub": "2026-12-08T03:49:01Z"
     }
    ],
-   "rating": 4,
-   "score": 8.1,
+   "rating": 3,
+   "score": 7.9,
    "ko": "2026-12-08T01:00:00Z"
   },
   {
@@ -4150,7 +4150,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.5,
+   "score": 6.4,
    "ko": "2026-12-09T02:30:00Z"
   },
   {
@@ -4196,7 +4196,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.3,
+   "score": 7.2,
    "ko": "2026-12-11T00:00:00Z"
   },
   {
@@ -4265,7 +4265,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.0,
+   "score": 8.2,
    "ko": "2026-12-11T00:30:00Z"
   },
   {
@@ -4426,7 +4426,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.5,
+   "score": 8.6,
    "ko": "2026-12-11T03:00:00Z"
   },
   {
@@ -4465,7 +4465,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.9,
+   "score": 6.8,
    "ko": "2026-12-12T01:00:00Z"
   },
   {
@@ -4511,7 +4511,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.3,
+   "score": 7.2,
    "ko": "2026-12-13T00:00:00Z"
   },
   {
@@ -4580,7 +4580,7 @@
     }
    ],
    "rating": 5,
-   "score": 9.9,
+   "score": 9.8,
    "ko": "2026-12-13T01:30:00Z"
   },
   {
@@ -4718,7 +4718,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.2,
+   "score": 4.3,
    "ko": "2026-12-13T22:00:00Z"
   },
   {
@@ -4740,8 +4740,8 @@
      "pub": "2026-12-14T02:00:02Z"
     }
    ],
-   "rating": 3,
-   "score": 6.0,
+   "rating": 2,
+   "score": 5.8,
    "ko": "2026-12-13T23:00:00Z"
   },
   {
@@ -4810,7 +4810,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.1,
+   "score": 5.0,
    "ko": "2026-12-15T00:00:00Z"
   },
   {
@@ -4902,7 +4902,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.9,
+   "score": 7.8,
    "ko": "2026-12-15T01:00:00Z"
   },
   {
@@ -4925,7 +4925,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.3,
+   "score": 4.2,
    "ko": "2026-12-15T01:00:00Z"
   },
   {
@@ -4971,7 +4971,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.5,
+   "score": 7.4,
    "ko": "2026-12-15T01:30:00Z"
   },
   {
@@ -5017,7 +5017,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.1,
+   "score": 6.0,
    "ko": "2026-12-15T02:00:00Z"
   },
   {
@@ -5040,7 +5040,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.1,
+   "score": 7.0,
    "ko": "2026-12-15T03:00:00Z"
   },
   {
@@ -5086,7 +5086,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.3,
+   "score": 6.2,
    "ko": "2026-12-16T04:00:00Z"
   },
   {
@@ -9938,7 +9938,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.1
+   "score": 7.0
   },
   {
    "id": "nba-2026-12-20-miami-heat",
@@ -10076,7 +10076,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.8
+   "score": 5.7
   },
   {
    "id": "nba-2026-12-21-charlotte-hornets",
@@ -10191,7 +10191,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.6
+   "score": 7.5
   },
   {
    "id": "nba-2026-12-21-minnesota-timberwolves",
@@ -10214,7 +10214,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.5
+   "score": 7.4
   },
   {
    "id": "nba-2026-12-21-new-orleans-pelicans",
@@ -10260,7 +10260,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.8
+   "score": 4.9
   },
   {
    "id": "nba-2026-12-21-los-angeles-lakers",
@@ -10375,7 +10375,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.8
+   "score": 7.7
   },
   {
    "id": "laliga-2026-12-20-deportivo",
@@ -10744,7 +10744,7 @@
     }
    ],
    "rating": 5,
-   "score": 9.8
+   "score": 9.9
   },
   {
    "id": "nba-2026-12-23-brooklyn-nets",
@@ -11019,7 +11019,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.7,
+   "score": 6.6,
    "ko": "2026-12-20T00:00:00Z"
   },
   {
@@ -16512,8 +16512,8 @@
      "pub": "2026-12-25T19:52:31Z"
     }
    ],
-   "rating": 4,
-   "score": 8.9
+   "rating": 5,
+   "score": 9.0
   },
   {
    "id": "nba-2026-12-25-boston-celtics",
@@ -16559,7 +16559,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.2
+   "score": 8.1
   },
   {
    "id": "nba-2026-12-25-minnesota-timberwolves",
@@ -16628,7 +16628,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.3
+   "score": 4.2
   },
   {
    "id": "nba-2026-12-26-atlanta-hawks",
@@ -16651,7 +16651,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.6
+   "score": 7.5
   },
   {
    "id": "nba-2026-12-26-utah-jazz",
@@ -16674,7 +16674,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.5
+   "score": 5.4
   },
   {
    "id": "nba-2026-12-26-brooklyn-nets",
@@ -16697,7 +16697,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.4
+   "score": 7.3
   },
   {
    "id": "nba-2026-12-26-orlando-magic",
@@ -16720,7 +16720,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.3
+   "score": 5.2
   },
   {
    "id": "nba-2026-12-26-chicago-bulls",
@@ -16852,7 +16852,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.9
+   "score": 4.8
   },
   {
    "id": "nba-2026-12-27-miami-heat",
@@ -16875,7 +16875,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.9
+   "score": 7.8
   },
   {
    "id": "nba-2026-12-27-new-york-knicks",
@@ -16898,7 +16898,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.2
+   "score": 6.1
   },
   {
    "id": "nba-2026-12-27-orlando-magic",
@@ -16944,7 +16944,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.4
+   "score": 6.3
   },
   {
    "id": "nba-2026-12-27-detroit-pistons",
@@ -17029,7 +17029,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.4
+   "score": 8.3
   },
   {
    "id": "nba-2026-12-27-la-clippers",
@@ -17039,12 +17039,13 @@
    "home": "LA Clippers",
    "away": "Philadelphia 76ers",
    "comp": "NBA",
-   "state": "pre",
+   "state": "done",
    "vid": "",
    "season": "2026-27",
-   "story": "Philadelphia 76ers visit Intuit Dome.",
+   "story": "Philadelphia 76ers visit LA Clippers. Records before tip-off: LA Clippers 6-24 and Philadelphia 76ers 20-11. Head-to-head: First meeting of the season.",
    "vids": [],
-   "hype": 35
+   "rating": 4,
+   "score": 8.4
   },
   {
    "id": "nba-2026-12-27-los-angeles-lakers",
@@ -17054,13 +17055,13 @@
    "home": "Los Angeles Lakers",
    "away": "Memphis Grizzlies",
    "comp": "NBA",
-   "state": "pre",
+   "state": "done",
    "vid": "",
    "season": "2026-27",
-   "story": "Memphis Grizzlies visit crypto.com Arena.",
+   "story": "Memphis Grizzlies visit Los Angeles Lakers. Records before tip-off: Los Angeles Lakers 23-8 and Memphis Grizzlies 22-11. Head-to-head: Second meeting of the season.",
    "vids": [],
-   "hype": 78,
-   "big": 1
+   "rating": 4,
+   "score": 8.2
   },
   {
    "id": "nba-2026-12-28-toronto-raptors",
@@ -17075,7 +17076,7 @@
    "season": "2026-27",
    "story": "New Orleans Pelicans visit Scotiabank Arena.",
    "vids": [],
-   "hype": 8
+   "hype": 9
   },
   {
    "id": "nba-2026-12-28-boston-celtics",
@@ -17090,7 +17091,7 @@
    "season": "2026-27",
    "story": "Cleveland Cavaliers visit TD Garden.",
    "vids": [],
-   "hype": 63,
+   "hype": 65,
    "tv": [
     "Sky Sports+"
    ]
@@ -17108,7 +17109,7 @@
    "season": "2026-27",
    "story": "Golden State Warriors visit Mortgage Matchup Center.",
    "vids": [],
-   "hype": 24
+   "hype": 26
   },
   {
    "id": "nba-2026-12-28-denver-nuggets",
@@ -17123,7 +17124,7 @@
    "season": "2026-27",
    "story": "Minnesota Timberwolves visit Ball Arena.",
    "vids": [],
-   "hype": 92,
+   "hype": 91,
    "tv": [
     "Sky Sports+",
     "Sky Sports Main Event"
@@ -17174,7 +17175,7 @@
    "season": "2026-27",
    "story": "Chicago Bulls visit State Farm Arena.",
    "vids": [],
-   "hype": 24
+   "hype": 26
   },
   {
    "id": "nba-2026-12-29-charlotte-hornets",
@@ -17189,7 +17190,7 @@
    "season": "2026-27",
    "story": "Orlando Magic visit Spectrum Center.",
    "vids": [],
-   "hype": 8
+   "hype": 9
   },
   {
    "id": "nba-2026-12-29-indiana-pacers",
@@ -17204,7 +17205,7 @@
    "season": "2026-27",
    "story": "LA Clippers visit Gainbridge Fieldhouse.",
    "vids": [],
-   "hype": 8
+   "hype": 9
   },
   {
    "id": "nba-2026-12-29-dallas-mavericks",
@@ -17219,7 +17220,7 @@
    "season": "2026-27",
    "story": "Miami Heat visit American Airlines Center.",
    "vids": [],
-   "hype": 98,
+   "hype": 97,
    "big": 1,
    "tv": [
     "Sky Sports Main Event",
@@ -17239,7 +17240,7 @@
    "season": "2026-27",
    "story": "San Antonio Spurs visit FedExForum.",
    "vids": [],
-   "hype": 72
+   "hype": 73
   },
   {
    "id": "nba-2026-12-29-oklahoma-city-thunder",
@@ -17254,7 +17255,7 @@
    "season": "2026-27",
    "story": "Milwaukee Bucks visit Paycom Center.",
    "vids": [],
-   "hype": 8
+   "hype": 9
   },
   {
    "id": "nba-2026-12-29-portland-trail-blazers",
@@ -17269,7 +17270,7 @@
    "season": "2026-27",
    "story": "Brooklyn Nets visit Moda Center.",
    "vids": [],
-   "hype": 8
+   "hype": 9
   },
   {
    "id": "nba-2026-12-29-sacramento-kings",
@@ -17284,7 +17285,7 @@
    "season": "2026-27",
    "story": "Philadelphia 76ers visit Golden 1 Center.",
    "vids": [],
-   "hype": 35
+   "hype": 36
   },
   {
    "id": "nba-2026-12-29-los-angeles-lakers",
@@ -17299,7 +17300,7 @@
    "season": "2026-27",
    "story": "Houston Rockets visit crypto.com Arena.",
    "vids": [],
-   "hype": 98,
+   "hype": 97,
    "big": 1,
    "tv": [
     "Sky Sports Main Event",
@@ -17334,7 +17335,7 @@
    "season": "2026-27",
    "story": "New Orleans Pelicans visit Little Caesars Arena.",
    "vids": [],
-   "hype": 8
+   "hype": 9
   },
   {
    "id": "nba-2026-12-30-toronto-raptors",
@@ -17349,7 +17350,7 @@
    "season": "2026-27",
    "story": "Washington Wizards visit Scotiabank Arena.",
    "vids": [],
-   "hype": 8
+   "hype": 9
   },
   {
    "id": "nba-2026-12-30-chicago-bulls",
@@ -17379,7 +17380,7 @@
    "season": "2026-27",
    "story": "Philadelphia 76ers visit Mortgage Matchup Center.",
    "vids": [],
-   "hype": 35
+   "hype": 36
   },
   {
    "id": "nba-2026-12-30-utah-jazz",
@@ -17394,7 +17395,7 @@
    "season": "2026-27",
    "story": "New York Knicks visit Delta Center.",
    "vids": [],
-   "hype": 24
+   "hype": 26
   },
   {
    "id": "nba-2026-12-30-golden-state-warriors",
@@ -17409,7 +17410,7 @@
    "season": "2026-27",
    "story": "Houston Rockets visit Chase Center.",
    "vids": [],
-   "hype": 54
+   "hype": 55
   }
  ],
  "teams": {
