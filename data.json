@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T01:54:15Z",
+ "updated": "2026-12-28T01:59:00Z",
  "sports": [
   {
    "key": "laliga",
@@ -16872,10 +16872,17 @@
    "away": "Brooklyn Nets",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "KICYnrf6ILE",
    "season": "2026-27",
    "story": "Brooklyn Nets visit New York Knicks. Records before tip-off: New York Knicks 15-16 and Brooklyn Nets 12-19. Head-to-head: Second meeting of the season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "KICYnrf6ILE",
+     "src": "Gametime Highlights",
+     "len": 591,
+     "pub": "2026-12-28T01:58:25Z"
+    }
+   ],
    "rating": 3,
    "score": 6.4
   },
