@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T04:33:09Z",
+ "updated": "2026-12-28T04:37:05Z",
  "sports": [
   {
    "key": "laliga",
@@ -6953,7 +6953,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.8
+   "score": 6.7
   },
   {
    "id": "nfl-2026-12-20-carolina-panthers",
@@ -7450,7 +7450,7 @@
    "story": "San Francisco 49ers visit Arrowhead Stadium. Records before kick-off: Kansas City Chiefs 9-5 and San Francisco 49ers 13-1.",
    "vids": [],
    "rating": 3,
-   "score": 6.7,
+   "score": 6.6,
    "ext": [
     {
      "src": "YouTube",
@@ -7467,7 +7467,7 @@
    "home": "Dallas Cowboys",
    "away": "Jacksonville Jaguars",
    "comp": "NFL",
-   "state": "pre",
+   "state": "done",
    "vid": "",
    "season": "2026",
    "week": 16,
@@ -7476,7 +7476,9 @@
    "tv": [
     "Sky Sports Main Event",
     "Sky Sports NFL"
-   ]
+   ],
+   "rating": 3,
+   "score": 7.6
   },
   {
    "id": "nfl-2026-12-28-detroit-lions",
@@ -11181,7 +11183,7 @@
    "story": "Atlanta Falcons visit Acrisure Stadium.",
    "vids": [],
    "rating": 2,
-   "score": 5.7,
+   "score": 5.6,
    "ext": [
     {
      "src": "YouTube",
@@ -11565,7 +11567,7 @@
    "story": "Cleveland Browns visit Raymond James Stadium. Records before kick-off: Tampa Bay Buccaneers 0-1 and Cleveland Browns 0-1.",
    "vids": [],
    "rating": 2,
-   "score": 5.6
+   "score": 5.7
   },
   {
    "id": "nfl-2026-09-20-baltimore-ravens",
@@ -11870,7 +11872,7 @@
    "story": "New York Jets visit Ford Field. Records before kick-off: Detroit Lions 1-1 and New York Jets 1-1.",
    "vids": [],
    "rating": 2,
-   "score": 5.6,
+   "score": 5.7,
    "ext": [
     {
      "src": "YouTube",
@@ -11942,7 +11944,7 @@
    "story": "Tennessee Titans visit MetLife Stadium. Records before kick-off: New York Giants 1-1 and Tennessee Titans 0-2.",
    "vids": [],
    "rating": 2,
-   "score": 4.7,
+   "score": 4.6,
    "ext": [
     {
      "src": "YouTube",
@@ -12038,7 +12040,7 @@
    "story": "Arizona Cardinals visit Levi's Stadium. Records before kick-off: San Francisco 49ers 2-0 and Arizona Cardinals 1-1.",
    "vids": [],
    "rating": 3,
-   "score": 7.5,
+   "score": 7.4,
    "ext": [
     {
      "src": "YouTube",
@@ -12302,7 +12304,7 @@
    "story": "Arizona Cardinals visit MetLife Stadium. Records before kick-off: New York Giants 2-1 and Arizona Cardinals 1-2.",
    "vids": [],
    "rating": 3,
-   "score": 6.4,
+   "score": 6.3,
    "ext": [
     {
      "src": "YouTube",
@@ -12350,7 +12352,7 @@
    "story": "Green Bay Packers visit Raymond James Stadium. Records before kick-off: Tampa Bay Buccaneers 0-3 and Green Bay Packers 1-2.",
    "vids": [],
    "rating": 2,
-   "score": 5.7,
+   "score": 5.6,
    "ext": [
     {
      "src": "YouTube",
@@ -12422,7 +12424,7 @@
    "story": "Miami Dolphins visit U.S. Bank Stadium. Records before kick-off: Minnesota Vikings 3-0 and Miami Dolphins 0-3.",
    "vids": [],
    "rating": 2,
-   "score": 5.1,
+   "score": 5.0,
    "ext": [
     {
      "src": "YouTube",
@@ -13423,7 +13425,7 @@
    "story": "Cincinnati Bengals visit M&T Bank Stadium. Records before kick-off: Baltimore Ravens 4-2 and Cincinnati Bengals 3-2.",
    "vids": [],
    "rating": 3,
-   "score": 7.4,
+   "score": 7.3,
    "ext": [
     {
      "src": "YouTube",
@@ -13447,7 +13449,7 @@
    "story": "New York Giants visit Reliant Stadium. Records before kick-off: Houston Texans 2-4 and New York Giants 3-2-1.",
    "vids": [],
    "rating": 3,
-   "score": 7.0,
+   "score": 6.9,
    "ext": [
     {
      "src": "YouTube",
@@ -14263,7 +14265,7 @@
    "story": "Buffalo Bills visit U.S. Bank Stadium. Records before kick-off: Minnesota Vikings 6-1 and Buffalo Bills 6-1.",
    "vids": [],
    "rating": 2,
-   "score": 5.0,
+   "score": 5.1,
    "ext": [
     {
      "src": "YouTube",
@@ -14863,7 +14865,7 @@
    "story": "Jacksonville Jaguars visit MetLife Stadium. Records before kick-off: New York Giants 5-3-1 and Jacksonville Jaguars 7-2.",
    "vids": [],
    "rating": 3,
-   "score": 7.1,
+   "score": 7.0,
    "ext": [
     {
      "src": "YouTube",
@@ -15391,7 +15393,7 @@
    "story": "Cincinnati Bengals visit Huntington Bank Field. Records before kick-off: Cleveland Browns 6-5 and Cincinnati Bengals 8-3.",
    "vids": [],
    "rating": 2,
-   "score": 4.6,
+   "score": 4.7,
    "ext": [
     {
      "src": "YouTube",
