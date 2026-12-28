@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T01:39:02Z",
+ "updated": "2026-12-28T01:48:04Z",
  "sports": [
   {
    "key": "laliga",
@@ -904,7 +904,7 @@
    "season": "2026-27",
    "rating": 4,
    "story": "The Knicks visit Smoothie King Center. Records before tip-off: New Orleans 8-19 and New York 14-12. Head-to-head: First meeting of the season.",
-   "score": 8.1,
+   "score": 8.2,
    "vids": [
     {
      "id": "iPUSkpcsmYg",
@@ -1028,7 +1028,7 @@
    ],
    "vid": "pNxjVaIrA14",
    "rating": 3,
-   "score": 7.8
+   "score": 7.7
   },
   {
    "sport": "nba",
@@ -1120,7 +1120,7 @@
    ],
    "vid": "eQi3s6WRvfQ",
    "rating": 3,
-   "score": 6.4
+   "score": 6.3
   },
   {
    "sport": "nba",
@@ -1166,7 +1166,7 @@
    ],
    "vid": "02c6FGAsr1E",
    "rating": 3,
-   "score": 6.8
+   "score": 6.7
   },
   {
    "sport": "nba",
@@ -1327,7 +1327,7 @@
    ],
    "vid": "_FPzkUgGnHw",
    "rating": 4,
-   "score": 8.0
+   "score": 8.1
   },
   {
    "sport": "nba",
@@ -1350,7 +1350,7 @@
    ],
    "vid": "H4KvZtaFKVQ",
    "rating": 3,
-   "score": 7.8
+   "score": 7.9
   },
   {
    "id": "ucl-2026-12-08-viking-fk",
@@ -3851,7 +3851,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.9,
+   "score": 7.0,
    "ko": "2026-12-06T03:00:00Z"
   },
   {
@@ -3989,7 +3989,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.1,
+   "score": 8.3,
    "ko": "2026-12-07T00:00:00Z"
   },
   {
@@ -4127,7 +4127,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.1,
+   "score": 7.2,
    "ko": "2026-12-09T00:00:00Z"
   },
   {
@@ -4242,7 +4242,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.8,
+   "score": 5.9,
    "ko": "2026-12-11T00:00:00Z"
   },
   {
@@ -4265,7 +4265,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.2,
+   "score": 8.0,
    "ko": "2026-12-11T00:30:00Z"
   },
   {
@@ -4580,7 +4580,7 @@
     }
    ],
    "rating": 5,
-   "score": 9.9,
+   "score": 9.8,
    "ko": "2026-12-13T01:30:00Z"
   },
   {
@@ -4718,7 +4718,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.2,
+   "score": 4.3,
    "ko": "2026-12-13T22:00:00Z"
   },
   {
@@ -4741,7 +4741,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.9,
+   "score": 5.8,
    "ko": "2026-12-13T23:00:00Z"
   },
   {
@@ -4925,7 +4925,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.3,
+   "score": 4.2,
    "ko": "2026-12-15T01:00:00Z"
   },
   {
@@ -5040,7 +5040,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.2,
+   "score": 7.1,
    "ko": "2026-12-15T03:00:00Z"
   },
   {
@@ -5063,7 +5063,7 @@
     }
    ],
    "rating": 5,
-   "score": 9.0,
+   "score": 9.1,
    "ko": "2026-12-16T01:00:00Z"
   },
   {
@@ -9869,7 +9869,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.5
+   "score": 7.4
   },
   {
    "id": "nba-2026-12-20-toronto-raptors",
@@ -9915,7 +9915,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.4
+   "score": 6.5
   },
   {
    "id": "nba-2026-12-20-cleveland-cavaliers",
@@ -9938,7 +9938,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.1
+   "score": 7.0
   },
   {
    "id": "nba-2026-12-20-miami-heat",
@@ -9961,7 +9961,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.5
+   "score": 4.6
   },
   {
    "id": "nba-2026-12-20-atlanta-hawks",
@@ -9984,7 +9984,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.7
+   "score": 5.8
   },
   {
    "id": "nba-2026-12-20-new-orleans-pelicans",
@@ -10007,7 +10007,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.6
+   "score": 4.5
   },
   {
    "id": "nba-2026-12-20-boston-celtics",
@@ -10076,7 +10076,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.8
+   "score": 5.7
   },
   {
    "id": "nba-2026-12-21-charlotte-hornets",
@@ -10214,7 +10214,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.6
+   "score": 7.5
   },
   {
    "id": "nba-2026-12-21-new-orleans-pelicans",
@@ -10283,7 +10283,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.7
+   "score": 7.6
   },
   {
    "id": "nba-2026-12-21-la-clippers",
@@ -10375,7 +10375,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.9
+   "score": 7.8
   },
   {
    "id": "laliga-2026-12-20-deportivo",
@@ -10744,7 +10744,7 @@
     }
    ],
    "rating": 5,
-   "score": 9.8
+   "score": 9.9
   },
   {
    "id": "nba-2026-12-23-brooklyn-nets",
@@ -11019,7 +11019,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.7,
+   "score": 6.6,
    "ko": "2026-12-20T00:00:00Z"
   },
   {
@@ -16513,7 +16513,7 @@
     }
    ],
    "rating": 5,
-   "score": 9.1
+   "score": 9.0
   },
   {
    "id": "nba-2026-12-25-boston-celtics",
@@ -16559,7 +16559,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.3
+   "score": 8.1
   },
   {
    "id": "nba-2026-12-25-minnesota-timberwolves",
@@ -16651,7 +16651,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.5
+   "score": 7.6
   },
   {
    "id": "nba-2026-12-26-utah-jazz",
@@ -16697,7 +16697,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.4
+   "score": 7.3
   },
   {
    "id": "nba-2026-12-26-orlando-magic",
@@ -16766,7 +16766,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.0
+   "score": 6.9
   },
   {
    "id": "nba-2026-12-26-la-clippers",
@@ -16817,10 +16817,17 @@
    "away": "Oklahoma City Thunder",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "S--ZqujsU-c",
    "season": "2026-27",
    "story": "Oklahoma City Thunder visit Houston Rockets. Records before tip-off: Houston Rockets 22-8 and Oklahoma City Thunder 17-14. Head-to-head: Second meeting of the season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "S--ZqujsU-c",
+     "src": "Gametime Highlights",
+     "len": 587,
+     "pub": "2026-12-28T01:46:23Z"
+    }
+   ],
    "rating": 2,
    "score": 5.0
   },
@@ -16848,12 +16855,13 @@
    "home": "Miami Heat",
    "away": "Charlotte Hornets",
    "comp": "NBA",
-   "state": "pre",
+   "state": "done",
    "vid": "",
    "season": "2026-27",
-   "story": "Charlotte Hornets visit Kaseya Center.",
+   "story": "Charlotte Hornets visit Miami Heat. Records before tip-off: Miami Heat 20-11 and Charlotte Hornets 12-18. Head-to-head: Second meeting of the season.",
    "vids": [],
-   "hype": 42
+   "rating": 3,
+   "score": 7.8
   },
   {
    "id": "nba-2026-12-27-new-york-knicks",
@@ -16869,7 +16877,7 @@
    "story": "Brooklyn Nets visit New York Knicks. Records before tip-off: New York Knicks 15-16 and Brooklyn Nets 12-19. Head-to-head: Second meeting of the season.",
    "vids": [],
    "rating": 3,
-   "score": 6.5
+   "score": 6.4
   },
   {
    "id": "nba-2026-12-27-orlando-magic",
@@ -16931,7 +16939,7 @@
    "season": "2026-27",
    "story": "Atlanta Hawks visit Frost Bank Center.",
    "vids": [],
-   "hype": 75
+   "hype": 74
   },
   {
    "id": "nba-2026-12-27-denver-nuggets",
@@ -17040,7 +17048,7 @@
    "season": "2026-27",
    "story": "Golden State Warriors visit Mortgage Matchup Center.",
    "vids": [],
-   "hype": 21
+   "hype": 22
   },
   {
    "id": "nba-2026-12-28-denver-nuggets",
@@ -17171,7 +17179,7 @@
    "season": "2026-27",
    "story": "San Antonio Spurs visit FedExForum.",
    "vids": [],
-   "hype": 75
+   "hype": 74
   },
   {
    "id": "nba-2026-12-29-oklahoma-city-thunder",
@@ -17296,7 +17304,7 @@
    "season": "2026-27",
    "story": "Boston Celtics visit United Center.",
    "vids": [],
-   "hype": 51
+   "hype": 50
   },
   {
    "id": "nba-2026-12-30-phoenix-suns",
@@ -17326,7 +17334,7 @@
    "season": "2026-27",
    "story": "New York Knicks visit Delta Center.",
    "vids": [],
-   "hype": 21
+   "hype": 22
   },
   {
    "id": "nba-2026-12-30-golden-state-warriors",
