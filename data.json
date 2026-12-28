@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T00:38:25Z",
+ "updated": "2026-12-28T00:42:20Z",
  "sports": [
   {
    "key": "laliga",
@@ -7426,7 +7426,14 @@
    "story": "Tennessee Titans visit Allegiant Stadium. Records before kick-off: Las Vegas Raiders 5-9 and Tennessee Titans 3-11.",
    "vids": [],
    "rating": 2,
-   "score": 4.6
+   "score": 4.6,
+   "ext": [
+    {
+     "src": "YouTube",
+     "url": "https://www.youtube.com/watch?v=BKL-vXPyBV0",
+     "len": 948
+    }
+   ]
   },
   {
    "id": "nfl-2026-12-27-kansas-city-chiefs",
@@ -7443,7 +7450,14 @@
    "story": "San Francisco 49ers visit Arrowhead Stadium. Records before kick-off: Kansas City Chiefs 9-5 and San Francisco 49ers 13-1.",
    "vids": [],
    "rating": 3,
-   "score": 6.7
+   "score": 6.7,
+   "ext": [
+    {
+     "src": "YouTube",
+     "url": "https://www.youtube.com/watch?v=PcIhkFSZA_k",
+     "len": 852
+    }
+   ]
   },
   {
    "id": "nfl-2026-12-27-dallas-cowboys",
