@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T22:35:20Z",
+ "updated": "2026-12-29T23:47:57Z",
  "sports": [
   {
    "key": "laliga",
@@ -3001,7 +3001,7 @@
    "week": 7,
    "story": "Manchester City visit Stade Bollaert-Delelis. Table: in the 36-team league phase, Lens are 30th on 6 points, outside the knockout places, and Manchester City are 11th on 10, in the play-off places.",
    "num": 13,
-   "hype": 61,
+   "hype": 62,
    "tv": [
     "TNT Sports"
    ]
@@ -3097,7 +3097,7 @@
    "week": 7,
    "story": "PSV Eindhoven visit Viking Stadion. Table: in the 36-team league phase, Viking FK are 24th on 7 points, in the play-off places, and PSV Eindhoven are 31st on 5, outside the knockout places.",
    "num": 18,
-   "hype": 30,
+   "hype": 31,
    "tv": [
     "TNT Sports"
    ]
@@ -5585,12 +5585,21 @@
    "away": "Leeds United",
    "comp": "Premier League",
    "state": "done",
-   "vid": "x4a8Pb9LCJ4",
+   "vid": "bGn0QqwYMbY",
    "season": "2026-27",
    "week": 18,
    "num": 1,
    "story": "Leeds United visit The MKM Stadium.",
    "vids": [
+    {
+     "id": "bGn0QqwYMbY",
+     "src": "NBC Sports",
+     "len": 571,
+     "pub": "2026-12-29T22:18:55Z",
+     "no": [
+      "GB"
+     ]
+    },
     {
      "id": "x4a8Pb9LCJ4",
      "src": "Sky Sports Premier League",
@@ -5601,20 +5610,21 @@
      ]
     },
     {
-     "id": "bGn0QqwYMbY",
-     "src": "NBC Sports",
-     "len": 571,
-     "pub": "2026-12-29T22:18:55Z",
-     "no": [
-      "GB"
-     ]
+     "id": "8h4jz9ScGDw",
+     "src": "Leeds United Official",
+     "len": 120,
+     "pub": "2026-12-29T23:30:08Z"
     }
    ],
-   "tv": [
-    "Sky Sports"
-   ],
    "rating": 3,
-   "score": 6.0
+   "score": 6.0,
+   "ext": [
+    {
+     "src": "BBC iPlayer",
+     "url": "https://www.bbc.co.uk/iplayer/episode/m0036q99",
+     "len": 420
+    }
+   ]
   },
   {
    "id": "epl-2026-12-29-tottenham-hotspur",
@@ -5625,12 +5635,21 @@
    "away": "Brighton & Hove Albion",
    "comp": "Premier League",
    "state": "done",
-   "vid": "16VRl2YfCa8",
+   "vid": "uiva-z0L_Jo",
    "season": "2026-27",
    "week": 18,
    "num": 2,
    "story": "Brighton & Hove Albion visit Tottenham Hotspur Stadium.",
    "vids": [
+    {
+     "id": "uiva-z0L_Jo",
+     "src": "NBC Sports",
+     "len": 631,
+     "pub": "2026-12-29T21:56:27Z",
+     "no": [
+      "GB"
+     ]
+    },
     {
      "id": "16VRl2YfCa8",
      "src": "Sky Sports Premier League",
@@ -5641,20 +5660,21 @@
      ]
     },
     {
-     "id": "uiva-z0L_Jo",
-     "src": "NBC Sports",
-     "len": 631,
-     "pub": "2026-12-29T21:56:27Z",
-     "no": [
-      "GB"
-     ]
+     "id": "UMA3ALFxkQI",
+     "src": "Tottenham Hotspur",
+     "len": 122,
+     "pub": "2026-12-29T23:20:36Z"
     }
    ],
-   "tv": [
-    "Sky Sports"
-   ],
    "rating": 2,
-   "score": 5.3
+   "score": 5.3,
+   "ext": [
+    {
+     "src": "BBC iPlayer",
+     "url": "https://www.bbc.co.uk/iplayer/episode/m0036q9f",
+     "len": 420
+    }
+   ]
   },
   {
    "id": "epl-2026-12-29-everton",
@@ -5679,10 +5699,16 @@
      "no": [
       "US"
      ]
+    },
+    {
+     "id": "j3527Ql4riA",
+     "src": "NBC Sports",
+     "len": 539,
+     "pub": "2026-12-29T22:57:59Z",
+     "no": [
+      "GB"
+     ]
     }
-   ],
-   "tv": [
-    "Sky Sports"
    ],
    "rating": 2,
    "score": 4.1
@@ -9391,7 +9417,7 @@
    "num": 11,
    "story": "Sporting CP visit Etihad Stadium.",
    "vids": [],
-   "hype": 65,
+   "hype": 64,
    "tv": [
     "TNT Sports"
    ]
@@ -19139,21 +19165,33 @@
    "nfl-2026-12-28-detroit-lions": [
     4,
     "NFL"
+   ],
+   "epl-2026-12-29-hull-city": [
+    31,
+    "Sky Sports Premier League"
+   ],
+   "epl-2026-12-29-tottenham-hotspur": [
+    31,
+    "NBC Sports"
+   ],
+   "epl-2026-12-29-everton": [
+    20,
+    "Sky Sports Premier League"
    ]
   },
   "epl": {
-   "min": 28,
+   "min": 29,
    "p25": 23,
-   "p75": 38,
-   "n": 50,
+   "p75": 37,
+   "n": 53,
    "src": {
     "Sky Sports Premier League": {
      "min": 28,
-     "n": 49
+     "n": 51
     },
     "NBC Sports": {
-     "min": 48,
-     "n": 1
+     "min": 40,
+     "n": 2
     }
    }
   },
