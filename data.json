@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T04:10:42Z",
+ "updated": "2026-12-29T04:16:18Z",
  "sports": [
   {
    "key": "laliga",
@@ -17122,10 +17122,17 @@
    "away": "Cleveland Cavaliers",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "Gv5Sc1zhse0",
    "season": "2026-27",
    "story": "Cleveland Cavaliers visit Boston Celtics. Records before tip-off: Boston Celtics 24-8 and Cleveland Cavaliers 15-17. Head-to-head: First meeting of the season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "Gv5Sc1zhse0",
+     "src": "Gametime Highlights",
+     "len": 579,
+     "pub": "2026-12-29T04:12:07Z"
+    }
+   ],
    "tv": [
     "Sky Sports+"
    ],
