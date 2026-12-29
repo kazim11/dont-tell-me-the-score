@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T06:31:37Z",
+ "updated": "2026-12-29T06:35:14Z",
  "sports": [
   {
    "key": "laliga",
@@ -17173,10 +17173,17 @@
    "away": "Minnesota Timberwolves",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "r3kRIklGvXU",
    "season": "2026-27",
    "story": "Minnesota Timberwolves visit Denver Nuggets. Records before tip-off: Denver Nuggets 18-12 and Minnesota Timberwolves 21-12. Head-to-head: First meeting of the season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "r3kRIklGvXU",
+     "src": "Gametime Highlights",
+     "len": 588,
+     "pub": "2026-12-29T06:32:37Z"
+    }
+   ],
    "tv": [
     "Sky Sports+",
     "Sky Sports Main Event"
