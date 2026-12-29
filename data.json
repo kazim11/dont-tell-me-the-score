@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T22:30:24Z",
+ "updated": "2026-12-29T22:35:20Z",
  "sports": [
   {
    "key": "laliga",
@@ -5665,12 +5665,22 @@
    "away": "Manchester City",
    "comp": "Premier League",
    "state": "done",
-   "vid": "",
+   "vid": "HCzSa97-F-E",
    "season": "2026-27",
    "week": 18,
    "num": 3,
    "story": "Manchester City visit Hill Dickinson Stadium.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "HCzSa97-F-E",
+     "src": "Sky Sports Premier League",
+     "len": 191,
+     "pub": "2026-12-29T22:29:55Z",
+     "no": [
+      "US"
+     ]
+    }
+   ],
    "tv": [
     "Sky Sports"
    ],
