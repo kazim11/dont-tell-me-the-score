@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T03:30:46Z",
+ "updated": "2026-12-29T03:35:16Z",
  "sports": [
   {
    "key": "laliga",
@@ -17099,10 +17099,17 @@
    "away": "New Orleans Pelicans",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "svhje3_Btgg",
    "season": "2026-27",
    "story": "New Orleans Pelicans visit Toronto Raptors. Records before tip-off: Toronto Raptors 12-19 and New Orleans Pelicans 8-25. Head-to-head: First meeting of the season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "svhje3_Btgg",
+     "src": "Gametime Highlights",
+     "len": 575,
+     "pub": "2026-12-29T03:31:23Z"
+    }
+   ],
    "rating": 1,
    "score": 3.3
   },
