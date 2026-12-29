@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:55:42Z",
+ "updated": "2026-12-29T22:00:47Z",
  "sports": [
   {
    "key": "laliga",
@@ -5585,12 +5585,22 @@
    "away": "Leeds United",
    "comp": "Premier League",
    "state": "done",
-   "vid": "",
+   "vid": "x4a8Pb9LCJ4",
    "season": "2026-27",
    "week": 18,
    "num": 1,
    "story": "Leeds United visit The MKM Stadium.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "x4a8Pb9LCJ4",
+     "src": "Sky Sports Premier League",
+     "len": 194,
+     "pub": "2026-12-29T21:56:29Z",
+     "no": [
+      "US"
+     ]
+    }
+   ],
    "tv": [
     "Sky Sports"
    ],
@@ -5611,7 +5621,17 @@
    "week": 18,
    "num": 2,
    "story": "Brighton & Hove Albion visit Tottenham Hotspur Stadium.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "uiva-z0L_Jo",
+     "src": "NBC Sports",
+     "len": 631,
+     "pub": "2026-12-29T21:56:27Z",
+     "no": [
+      "GB"
+     ]
+    }
+   ],
    "tv": [
     "Sky Sports"
    ],
