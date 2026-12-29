@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:17:22Z",
+ "updated": "2026-12-29T20:00:27Z",
  "sports": [
   {
    "key": "laliga",
@@ -19177,12 +19177,6 @@
   }
  },
  "preview": {
-  "epl:18": [
-   "⚽ Matchweek 18 starts Tuesday 29 December.",
-   "🔥 Aston Villa (5th) v Liverpool (4th), a top five clash, Wednesday 8:15pm.",
-   "⭐ Also: Everton (14th) v Manchester City (2nd), Tuesday 8:15pm.",
-   "📺 Highlights land after full time."
-  ],
   "nfl:17": [
    "🏈 Week 17 starts Friday 1 January.",
    "🔥 New York Giants at Dallas Cowboys, a divisional rivalry, Sunday 6pm.",
@@ -19200,6 +19194,12 @@
    "🔥 Espanyol (10th) v Barcelona (1st), the Barcelona derby, Saturday 8pm.",
    "⭐ Also: Rayo Vallecano (11th) v Atlético Madrid (3rd), a Madrid derby, Saturday 1pm.",
    "🏆 Barcelona lead the table."
+  ],
+  "epl:20": [
+   "⚽ Matchweek 20 starts Tuesday 5 January.",
+   "🔥 Leeds United (6th) v Manchester City (2nd), Wednesday 8:15pm.",
+   "⭐ Also: Manchester United (17th) v Newcastle United (10th), Thursday 8pm.",
+   "📺 Highlights land after full time."
   ],
   "laliga:19": [
    "⚽ Matchday 19 starts Friday 8 January.",
