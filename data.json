@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T00:16:56Z",
+ "updated": "2026-12-29T00:22:18Z",
  "sports": [
   {
    "key": "laliga",
@@ -5694,7 +5694,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 38
+   "hype": 39
   },
   {
    "id": "epl-2026-12-30-manchester-united",
@@ -5714,7 +5714,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 49
+   "hype": 48
   },
   {
    "id": "epl-2026-12-30-newcastle-united",
@@ -5775,7 +5775,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 50
+   "hype": 51
   },
   {
    "id": "epl-2027-01-01-leeds-united",
@@ -5795,7 +5795,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 22
+   "hype": 23
   },
   {
    "id": "epl-2027-01-02-brighton-hove-albion",
@@ -5849,7 +5849,7 @@
    "num": 4,
    "story": "Crystal Palace visit Gtech Community Stadium.",
    "vids": [],
-   "hype": 41
+   "hype": 42
   },
   {
    "id": "epl-2027-01-02-liverpool",
@@ -5941,7 +5941,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 73
+   "hype": 74
   },
   {
    "id": "epl-2027-01-03-manchester-city",
@@ -6042,7 +6042,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 11
+   "hype": 12
   },
   {
    "id": "epl-2027-01-05-sunderland",
@@ -6102,7 +6102,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 12
+   "hype": 13
   },
   {
    "id": "epl-2027-01-06-ipswich-town",
@@ -6163,7 +6163,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 60
+   "hype": 61
   },
   {
    "id": "laliga-2027-01-02-rayo-vallecano",
@@ -7598,7 +7598,7 @@
    "num": 4,
    "story": "Crystal Palace visit Anfield.",
    "vids": [],
-   "hype": 57
+   "hype": 58
   },
   {
    "id": "epl-2027-01-16-manchester-city",
@@ -7747,7 +7747,7 @@
    "num": 2,
    "story": "Hull City visit Portman Road.",
    "vids": [],
-   "hype": 18
+   "hype": 17
   },
   {
    "id": "epl-2027-01-23-arsenal",
@@ -7788,7 +7788,7 @@
    "tv": [
     "TNT Sports"
    ],
-   "hype": 91
+   "hype": 92
   },
   {
    "id": "epl-2027-01-24-crystal-palace",
@@ -7848,7 +7848,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 16
+   "hype": 17
   },
   {
    "id": "epl-2027-01-24-sunderland",
@@ -7982,7 +7982,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 48
+   "hype": 49
   },
   {
    "id": "epl-2027-01-31-afc-bournemouth",
@@ -8083,7 +8083,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 88
+   "hype": 89
   },
   {
    "id": "epl-2027-02-01-brentford",
@@ -8103,7 +8103,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 44
+   "hype": 45
   },
   {
    "id": "epl-2027-02-06-brighton-hove-albion",
@@ -8249,7 +8249,7 @@
    "num": 4,
    "story": "Leeds United visit Hill Dickinson Stadium.",
    "vids": [],
-   "hype": 22,
+   "hype": 23,
    "tv": [
     "TNT Sports"
    ]
@@ -8290,7 +8290,7 @@
    "story": "Chelsea visit St. James' Park.",
    "vids": [],
    "big": 1,
-   "hype": 73,
+   "hype": 74,
    "tv": [
     "TNT Sports"
    ]
@@ -16058,7 +16058,7 @@
    "tv": [
     "TNT Sports"
    ],
-   "hype": 41
+   "hype": 42
   },
   {
    "id": "epl-2027-02-09-hull-city",
@@ -16156,7 +16156,7 @@
    "num": 2,
    "story": "Crystal Palace visit Vitality Stadium.",
    "vids": [],
-   "hype": 33
+   "hype": 34
   },
   {
    "id": "epl-2027-02-20-brentford",
@@ -17454,8 +17454,10 @@
    "num": 1,
    "story": "Leeds United visit Craven Cottage.",
    "vids": [],
-   "hype": 16,
-   "big": 1
+   "hype": 17,
+   "tv": [
+    "Sky Sports"
+   ]
   },
   {
    "id": "nfl-2027-01-18-tbd",
@@ -17606,6 +17608,132 @@
    "story": "New York Knicks visit Mortgage Matchup Center.",
    "vids": [],
    "hype": 27
+  },
+  {
+   "id": "epl-2027-02-27-hull-city",
+   "sport": "epl",
+   "date": "2027-02-27",
+   "ko": "2027-02-27T12:30:00Z",
+   "home": "Hull City",
+   "away": "Manchester City",
+   "comp": "Premier League",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 28,
+   "num": 2,
+   "story": "Manchester City visit The MKM Stadium.",
+   "vids": [],
+   "tv": [
+    "TNT Sports"
+   ],
+   "hype": 54,
+   "big": 1
+  },
+  {
+   "id": "epl-2027-02-27-coventry-city",
+   "sport": "epl",
+   "date": "2027-02-27",
+   "ko": "2027-02-27T15:00:00Z",
+   "home": "Coventry City",
+   "away": "AFC Bournemouth",
+   "comp": "Premier League",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 28,
+   "num": 3,
+   "story": "AFC Bournemouth visit Coventry Building Society Arena.",
+   "vids": [],
+   "hype": 25
+  },
+  {
+   "id": "epl-2027-02-27-crystal-palace",
+   "sport": "epl",
+   "date": "2027-02-27",
+   "ko": "2027-02-27T15:00:00Z",
+   "home": "Crystal Palace",
+   "away": "Sunderland",
+   "comp": "Premier League",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 28,
+   "num": 4,
+   "story": "Sunderland visit Selhurst Park.",
+   "vids": [],
+   "hype": 36
+  },
+  {
+   "id": "epl-2027-02-27-everton",
+   "sport": "epl",
+   "date": "2027-02-27",
+   "ko": "2027-02-27T15:00:00Z",
+   "home": "Everton",
+   "away": "Nottingham Forest",
+   "comp": "Premier League",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 28,
+   "num": 5,
+   "story": "Nottingham Forest visit Hill Dickinson Stadium.",
+   "vids": [],
+   "hype": 21
+  },
+  {
+   "id": "epl-2027-02-27-ipswich-town",
+   "sport": "epl",
+   "date": "2027-02-27",
+   "ko": "2027-02-27T15:00:00Z",
+   "home": "Ipswich Town",
+   "away": "Brighton & Hove Albion",
+   "comp": "Premier League",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 28,
+   "num": 6,
+   "story": "Brighton & Hove Albion visit Portman Road.",
+   "vids": [],
+   "hype": 36
+  },
+  {
+   "id": "epl-2027-02-27-newcastle-united",
+   "sport": "epl",
+   "date": "2027-02-27",
+   "ko": "2027-02-27T15:00:00Z",
+   "home": "Newcastle United",
+   "away": "Brentford",
+   "comp": "Premier League",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 28,
+   "num": 7,
+   "story": "Brentford visit St. James' Park.",
+   "vids": [],
+   "hype": 38
+  },
+  {
+   "id": "epl-2027-02-27-tottenham-hotspur",
+   "sport": "epl",
+   "date": "2027-02-27",
+   "ko": "2027-02-27T17:30:00Z",
+   "home": "Tottenham Hotspur",
+   "away": "Liverpool",
+   "comp": "Premier League",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 28,
+   "num": 8,
+   "story": "Liverpool visit Tottenham Hotspur Stadium.",
+   "vids": [],
+   "tv": [
+    "Sky Sports"
+   ],
+   "hype": 48
   }
  ],
  "teams": {
