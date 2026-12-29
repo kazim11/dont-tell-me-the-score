@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:13:58Z",
+ "updated": "2026-12-29T14:00:33Z",
  "sports": [
   {
    "key": "laliga",
@@ -6197,7 +6197,7 @@
    "num": 2,
    "story": "Valencia visit Estadi Ciutat de València.",
    "vids": [],
-   "hype": 47
+   "hype": 48
   },
   {
    "id": "laliga-2027-01-02-real-sociedad",
@@ -6214,7 +6214,7 @@
    "num": 3,
    "story": "Osasuna visit Reale Arena.",
    "vids": [],
-   "hype": 61
+   "hype": 62
   },
   {
    "id": "laliga-2027-01-02-espanyol",
@@ -6283,7 +6283,7 @@
    "num": 7,
    "story": "Elche visit La Rosaleda.",
    "vids": [],
-   "hype": 43
+   "hype": 44
   },
   {
    "id": "laliga-2027-01-03-racing-santander",
@@ -6300,7 +6300,7 @@
    "num": 8,
    "story": "Athletic Club visit El Sardineros.",
    "vids": [],
-   "hype": 47
+   "hype": 48
   },
   {
    "id": "laliga-2027-01-03-celta-vigo",
@@ -6351,7 +6351,7 @@
    "num": 2,
    "story": "Racing Santander visit Riyadh Air Metropolitano.",
    "vids": [],
-   "hype": 56
+   "hype": 55
   },
   {
    "id": "laliga-2027-01-09-deportivo",
@@ -6368,7 +6368,7 @@
    "num": 3,
    "story": "Rayo Vallecano visit Riazor.",
    "vids": [],
-   "hype": 34
+   "hype": 35
   },
   {
    "id": "laliga-2027-01-09-real-madrid",
@@ -8336,7 +8336,7 @@
    "story": "Real Sociedad visit Mendizorrotza.",
    "vids": [],
    "big": 1,
-   "hype": 75
+   "hype": 76
   },
   {
    "id": "laliga-2027-01-10-espanyol",
@@ -8353,7 +8353,7 @@
    "num": 7,
    "story": "Real Betis visit RCDE Stadium.",
    "vids": [],
-   "hype": 28
+   "hype": 29
   },
   {
    "id": "laliga-2027-01-10-athletic-club",
@@ -8370,7 +8370,7 @@
    "num": 8,
    "story": "Villarreal visit San Mamés.",
    "vids": [],
-   "hype": 50
+   "hype": 51
   },
   {
    "id": "laliga-2027-01-10-osasuna",
@@ -8387,7 +8387,7 @@
    "num": 9,
    "story": "Barcelona visit El Sadar.",
    "vids": [],
-   "hype": 72
+   "hype": 71
   },
   {
    "id": "laliga-2027-01-11-sevilla",
@@ -8404,7 +8404,7 @@
    "num": 10,
    "story": "Celta Vigo visit Ramón Sánchez Pizjuán Stadium.",
    "vids": [],
-   "hype": 28
+   "hype": 29
   },
   {
    "id": "laliga-2027-01-17-atletico-madrid",
@@ -8421,7 +8421,6 @@
    "num": 1,
    "story": "Real Sociedad visit Riyadh Air Metropolitano.",
    "vids": [],
-   "big": 1,
    "hype": 69
   },
   {
@@ -8439,7 +8438,8 @@
    "num": 2,
    "story": "Elche visit Spotify Camp Nou.",
    "vids": [],
-   "hype": 66
+   "hype": 66,
+   "big": 1
   },
   {
    "id": "laliga-2027-01-17-celta-vigo",
@@ -8609,7 +8609,7 @@
    "num": 2,
    "story": "Levante visit San Mamés.",
    "vids": [],
-   "hype": 33
+   "hype": 34
   },
   {
    "id": "laliga-2027-01-24-deportivo",
@@ -8677,7 +8677,7 @@
    "num": 6,
    "story": "Osasuna visit Estadio Coliseum.",
    "vids": [],
-   "hype": 18
+   "hype": 19
   },
   {
    "id": "laliga-2027-01-24-racing-santander",
@@ -8694,7 +8694,7 @@
    "num": 7,
    "story": "Celta Vigo visit El Sardineros.",
    "vids": [],
-   "hype": 19
+   "hype": 20
   },
   {
    "id": "laliga-2027-01-24-real-madrid",
@@ -8729,7 +8729,7 @@
    "num": 9,
    "story": "Málaga visit Reale Arena.",
    "vids": [],
-   "hype": 41
+   "hype": 40
   },
   {
    "id": "laliga-2027-01-24-valencia",
@@ -8746,7 +8746,7 @@
    "num": 10,
    "story": "Sevilla visit Mestalla Stadium.",
    "vids": [],
-   "hype": 39
+   "hype": 40
   },
   {
    "id": "laliga-2027-01-31-atletico-madrid",
@@ -8848,7 +8848,7 @@
    "num": 6,
    "story": "Deportivo visit El Sadar.",
    "vids": [],
-   "hype": 31
+   "hype": 32
   },
   {
    "id": "laliga-2027-01-31-rayo-vallecano",
@@ -8883,7 +8883,7 @@
    "num": 8,
    "story": "Elche visit Estadio La Cartuja.",
    "vids": [],
-   "hype": 30
+   "hype": 31
   },
   {
    "id": "laliga-2027-01-31-sevilla",
@@ -8900,7 +8900,7 @@
    "num": 9,
    "story": "Athletic Club visit Ramón Sánchez Pizjuán Stadium.",
    "vids": [],
-   "hype": 76
+   "hype": 77
   },
   {
    "id": "laliga-2027-01-31-villarreal",
@@ -8917,7 +8917,7 @@
    "num": 10,
    "story": "Racing Santander visit Estadio de la Cerámica.",
    "vids": [],
-   "hype": 41
+   "hype": 42
   },
   {
    "id": "laliga-2027-02-07-alaves",
@@ -8985,7 +8985,7 @@
    "num": 4,
    "story": "Levante visit Estadio Martínez Valero.",
    "vids": [],
-   "hype": 38
+   "hype": 39
   },
   {
    "id": "laliga-2027-02-07-espanyol",
@@ -9019,7 +9019,7 @@
    "num": 6,
    "story": "Villarreal visit Estadio Coliseum.",
    "vids": [],
-   "hype": 19
+   "hype": 20
   },
   {
    "id": "laliga-2027-02-07-real-betis",
@@ -9037,7 +9037,7 @@
    "story": "Sevilla visit Estadio La Cartuja.",
    "vids": [],
    "big": 1,
-   "hype": 85
+   "hype": 86
   },
   {
    "id": "laliga-2027-02-07-valencia",
@@ -9071,7 +9071,7 @@
    "num": 1,
    "story": "Rayo Vallecano visit Balaidos.",
    "vids": [],
-   "hype": 9
+   "hype": 10
   },
   {
    "id": "laliga-2027-02-14-elche",
@@ -9105,7 +9105,7 @@
    "num": 3,
    "story": "Málaga visit Estadi Ciutat de València.",
    "vids": [],
-   "hype": 51
+   "hype": 52
   },
   {
    "id": "laliga-2027-02-14-osasuna",
@@ -9122,7 +9122,7 @@
    "num": 4,
    "story": "Atlético Madrid visit El Sadar.",
    "vids": [],
-   "hype": 48
+   "hype": 49
   },
   {
    "id": "laliga-2027-02-14-racing-santander",
@@ -9174,7 +9174,7 @@
    "num": 7,
    "story": "Real Betis visit Reale Arena.",
    "vids": [],
-   "hype": 57
+   "hype": 58
   },
   {
    "id": "laliga-2027-02-14-sevilla",
@@ -16307,7 +16307,7 @@
    "num": 11,
    "story": "Málaga visit Mestalla Stadium.",
    "vids": [],
-   "hype": 22
+   "hype": 23
   },
   {
    "id": "laliga-2027-02-21-alaves",
@@ -16324,7 +16324,7 @@
    "num": 1,
    "story": "Racing Santander visit Mendizorrotza.",
    "vids": [],
-   "hype": 47
+   "hype": 48
   },
   {
    "id": "laliga-2027-02-21-athletic-club",
@@ -16341,7 +16341,7 @@
    "num": 2,
    "story": "Celta Vigo visit San Mamés.",
    "vids": [],
-   "hype": 20
+   "hype": 21
   },
   {
    "id": "laliga-2027-02-21-atletico-madrid",
@@ -16460,7 +16460,7 @@
    "num": 9,
    "story": "Real Madrid visit Ramón Sánchez Pizjuán Stadium.",
    "vids": [],
-   "hype": 92,
+   "hype": 93,
    "big": 1
   },
   {
