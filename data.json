@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T22:00:47Z",
+ "updated": "2026-12-29T22:05:43Z",
  "sports": [
   {
    "key": "laliga",
@@ -5616,12 +5616,21 @@
    "away": "Brighton & Hove Albion",
    "comp": "Premier League",
    "state": "done",
-   "vid": "",
+   "vid": "16VRl2YfCa8",
    "season": "2026-27",
    "week": 18,
    "num": 2,
    "story": "Brighton & Hove Albion visit Tottenham Hotspur Stadium.",
    "vids": [
+    {
+     "id": "16VRl2YfCa8",
+     "src": "Sky Sports Premier League",
+     "len": 177,
+     "pub": "2026-12-29T22:01:29Z",
+     "no": [
+      "US"
+     ]
+    },
     {
      "id": "uiva-z0L_Jo",
      "src": "NBC Sports",
