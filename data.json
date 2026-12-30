@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T10:16:04Z",
+ "updated": "2026-12-30T12:00:30Z",
  "sports": [
   {
    "key": "laliga",
@@ -89,9 +89,9 @@
    "week": 16,
    "num": 1,
    "season": "2026-27",
-   "rating": 1,
+   "rating": 2,
    "story": "Friday night at the Martínez Valero opens Matchday 16. Table: Elche are 19th on 11 points and need a lift, while Sevilla sit 5th on 25, pushing for Europe. Head-to-head: Last 5 meetings, Sevilla won 2, 3 drawn. Most recent, January 2026: a draw.",
-   "score": 3.3,
+   "score": 4.3,
    "ko": "2026-12-11T20:00:00Z",
    "vids": [
     {
@@ -187,7 +187,7 @@
    "season": "2026-27",
    "rating": 2,
    "story": "Racing Santander, one of the ten founding clubs of La Liga, travel to the Benito Villamarín. Table: Betis are 4th on 30 points, holding a Champions League place, and Racing are 10th on 20. Head-to-head: Last 5 meetings, Real Betis won 4, 1 draw. Most recent, December 2018: Real Betis won.",
-   "score": 4.6,
+   "score": 5.6,
    "ko": "2026-12-12T20:00:00Z",
    "vids": [
     {
@@ -219,9 +219,9 @@
    "week": 16,
    "num": 3,
    "season": "2026-27",
-   "rating": 2,
+   "rating": 1,
    "story": "Villarreal welcome Rayo Vallecano to the Estadio de la Cerámica. Table: Villarreal are 8th on 21 points and Rayo 13th on 18, with only three points between them. Head-to-head: Last 5 meetings, Villarreal won 3, Rayo Vallecano won 1, 1 draw. Most recent, May 2026: Rayo Vallecano won.",
-   "score": 4.0,
+   "score": 3.9,
    "vid": "xsM-clkyf8c",
    "vids": [
     {
@@ -290,7 +290,7 @@
    "season": "2026-27",
    "rating": 3,
    "story": "Athletic Club travel to Riazor, Deportivo's home on the Atlantic seafront. Table: Deportivo are 12th on 18 points and Athletic 7th on 23, eyeing a European place. Head-to-head: Last 5 meetings, Deportivo La Coruña won 1, Athletic Club won 3, 1 draw. Most recent, April 2018: Deportivo La Coruña won.",
-   "score": 6.8,
+   "score": 7.1,
    "vids": [
     {
      "id": "Y29cR5vm5Co",
@@ -358,7 +358,7 @@
    "season": "2026-27",
    "rating": 1,
    "story": "Getafe head to San Sebastián. Table: Real Sociedad are 8th on 22 points, with Getafe 18th on 13 and in the relegation places. Head-to-head: Last 5 meetings, Real Sociedad won 1, Getafe won 2, 2 drawn. Most recent, April 2026: Getafe won.",
-   "score": 3.9,
+   "score": 3.3,
    "vids": [
     {
      "id": "G6bmjjHR6Uc",
@@ -389,9 +389,9 @@
    "week": 16,
    "num": 10,
    "season": "2026-27",
-   "rating": 3,
+   "rating": 2,
    "story": "Monday night closes Matchday 16 in Barcelona. Table: Espanyol are 14th on 17 points and Celta 16th on 13, so both want breathing space above the bottom three. Head-to-head: Last 5 meetings, Espanyol won 3, Celta Vigo won 1, 1 draw. Most recent, February 2026: a draw.",
-   "score": 6.4,
+   "score": 5.0,
    "ko": "2026-12-14T20:00:00Z",
    "vids": [
     {
@@ -441,7 +441,7 @@
    ],
    "vid": "jyed6Cke-VM",
    "rating": 2,
-   "score": 5.0
+   "score": 4.6
   },
   {
    "sport": "laliga",
@@ -503,7 +503,7 @@
    ],
    "vid": "r8jZPhz2x6o",
    "rating": 2,
-   "score": 5.6
+   "score": 5.3
   },
   {
    "sport": "laliga",
@@ -531,7 +531,7 @@
    ],
    "vid": "mW3jn8k9kRQ",
    "rating": 3,
-   "score": 6.0
+   "score": 6.4
   },
   {
    "sport": "laliga",
@@ -565,7 +565,7 @@
    ],
    "vid": "OaVHwkWh0cM",
    "rating": 3,
-   "score": 7.1
+   "score": 6.8
   },
   {
    "sport": "laliga",
@@ -599,7 +599,7 @@
    ],
    "vid": "5_aUFsZqpNk",
    "rating": 2,
-   "score": 4.3
+   "score": 4.0
   },
   {
    "sport": "laliga",
@@ -657,8 +657,8 @@
     }
    ],
    "vid": "akqTYW4B_-Y",
-   "rating": 2,
-   "score": 5.9
+   "rating": 3,
+   "score": 6.0
   },
   {
    "sport": "laliga",
@@ -720,7 +720,7 @@
    "season": "2026-27",
    "rating": 3,
    "story": "Dallas head to Barclays Center. Records before tip-off: Brooklyn 9-16 and Dallas 14-10, in the thick of the West playoff race. Head-to-head: Season series Mavericks lead 1-0 before tip-off; Mavericks won the last meeting in November 2026.",
-   "score": 6.8,
+   "score": 6.5,
    "vids": [
     {
      "id": "3XkpDlJQ1XM",
@@ -766,7 +766,7 @@
    "season": "2026-27",
    "rating": 1,
    "story": "Utah come to the United Center. Records before tip-off: Chicago 10-15 and Utah 7-20, both trying to turn their seasons around. Head-to-head: First meeting of the season.",
-   "score": 2.5,
+   "score": 2.3,
    "vids": [
     {
      "id": "TGowvIyzVUw",
@@ -788,7 +788,7 @@
    "season": "2026-27",
    "rating": 2,
    "story": "Phoenix visit Little Caesars Arena. Records before tip-off: Detroit 15-10, in the East playoff picture, and Phoenix 11-14. Head-to-head: First meeting of the season.",
-   "score": 4.7,
+   "score": 4.4,
    "vid": "nvci52pEHBE",
    "vids": [
     {
@@ -812,7 +812,7 @@
    "season": "2026-27",
    "rating": 1,
    "story": "Milwaukee visit Toyota Center. Records before tip-off: Houston 19-7, near the top of the West, and Milwaukee 5-22. Head-to-head: Season series Rockets lead 1-0 before tip-off; Rockets won the last meeting in October 2026.",
-   "score": 2.9,
+   "score": 3.8,
    "vids": [
     {
      "id": "oGLu2CEqmVA",
@@ -834,7 +834,7 @@
    "season": "2026-27",
    "rating": 1,
    "story": "Golden State head to Gainbridge Fieldhouse. Records before tip-off: Indiana 10-15 and Golden State 14-11. Head-to-head: First meeting of the season.",
-   "score": 2.6,
+   "score": 3.3,
    "vid": "ksCsv6ObS30",
    "vids": [
     {
@@ -858,7 +858,7 @@
    "season": "2026-27",
    "rating": 5,
    "story": "Miami visit FedExForum in a meeting of two winning teams. Records before tip-off: Memphis 18-9 and Miami 17-8. Head-to-head: First meeting of the season.",
-   "score": 9.4,
+   "score": 9.8,
    "vids": [
     {
      "id": "Uyc3o1aEmxA",
@@ -902,9 +902,9 @@
    "vid": "iPUSkpcsmYg",
    "id": "nba-2026-12-16-new-orleans-pelicans",
    "season": "2026-27",
-   "rating": 4,
+   "rating": 3,
    "story": "The Knicks visit Smoothie King Center. Records before tip-off: New Orleans 8-19 and New York 14-12. Head-to-head: First meeting of the season.",
-   "score": 8.0,
+   "score": 7.6,
    "vids": [
     {
      "id": "iPUSkpcsmYg",
@@ -927,7 +927,7 @@
    "season": "2026-27",
    "rating": 2,
    "story": "Sacramento visit Paycom Center. Records before tip-off: Oklahoma City 13-12 and Sacramento 3-21, the league's lowest win total. Head-to-head: Season series Thunder lead 1-0 before tip-off; Thunder won the last meeting in November 2026.",
-   "score": 5.1,
+   "score": 5.0,
    "vids": [
     {
      "id": "rrfNw6L6WTs",
@@ -949,7 +949,7 @@
    "season": "2026-27",
    "rating": 1,
    "story": "Cleveland visit Kia Center for an Eastern Conference game. Records before tip-off: Orlando 13-11 and Cleveland 10-16. Head-to-head: Season series Magic lead 1-0 before tip-off; Magic won the last meeting in December 2026.",
-   "score": 3.4,
+   "score": 3.2,
    "vid": "E2QwU8UG-gs",
    "vids": [
     {
@@ -973,7 +973,7 @@
    "season": "2026-27",
    "rating": 2,
    "story": "The Spurs, the league's best team, visit Scotiabank Arena. Records before tip-off: Toronto 10-15 and San Antonio 22-5. Head-to-head: Season series Spurs lead 1-0 before tip-off; Spurs won the last meeting in December 2026.",
-   "score": 5.1,
+   "score": 4.6,
    "vids": [
     {
      "id": "JTYdvfEue0s",
@@ -1004,8 +1004,8 @@
     }
    ],
    "vid": "Xij3gvPkkjE",
-   "rating": 2,
-   "score": 4.1
+   "rating": 1,
+   "score": 3.7
   },
   {
    "sport": "nba",
@@ -1027,8 +1027,8 @@
     }
    ],
    "vid": "pNxjVaIrA14",
-   "rating": 3,
-   "score": 7.7
+   "rating": 4,
+   "score": 8.6
   },
   {
    "sport": "nba",
@@ -1051,7 +1051,7 @@
    ],
    "vid": "JzvfqvC2iMs",
    "rating": 3,
-   "score": 7.4
+   "score": 7.1
   },
   {
    "sport": "nba",
@@ -1074,7 +1074,7 @@
    ],
    "vid": "7t5YwdWWtf8",
    "rating": 2,
-   "score": 5.3
+   "score": 5.4
   },
   {
    "sport": "nba",
@@ -1097,7 +1097,7 @@
    ],
    "vid": "S-bAAt7FE9g",
    "rating": 5,
-   "score": 9.1
+   "score": 9.3
   },
   {
    "sport": "nba",
@@ -1120,7 +1120,7 @@
    ],
    "vid": "eQi3s6WRvfQ",
    "rating": 3,
-   "score": 6.3
+   "score": 6.7
   },
   {
    "sport": "nba",
@@ -1143,7 +1143,7 @@
    ],
    "vid": "DCHPn8s-uK8",
    "rating": 2,
-   "score": 4.4
+   "score": 4.5
   },
   {
    "sport": "nba",
@@ -1166,7 +1166,7 @@
    ],
    "vid": "02c6FGAsr1E",
    "rating": 3,
-   "score": 6.7
+   "score": 6.5
   },
   {
    "sport": "nba",
@@ -1189,7 +1189,7 @@
    ],
    "vid": "1EvZTtmrXlQ",
    "rating": 2,
-   "score": 4.7
+   "score": 4.8
   },
   {
    "sport": "nba",
@@ -1212,7 +1212,7 @@
    ],
    "vid": "8LjhGisRBDU",
    "rating": 2,
-   "score": 5.1
+   "score": 4.9
   },
   {
    "sport": "nba",
@@ -1258,7 +1258,7 @@
    ],
    "vid": "d4CnoPTCuuQ",
    "rating": 2,
-   "score": 5.6
+   "score": 5.5
   },
   {
    "sport": "nba",
@@ -1281,7 +1281,7 @@
    ],
    "vid": "k_BdNV96iy0",
    "rating": 4,
-   "score": 8.5
+   "score": 8.4
   },
   {
    "sport": "nba",
@@ -1304,7 +1304,7 @@
    ],
    "vid": "2uUbxGT-ZDE",
    "rating": 2,
-   "score": 4.4
+   "score": 4.1
   },
   {
    "sport": "nba",
@@ -1326,8 +1326,8 @@
     }
    ],
    "vid": "_FPzkUgGnHw",
-   "rating": 4,
-   "score": 8.1
+   "rating": 3,
+   "score": 7.7
   },
   {
    "sport": "nba",
@@ -1350,7 +1350,7 @@
    ],
    "vid": "H4KvZtaFKVQ",
    "rating": 3,
-   "score": 7.7
+   "score": 7.5
   },
   {
    "id": "ucl-2026-12-08-viking-fk",
@@ -1395,7 +1395,7 @@
    "story": "Sabah FK visit Estadio de la Cerámica. Table: in the 36-team league phase, Villarreal are 24th on 6 points, in the play-off places, and Sabah FK are 33rd on 3, outside the knockout places.",
    "num": 2,
    "rating": 2,
-   "score": 5.9,
+   "score": 5.4,
    "vids": [
     {
      "id": "7yLpSD8DBpk",
@@ -1534,8 +1534,8 @@
    "week": 6,
    "story": "Slavia Prague visit Allianz Arena. Table: in the 36-team league phase, Bayern Munich are 16th on 8 points, in the play-off places, and Slavia Prague are 35th on 1, outside the knockout places.",
    "num": 7,
-   "rating": 3,
-   "score": 7.9,
+   "rating": 4,
+   "score": 8.0,
    "vids": [
     {
      "id": "pVaN5GxS0c4",
@@ -1619,7 +1619,7 @@
    "story": "Como visit Estadio La Cartuja. Table: in the 36-team league phase, Real Betis are 6th on 12 points, in the top eight, on course for the last 16, and Como are 4th on 12, in the top eight, on course for the last 16. Head-to-head: One previous meeting, August 2025: a draw.",
    "num": 10,
    "rating": 1,
-   "score": 3.9,
+   "score": 3.3,
    "vids": [
     {
      "id": "jgLh6rg-Tc0",
@@ -1680,8 +1680,8 @@
    "week": 6,
    "story": "Real Madrid visit Emirates Stadium. Table: in the 36-team league phase, Arsenal are 7th on 11 points, in the top eight, on course for the last 16, and Real Madrid are 2nd on 15, in the top eight, on course for the last 16. Head-to-head: Last 5 meetings, Arsenal won 3, Real Madrid won 1, 1 draw. Most recent, April 2025: Arsenal won.",
    "num": 12,
-   "rating": 4,
-   "score": 8.0,
+   "rating": 3,
+   "score": 7.9,
    "vids": [
     {
      "id": "GaA5It0Y-ZM",
@@ -1811,7 +1811,7 @@
    "story": "Atlético Madrid visit Philips Stadion. Table: in the 36-team league phase, PSV Eindhoven are 31st on 4 points, outside the knockout places, and Atlético Madrid are 21st on 7, in the play-off places. Head-to-head: Last 5 meetings, Atlético Madrid won 4, 1 draw. Most recent, December 2025: Atlético Madrid won.",
    "num": 17,
    "rating": 2,
-   "score": 5.4,
+   "score": 5.9,
    "vids": [
     {
      "id": "HeAQamQba3E",
@@ -1839,7 +1839,7 @@
    "story": "Lille visit MHPArena. Table: in the 36-team league phase, VfB Stuttgart are 20th on 7 points, in the play-off places, and Lille are 30th on 4, outside the knockout places.",
    "num": 18,
    "rating": 1,
-   "score": 3.3,
+   "score": 3.9,
    "vids": [
     {
      "id": "ifKfMmL1iPE",
@@ -1867,7 +1867,7 @@
    "story": "Brentford visit Craven Cottage. This is a West London derby. Table: Fulham are 16th on 13 points and Brentford are 6th on 22. Head-to-head: Last 5 meetings, Fulham won 3, 2 drawn. Most recent, April 2026: a draw.",
    "num": 1,
    "rating": 1,
-   "score": 3.7,
+   "score": 3.3,
    "vids": [
     {
      "id": "VHh5iRImTiw",
@@ -1904,7 +1904,7 @@
    "story": "Newcastle United visit Portman Road. Table: Ipswich Town are 17th on 12 points and Newcastle United are 12th on 19. Head-to-head: Last 5 meetings, Ipswich Town won 1, Newcastle United won 3, 1 draw. Most recent, April 2025: Newcastle United won.",
    "num": 2,
    "rating": 1,
-   "score": 3.1,
+   "score": 2.8,
    "vids": [
     {
      "id": "0DGSrNt-w14",
@@ -1941,7 +1941,7 @@
    "story": "Leeds United visit Anfield. Table: Liverpool are 3rd on 25 points and Leeds United are 5th on 23. Head-to-head: Last 5 meetings, Liverpool won 1, Leeds United won 2, 2 drawn. Most recent, August 2026: Leeds United won.",
    "num": 3,
    "rating": 2,
-   "score": 5.0,
+   "score": 5.3,
    "vids": [
     {
      "id": "HPXkPNdYqPU",
@@ -2020,8 +2020,8 @@
    "week": 15,
    "story": "AFC Bournemouth visit Emirates Stadium. Table: Arsenal are 1st on 31 points and AFC Bournemouth are 8th on 22. Head-to-head: Last 5 meetings, Arsenal won 2, AFC Bournemouth won 3. Most recent, April 2026: AFC Bournemouth won.",
    "num": 5,
-   "rating": 5,
-   "score": 9.0,
+   "rating": 4,
+   "score": 8.3,
    "vids": [
     {
      "id": "a6osL0MxhjE",
@@ -2064,7 +2064,7 @@
    "story": "Everton visit American Express Stadium. Table: Brighton & Hove Albion are 5th on 24 points and Everton are 13th on 18. Head-to-head: Last 5 meetings, Brighton & Hove Albion won 1, Everton won 2, 2 drawn. Most recent, January 2026: a draw.",
    "num": 6,
    "rating": 2,
-   "score": 4.8,
+   "score": 4.1,
    "vids": [
     {
      "id": "JfIOeL7mJnc",
@@ -2108,7 +2108,7 @@
    "story": "Nottingham Forest visit Stadium of Light. Table: Sunderland are 17th on 12 points and Nottingham Forest are 15th on 14. Head-to-head: Last 5 meetings, Sunderland won 2, Nottingham Forest won 2, 1 draw. Most recent, April 2026: Nottingham Forest won.",
    "num": 7,
    "rating": 3,
-   "score": 7.0,
+   "score": 6.4,
    "vids": [
     {
      "id": "S5YThjAXWDg",
@@ -2157,8 +2157,8 @@
    "week": 15,
    "story": "Aston Villa visit Coventry Building Society Arena. Table: Coventry City are 15th on 15 points and Aston Villa are 12th on 19. Head-to-head: One previous meeting, September 2026: Aston Villa won.",
    "num": 8,
-   "rating": 4,
-   "score": 8.0,
+   "rating": 3,
+   "score": 7.2,
    "vids": [
     {
      "id": "ABDt8BrBzow",
@@ -2208,7 +2208,7 @@
    "story": "Manchester United visit Selhurst Park. Table: Crystal Palace are 20th on 8 points and Manchester United are 19th on 11. Points matter at the wrong end of the table. Head-to-head: Last 5 meetings, Crystal Palace won 2, Manchester United won 2, 1 draw. Most recent, March 2026: Manchester United won.",
    "num": 9,
    "rating": 3,
-   "score": 7.8,
+   "score": 6.5,
    "vids": [
     {
      "id": "mGJKlDdIks8",
@@ -2258,7 +2258,7 @@
    "story": "Tottenham Hotspur visit The MKM Stadium. Table: Hull City are 11th on 21 points and Tottenham Hotspur are 12th on 20. Head-to-head: Last 5 meetings, Tottenham Hotspur won 4, 1 draw. Most recent, May 2017: Tottenham Hotspur won.",
    "num": 10,
    "rating": 1,
-   "score": 3.9,
+   "score": 3.1,
    "vids": [
     {
      "id": "tDR5SoVwB_U",
@@ -2333,8 +2333,8 @@
      ]
     }
    ],
-   "rating": 3,
-   "score": 6.8,
+   "rating": 4,
+   "score": 8.0,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -2378,7 +2378,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.5
+   "score": 5.1
   },
   {
    "id": "epl-2026-12-19-leeds-united",
@@ -2420,8 +2420,8 @@
      ]
     }
    ],
-   "rating": 3,
-   "score": 6.1,
+   "rating": 2,
+   "score": 5.8,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -2471,7 +2471,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.1
+   "score": 6.3
   },
   {
    "id": "epl-2026-12-19-liverpool",
@@ -2513,8 +2513,8 @@
      ]
     }
    ],
-   "rating": 5,
-   "score": 9.3,
+   "rating": 4,
+   "score": 8.9,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -2563,8 +2563,8 @@
      ]
     }
    ],
-   "rating": 2,
-   "score": 4.4,
+   "rating": 1,
+   "score": 3.7,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -2614,7 +2614,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.6,
+   "score": 4.5,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -2664,7 +2664,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.5
+   "score": 7.0
   },
   {
    "id": "epl-2026-12-20-arsenal",
@@ -2707,7 +2707,7 @@
     }
    ],
    "rating": 5,
-   "score": 9.7
+   "score": 9.3
   },
   {
    "id": "epl-2026-12-21-chelsea",
@@ -2731,7 +2731,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.5,
+   "score": 4.8,
    "vids": [
     {
      "id": "RZPvOMSgzcA",
@@ -3144,8 +3144,8 @@
    "week": 13,
    "story": "Crystal Palace visit Stamford Bridge. This is a London derby. Table: Chelsea are 11th on 16 points and Crystal Palace are 20th on 7. Head-to-head: Last 5 meetings, Chelsea won 2, 3 drawn. Most recent, January 2026: Chelsea won.",
    "num": 2,
-   "rating": 4,
-   "score": 8.6,
+   "rating": 3,
+   "score": 7.5,
    "vids": [
     {
      "id": "KiKsF7pZyp0",
@@ -3178,8 +3178,8 @@
    "week": 13,
    "story": "Nottingham Forest visit The MKM Stadium. Table: Hull City are 9th on 17 points and Nottingham Forest are 14th on 12. Head-to-head: Last 5 meetings, Hull City won 1, Nottingham Forest won 3, 1 draw. Most recent, May 2022: a draw.",
    "num": 3,
-   "rating": 1,
-   "score": 3.0,
+   "rating": 2,
+   "score": 4.4,
    "vids": [
     {
      "id": "zyKFTdDde7o",
@@ -3212,8 +3212,8 @@
    "week": 13,
    "story": "Sunderland visit Anfield. Table: Liverpool are 4th on 22 points and Sunderland are 18th on 9. Head-to-head: Last 5 meetings, Liverpool won 3, 2 drawn. Most recent, July 2026: Liverpool won.",
    "num": 4,
-   "rating": 4,
-   "score": 8.3,
+   "rating": 3,
+   "score": 7.1,
    "vids": [
     {
      "id": "hRdVoQOVDlg",
@@ -3241,7 +3241,7 @@
    "story": "Leeds United visit Etihad Stadium. Table: Manchester City are 2nd on 23 points and Leeds United are 7th on 20. Head-to-head: Last 5 meetings, Manchester City won 5. Most recent, February 2026: Manchester City won.",
    "num": 5,
    "rating": 2,
-   "score": 5.9,
+   "score": 5.6,
    "vids": [
     {
      "id": "_SU3kzPwNQc",
@@ -3269,7 +3269,7 @@
    "story": "Brighton & Hove Albion visit Vitality Stadium. Table: AFC Bournemouth are 5th on 21 points and Brighton & Hove Albion are 3rd on 22. Head-to-head: Last 5 meetings, AFC Bournemouth won 2, Brighton & Hove Albion won 2, 1 draw. Most recent, January 2026: a draw.",
    "num": 6,
    "rating": 1,
-   "score": 2.4,
+   "score": 2.0,
    "vids": [
     {
      "id": "ruOcN-EPq7A",
@@ -3296,8 +3296,8 @@
    "week": 13,
    "story": "Everton visit Villa Park. Table: Aston Villa are 13th on 15 points and Everton are 10th on 17. Head-to-head: Last 5 meetings, Aston Villa won 2, Everton won 1, 2 drawn. Most recent, January 2026: Everton won.",
    "num": 7,
-   "rating": 3,
-   "score": 7.9,
+   "rating": 4,
+   "score": 8.2,
    "vids": [
     {
      "id": "TyaZREYiOas",
@@ -3325,7 +3325,7 @@
    "story": "Arsenal visit Gtech Community Stadium. This is a London derby. Table: Brentford are 6th on 20 points and Arsenal are 1st on 29. Head-to-head: Last 5 meetings, Arsenal won 3, 2 drawn. Most recent, February 2026: a draw.",
    "num": 8,
    "rating": 3,
-   "score": 7.6,
+   "score": 7.8,
    "vids": [
     {
      "id": "l1sh5Wbc97U",
@@ -3353,7 +3353,7 @@
    "story": "Manchester United visit St. James' Park. Table: Newcastle United are 12th on 16 points and Manchester United are 19th on 8. Head-to-head: Last 5 meetings, Newcastle United won 3, Manchester United won 2. Most recent, March 2026: Newcastle United won.",
    "num": 9,
    "rating": 3,
-   "score": 6.4,
+   "score": 6.0,
    "vids": [
     {
      "id": "ByF7wk7r4pc",
@@ -3381,7 +3381,7 @@
    "story": "Fulham visit Tottenham Hotspur Stadium. This is a London derby. Table: Tottenham Hotspur are 8th on 18 points and Fulham are 17th on 11. Head-to-head: Last 5 meetings, Fulham won 4, 1 draw. Most recent, March 2026: Fulham won.",
    "num": 10,
    "rating": 2,
-   "score": 4.9,
+   "score": 5.9,
    "vids": [
     {
      "id": "DWj6G0JWc_k",
@@ -3408,8 +3408,8 @@
    "week": 14,
    "story": "Liverpool visit Stamford Bridge. Table: Chelsea are 9th on 19 points and Liverpool are 3rd on 25. Head-to-head: Last 5 meetings, Chelsea won 2, Liverpool won 2, 1 draw. Most recent, October 2026: Liverpool won.",
    "num": 1,
-   "rating": 4,
-   "score": 8.9,
+   "rating": 5,
+   "score": 9.7,
    "vids": [
     {
      "id": "8iuPVFsovyw",
@@ -3437,7 +3437,7 @@
    "story": "Hull City visit Vitality Stadium. Table: AFC Bournemouth are 5th on 22 points and Hull City are 11th on 18. Head-to-head: Last 5 meetings, AFC Bournemouth won 1, Hull City won 3, 1 draw. Most recent, January 2022: Hull City won.",
    "num": 2,
    "rating": 1,
-   "score": 2.6,
+   "score": 3.9,
    "vids": [
     {
      "id": "YapgMGlHXLc",
@@ -3465,7 +3465,7 @@
    "story": "Crystal Palace visit Villa Park. Table: Aston Villa are 12th on 18 points and Crystal Palace are 20th on 7. Head-to-head: Last 5 meetings, Crystal Palace won 3, 2 drawn. Most recent, January 2026: a draw.",
    "num": 3,
    "rating": 4,
-   "score": 8.8,
+   "score": 8.4,
    "vids": [
     {
      "id": "91p4SgNZ1ZQ",
@@ -3499,7 +3499,7 @@
    "story": "Ipswich Town visit Elland Road. Table: Leeds United are 7th on 20 points and Ipswich Town are 17th on 12. Head-to-head: Last 5 meetings, Leeds United won 3, Ipswich Town won 2. Most recent, December 2023: Leeds United won.",
    "num": 4,
    "rating": 3,
-   "score": 7.2,
+   "score": 6.8,
    "vids": [
     {
      "id": "nx5jTxjOFgQ",
@@ -3526,8 +3526,8 @@
    "week": 14,
    "story": "Coventry City visit Old Trafford. Table: Manchester United are 19th on 8 points and Coventry City are 14th on 15. Head-to-head: Last 2 meetings, Manchester United won 1, Coventry City won 1. Most recent, April 2024: Manchester United won.",
    "num": 5,
-   "rating": 3,
-   "score": 6.7,
+   "rating": 5,
+   "score": 9.0,
    "vids": [
     {
      "id": "1xmuhIapujI",
@@ -3555,7 +3555,7 @@
    "story": "Brighton & Hove Albion visit The City Ground. Table: Nottingham Forest are 15th on 13 points and Brighton & Hove Albion are 4th on 23. Head-to-head: Last 5 meetings, Nottingham Forest won 2, Brighton & Hove Albion won 2, 1 draw. Most recent, March 2026: Brighton & Hove Albion won.",
    "num": 6,
    "rating": 1,
-   "score": 2.2,
+   "score": 2.6,
    "vids": [
     {
      "id": "QmpnwaXovC4",
@@ -3589,7 +3589,7 @@
    "story": "Manchester City visit Gtech Community Stadium. Table: Brentford are 6th on 21 points and Manchester City are 2nd on 26. Head-to-head: Last 5 meetings, Manchester City won 4, 1 draw. Most recent, May 2026: Manchester City won.",
    "num": 7,
    "rating": 3,
-   "score": 6.3,
+   "score": 7.9,
    "vids": [
     {
      "id": "yhukQhrH0Qc",
@@ -3617,7 +3617,7 @@
    "story": "Fulham visit Hill Dickinson Stadium. Table: Everton are 13th on 17 points and Fulham are 16th on 12. Head-to-head: Last 5 meetings, Everton won 3, 2 drawn. Most recent, February 2026: Everton won.",
    "num": 8,
    "rating": 3,
-   "score": 7.4,
+   "score": 7.6,
    "vids": [
     {
      "id": "PAmpOJ7VRMA",
@@ -3644,8 +3644,8 @@
    "week": 14,
    "story": "Sunderland visit St. James' Park. This is the Tyne-Wear derby. Table: Newcastle United are 10th on 19 points and Sunderland are 18th on 9. Head-to-head: Last 5 meetings, Newcastle United won 1, Sunderland won 3, 1 draw. Most recent, March 2026: Sunderland won.",
    "num": 9,
-   "rating": 2,
-   "score": 5.4,
+   "rating": 3,
+   "score": 7.4,
    "vids": [
     {
      "id": "yYOmHSv4Oog",
@@ -3673,7 +3673,7 @@
    "story": "Arsenal visit Tottenham Hotspur Stadium. This is the North London derby. Table: Tottenham Hotspur are 8th on 19 points and Arsenal are 1st on 30. Head-to-head: Last 5 meetings, Tottenham Hotspur won 1, Arsenal won 4. Most recent, February 2026: Arsenal won.",
    "num": 10,
    "rating": 4,
-   "score": 8.4,
+   "score": 8.8,
    "vids": [
     {
      "id": "duFn_kbPavM",
@@ -3706,7 +3706,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.6,
+   "score": 8.8,
    "ko": "2026-12-04T00:30:00Z"
   },
   {
@@ -3729,7 +3729,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.6,
+   "score": 4.3,
    "ko": "2026-12-04T01:00:00Z"
   },
   {
@@ -3775,7 +3775,7 @@
     }
    ],
    "rating": 5,
-   "score": 9.8,
+   "score": 9.9,
    "ko": "2026-12-05T00:00:00Z"
   },
   {
@@ -3798,7 +3798,7 @@
     }
    ],
    "rating": 5,
-   "score": 9.6,
+   "score": 9.2,
    "ko": "2026-12-05T02:30:00Z"
   },
   {
@@ -3821,7 +3821,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.9,
+   "score": 8.5,
    "ko": "2026-12-06T00:30:00Z"
   },
   {
@@ -3844,7 +3844,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.0,
+   "score": 6.7,
    "ko": "2026-12-06T03:00:00Z"
   },
   {
@@ -3867,7 +3867,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.9,
+   "score": 5.1,
    "ko": "2026-12-06T20:30:00Z"
   },
   {
@@ -3890,7 +3890,7 @@
     }
    ],
    "rating": 1,
-   "score": 2.4,
+   "score": 2.5,
    "ko": "2026-12-06T22:00:00Z"
   },
   {
@@ -3912,8 +3912,8 @@
      "pub": "2026-12-07T02:14:22Z"
     }
    ],
-   "rating": 2,
-   "score": 4.2,
+   "rating": 1,
+   "score": 3.8,
    "ko": "2026-12-06T23:00:00Z"
   },
   {
@@ -3936,7 +3936,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.5,
+   "score": 6.3,
    "ko": "2026-12-06T23:00:00Z"
   },
   {
@@ -3959,7 +3959,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.2,
+   "score": 8.0,
    "ko": "2026-12-07T00:00:00Z"
   },
   {
@@ -3981,8 +3981,8 @@
      "pub": "2026-12-07T02:27:20Z"
     }
    ],
-   "rating": 4,
-   "score": 8.1,
+   "rating": 3,
+   "score": 7.7,
    "ko": "2026-12-07T00:00:00Z"
   },
   {
@@ -4005,7 +4005,7 @@
     }
    ],
    "rating": 1,
-   "score": 2.3,
+   "score": 2.5,
    "ko": "2026-12-07T02:00:00Z"
   },
   {
@@ -4027,8 +4027,8 @@
      "pub": "2026-12-08T02:54:05Z"
     }
    ],
-   "rating": 2,
-   "score": 5.5,
+   "rating": 3,
+   "score": 6.6,
    "ko": "2026-12-08T00:00:00Z"
   },
   {
@@ -4051,7 +4051,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.1,
+   "score": 7.0,
    "ko": "2026-12-08T00:30:00Z"
   },
   {
@@ -4074,7 +4074,7 @@
     }
    ],
    "rating": 1,
-   "score": 2.6,
+   "score": 2.4,
    "ko": "2026-12-08T01:00:00Z"
   },
   {
@@ -4096,8 +4096,8 @@
      "pub": "2026-12-08T03:49:01Z"
     }
    ],
-   "rating": 4,
-   "score": 8.0,
+   "rating": 3,
+   "score": 7.7,
    "ko": "2026-12-08T01:00:00Z"
   },
   {
@@ -4120,7 +4120,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.2,
+   "score": 6.8,
    "ko": "2026-12-09T00:00:00Z"
   },
   {
@@ -4143,7 +4143,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.3,
+   "score": 6.1,
    "ko": "2026-12-09T02:30:00Z"
   },
   {
@@ -4166,7 +4166,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.0,
+   "score": 4.4,
    "ko": "2026-12-11T00:00:00Z"
   },
   {
@@ -4189,7 +4189,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.3,
+   "score": 7.0,
    "ko": "2026-12-11T00:00:00Z"
   },
   {
@@ -4212,7 +4212,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.7,
+   "score": 7.9,
    "ko": "2026-12-11T00:00:00Z"
   },
   {
@@ -4235,7 +4235,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.9,
+   "score": 5.6,
    "ko": "2026-12-11T00:00:00Z"
   },
   {
@@ -4258,7 +4258,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.2,
+   "score": 8.1,
    "ko": "2026-12-11T00:30:00Z"
   },
   {
@@ -4281,7 +4281,7 @@
     }
    ],
    "rating": 1,
-   "score": 3.3,
+   "score": 3.0,
    "ko": "2026-12-11T00:30:00Z"
   },
   {
@@ -4304,7 +4304,7 @@
     }
    ],
    "rating": 1,
-   "score": 3.5,
+   "score": 3.2,
    "ko": "2026-12-11T01:00:00Z"
   },
   {
@@ -4326,8 +4326,8 @@
      "pub": "2026-12-11T04:17:36Z"
     }
    ],
-   "rating": 1,
-   "score": 3.8,
+   "rating": 2,
+   "score": 4.5,
    "ko": "2026-12-11T01:00:00Z"
   },
   {
@@ -4350,7 +4350,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.5,
+   "score": 4.1,
    "ko": "2026-12-11T02:00:00Z"
   },
   {
@@ -4372,8 +4372,8 @@
      "pub": "2026-12-11T05:34:29Z"
     }
    ],
-   "rating": 1,
-   "score": 3.2,
+   "rating": 2,
+   "score": 4.0,
    "ko": "2026-12-11T03:00:00Z"
   },
   {
@@ -4396,7 +4396,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.8,
+   "score": 8.5,
    "ko": "2026-12-11T03:00:00Z"
   },
   {
@@ -4419,7 +4419,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.6,
+   "score": 8.7,
    "ko": "2026-12-11T03:00:00Z"
   },
   {
@@ -4435,7 +4435,7 @@
    "story": "Houston Rockets visit LA Clippers. Records before tip-off: LA Clippers 5-17 and Houston Rockets 18-5. Head-to-head: Second meeting of the season.",
    "vids": [],
    "rating": 1,
-   "score": 3.1,
+   "score": 2.9,
    "ko": "2026-12-11T03:30:00Z"
   },
   {
@@ -4458,7 +4458,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.9,
+   "score": 7.4,
    "ko": "2026-12-12T01:00:00Z"
   },
   {
@@ -4481,7 +4481,7 @@
     }
    ],
    "rating": 1,
-   "score": 3.0,
+   "score": 2.9,
    "ko": "2026-12-12T22:00:00Z"
   },
   {
@@ -4504,7 +4504,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.2,
+   "score": 6.9,
    "ko": "2026-12-13T00:00:00Z"
   },
   {
@@ -4527,7 +4527,7 @@
     }
    ],
    "rating": 1,
-   "score": 3.8,
+   "score": 3.6,
    "ko": "2026-12-13T00:30:00Z"
   },
   {
@@ -4550,7 +4550,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.4,
+   "score": 6.2,
    "ko": "2026-12-13T01:00:00Z"
   },
   {
@@ -4573,7 +4573,7 @@
     }
    ],
    "rating": 5,
-   "score": 9.9,
+   "score": 9.8,
    "ko": "2026-12-13T01:30:00Z"
   },
   {
@@ -4596,7 +4596,7 @@
     }
    ],
    "rating": 1,
-   "score": 3.0,
+   "score": 2.8,
    "ko": "2026-12-13T02:00:00Z"
   },
   {
@@ -4641,8 +4641,8 @@
      "pub": "2026-12-13T06:31:06Z"
     }
    ],
-   "rating": 5,
-   "score": 9.0,
+   "rating": 4,
+   "score": 8.9,
    "ko": "2026-12-13T03:00:00Z"
   },
   {
@@ -4664,8 +4664,8 @@
      "pub": "2026-12-13T23:26:25Z"
     }
    ],
-   "rating": 3,
-   "score": 6.0,
+   "rating": 2,
+   "score": 5.6,
    "ko": "2026-12-13T20:00:00Z"
   },
   {
@@ -4687,8 +4687,8 @@
      "pub": "2026-12-13T23:48:38Z"
     }
    ],
-   "rating": 2,
-   "score": 5.7,
+   "rating": 3,
+   "score": 6.0,
    "ko": "2026-12-13T20:30:00Z"
   },
   {
@@ -4711,7 +4711,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.2,
+   "score": 5.1,
    "ko": "2026-12-13T22:00:00Z"
   },
   {
@@ -4733,8 +4733,8 @@
      "pub": "2026-12-14T02:00:02Z"
     }
    ],
-   "rating": 2,
-   "score": 5.9,
+   "rating": 3,
+   "score": 6.2,
    "ko": "2026-12-13T23:00:00Z"
   },
   {
@@ -4756,8 +4756,8 @@
      "pub": "2026-12-14T03:16:16Z"
     }
    ],
-   "rating": 4,
-   "score": 8.8,
+   "rating": 5,
+   "score": 9.0,
    "ko": "2026-12-14T00:00:00Z"
   },
   {
@@ -4779,8 +4779,8 @@
      "pub": "2026-12-14T05:33:09Z"
     }
    ],
-   "rating": 2,
-   "score": 4.3,
+   "rating": 1,
+   "score": 3.9,
    "ko": "2026-12-14T02:00:00Z"
   },
   {
@@ -4826,7 +4826,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.5,
+   "score": 8.3,
    "ko": "2026-12-15T00:00:00Z"
   },
   {
@@ -4849,7 +4849,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.0,
+   "score": 5.9,
    "ko": "2026-12-15T00:00:00Z"
   },
   {
@@ -4872,7 +4872,7 @@
     }
    ],
    "rating": 1,
-   "score": 3.2,
+   "score": 3.0,
    "ko": "2026-12-15T00:30:00Z"
   },
   {
@@ -4895,7 +4895,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.9,
+   "score": 7.6,
    "ko": "2026-12-15T01:00:00Z"
   },
   {
@@ -4918,7 +4918,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.3,
+   "score": 4.2,
    "ko": "2026-12-15T01:00:00Z"
   },
   {
@@ -4941,7 +4941,7 @@
     }
    ],
    "rating": 5,
-   "score": 9.3,
+   "score": 9.5,
    "ko": "2026-12-15T01:00:00Z"
   },
   {
@@ -4964,7 +4964,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.5,
+   "score": 7.3,
    "ko": "2026-12-15T01:30:00Z"
   },
   {
@@ -4987,7 +4987,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.1,
+   "score": 4.7,
    "ko": "2026-12-15T02:00:00Z"
   },
   {
@@ -5009,8 +5009,8 @@
      "pub": "2026-12-15T05:07:10Z"
     }
    ],
-   "rating": 3,
-   "score": 6.1,
+   "rating": 2,
+   "score": 5.9,
    "ko": "2026-12-15T02:00:00Z"
   },
   {
@@ -5033,7 +5033,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.0,
+   "score": 7.4,
    "ko": "2026-12-15T03:00:00Z"
   },
   {
@@ -5055,8 +5055,8 @@
      "pub": "2026-12-16T04:26:18Z"
     }
    ],
-   "rating": 5,
-   "score": 9.2,
+   "rating": 4,
+   "score": 8.8,
    "ko": "2026-12-16T01:00:00Z"
   },
   {
@@ -5078,8 +5078,8 @@
      "pub": "2026-12-16T07:26:55Z"
     }
    ],
-   "rating": 3,
-   "score": 6.2,
+   "rating": 2,
+   "score": 5.7,
    "ko": "2026-12-16T04:00:00Z"
   },
   {
@@ -5123,7 +5123,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.8,
+   "score": 5.0,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -5173,7 +5173,7 @@
     }
    ],
    "rating": 1,
-   "score": 2.8,
+   "score": 2.4,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -5222,8 +5222,8 @@
      "pub": "2026-12-26T22:00:16Z"
     }
    ],
-   "rating": 2,
-   "score": 4.3,
+   "rating": 1,
+   "score": 3.5,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -5273,7 +5273,7 @@
     }
    ],
    "rating": 1,
-   "score": 2.0,
+   "score": 2.2,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -5317,7 +5317,7 @@
     }
    ],
    "rating": 1,
-   "score": 3.5,
+   "score": 3.0,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -5367,7 +5367,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.6,
+   "score": 5.5,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -5416,8 +5416,8 @@
      "pub": "2026-12-27T00:00:23Z"
     }
    ],
-   "rating": 4,
-   "score": 8.2,
+   "rating": 3,
+   "score": 6.7,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -5467,7 +5467,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.1,
+   "score": 4.3,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -5516,8 +5516,8 @@
      "pub": "2026-12-27T22:00:35Z"
     }
    ],
-   "rating": 1,
-   "score": 3.3,
+   "rating": 2,
+   "score": 4.9,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -5566,8 +5566,8 @@
      "pub": "2026-12-27T22:52:52Z"
     }
    ],
-   "rating": 3,
-   "score": 7.5,
+   "rating": 4,
+   "score": 8.6,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -5616,8 +5616,8 @@
      "pub": "2026-12-29T23:30:08Z"
     }
    ],
-   "rating": 3,
-   "score": 6.0,
+   "rating": 2,
+   "score": 5.4,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -5666,8 +5666,8 @@
      "pub": "2026-12-29T23:20:36Z"
     }
    ],
-   "rating": 2,
-   "score": 5.3,
+   "rating": 3,
+   "score": 6.1,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -5711,7 +5711,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.1,
+   "score": 4.6,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -6485,7 +6485,7 @@
    "story": "Minnesota Vikings visit Gillette Stadium. Records before kick-off: New England Patriots 7-5 and Minnesota Vikings 9-3.",
    "vids": [],
    "rating": 4,
-   "score": 8.2,
+   "score": 8.0,
    "ext": [
     {
      "src": "YouTube",
@@ -6509,7 +6509,7 @@
    "story": "Kansas City Chiefs visit Paycor Stadium. Records before kick-off: Cincinnati Bengals 8-4 and Kansas City Chiefs 9-3.",
    "vids": [],
    "rating": 3,
-   "score": 7.2,
+   "score": 7.0,
    "ext": [
     {
      "src": "YouTube",
@@ -6557,7 +6557,7 @@
    "story": "Tennessee Titans visit Ford Field. Records before kick-off: Detroit Lions 9-3 and Tennessee Titans 2-10.",
    "vids": [],
    "rating": 2,
-   "score": 5.5,
+   "score": 5.4,
    "ext": [
     {
      "src": "YouTube",
@@ -6604,8 +6604,8 @@
    "week": 14,
    "story": "Denver Broncos visit MetLife Stadium. Records before kick-off: New York Jets 4-8 and Denver Broncos 9-3.",
    "vids": [],
-   "rating": 4,
-   "score": 8.0,
+   "rating": 3,
+   "score": 7.7,
    "ext": [
     {
      "src": "YouTube",
@@ -6653,7 +6653,7 @@
    "story": "Houston Texans visit Northwest Stadium. Records before kick-off: Washington Commanders 5-6-1 and Houston Texans 5-7.",
    "vids": [],
    "rating": 3,
-   "score": 6.7,
+   "score": 6.5,
    "ext": [
     {
      "src": "YouTube",
@@ -6677,7 +6677,7 @@
    "story": "New Orleans Saints visit Bank of America Stadium. Records before kick-off: Carolina Panthers 6-6 and New Orleans Saints 3-9.",
    "vids": [],
    "rating": 2,
-   "score": 4.7,
+   "score": 4.6,
    "ext": [
     {
      "src": "YouTube",
@@ -6701,7 +6701,7 @@
    "story": "Tampa Bay Buccaneers visit M&T Bank Stadium. Records before kick-off: Baltimore Ravens 4-8 and Tampa Bay Buccaneers 4-8.",
    "vids": [],
    "rating": 3,
-   "score": 7.3,
+   "score": 7.2,
    "ext": [
     {
      "src": "YouTube",
@@ -6724,8 +6724,8 @@
    "week": 14,
    "story": "Los Angeles Chargers visit Allegiant Stadium. Records before kick-off: Las Vegas Raiders 5-7 and Los Angeles Chargers 1-11.",
    "vids": [],
-   "rating": 2,
-   "score": 4.2,
+   "rating": 3,
+   "score": 6.4,
    "ext": [
     {
      "src": "YouTube",
@@ -6749,7 +6749,7 @@
    "story": "Los Angeles Rams visit Levi's Stadium. Records before kick-off: San Francisco 49ers 11-1 and Los Angeles Rams 7-5.",
    "vids": [],
    "rating": 2,
-   "score": 5.8,
+   "score": 5.7,
    "ext": [
     {
      "src": "YouTube",
@@ -6821,7 +6821,7 @@
    "story": "Pittsburgh Steelers visit EverBank Stadium. Records before kick-off: Jacksonville Jaguars 8-4 and Pittsburgh Steelers 8-4.",
    "vids": [],
    "rating": 3,
-   "score": 7.0,
+   "score": 6.8,
    "ext": [
     {
      "src": "YouTube",
@@ -6844,8 +6844,8 @@
    "week": 15,
    "story": "San Francisco 49ers visit SoFi Stadium. Records before kick-off: Los Angeles Chargers 2-11 and San Francisco 49ers 12-1.",
    "vids": [],
-   "rating": 3,
-   "score": 6.1,
+   "rating": 2,
+   "score": 5.8,
    "ext": [
     {
      "src": "YouTube",
@@ -6869,7 +6869,7 @@
    "story": "Seattle Seahawks visit Lincoln Financial Field. Records before kick-off: Philadelphia Eagles 4-9 and Seattle Seahawks 8-5.",
    "vids": [],
    "rating": 2,
-   "score": 4.9,
+   "score": 4.8,
    "ext": [
     {
      "src": "YouTube",
@@ -6893,7 +6893,7 @@
    "story": "Chicago Bears visit Highmark Stadium. Records before kick-off: Buffalo Bills 11-2 and Chicago Bears 11-2.",
    "vids": [],
    "rating": 4,
-   "score": 8.8,
+   "score": 8.7,
    "ext": [
     {
      "src": "YouTube",
@@ -6972,7 +6972,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.3
+   "score": 6.2
   },
   {
    "id": "nfl-2026-12-20-pittsburgh-steelers",
@@ -6995,8 +6995,8 @@
      "len": 1050
     }
    ],
-   "rating": 4,
-   "score": 8.1
+   "rating": 3,
+   "score": 7.7
   },
   {
    "id": "nfl-2026-12-20-tampa-bay-buccaneers",
@@ -7019,8 +7019,8 @@
      "len": 881
     }
    ],
-   "rating": 3,
-   "score": 6.1
+   "rating": 2,
+   "score": 5.9
   },
   {
    "id": "nfl-2026-12-20-washington-commanders",
@@ -7044,7 +7044,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.7
+   "score": 7.5
   },
   {
    "id": "nfl-2026-12-20-carolina-panthers",
@@ -7092,7 +7092,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.2
+   "score": 6.1
   },
   {
    "id": "nfl-2026-12-20-arizona-cardinals",
@@ -7140,7 +7140,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.9
+   "score": 8.8
   },
   {
    "id": "nfl-2026-12-20-los-angeles-rams",
@@ -7164,7 +7164,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.4
+   "score": 6.0
   },
   {
    "id": "nfl-2026-12-20-minnesota-vikings",
@@ -7188,7 +7188,7 @@
     }
    ],
    "rating": 5,
-   "score": 9.8
+   "score": 9.6
   },
   {
    "id": "nfl-2026-12-21-kansas-city-chiefs",
@@ -7212,7 +7212,7 @@
     }
    ],
    "rating": 5,
-   "score": 9.3
+   "score": 9.2
   },
   {
    "id": "nfl-2026-12-24-philadelphia-eagles",
@@ -7229,7 +7229,7 @@
    "story": "Houston Texans visit Lincoln Financial Field. Records before kick-off: Philadelphia Eagles 4-10 and Houston Texans 5-9.",
    "vids": [],
    "rating": 3,
-   "score": 7.7,
+   "score": 7.5,
    "ext": [
     {
      "src": "YouTube",
@@ -7259,8 +7259,8 @@
      "len": 992
     }
    ],
-   "rating": 5,
-   "score": 9.1
+   "rating": 4,
+   "score": 8.8
   },
   {
    "id": "nfl-2026-12-25-denver-broncos",
@@ -7277,7 +7277,7 @@
    "story": "Buffalo Bills visit Empower Field at Mile High. Records before kick-off: Denver Broncos 11-3 and Buffalo Bills 12-2.",
    "vids": [],
    "rating": 5,
-   "score": 9.7,
+   "score": 9.6,
    "ext": [
     {
      "src": "YouTube",
@@ -7301,7 +7301,7 @@
    "story": "Los Angeles Rams visit Lumen Field. Records before kick-off: Seattle Seahawks 9-5 and Los Angeles Rams 8-6.",
    "vids": [],
    "rating": 3,
-   "score": 7.2,
+   "score": 7.1,
    "ext": [
     {
      "src": "YouTube",
@@ -7325,7 +7325,7 @@
    "story": "Cincinnati Bengals visit Lucas Oil Stadium. Records before kick-off: Indianapolis Colts 4-10 and Cincinnati Bengals 9-5.",
    "vids": [],
    "rating": 2,
-   "score": 5.0,
+   "score": 4.9,
    "ext": [
     {
      "src": "YouTube",
@@ -7349,7 +7349,7 @@
    "story": "Washington Commanders visit U.S. Bank Stadium. Records before kick-off: Minnesota Vikings 10-4 and Washington Commanders 6-7-1.",
    "vids": [],
    "rating": 3,
-   "score": 6.3,
+   "score": 7.4,
    "ext": [
     {
      "src": "YouTube",
@@ -7397,7 +7397,7 @@
    "story": "Los Angeles Chargers visit Hard Rock Stadium. Records before kick-off: Miami Dolphins 1-13 and Los Angeles Chargers 2-12.",
    "vids": [],
    "rating": 3,
-   "score": 7.2,
+   "score": 6.9,
    "ext": [
     {
      "src": "YouTube",
@@ -7444,8 +7444,8 @@
    "week": 16,
    "story": "New England Patriots visit MetLife Stadium. Records before kick-off: New York Jets 5-9 and New England Patriots 8-6.",
    "vids": [],
-   "rating": 1,
-   "score": 3.5,
+   "rating": 2,
+   "score": 4.7,
    "ext": [
     {
      "src": "YouTube",
@@ -7492,8 +7492,8 @@
    "week": 16,
    "story": "Cleveland Browns visit M&T Bank Stadium. Records before kick-off: Baltimore Ravens 4-9-1 and Cleveland Browns 8-6.",
    "vids": [],
-   "rating": 3,
-   "score": 7.6,
+   "rating": 4,
+   "score": 8.4,
    "ext": [
     {
      "src": "YouTube",
@@ -7517,7 +7517,7 @@
    "story": "Tennessee Titans visit Allegiant Stadium. Records before kick-off: Las Vegas Raiders 5-9 and Tennessee Titans 3-11.",
    "vids": [],
    "rating": 2,
-   "score": 4.6,
+   "score": 4.5,
    "ext": [
     {
      "src": "YouTube",
@@ -7540,8 +7540,8 @@
    "week": 16,
    "story": "San Francisco 49ers visit Arrowhead Stadium. Records before kick-off: Kansas City Chiefs 9-5 and San Francisco 49ers 13-1.",
    "vids": [],
-   "rating": 3,
-   "score": 6.6,
+   "rating": 4,
+   "score": 8.6,
    "ext": [
     {
      "src": "YouTube",
@@ -7565,7 +7565,7 @@
    "story": "Jacksonville Jaguars visit AT&T Stadium. Records before kick-off: Dallas Cowboys 5-9 and Jacksonville Jaguars 10-4.",
    "vids": [],
    "rating": 3,
-   "score": 7.6,
+   "score": 7.3,
    "ext": [
     {
      "src": "YouTube",
@@ -9822,7 +9822,7 @@
     }
    ],
    "rating": 1,
-   "score": 2.5
+   "score": 3.5
   },
   {
    "id": "nba-2026-12-19-denver-nuggets",
@@ -9845,7 +9845,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.7
+   "score": 8.4
   },
   {
    "id": "nba-2026-12-20-brooklyn-nets",
@@ -9868,7 +9868,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.4
+   "score": 7.8
   },
   {
    "id": "nba-2026-12-20-toronto-raptors",
@@ -9914,7 +9914,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.5
+   "score": 6.3
   },
   {
    "id": "nba-2026-12-20-cleveland-cavaliers",
@@ -9960,7 +9960,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.6
+   "score": 4.7
   },
   {
    "id": "nba-2026-12-20-atlanta-hawks",
@@ -9983,7 +9983,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.8
+   "score": 5.4
   },
   {
    "id": "nba-2026-12-20-new-orleans-pelicans",
@@ -10006,7 +10006,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.5
+   "score": 4.3
   },
   {
    "id": "nba-2026-12-20-boston-celtics",
@@ -10029,7 +10029,7 @@
     }
    ],
    "rating": 5,
-   "score": 9.7
+   "score": 9.6
   },
   {
    "id": "nba-2026-12-20-milwaukee-bucks",
@@ -10052,7 +10052,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.6
+   "score": 4.3
   },
   {
    "id": "nba-2026-12-20-la-clippers",
@@ -10075,7 +10075,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.7
+   "score": 5.6
   },
   {
    "id": "nba-2026-12-21-charlotte-hornets",
@@ -10098,7 +10098,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.4
+   "score": 5.7
   },
   {
    "id": "nba-2026-12-21-cleveland-cavaliers",
@@ -10120,8 +10120,8 @@
      "pub": "2026-12-22T03:01:16Z"
     }
    ],
-   "rating": 2,
-   "score": 5.3
+   "rating": 3,
+   "score": 6.3
   },
   {
    "id": "nba-2026-12-21-orlando-magic",
@@ -10167,7 +10167,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.0
+   "score": 4.6
   },
   {
    "id": "nba-2026-12-21-miami-heat",
@@ -10189,8 +10189,8 @@
      "pub": "2026-12-22T03:50:31Z"
     }
    ],
-   "rating": 3,
-   "score": 7.6
+   "rating": 4,
+   "score": 8.2
   },
   {
    "id": "nba-2026-12-21-minnesota-timberwolves",
@@ -10213,7 +10213,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.5
+   "score": 7.3
   },
   {
    "id": "nba-2026-12-21-new-orleans-pelicans",
@@ -10236,7 +10236,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.5
+   "score": 4.2
   },
   {
    "id": "nba-2026-12-21-san-antonio-spurs",
@@ -10281,8 +10281,8 @@
      "pub": "2026-12-22T05:28:00Z"
     }
    ],
-   "rating": 3,
-   "score": 7.6
+   "rating": 4,
+   "score": 8.2
   },
   {
    "id": "nba-2026-12-21-la-clippers",
@@ -10328,7 +10328,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.6
+   "score": 5.8
   },
   {
    "id": "nba-2026-12-22-oklahoma-city-thunder",
@@ -10351,7 +10351,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.9
+   "score": 6.4
   },
   {
    "id": "nba-2026-12-22-golden-state-warriors",
@@ -10374,7 +10374,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.9
+   "score": 7.2
   },
   {
    "id": "laliga-2026-12-20-deportivo",
@@ -10411,7 +10411,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.3
+   "score": 5.9
   },
   {
    "id": "nfl-2027-01-10-buffalo-bills",
@@ -10674,7 +10674,7 @@
     }
    ],
    "rating": 1,
-   "score": 3.7
+   "score": 3.6
   },
   {
    "id": "nba-2026-12-23-orlando-magic",
@@ -10697,7 +10697,7 @@
     }
    ],
    "rating": 1,
-   "score": 3.4
+   "score": 3.1
   },
   {
    "id": "nba-2026-12-23-washington-wizards",
@@ -10719,8 +10719,8 @@
      "pub": "2026-12-24T03:39:04Z"
     }
    ],
-   "rating": 2,
-   "score": 4.0
+   "rating": 1,
+   "score": 3.4
   },
   {
    "id": "nba-2026-12-23-boston-celtics",
@@ -10743,7 +10743,7 @@
     }
    ],
    "rating": 5,
-   "score": 9.8
+   "score": 9.7
   },
   {
    "id": "nba-2026-12-23-brooklyn-nets",
@@ -10766,7 +10766,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.2
+   "score": 6.9
   },
   {
    "id": "nba-2026-12-23-miami-heat",
@@ -10789,7 +10789,7 @@
     }
    ],
    "rating": 1,
-   "score": 3.9
+   "score": 3.7
   },
   {
    "id": "nba-2026-12-23-new-york-knicks",
@@ -10812,7 +10812,7 @@
     }
    ],
    "rating": 1,
-   "score": 3.6
+   "score": 3.4
   },
   {
    "id": "nba-2026-12-23-philadelphia-76ers",
@@ -10835,7 +10835,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.3
+   "score": 6.1
   },
   {
    "id": "nba-2026-12-23-memphis-grizzlies",
@@ -10858,7 +10858,7 @@
     }
    ],
    "rating": 1,
-   "score": 2.9
+   "score": 2.7
   },
   {
    "id": "nba-2026-12-23-milwaukee-bucks",
@@ -10881,7 +10881,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.5
+   "score": 6.4
   },
   {
    "id": "nba-2026-12-23-new-orleans-pelicans",
@@ -10904,7 +10904,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.6
+   "score": 5.3
   },
   {
    "id": "nba-2026-12-23-phoenix-suns",
@@ -10927,7 +10927,7 @@
     }
    ],
    "rating": 1,
-   "score": 3.6
+   "score": 3.3
   },
   {
    "id": "nba-2026-12-23-los-angeles-lakers",
@@ -10950,7 +10950,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.2
+   "score": 5.0
   },
   {
    "id": "nba-2026-12-23-sacramento-kings",
@@ -10973,7 +10973,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.0
+   "score": 6.8
   },
   {
    "id": "nba-2026-12-23-la-clippers",
@@ -10996,7 +10996,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.0
+   "score": 6.5
   },
   {
    "sport": "nba",
@@ -11018,7 +11018,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.7,
+   "score": 7.0,
    "ko": "2026-12-20T00:00:00Z"
   },
   {
@@ -11036,7 +11036,7 @@
    "story": "New England Patriots visit Lumen Field.",
    "vids": [],
    "rating": 3,
-   "score": 7.4,
+   "score": 7.0,
    "ext": [
     {
      "src": "YouTube",
@@ -11060,7 +11060,7 @@
    "story": "San Francisco 49ers visit Melbourne Cricket Ground.",
    "vids": [],
    "rating": 2,
-   "score": 5.9,
+   "score": 5.8,
    "ext": [
     {
      "src": "YouTube",
@@ -11084,7 +11084,7 @@
    "story": "Tampa Bay Buccaneers visit Paycor Stadium.",
    "vids": [],
    "rating": 2,
-   "score": 5.7,
+   "score": 5.4,
    "ext": [
     {
      "src": "YouTube",
@@ -11108,7 +11108,7 @@
    "story": "New Orleans Saints visit Ford Field.",
    "vids": [],
    "rating": 3,
-   "score": 6.9,
+   "score": 6.6,
    "ext": [
     {
      "src": "YouTube",
@@ -11156,7 +11156,7 @@
    "story": "Baltimore Ravens visit Lucas Oil Stadium.",
    "vids": [],
    "rating": 2,
-   "score": 4.2,
+   "score": 4.1,
    "ext": [
     {
      "src": "YouTube",
@@ -11204,7 +11204,7 @@
    "story": "Chicago Bears visit Bank of America Stadium.",
    "vids": [],
    "rating": 2,
-   "score": 4.2,
+   "score": 4.1,
    "ext": [
     {
      "src": "YouTube",
@@ -11300,7 +11300,7 @@
    "story": "Green Bay Packers visit U.S. Bank Stadium.",
    "vids": [],
    "rating": 3,
-   "score": 6.4,
+   "score": 6.3,
    "ext": [
     {
      "src": "YouTube",
@@ -11324,7 +11324,7 @@
    "story": "Washington Commanders visit Lincoln Financial Field.",
    "vids": [],
    "rating": 3,
-   "score": 7.0,
+   "score": 6.7,
    "ext": [
     {
      "src": "YouTube",
@@ -11396,7 +11396,7 @@
    "story": "Denver Broncos visit Arrowhead Stadium.",
    "vids": [],
    "rating": 2,
-   "score": 4.5,
+   "score": 4.4,
    "ext": [
     {
      "src": "YouTube",
@@ -11420,7 +11420,7 @@
    "story": "Detroit Lions visit Highmark Stadium. Records before kick-off: Buffalo Bills 1-0 and Detroit Lions 1-0.",
    "vids": [],
    "rating": 3,
-   "score": 7.6,
+   "score": 7.5,
    "ext": [
     {
      "src": "YouTube",
@@ -11444,7 +11444,7 @@
    "story": "Carolina Panthers visit Mercedes-Benz Stadium. Records before kick-off: Atlanta Falcons 0-1 and Carolina Panthers 0-1.",
    "vids": [],
    "rating": 1,
-   "score": 3.3,
+   "score": 3.2,
    "ext": [
     {
      "src": "YouTube",
@@ -11468,7 +11468,7 @@
    "story": "Minnesota Vikings visit Soldier Field. Records before kick-off: Chicago Bears 1-0 and Minnesota Vikings 1-0.",
    "vids": [],
    "rating": 3,
-   "score": 7.8,
+   "score": 7.6,
    "ext": [
     {
      "src": "YouTube",
@@ -11492,7 +11492,7 @@
    "story": "Philadelphia Eagles visit Nissan Stadium. Records before kick-off: Tennessee Titans 0-1 and Philadelphia Eagles 1-0.",
    "vids": [],
    "rating": 3,
-   "score": 7.7,
+   "score": 7.6,
    "ext": [
     {
      "src": "YouTube",
@@ -11540,7 +11540,7 @@
    "story": "Green Bay Packers visit MetLife Stadium. Records before kick-off: New York Jets 1-0 and Green Bay Packers 0-1.",
    "vids": [],
    "rating": 4,
-   "score": 8.3,
+   "score": 8.2,
    "ext": [
     {
      "src": "YouTube",
@@ -11564,7 +11564,7 @@
    "story": "Cleveland Browns visit Raymond James Stadium. Records before kick-off: Tampa Bay Buccaneers 0-1 and Cleveland Browns 0-1.",
    "vids": [],
    "rating": 2,
-   "score": 5.7
+   "score": 5.3
   },
   {
    "id": "nfl-2026-09-20-baltimore-ravens",
@@ -11581,7 +11581,7 @@
    "story": "New Orleans Saints visit M&T Bank Stadium. Records before kick-off: Baltimore Ravens 1-0 and New Orleans Saints 0-1.",
    "vids": [],
    "rating": 3,
-   "score": 7.4,
+   "score": 7.1,
    "ext": [
     {
      "src": "YouTube",
@@ -11629,7 +11629,7 @@
    "story": "Jacksonville Jaguars visit Empower Field at Mile High. Records before kick-off: Denver Broncos 0-1 and Jacksonville Jaguars 1-0.",
    "vids": [],
    "rating": 3,
-   "score": 6.3,
+   "score": 6.1,
    "ext": [
     {
      "src": "YouTube",
@@ -11653,7 +11653,7 @@
    "story": "Las Vegas Raiders visit SoFi Stadium. Records before kick-off: Los Angeles Chargers 0-1 and Las Vegas Raiders 1-0.",
    "vids": [],
    "rating": 2,
-   "score": 5.3,
+   "score": 5.2,
    "ext": [
     {
      "src": "YouTube",
@@ -11677,7 +11677,7 @@
    "story": "Washington Commanders visit AT&T Stadium. Records before kick-off: Dallas Cowboys 0-1 and Washington Commanders 0-1.",
    "vids": [],
    "rating": 2,
-   "score": 4.7,
+   "score": 4.5,
    "ext": [
     {
      "src": "YouTube",
@@ -11701,7 +11701,7 @@
    "story": "Seattle Seahawks visit State Farm Stadium. Records before kick-off: Arizona Cardinals 1-0 and Seattle Seahawks 1-0.",
    "vids": [],
    "rating": 2,
-   "score": 5.3,
+   "score": 5.2,
    "ext": [
     {
      "src": "YouTube",
@@ -11725,7 +11725,7 @@
    "story": "Miami Dolphins visit Levi's Stadium. Records before kick-off: San Francisco 49ers 1-0 and Miami Dolphins 0-1.",
    "vids": [],
    "rating": 1,
-   "score": 3.1,
+   "score": 3.0,
    "ext": [
     {
      "src": "YouTube",
@@ -11749,7 +11749,7 @@
    "story": "Indianapolis Colts visit Arrowhead Stadium. Records before kick-off: Kansas City Chiefs 1-0 and Indianapolis Colts 0-1.",
    "vids": [],
    "rating": 5,
-   "score": 9.1,
+   "score": 9.0,
    "ext": [
     {
      "src": "YouTube",
@@ -11773,7 +11773,7 @@
    "story": "New York Giants visit SoFi Stadium. Records before kick-off: Los Angeles Rams 0-1 and New York Giants 1-0.",
    "vids": [],
    "rating": 1,
-   "score": 3.8,
+   "score": 3.7,
    "ext": [
     {
      "src": "YouTube",
@@ -11797,7 +11797,7 @@
    "story": "Atlanta Falcons visit Lambeau Field. Records before kick-off: Green Bay Packers 1-1 and Atlanta Falcons 0-2.",
    "vids": [],
    "rating": 2,
-   "score": 4.5,
+   "score": 4.3,
    "ext": [
     {
      "src": "YouTube",
@@ -11845,7 +11845,7 @@
    "story": "Carolina Panthers visit Huntington Bank Field. Records before kick-off: Cleveland Browns 1-1 and Carolina Panthers 1-1.",
    "vids": [],
    "rating": 3,
-   "score": 7.2,
+   "score": 6.9,
    "ext": [
     {
      "src": "YouTube",
@@ -11869,7 +11869,7 @@
    "story": "New York Jets visit Ford Field. Records before kick-off: Detroit Lions 1-1 and New York Jets 1-1.",
    "vids": [],
    "rating": 2,
-   "score": 5.6,
+   "score": 5.3,
    "ext": [
     {
      "src": "YouTube",
@@ -11892,8 +11892,8 @@
    "week": 3,
    "story": "Houston Texans visit Lucas Oil Stadium. Records before kick-off: Indianapolis Colts 0-2 and Houston Texans 0-2.",
    "vids": [],
-   "rating": 4,
-   "score": 8.1,
+   "rating": 3,
+   "score": 7.9,
    "ext": [
     {
      "src": "YouTube",
@@ -11941,7 +11941,7 @@
    "story": "Tennessee Titans visit MetLife Stadium. Records before kick-off: New York Giants 1-1 and Tennessee Titans 0-2.",
    "vids": [],
    "rating": 2,
-   "score": 4.6,
+   "score": 4.5,
    "ext": [
     {
      "src": "YouTube",
@@ -11965,7 +11965,7 @@
    "story": "Cincinnati Bengals visit Acrisure Stadium. Records before kick-off: Pittsburgh Steelers 1-1 and Cincinnati Bengals 2-0.",
    "vids": [],
    "rating": 4,
-   "score": 8.6,
+   "score": 8.4,
    "ext": [
     {
      "src": "YouTube",
@@ -11989,7 +11989,7 @@
    "story": "Seattle Seahawks visit Northwest Stadium. Records before kick-off: Washington Commanders 0-2 and Seattle Seahawks 2-0.",
    "vids": [],
    "rating": 3,
-   "score": 6.6,
+   "score": 6.4,
    "ext": [
     {
      "src": "YouTube",
@@ -12037,7 +12037,7 @@
    "story": "Arizona Cardinals visit Levi's Stadium. Records before kick-off: San Francisco 49ers 2-0 and Arizona Cardinals 1-1.",
    "vids": [],
    "rating": 3,
-   "score": 7.4,
+   "score": 7.2,
    "ext": [
     {
      "src": "YouTube",
@@ -12061,7 +12061,7 @@
    "story": "Minnesota Vikings visit Raymond James Stadium. Records before kick-off: Tampa Bay Buccaneers 0-2 and Minnesota Vikings 2-0.",
    "vids": [],
    "rating": 2,
-   "score": 5.1,
+   "score": 5.0,
    "ext": [
     {
      "src": "YouTube",
@@ -12085,7 +12085,7 @@
    "story": "Baltimore Ravens visit Maracanã Stadium. Records before kick-off: Dallas Cowboys 1-1 and Baltimore Ravens 1-1.",
    "vids": [],
    "rating": 3,
-   "score": 7.9,
+   "score": 7.8,
    "ext": [
     {
      "src": "YouTube",
@@ -12109,7 +12109,7 @@
    "story": "Las Vegas Raiders visit Caesars Superdome. Records before kick-off: New Orleans Saints 1-1 and Las Vegas Raiders 2-0.",
    "vids": [],
    "rating": 3,
-   "score": 6.9,
+   "score": 6.6,
    "ext": [
     {
      "src": "YouTube",
@@ -12157,7 +12157,7 @@
    "story": "Philadelphia Eagles visit Soldier Field. Records before kick-off: Chicago Bears 1-1 and Philadelphia Eagles 2-0.",
    "vids": [],
    "rating": 2,
-   "score": 4.1,
+   "score": 4.0,
    "ext": [
     {
      "src": "YouTube",
@@ -12181,7 +12181,7 @@
    "story": "Pittsburgh Steelers visit Huntington Bank Field. Records before kick-off: Cleveland Browns 2-1 and Pittsburgh Steelers 2-1.",
    "vids": [],
    "rating": 5,
-   "score": 9.5,
+   "score": 9.4,
    "ext": [
     {
      "src": "YouTube",
@@ -12229,7 +12229,7 @@
    "story": "New England Patriots visit Highmark Stadium. Records before kick-off: Buffalo Bills 3-0 and New England Patriots 1-2.",
    "vids": [],
    "rating": 5,
-   "score": 9.0,
+   "score": 9.3,
    "ext": [
     {
      "src": "YouTube",
@@ -12277,7 +12277,7 @@
    "story": "Jacksonville Jaguars visit Paycor Stadium. Records before kick-off: Cincinnati Bengals 2-1 and Jacksonville Jaguars 2-1.",
    "vids": [],
    "rating": 3,
-   "score": 6.7,
+   "score": 6.6,
    "ext": [
     {
      "src": "YouTube",
@@ -12301,7 +12301,7 @@
    "story": "Arizona Cardinals visit MetLife Stadium. Records before kick-off: New York Giants 2-1 and Arizona Cardinals 1-2.",
    "vids": [],
    "rating": 3,
-   "score": 6.3,
+   "score": 6.1,
    "ext": [
     {
      "src": "YouTube",
@@ -12325,7 +12325,7 @@
    "story": "Los Angeles Rams visit Lincoln Financial Field. Records before kick-off: Philadelphia Eagles 2-1 and Los Angeles Rams 1-2.",
    "vids": [],
    "rating": 3,
-   "score": 7.7,
+   "score": 7.8,
    "ext": [
     {
      "src": "YouTube",
@@ -12373,7 +12373,7 @@
    "story": "Tennessee Titans visit M&T Bank Stadium. Records before kick-off: Baltimore Ravens 2-1 and Tennessee Titans 0-3.",
    "vids": [],
    "rating": 2,
-   "score": 5.1,
+   "score": 5.0,
    "ext": [
     {
      "src": "YouTube",
@@ -12397,7 +12397,7 @@
    "story": "Dallas Cowboys visit Reliant Stadium. Records before kick-off: Houston Texans 0-3 and Dallas Cowboys 1-2.",
    "vids": [],
    "rating": 3,
-   "score": 7.7,
+   "score": 7.6,
    "ext": [
     {
      "src": "YouTube",
@@ -12421,7 +12421,7 @@
    "story": "Miami Dolphins visit U.S. Bank Stadium. Records before kick-off: Minnesota Vikings 3-0 and Miami Dolphins 0-3.",
    "vids": [],
    "rating": 2,
-   "score": 5.0,
+   "score": 4.9,
    "ext": [
     {
      "src": "YouTube",
@@ -12445,7 +12445,7 @@
    "story": "Kansas City Chiefs visit Allegiant Stadium. Records before kick-off: Las Vegas Raiders 3-0 and Kansas City Chiefs 3-0.",
    "vids": [],
    "rating": 5,
-   "score": 9.3,
+   "score": 9.2,
    "ext": [
     {
      "src": "YouTube",
@@ -12469,7 +12469,7 @@
    "story": "Denver Broncos visit Levi's Stadium. Records before kick-off: San Francisco 49ers 3-0 and Denver Broncos 2-1.",
    "vids": [],
    "rating": 3,
-   "score": 6.6,
+   "score": 6.5,
    "ext": [
     {
      "src": "YouTube",
@@ -12492,8 +12492,8 @@
    "week": 4,
    "story": "Los Angeles Chargers visit Lumen Field. Records before kick-off: Seattle Seahawks 2-1 and Los Angeles Chargers 0-3.",
    "vids": [],
-   "rating": 3,
-   "score": 6.1,
+   "rating": 2,
+   "score": 5.8,
    "ext": [
     {
      "src": "YouTube",
@@ -12517,7 +12517,7 @@
    "story": "Detroit Lions visit Bank of America Stadium. Records before kick-off: Carolina Panthers 1-2 and Detroit Lions 2-1.",
    "vids": [],
    "rating": 3,
-   "score": 6.8,
+   "score": 6.9,
    "ext": [
     {
      "src": "YouTube",
@@ -12541,7 +12541,7 @@
    "story": "Atlanta Falcons visit Caesars Superdome. Records before kick-off: New Orleans Saints 1-2 and Atlanta Falcons 1-2.",
    "vids": [],
    "rating": 2,
-   "score": 5.4,
+   "score": 5.5,
    "ext": [
     {
      "src": "YouTube",
@@ -12564,8 +12564,8 @@
    "week": 5,
    "story": "Tampa Bay Buccaneers visit AT&T Stadium. Records before kick-off: Dallas Cowboys 2-2 and Tampa Bay Buccaneers 0-4.",
    "vids": [],
-   "rating": 2,
-   "score": 5.2,
+   "rating": 3,
+   "score": 6.2,
    "ext": [
     {
      "src": "YouTube",
@@ -12589,7 +12589,7 @@
    "story": "Philadelphia Eagles visit Tottenham Hotspur Stadium. Records before kick-off: Jacksonville Jaguars 3-1 and Philadelphia Eagles 2-2.",
    "vids": [],
    "rating": 4,
-   "score": 8.3,
+   "score": 8.2,
    "ext": [
     {
      "src": "YouTube",
@@ -12613,7 +12613,7 @@
    "story": "Chicago Bears visit Lambeau Field. Records before kick-off: Green Bay Packers 2-2 and Chicago Bears 3-1.",
    "vids": [],
    "rating": 2,
-   "score": 4.3,
+   "score": 4.2,
    "ext": [
     {
      "src": "YouTube",
@@ -12637,7 +12637,7 @@
    "story": "Houston Texans visit Nissan Stadium. Records before kick-off: Tennessee Titans 0-4 and Houston Texans 0-4.",
    "vids": [],
    "rating": 2,
-   "score": 4.3,
+   "score": 4.2,
    "ext": [
     {
      "src": "YouTube",
@@ -12661,7 +12661,7 @@
    "story": "Cincinnati Bengals visit Hard Rock Stadium. Records before kick-off: Miami Dolphins 0-4 and Cincinnati Bengals 2-2.",
    "vids": [],
    "rating": 2,
-   "score": 4.8,
+   "score": 4.7,
    "ext": [
     {
      "src": "YouTube",
@@ -12684,8 +12684,8 @@
    "week": 5,
    "story": "Las Vegas Raiders visit Gillette Stadium. Records before kick-off: New England Patriots 2-2 and Las Vegas Raiders 3-1.",
    "vids": [],
-   "rating": 1,
-   "score": 3.0,
+   "rating": 2,
+   "score": 4.1,
    "ext": [
     {
      "src": "YouTube",
@@ -12709,7 +12709,7 @@
    "story": "Minnesota Vikings visit Caesars Superdome. Records before kick-off: New Orleans Saints 1-3 and Minnesota Vikings 4-0.",
    "vids": [],
    "rating": 2,
-   "score": 5.0
+   "score": 4.9
   },
   {
    "id": "nfl-2026-10-11-new-york-jets",
@@ -12726,7 +12726,7 @@
    "story": "Cleveland Browns visit MetLife Stadium. Records before kick-off: New York Jets 1-3 and Cleveland Browns 3-1.",
    "vids": [],
    "rating": 3,
-   "score": 6.0,
+   "score": 6.5,
    "ext": [
     {
      "src": "YouTube",
@@ -12749,8 +12749,8 @@
    "week": 5,
    "story": "Indianapolis Colts visit Acrisure Stadium. Records before kick-off: Pittsburgh Steelers 2-2 and Indianapolis Colts 2-2.",
    "vids": [],
-   "rating": 2,
-   "score": 4.1,
+   "rating": 1,
+   "score": 3.9,
    "ext": [
     {
      "src": "YouTube",
@@ -12774,7 +12774,7 @@
    "story": "New York Giants visit Northwest Stadium. Records before kick-off: Washington Commanders 1-3 and New York Giants 3-1.",
    "vids": [],
    "rating": 4,
-   "score": 8.3,
+   "score": 8.1,
    "ext": [
     {
      "src": "YouTube",
@@ -12798,7 +12798,7 @@
    "story": "Denver Broncos visit SoFi Stadium. Records before kick-off: Los Angeles Chargers 0-4 and Denver Broncos 2-2.",
    "vids": [],
    "rating": 3,
-   "score": 6.5,
+   "score": 6.2,
    "ext": [
     {
      "src": "YouTube",
@@ -12846,7 +12846,7 @@
    "story": "San Francisco 49ers visit Lumen Field. Records before kick-off: Seattle Seahawks 3-1 and San Francisco 49ers 4-0.",
    "vids": [],
    "rating": 5,
-   "score": 9.6,
+   "score": 9.5,
    "ext": [
     {
      "src": "YouTube",
@@ -12870,7 +12870,7 @@
    "story": "Baltimore Ravens visit Mercedes-Benz Stadium. Records before kick-off: Atlanta Falcons 2-2 and Baltimore Ravens 3-1.",
    "vids": [],
    "rating": 4,
-   "score": 8.4,
+   "score": 8.1,
    "ext": [
     {
      "src": "YouTube",
@@ -12894,7 +12894,7 @@
    "story": "Buffalo Bills visit SoFi Stadium. Records before kick-off: Los Angeles Rams 2-2 and Buffalo Bills 3-1.",
    "vids": [],
    "rating": 4,
-   "score": 8.8,
+   "score": 8.7,
    "ext": [
     {
      "src": "YouTube",
@@ -12918,7 +12918,7 @@
    "story": "Seattle Seahawks visit Empower Field at Mile High. Records before kick-off: Denver Broncos 3-2 and Seattle Seahawks 3-2.",
    "vids": [],
    "rating": 5,
-   "score": 9.2,
+   "score": 9.1,
    "ext": [
     {
      "src": "YouTube",
@@ -12942,7 +12942,7 @@
    "story": "Houston Texans visit Wembley Stadium. Records before kick-off: Jacksonville Jaguars 4-1 and Houston Texans 1-4.",
    "vids": [],
    "rating": 4,
-   "score": 8.1,
+   "score": 8.5,
    "ext": [
     {
      "src": "YouTube",
@@ -12966,7 +12966,7 @@
    "story": "Chicago Bears visit Mercedes-Benz Stadium. Records before kick-off: Atlanta Falcons 2-3 and Chicago Bears 3-2.",
    "vids": [],
    "rating": 2,
-   "score": 4.8,
+   "score": 4.6,
    "ext": [
     {
      "src": "YouTube",
@@ -12990,7 +12990,7 @@
    "story": "Baltimore Ravens visit Huntington Bank Field. Records before kick-off: Cleveland Browns 3-2 and Baltimore Ravens 4-1.",
    "vids": [],
    "rating": 5,
-   "score": 9.6,
+   "score": 9.8,
    "ext": [
     {
      "src": "YouTube",
@@ -13014,7 +13014,7 @@
    "story": "Tennessee Titans visit Lucas Oil Stadium. Records before kick-off: Indianapolis Colts 2-3 and Tennessee Titans 0-5.",
    "vids": [],
    "rating": 3,
-   "score": 6.8,
+   "score": 7.2,
    "ext": [
     {
      "src": "YouTube",
@@ -13038,7 +13038,7 @@
    "story": "New York Jets visit Gillette Stadium. Records before kick-off: New England Patriots 3-2 and New York Jets 2-3.",
    "vids": [],
    "rating": 3,
-   "score": 7.0,
+   "score": 6.7,
    "ext": [
     {
      "src": "YouTube",
@@ -13062,7 +13062,7 @@
    "story": "New Orleans Saints visit MetLife Stadium. Records before kick-off: New York Giants 3-1-1 and New Orleans Saints 1-4.",
    "vids": [],
    "rating": 3,
-   "score": 6.9,
+   "score": 7.4,
    "ext": [
     {
      "src": "YouTube",
@@ -13110,7 +13110,7 @@
    "story": "Pittsburgh Steelers visit Raymond James Stadium. Records before kick-off: Tampa Bay Buccaneers 1-4 and Pittsburgh Steelers 3-2.",
    "vids": [],
    "rating": 4,
-   "score": 8.6,
+   "score": 8.4,
    "ext": [
     {
      "src": "YouTube",
@@ -13134,7 +13134,7 @@
    "story": "Arizona Cardinals visit SoFi Stadium. Records before kick-off: Los Angeles Rams 2-3 and Arizona Cardinals 1-4.",
    "vids": [],
    "rating": 4,
-   "score": 8.5,
+   "score": 8.6,
    "ext": [
     {
      "src": "YouTube",
@@ -13158,7 +13158,7 @@
    "story": "Los Angeles Chargers visit Arrowhead Stadium. Records before kick-off: Kansas City Chiefs 4-0 and Los Angeles Chargers 0-5.",
    "vids": [],
    "rating": 2,
-   "score": 4.3,
+   "score": 4.2,
    "ext": [
     {
      "src": "YouTube",
@@ -13182,7 +13182,7 @@
    "story": "Buffalo Bills visit Allegiant Stadium. Records before kick-off: Las Vegas Raiders 3-2 and Buffalo Bills 4-1.",
    "vids": [],
    "rating": 4,
-   "score": 8.5,
+   "score": 8.3,
    "ext": [
     {
      "src": "YouTube",
@@ -13206,7 +13206,7 @@
    "story": "Dallas Cowboys visit Lambeau Field. Records before kick-off: Green Bay Packers 3-2 and Dallas Cowboys 2-3.",
    "vids": [],
    "rating": 2,
-   "score": 5.8,
+   "score": 5.7,
    "ext": [
     {
      "src": "YouTube",
@@ -13230,7 +13230,7 @@
    "story": "Washington Commanders visit Levi's Stadium. Records before kick-off: San Francisco 49ers 5-0 and Washington Commanders 1-3-1.",
    "vids": [],
    "rating": 3,
-   "score": 6.4,
+   "score": 6.3,
    "ext": [
     {
      "src": "YouTube",
@@ -13254,7 +13254,7 @@
    "story": "New England Patriots visit Soldier Field. Records before kick-off: Chicago Bears 4-2 and New England Patriots 4-2.",
    "vids": [],
    "rating": 4,
-   "score": 8.4,
+   "score": 8.3,
    "ext": [
     {
      "src": "YouTube",
@@ -13278,7 +13278,7 @@
    "story": "Pittsburgh Steelers visit Stade de France. Records before kick-off: New Orleans Saints 2-4 and Pittsburgh Steelers 4-2.",
    "vids": [],
    "rating": 2,
-   "score": 5.4,
+   "score": 5.2,
    "ext": [
     {
      "src": "YouTube",
@@ -13301,8 +13301,8 @@
    "week": 7,
    "story": "San Francisco 49ers visit Mercedes-Benz Stadium. Records before kick-off: Atlanta Falcons 2-4 and San Francisco 49ers 6-0.",
    "vids": [],
-   "rating": 2,
-   "score": 5.9,
+   "rating": 3,
+   "score": 6.8,
    "ext": [
     {
      "src": "YouTube",
@@ -13326,7 +13326,7 @@
    "story": "Cleveland Browns visit Nissan Stadium. Records before kick-off: Tennessee Titans 1-5 and Cleveland Browns 4-2.",
    "vids": [],
    "rating": 3,
-   "score": 7.3,
+   "score": 7.0,
    "ext": [
     {
      "src": "YouTube",
@@ -13374,7 +13374,7 @@
    "story": "Miami Dolphins visit MetLife Stadium. Records before kick-off: New York Jets 2-4 and Miami Dolphins 0-5.",
    "vids": [],
    "rating": 3,
-   "score": 6.8,
+   "score": 6.9,
    "ext": [
     {
      "src": "YouTube",
@@ -13398,7 +13398,7 @@
    "story": "Tampa Bay Buccaneers visit Bank of America Stadium. Records before kick-off: Carolina Panthers 3-2 and Tampa Bay Buccaneers 1-5.",
    "vids": [],
    "rating": 2,
-   "score": 4.0,
+   "score": 4.8,
    "ext": [
     {
      "src": "YouTube",
@@ -13422,7 +13422,7 @@
    "story": "Cincinnati Bengals visit M&T Bank Stadium. Records before kick-off: Baltimore Ravens 4-2 and Cincinnati Bengals 3-2.",
    "vids": [],
    "rating": 3,
-   "score": 7.3,
+   "score": 7.2,
    "ext": [
     {
      "src": "YouTube",
@@ -13446,7 +13446,7 @@
    "story": "New York Giants visit Reliant Stadium. Records before kick-off: Houston Texans 2-4 and New York Giants 3-2-1.",
    "vids": [],
    "rating": 3,
-   "score": 6.9,
+   "score": 6.6,
    "ext": [
     {
      "src": "YouTube",
@@ -13493,8 +13493,8 @@
    "week": 7,
    "story": "Green Bay Packers visit Ford Field. Records before kick-off: Detroit Lions 3-2 and Green Bay Packers 4-2.",
    "vids": [],
-   "rating": 5,
-   "score": 9.2,
+   "rating": 4,
+   "score": 8.9,
    "ext": [
     {
      "src": "YouTube",
@@ -13542,7 +13542,7 @@
    "story": "Kansas City Chiefs visit Lumen Field. Records before kick-off: Seattle Seahawks 3-3 and Kansas City Chiefs 5-0.",
    "vids": [],
    "rating": 2,
-   "score": 4.1,
+   "score": 5.9,
    "ext": [
     {
      "src": "YouTube",
@@ -13566,7 +13566,7 @@
    "story": "Dallas Cowboys visit Lincoln Financial Field. Records before kick-off: Philadelphia Eagles 2-4 and Dallas Cowboys 2-4.",
    "vids": [],
    "rating": 3,
-   "score": 7.8,
+   "score": 7.7,
    "ext": [
     {
      "src": "YouTube",
@@ -13590,7 +13590,7 @@
    "story": "Carolina Panthers visit Lambeau Field. Records before kick-off: Green Bay Packers 4-3 and Carolina Panthers 3-3.",
    "vids": [],
    "rating": 3,
-   "score": 6.2,
+   "score": 6.0,
    "ext": [
     {
      "src": "YouTube",
@@ -13638,7 +13638,7 @@
    "story": "Tennessee Titans visit Paycor Stadium. Records before kick-off: Cincinnati Bengals 4-2 and Tennessee Titans 1-6.",
    "vids": [],
    "rating": 4,
-   "score": 8.4,
+   "score": 8.3,
    "ext": [
     {
      "src": "YouTube",
@@ -13662,7 +13662,7 @@
    "story": "Arizona Cardinals visit AT&T Stadium. Records before kick-off: Dallas Cowboys 3-4 and Arizona Cardinals 2-5.",
    "vids": [],
    "rating": 3,
-   "score": 7.9,
+   "score": 7.8,
    "ext": [
     {
      "src": "YouTube",
@@ -13685,8 +13685,8 @@
    "week": 8,
    "story": "Minnesota Vikings visit Ford Field. Records before kick-off: Detroit Lions 4-2 and Minnesota Vikings 6-0.",
    "vids": [],
-   "rating": 4,
-   "score": 8.8,
+   "rating": 5,
+   "score": 9.1,
    "ext": [
     {
      "src": "YouTube",
@@ -13710,7 +13710,7 @@
    "story": "Las Vegas Raiders visit MetLife Stadium. Records before kick-off: New York Jets 2-5 and Las Vegas Raiders 3-4.",
    "vids": [],
    "rating": 3,
-   "score": 6.5,
+   "score": 6.3,
    "ext": [
     {
      "src": "YouTube",
@@ -13734,7 +13734,7 @@
    "story": "Cleveland Browns visit Acrisure Stadium. Records before kick-off: Pittsburgh Steelers 5-2 and Cleveland Browns 5-2.",
    "vids": [],
    "rating": 2,
-   "score": 5.7,
+   "score": 5.6,
    "ext": [
     {
      "src": "YouTube",
@@ -13782,7 +13782,7 @@
    "story": "Indianapolis Colts visit EverBank Stadium. Records before kick-off: Jacksonville Jaguars 4-2 and Indianapolis Colts 2-5.",
    "vids": [],
    "rating": 1,
-   "score": 3.9,
+   "score": 3.8,
    "ext": [
     {
      "src": "YouTube",
@@ -13806,7 +13806,7 @@
    "story": "Los Angeles Chargers visit SoFi Stadium. Records before kick-off: Los Angeles Rams 3-4 and Los Angeles Chargers 0-6.",
    "vids": [],
    "rating": 1,
-   "score": 3.7,
+   "score": 3.6,
    "ext": [
     {
      "src": "YouTube",
@@ -13854,7 +13854,7 @@
    "story": "New England Patriots visit Hard Rock Stadium. Records before kick-off: Miami Dolphins 1-5 and New England Patriots 4-3.",
    "vids": [],
    "rating": 3,
-   "score": 7.4,
+   "score": 7.0,
    "ext": [
     {
      "src": "YouTube",
@@ -13878,7 +13878,7 @@
    "story": "Philadelphia Eagles visit Northwest Stadium. Records before kick-off: Washington Commanders 1-4-1 and Philadelphia Eagles 2-5.",
    "vids": [],
    "rating": 3,
-   "score": 6.5,
+   "score": 6.3,
    "ext": [
     {
      "src": "YouTube",
@@ -13902,7 +13902,7 @@
    "story": "Chicago Bears visit Lumen Field. Records before kick-off: Seattle Seahawks 4-3 and Chicago Bears 5-2.",
    "vids": [],
    "rating": 2,
-   "score": 4.7,
+   "score": 4.6,
    "ext": [
     {
      "src": "YouTube",
@@ -13950,7 +13950,7 @@
    "story": "Cincinnati Bengals visit Santiago Bernabéu. Records before kick-off: Atlanta Falcons 3-5 and Cincinnati Bengals 5-2.",
    "vids": [],
    "rating": 2,
-   "score": 4.5,
+   "score": 4.4,
    "ext": [
     {
      "src": "YouTube",
@@ -13974,7 +13974,7 @@
    "story": "Dallas Cowboys visit Lucas Oil Stadium. Records before kick-off: Indianapolis Colts 2-6 and Dallas Cowboys 3-5.",
    "vids": [],
    "rating": 3,
-   "score": 7.5,
+   "score": 7.4,
    "ext": [
     {
      "src": "YouTube",
@@ -14022,7 +14022,7 @@
    "story": "Detroit Lions visit Hard Rock Stadium. Records before kick-off: Miami Dolphins 1-6 and Detroit Lions 5-2.",
    "vids": [],
    "rating": 2,
-   "score": 4.5,
+   "score": 4.4,
    "ext": [
     {
      "src": "YouTube",
@@ -14070,7 +14070,7 @@
    "story": "New York Giants visit Lincoln Financial Field. Records before kick-off: Philadelphia Eagles 2-6 and New York Giants 4-2-1.",
    "vids": [],
    "rating": 3,
-   "score": 6.6,
+   "score": 6.5,
    "ext": [
     {
      "src": "YouTube",
@@ -14094,7 +14094,7 @@
    "story": "Los Angeles Rams visit Northwest Stadium. Records before kick-off: Washington Commanders 2-4-1 and Los Angeles Rams 4-4.",
    "vids": [],
    "rating": 2,
-   "score": 4.8,
+   "score": 4.7,
    "ext": [
     {
      "src": "YouTube",
@@ -14117,8 +14117,8 @@
    "week": 9,
    "story": "Denver Broncos visit Bank of America Stadium. Records before kick-off: Carolina Panthers 3-4 and Denver Broncos 6-2.",
    "vids": [],
-   "rating": 3,
-   "score": 6.0,
+   "rating": 2,
+   "score": 5.7,
    "ext": [
     {
      "src": "YouTube",
@@ -14142,7 +14142,7 @@
    "story": "Houston Texans visit SoFi Stadium. Records before kick-off: Los Angeles Chargers 0-7 and Houston Texans 2-5.",
    "vids": [],
    "rating": 1,
-   "score": 3.7,
+   "score": 3.6,
    "ext": [
     {
      "src": "YouTube",
@@ -14166,7 +14166,7 @@
    "story": "Green Bay Packers visit Gillette Stadium. Records before kick-off: New England Patriots 5-3 and Green Bay Packers 5-3.",
    "vids": [],
    "rating": 3,
-   "score": 6.5,
+   "score": 6.4,
    "ext": [
     {
      "src": "YouTube",
@@ -14190,7 +14190,7 @@
    "story": "Las Vegas Raiders visit Levi's Stadium. Records before kick-off: San Francisco 49ers 6-1 and Las Vegas Raiders 4-4.",
    "vids": [],
    "rating": 2,
-   "score": 4.1,
+   "score": 4.0,
    "ext": [
     {
      "src": "YouTube",
@@ -14214,7 +14214,7 @@
    "story": "Arizona Cardinals visit Lumen Field. Records before kick-off: Seattle Seahawks 4-4 and Arizona Cardinals 3-5.",
    "vids": [],
    "rating": 2,
-   "score": 4.3,
+   "score": 4.2,
    "ext": [
     {
      "src": "YouTube",
@@ -14238,7 +14238,7 @@
    "story": "Tampa Bay Buccaneers visit Soldier Field. Records before kick-off: Chicago Bears 6-2 and Tampa Bay Buccaneers 3-5.",
    "vids": [],
    "rating": 3,
-   "score": 7.1,
+   "score": 6.7,
    "ext": [
     {
      "src": "YouTube",
@@ -14286,7 +14286,7 @@
    "story": "Washington Commanders visit MetLife Stadium. Records before kick-off: New York Giants 5-2-1 and Washington Commanders 2-5-1.",
    "vids": [],
    "rating": 5,
-   "score": 9.4,
+   "score": 9.7,
    "ext": [
     {
      "src": "YouTube",
@@ -14358,7 +14358,7 @@
    "story": "Houston Texans visit Huntington Bank Field. Records before kick-off: Cleveland Browns 5-4 and Houston Texans 3-5.",
    "vids": [],
    "rating": 3,
-   "score": 7.8,
+   "score": 7.6,
    "ext": [
     {
      "src": "YouTube",
@@ -14382,7 +14382,7 @@
    "story": "Minnesota Vikings visit Lambeau Field. Records before kick-off: Green Bay Packers 6-3 and Minnesota Vikings 6-2.",
    "vids": [],
    "rating": 2,
-   "score": 5.7,
+   "score": 5.6,
    "ext": [
     {
      "src": "YouTube",
@@ -14406,7 +14406,7 @@
    "story": "Jacksonville Jaguars visit Nissan Stadium. Records before kick-off: Tennessee Titans 1-7 and Jacksonville Jaguars 6-2.",
    "vids": [],
    "rating": 2,
-   "score": 5.3,
+   "score": 5.2,
    "ext": [
     {
      "src": "YouTube",
@@ -14430,7 +14430,7 @@
    "story": "Miami Dolphins visit Lucas Oil Stadium. Records before kick-off: Indianapolis Colts 2-7 and Miami Dolphins 1-7.",
    "vids": [],
    "rating": 2,
-   "score": 5.2,
+   "score": 5.0,
    "ext": [
     {
      "src": "YouTube",
@@ -14453,8 +14453,8 @@
    "week": 10,
    "story": "Carolina Panthers visit Caesars Superdome. Records before kick-off: New Orleans Saints 3-5 and Carolina Panthers 3-5.",
    "vids": [],
-   "rating": 4,
-   "score": 8.0,
+   "rating": 3,
+   "score": 7.8,
    "ext": [
     {
      "src": "YouTube",
@@ -14478,7 +14478,7 @@
    "story": "Buffalo Bills visit MetLife Stadium. Records before kick-off: New York Jets 2-7 and Buffalo Bills 7-1.",
    "vids": [],
    "rating": 1,
-   "score": 3.9,
+   "score": 3.8,
    "ext": [
     {
      "src": "YouTube",
@@ -14502,7 +14502,7 @@
    "story": "Seattle Seahawks visit Allegiant Stadium. Records before kick-off: Las Vegas Raiders 4-5 and Seattle Seahawks 5-4.",
    "vids": [],
    "rating": 2,
-   "score": 4.2,
+   "score": 4.1,
    "ext": [
     {
      "src": "YouTube",
@@ -14526,7 +14526,7 @@
    "story": "Los Angeles Rams visit State Farm Stadium. Records before kick-off: Arizona Cardinals 3-6 and Los Angeles Rams 5-4.",
    "vids": [],
    "rating": 1,
-   "score": 3.2,
+   "score": 3.1,
    "ext": [
     {
      "src": "YouTube",
@@ -14550,7 +14550,7 @@
    "story": "San Francisco 49ers visit AT&T Stadium. Records before kick-off: Dallas Cowboys 4-5 and San Francisco 49ers 7-1.",
    "vids": [],
    "rating": 3,
-   "score": 7.6,
+   "score": 7.3,
    "ext": [
     {
      "src": "YouTube",
@@ -14574,7 +14574,7 @@
    "story": "Pittsburgh Steelers visit Paycor Stadium. Records before kick-off: Cincinnati Bengals 6-2 and Pittsburgh Steelers 6-2.",
    "vids": [],
    "rating": 3,
-   "score": 7.5,
+   "score": 7.3,
    "ext": [
     {
      "src": "YouTube",
@@ -14598,7 +14598,7 @@
    "story": "Los Angeles Chargers visit M&T Bank Stadium. Records before kick-off: Baltimore Ravens 4-5 and Los Angeles Chargers 0-8.",
    "vids": [],
    "rating": 3,
-   "score": 6.2,
+   "score": 7.1,
    "ext": [
     {
      "src": "YouTube",
@@ -14622,7 +14622,7 @@
    "story": "Indianapolis Colts visit Reliant Stadium. Records before kick-off: Houston Texans 3-6 and Indianapolis Colts 3-7.",
    "vids": [],
    "rating": 2,
-   "score": 4.9,
+   "score": 4.8,
    "ext": [
     {
      "src": "YouTube",
@@ -14646,7 +14646,7 @@
    "story": "Miami Dolphins visit Highmark Stadium. Records before kick-off: Buffalo Bills 8-1 and Miami Dolphins 1-8.",
    "vids": [],
    "rating": 1,
-   "score": 3.8,
+   "score": 3.7,
    "ext": [
     {
      "src": "YouTube",
@@ -14670,7 +14670,7 @@
    "story": "New Orleans Saints visit Soldier Field. Records before kick-off: Chicago Bears 7-2 and New Orleans Saints 3-6.",
    "vids": [],
    "rating": 2,
-   "score": 4.4,
+   "score": 4.3,
    "ext": [
     {
      "src": "YouTube",
@@ -14693,8 +14693,8 @@
    "week": 11,
    "story": "Tennessee Titans visit AT&T Stadium. Records before kick-off: Dallas Cowboys 4-6 and Tennessee Titans 1-8.",
    "vids": [],
-   "rating": 2,
-   "score": 4.0,
+   "rating": 1,
+   "score": 3.9,
    "ext": [
     {
      "src": "YouTube",
@@ -14718,7 +14718,7 @@
    "story": "Tampa Bay Buccaneers visit Ford Field. Records before kick-off: Detroit Lions 7-2 and Tampa Bay Buccaneers 3-6.",
    "vids": [],
    "rating": 2,
-   "score": 4.7,
+   "score": 4.6,
    "ext": [
     {
      "src": "YouTube",
@@ -14766,7 +14766,7 @@
    "story": "Pittsburgh Steelers visit Lincoln Financial Field. Records before kick-off: Philadelphia Eagles 2-7 and Pittsburgh Steelers 6-3.",
    "vids": [],
    "rating": 3,
-   "score": 6.7,
+   "score": 7.9,
    "ext": [
     {
      "src": "YouTube",
@@ -14790,7 +14790,7 @@
    "story": "Baltimore Ravens visit Bank of America Stadium. Records before kick-off: Carolina Panthers 4-5 and Baltimore Ravens 4-6.",
    "vids": [],
    "rating": 3,
-   "score": 7.8,
+   "score": 7.7,
    "ext": [
     {
      "src": "YouTube",
@@ -14814,7 +14814,7 @@
    "story": "New York Jets visit SoFi Stadium. Records before kick-off: Los Angeles Chargers 1-8 and New York Jets 2-8.",
    "vids": [],
    "rating": 2,
-   "score": 5.6,
+   "score": 5.3,
    "ext": [
     {
      "src": "YouTube",
@@ -14838,7 +14838,7 @@
    "story": "Las Vegas Raiders visit Empower Field at Mile High. Records before kick-off: Denver Broncos 7-2 and Las Vegas Raiders 4-6.",
    "vids": [],
    "rating": 2,
-   "score": 5.2,
+   "score": 5.1,
    "ext": [
     {
      "src": "YouTube",
@@ -14862,7 +14862,7 @@
    "story": "Jacksonville Jaguars visit MetLife Stadium. Records before kick-off: New York Giants 5-3-1 and Jacksonville Jaguars 7-2.",
    "vids": [],
    "rating": 3,
-   "score": 7.0,
+   "score": 6.8,
    "ext": [
     {
      "src": "YouTube",
@@ -14910,7 +14910,7 @@
    "story": "Cincinnati Bengals visit Northwest Stadium. Records before kick-off: Washington Commanders 3-5-1 and Cincinnati Bengals 7-2.",
    "vids": [],
    "rating": 4,
-   "score": 8.6,
+   "score": 8.9,
    "ext": [
     {
      "src": "YouTube",
@@ -14934,7 +14934,7 @@
    "story": "Green Bay Packers visit SoFi Stadium. Records before kick-off: Los Angeles Rams 6-4 and Green Bay Packers 6-4.",
    "vids": [],
    "rating": 3,
-   "score": 6.2,
+   "score": 6.1,
    "ext": [
     {
      "src": "YouTube",
@@ -14982,7 +14982,7 @@
    "story": "Philadelphia Eagles visit AT&T Stadium. Records before kick-off: Dallas Cowboys 5-6 and Philadelphia Eagles 3-7.",
    "vids": [],
    "rating": 4,
-   "score": 8.9,
+   "score": 8.8,
    "ext": [
     {
      "src": "YouTube",
@@ -15029,8 +15029,8 @@
    "week": 12,
    "story": "Denver Broncos visit Acrisure Stadium. Records before kick-off: Pittsburgh Steelers 6-4 and Denver Broncos 8-2.",
    "vids": [],
-   "rating": 3,
-   "score": 6.1,
+   "rating": 4,
+   "score": 8.5,
    "ext": [
     {
      "src": "YouTube",
@@ -15054,7 +15054,7 @@
    "story": "New Orleans Saints visit Paycor Stadium. Records before kick-off: Cincinnati Bengals 7-3 and New Orleans Saints 3-7.",
    "vids": [],
    "rating": 2,
-   "score": 4.4,
+   "score": 4.3,
    "ext": [
     {
      "src": "YouTube",
@@ -15078,7 +15078,7 @@
    "story": "New York Giants visit Lucas Oil Stadium. Records before kick-off: Indianapolis Colts 3-8 and New York Giants 6-3-1.",
    "vids": [],
    "rating": 3,
-   "score": 7.1,
+   "score": 6.7,
    "ext": [
     {
      "src": "YouTube",
@@ -15150,7 +15150,7 @@
    "story": "Tennessee Titans visit EverBank Stadium. Records before kick-off: Jacksonville Jaguars 7-3 and Tennessee Titans 1-9.",
    "vids": [],
    "rating": 2,
-   "score": 5.2,
+   "score": 5.1,
    "ext": [
     {
      "src": "YouTube",
@@ -15174,7 +15174,7 @@
    "story": "Baltimore Ravens visit Reliant Stadium. Records before kick-off: Houston Texans 4-6 and Baltimore Ravens 4-7.",
    "vids": [],
    "rating": 3,
-   "score": 7.5,
+   "score": 7.4,
    "ext": [
     {
      "src": "YouTube",
@@ -15222,7 +15222,7 @@
    "story": "Washington Commanders visit State Farm Stadium. Records before kick-off: Arizona Cardinals 3-8 and Washington Commanders 4-5-1.",
    "vids": [],
    "rating": 1,
-   "score": 3.6,
+   "score": 3.5,
    "ext": [
     {
      "src": "YouTube",
@@ -15269,8 +15269,8 @@
    "week": 12,
    "story": "Las Vegas Raiders visit Huntington Bank Field. Records before kick-off: Cleveland Browns 6-4 and Las Vegas Raiders 4-7.",
    "vids": [],
-   "rating": 3,
-   "score": 7.1,
+   "rating": 4,
+   "score": 8.0,
    "ext": [
     {
      "src": "YouTube",
@@ -15294,7 +15294,7 @@
    "story": "Carolina Panthers visit Raymond James Stadium. Records before kick-off: Tampa Bay Buccaneers 3-7 and Carolina Panthers 5-5.",
    "vids": [],
    "rating": 2,
-   "score": 4.9,
+   "score": 4.7,
    "ext": [
     {
      "src": "YouTube",
@@ -15318,7 +15318,7 @@
    "story": "Kansas City Chiefs visit SoFi Stadium. Records before kick-off: Los Angeles Rams 7-4 and Kansas City Chiefs 8-3.",
    "vids": [],
    "rating": 5,
-   "score": 9.4,
+   "score": 9.3,
    "ext": [
     {
      "src": "YouTube",
@@ -15342,7 +15342,7 @@
    "story": "Detroit Lions visit Mercedes-Benz Stadium. Records before kick-off: Atlanta Falcons 3-8 and Detroit Lions 8-3.",
    "vids": [],
    "rating": 2,
-   "score": 4.4,
+   "score": 4.3,
    "ext": [
     {
      "src": "YouTube",
@@ -15366,7 +15366,7 @@
    "story": "Jacksonville Jaguars visit Soldier Field. Records before kick-off: Chicago Bears 9-2 and Jacksonville Jaguars 8-3.",
    "vids": [],
    "rating": 2,
-   "score": 5.8,
+   "score": 5.7,
    "ext": [
     {
      "src": "YouTube",
@@ -15390,7 +15390,7 @@
    "story": "Cincinnati Bengals visit Huntington Bank Field. Records before kick-off: Cleveland Browns 6-5 and Cincinnati Bengals 8-3.",
    "vids": [],
    "rating": 2,
-   "score": 4.6,
+   "score": 4.5,
    "ext": [
     {
      "src": "YouTube",
@@ -15413,8 +15413,8 @@
    "week": 13,
    "story": "Washington Commanders visit Nissan Stadium. Records before kick-off: Tennessee Titans 1-10 and Washington Commanders 5-5-1.",
    "vids": [],
-   "rating": 2,
-   "score": 4.6,
+   "rating": 3,
+   "score": 6.2,
    "ext": [
     {
      "src": "YouTube",
@@ -15438,7 +15438,7 @@
    "story": "Green Bay Packers visit Caesars Superdome. Records before kick-off: New Orleans Saints 3-8 and Green Bay Packers 6-5.",
    "vids": [],
    "rating": 1,
-   "score": 3.5,
+   "score": 3.3,
    "ext": [
     {
      "src": "YouTube",
@@ -15486,7 +15486,7 @@
    "story": "Los Angeles Chargers visit Raymond James Stadium. Records before kick-off: Tampa Bay Buccaneers 3-8 and Los Angeles Chargers 1-10.",
    "vids": [],
    "rating": 1,
-   "score": 3.6,
+   "score": 3.5,
    "ext": [
     {
      "src": "YouTube",
@@ -15534,7 +15534,7 @@
    "story": "Philadelphia Eagles visit State Farm Stadium. Records before kick-off: Arizona Cardinals 3-9 and Philadelphia Eagles 4-7.",
    "vids": [],
    "rating": 4,
-   "score": 8.2,
+   "score": 8.1,
    "ext": [
     {
      "src": "YouTube",
@@ -15581,8 +15581,8 @@
    "week": 13,
    "story": "Buffalo Bills visit Gillette Stadium. Records before kick-off: New England Patriots 6-5 and Buffalo Bills 10-1.",
    "vids": [],
-   "rating": 4,
-   "score": 8.7,
+   "rating": 5,
+   "score": 9.4,
    "ext": [
     {
      "src": "YouTube",
@@ -15606,7 +15606,7 @@
    "story": "Houston Texans visit Acrisure Stadium. Records before kick-off: Pittsburgh Steelers 7-4 and Houston Texans 5-6.",
    "vids": [],
    "rating": 4,
-   "score": 8.7,
+   "score": 8.6,
    "ext": [
     {
      "src": "YouTube",
@@ -16511,8 +16511,8 @@
      "pub": "2026-12-25T19:52:31Z"
     }
    ],
-   "rating": 5,
-   "score": 9.2
+   "rating": 4,
+   "score": 8.9
   },
   {
    "id": "nba-2026-12-25-boston-celtics",
@@ -16535,7 +16535,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.6
+   "score": 6.9
   },
   {
    "id": "nba-2026-12-25-los-angeles-lakers",
@@ -16557,8 +16557,8 @@
      "pub": "2026-12-26T00:46:08Z"
     }
    ],
-   "rating": 4,
-   "score": 8.3
+   "rating": 3,
+   "score": 7.8
   },
   {
    "id": "nba-2026-12-25-minnesota-timberwolves",
@@ -16581,7 +16581,7 @@
     }
    ],
    "rating": 5,
-   "score": 9.5
+   "score": 9.1
   },
   {
    "id": "nba-2026-12-25-golden-state-warriors",
@@ -16603,8 +16603,8 @@
      "pub": "2026-12-26T06:07:15Z"
     }
    ],
-   "rating": 3,
-   "score": 6.2
+   "rating": 2,
+   "score": 5.7
   },
   {
    "id": "nba-2026-12-26-washington-wizards",
@@ -16627,7 +16627,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.3
+   "score": 4.8
   },
   {
    "id": "nba-2026-12-26-atlanta-hawks",
@@ -16650,7 +16650,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.6
+   "score": 7.2
   },
   {
    "id": "nba-2026-12-26-utah-jazz",
@@ -16673,7 +16673,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.4
+   "score": 5.3
   },
   {
    "id": "nba-2026-12-26-brooklyn-nets",
@@ -16696,7 +16696,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.3
+   "score": 7.4
   },
   {
    "id": "nba-2026-12-26-orlando-magic",
@@ -16719,7 +16719,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.2
+   "score": 5.1
   },
   {
    "id": "nba-2026-12-26-chicago-bulls",
@@ -16742,7 +16742,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.8
+   "score": 6.6
   },
   {
    "id": "nba-2026-12-26-dallas-mavericks",
@@ -16765,7 +16765,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.9
+   "score": 7.6
   },
   {
    "id": "nba-2026-12-26-la-clippers",
@@ -16788,7 +16788,7 @@
     }
    ],
    "rating": 1,
-   "score": 2.8
+   "score": 2.7
   },
   {
    "id": "epl-2027-02-22-brighton-hove-albion",
@@ -16828,7 +16828,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.9
+   "score": 4.6
   },
   {
    "id": "nba-2026-12-27-cleveland-cavaliers",
@@ -16851,7 +16851,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.8
+   "score": 4.9
   },
   {
    "id": "nba-2026-12-27-miami-heat",
@@ -16874,7 +16874,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.8
+   "score": 7.5
   },
   {
    "id": "nba-2026-12-27-new-york-knicks",
@@ -16943,7 +16943,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.4
+   "score": 6.0
   },
   {
    "id": "nba-2026-12-27-detroit-pistons",
@@ -16966,7 +16966,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.8
+   "score": 5.2
   },
   {
    "id": "nba-2026-12-27-san-antonio-spurs",
@@ -16988,8 +16988,8 @@
      "pub": "2026-12-28T04:07:08Z"
     }
    ],
-   "rating": 1,
-   "score": 3.7
+   "rating": 2,
+   "score": 4.5
   },
   {
    "id": "nba-2026-12-27-denver-nuggets",
@@ -17005,7 +17005,7 @@
    "story": "Indiana Pacers visit Denver Nuggets. Records before tip-off: Denver Nuggets 17-12 and Indiana Pacers 14-17. Head-to-head: Second meeting of the season.",
    "vids": [],
    "rating": 1,
-   "score": 2.7
+   "score": 2.6
   },
   {
    "id": "nba-2026-12-27-golden-state-warriors",
@@ -17027,8 +17027,8 @@
      "pub": "2026-12-28T04:01:07Z"
     }
    ],
-   "rating": 4,
-   "score": 8.4
+   "rating": 5,
+   "score": 9.2
   },
   {
    "id": "nba-2026-12-27-la-clippers",
@@ -17051,7 +17051,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.4
+   "score": 8.3
   },
   {
    "id": "nba-2026-12-27-los-angeles-lakers",
@@ -17074,7 +17074,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.3
+   "score": 8.6
   },
   {
    "id": "nba-2026-12-28-toronto-raptors",
@@ -17096,8 +17096,8 @@
      "pub": "2026-12-29T03:31:23Z"
     }
    ],
-   "rating": 1,
-   "score": 3.3
+   "rating": 2,
+   "score": 4.0
   },
   {
    "id": "nba-2026-12-28-boston-celtics",
@@ -17120,7 +17120,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.1
+   "score": 6.7
   },
   {
    "id": "nba-2026-12-28-phoenix-suns",
@@ -17143,7 +17143,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.7
+   "score": 7.2
   },
   {
    "id": "nba-2026-12-28-denver-nuggets",
@@ -17166,7 +17166,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.4
+   "score": 5.2
   },
   {
    "id": "laliga-2027-01-08-elche",
@@ -17220,8 +17220,8 @@
      "pub": "2026-12-30T03:05:13Z"
     }
    ],
-   "rating": 3,
-   "score": 7.4
+   "rating": 4,
+   "score": 8.0
   },
   {
    "id": "nba-2026-12-29-charlotte-hornets",
@@ -17267,7 +17267,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.8
+   "score": 7.9
   },
   {
    "id": "nba-2026-12-29-dallas-mavericks",
@@ -17289,8 +17289,8 @@
      "pub": "2026-12-30T04:09:32Z"
     }
    ],
-   "rating": 3,
-   "score": 6.6
+   "rating": 4,
+   "score": 8.1
   },
   {
    "id": "nba-2026-12-29-memphis-grizzlies",
@@ -17313,7 +17313,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.7
+   "score": 5.4
   },
   {
    "id": "nba-2026-12-29-oklahoma-city-thunder",
@@ -17382,7 +17382,7 @@
     }
    ],
    "rating": 1,
-   "score": 2.7
+   "score": 2.6
   },
   {
    "id": "nba-2026-12-29-los-angeles-lakers",
@@ -17404,8 +17404,8 @@
      "pub": "2026-12-30T06:12:45Z"
     }
    ],
-   "rating": 4,
-   "score": 8.9
+   "rating": 5,
+   "score": 9.4
   },
   {
    "id": "nfl-2027-01-17-tbd",
@@ -19778,5 +19778,27 @@
    "🏁 Race: Sunday 3pm.",
    "📺 Highlights land after the chequered flag."
   ]
- }
+ },
+ "motd_next": [
+  {
+   "date": "2026-12-30",
+   "start": "2026-12-30T22:30Z",
+   "ch": "BBC One"
+  },
+  {
+   "date": "2027-01-02",
+   "start": "2027-01-02T22:25Z",
+   "ch": "BBC One"
+  },
+  {
+   "date": "2027-01-03",
+   "start": "2027-01-03T22:30Z",
+   "ch": "BBC One"
+  },
+  {
+   "date": "2027-01-06",
+   "start": "2027-01-06T22:40Z",
+   "ch": "BBC One"
+  }
+ ]
 }
