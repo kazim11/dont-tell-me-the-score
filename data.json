@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T00:14:23Z",
+ "updated": "2026-12-30T00:39:33Z",
  "sports": [
   {
    "key": "laliga",
@@ -5738,7 +5738,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 31
+   "hype": 30
   },
   {
    "id": "epl-2026-12-30-crystal-palace",
@@ -5758,7 +5758,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 36
+   "hype": 35
   },
   {
    "id": "epl-2026-12-30-fulham",
@@ -5798,7 +5798,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 48
+   "hype": 47
   },
   {
    "id": "epl-2026-12-30-newcastle-united",
@@ -5818,7 +5818,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 28
+   "hype": 27
   },
   {
    "id": "epl-2026-12-30-aston-villa",
@@ -5838,7 +5838,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 81,
+   "hype": 80,
    "big": 1
   },
   {
@@ -5859,7 +5859,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 50
+   "hype": 49
   },
   {
    "id": "epl-2027-01-01-leeds-united",
@@ -5899,7 +5899,7 @@
    "tv": [
     "TNT Sports"
    ],
-   "hype": 62
+   "hype": 61
   },
   {
    "id": "epl-2027-01-02-arsenal",
@@ -5933,7 +5933,7 @@
    "num": 4,
    "story": "Crystal Palace visit Gtech Community Stadium.",
    "vids": [],
-   "hype": 44
+   "hype": 43
   },
   {
    "id": "epl-2027-01-02-liverpool",
@@ -6004,7 +6004,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 43
+   "hype": 42
   },
   {
    "id": "epl-2027-01-03-chelsea",
@@ -6025,7 +6025,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 73
+   "hype": 72
   },
   {
    "id": "epl-2027-01-03-manchester-city",
@@ -6065,7 +6065,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 43
+   "hype": 42
   },
   {
    "id": "epl-2027-01-05-brighton-hove-albion",
@@ -6105,7 +6105,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 41
+   "hype": 40
   },
   {
    "id": "epl-2027-01-05-nottingham-forest",
@@ -6185,7 +6185,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 13
+   "hype": 12
   },
   {
    "id": "epl-2027-01-06-ipswich-town",
@@ -6349,7 +6349,7 @@
    "num": 6,
    "story": "Getafe visit Santiago Bernabéu.",
    "vids": [],
-   "hype": 69
+   "hype": 68
   },
   {
    "id": "laliga-2027-01-03-malaga",
@@ -6400,7 +6400,7 @@
    "num": 9,
    "story": "Deportivo visit Balaidos.",
    "vids": [],
-   "hype": 8
+   "hype": 9
   },
   {
    "id": "laliga-2027-01-04-real-betis",
@@ -6451,7 +6451,7 @@
    "num": 3,
    "story": "Rayo Vallecano visit Riazor.",
    "vids": [],
-   "hype": 34
+   "hype": 33
   },
   {
    "id": "laliga-2027-01-09-real-madrid",
@@ -7652,7 +7652,7 @@
    "num": 2,
    "story": "Sunderland visit Stamford Bridge.",
    "vids": [],
-   "hype": 48
+   "hype": 47
   },
   {
    "id": "epl-2027-01-16-hull-city",
@@ -7686,7 +7686,7 @@
    "num": 4,
    "story": "Crystal Palace visit Anfield.",
    "vids": [],
-   "hype": 57
+   "hype": 56
   },
   {
    "id": "epl-2027-01-16-manchester-city",
@@ -7818,7 +7818,7 @@
    "num": 1,
    "story": "Aston Villa visit Craven Cottage.",
    "vids": [],
-   "hype": 40
+   "hype": 39
   },
   {
    "id": "epl-2027-01-23-ipswich-town",
@@ -7855,7 +7855,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 59
+   "hype": 58
   },
   {
    "id": "epl-2027-01-23-brighton-hove-albion",
@@ -7896,7 +7896,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 39
+   "hype": 38
   },
   {
    "id": "epl-2027-01-24-everton",
@@ -7976,7 +7976,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 83
+   "hype": 82
   },
   {
    "id": "epl-2027-01-25-leeds-united",
@@ -7996,7 +7996,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 67
+   "hype": 66
   },
   {
    "id": "epl-2027-01-30-liverpool",
@@ -8110,7 +8110,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 35
+   "hype": 34
   },
   {
    "id": "epl-2027-01-31-hull-city",
@@ -8191,7 +8191,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 45
+   "hype": 44
   },
   {
    "id": "epl-2027-02-06-brighton-hove-albion",
@@ -8208,7 +8208,7 @@
    "num": 2,
    "story": "Hull City visit American Express Stadium.",
    "vids": [],
-   "hype": 32
+   "hype": 31
   },
   {
    "id": "epl-2027-02-06-crystal-palace",
@@ -8225,7 +8225,7 @@
    "num": 3,
    "story": "Coventry City visit Selhurst Park.",
    "vids": [],
-   "hype": 64
+   "hype": 63
   },
   {
    "id": "epl-2027-02-06-ipswich-town",
@@ -8242,7 +8242,7 @@
    "num": 6,
    "story": "Tottenham Hotspur visit Portman Road.",
    "vids": [],
-   "hype": 22,
+   "hype": 21,
    "tv": [
     "TNT Sports"
    ]
@@ -8317,7 +8317,7 @@
    "num": 2,
    "story": "Liverpool visit Coventry Building Society Arena.",
    "vids": [],
-   "hype": 43,
+   "hype": 42,
    "tv": [
     "TNT Sports"
    ]
@@ -8378,7 +8378,7 @@
    "story": "Chelsea visit St. James' Park.",
    "vids": [],
    "big": 1,
-   "hype": 73,
+   "hype": 72,
    "tv": [
     "TNT Sports"
    ]
@@ -8522,7 +8522,7 @@
    "num": 3,
    "story": "Valencia visit Balaidos.",
    "vids": [],
-   "hype": 15
+   "hype": 16
   },
   {
    "id": "laliga-2027-01-17-getafe",
@@ -8624,7 +8624,7 @@
    "num": 4,
    "story": "Rayo Vallecano visit Estadio Martínez Valero.",
    "vids": [],
-   "hype": 17
+   "hype": 16
   },
   {
    "id": "laliga-2027-01-24-espanyol",
@@ -8641,7 +8641,7 @@
    "num": 5,
    "story": "Villarreal visit RCDE Stadium.",
    "vids": [],
-   "hype": 28
+   "hype": 27
   },
   {
    "id": "laliga-2027-01-24-getafe",
@@ -8658,7 +8658,7 @@
    "num": 6,
    "story": "Osasuna visit Estadio Coliseum.",
    "vids": [],
-   "hype": 18
+   "hype": 19
   },
   {
    "id": "laliga-2027-01-24-racing-santander",
@@ -8675,7 +8675,7 @@
    "num": 7,
    "story": "Celta Vigo visit El Sardineros.",
    "vids": [],
-   "hype": 19
+   "hype": 18
   },
   {
    "id": "laliga-2027-01-24-real-madrid",
@@ -8693,7 +8693,7 @@
    "story": "Real Betis visit Santiago Bernabéu.",
    "vids": [],
    "big": 1,
-   "hype": 89
+   "hype": 88
   },
   {
    "id": "laliga-2027-01-24-real-sociedad",
@@ -8744,7 +8744,7 @@
    "num": 1,
    "story": "Espanyol visit Riyadh Air Metropolitano.",
    "vids": [],
-   "hype": 38
+   "hype": 37
   },
   {
    "id": "laliga-2027-01-31-barcelona",
@@ -8795,7 +8795,7 @@
    "num": 4,
    "story": "Real Sociedad visit Estadi Ciutat de València.",
    "vids": [],
-   "hype": 38
+   "hype": 37
   },
   {
    "id": "laliga-2027-01-31-malaga",
@@ -8829,7 +8829,7 @@
    "num": 6,
    "story": "Deportivo visit El Sadar.",
    "vids": [],
-   "hype": 31
+   "hype": 30
   },
   {
    "id": "laliga-2027-01-31-rayo-vallecano",
@@ -8932,7 +8932,7 @@
    "num": 2,
    "story": "Osasuna visit San Mamés.",
    "vids": [],
-   "hype": 58
+   "hype": 57
   },
   {
    "id": "laliga-2027-02-07-deportivo",
@@ -8983,7 +8983,7 @@
    "num": 5,
    "story": "Rayo Vallecano visit RCDE Stadium.",
    "vids": [],
-   "hype": 20
+   "hype": 21
   },
   {
    "id": "laliga-2027-02-07-getafe",
@@ -9103,7 +9103,7 @@
    "num": 4,
    "story": "Atlético Madrid visit El Sadar.",
    "vids": [],
-   "hype": 48
+   "hype": 49
   },
   {
    "id": "laliga-2027-02-14-racing-santander",
@@ -9137,8 +9137,7 @@
    "num": 6,
    "story": "Athletic Club visit Santiago Bernabéu.",
    "vids": [],
-   "hype": 83,
-   "big": 1
+   "hype": 82
   },
   {
    "id": "laliga-2027-02-14-real-sociedad",
@@ -9155,7 +9154,7 @@
    "num": 7,
    "story": "Real Betis visit Reale Arena.",
    "vids": [],
-   "hype": 57
+   "hype": 56
   },
   {
    "id": "laliga-2027-02-14-sevilla",
@@ -9206,7 +9205,8 @@
    "num": 10,
    "story": "Barcelona visit Estadio de la Cerámica.",
    "vids": [],
-   "hype": 82
+   "hype": 82,
+   "big": 1
   },
   {
    "id": "ucl-2027-01-27-arsenal",
@@ -16105,7 +16105,7 @@
    "tv": [
     "TNT Sports"
    ],
-   "hype": 46
+   "hype": 45
   },
   {
    "id": "epl-2027-02-20-arsenal",
@@ -16125,7 +16125,7 @@
    "tv": [
     "TNT Sports"
    ],
-   "hype": 35
+   "hype": 34
   },
   {
    "id": "epl-2027-02-20-afc-bournemouth",
@@ -16193,7 +16193,8 @@
    "num": 5,
    "story": "Aston Villa visit Elland Road.",
    "vids": [],
-   "hype": 72
+   "hype": 72,
+   "big": 1
   },
   {
    "id": "epl-2027-02-20-sunderland",
@@ -16230,8 +16231,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 72,
-   "big": 1
+   "hype": 71
   },
   {
    "id": "epl-2027-02-21-liverpool",
@@ -16322,7 +16322,7 @@
    "num": 2,
    "story": "Celta Vigo visit San Mamés.",
    "vids": [],
-   "hype": 20
+   "hype": 21
   },
   {
    "id": "laliga-2027-02-21-atletico-madrid",
@@ -16339,7 +16339,7 @@
    "num": 3,
    "story": "Elche visit Riyadh Air Metropolitano.",
    "vids": [],
-   "hype": 40
+   "hype": 39
   },
   {
    "id": "laliga-2027-02-21-barcelona",
@@ -17638,8 +17638,7 @@
    "tv": [
     "TNT Sports"
    ],
-   "hype": 53,
-   "big": 1
+   "hype": 53
   },
   {
    "id": "epl-2027-02-27-coventry-city",
@@ -17707,7 +17706,7 @@
    "num": 6,
    "story": "Brighton & Hove Albion visit Portman Road.",
    "vids": [],
-   "hype": 38
+   "hype": 37
   },
   {
    "id": "epl-2027-02-27-newcastle-united",
@@ -17724,7 +17723,7 @@
    "num": 7,
    "story": "Brentford visit St. James' Park.",
    "vids": [],
-   "hype": 38
+   "hype": 37
   },
   {
    "id": "epl-2027-02-27-tottenham-hotspur",
@@ -17937,6 +17936,218 @@
    "story": "Osasuna visit El Sardineros.",
    "vids": [],
    "hype": 41
+  },
+  {
+   "id": "epl-2027-02-28-aston-villa",
+   "sport": "epl",
+   "date": "2027-02-28",
+   "ko": "2027-02-28T14:00:00Z",
+   "home": "Aston Villa",
+   "away": "Chelsea",
+   "comp": "Premier League",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 28,
+   "num": 9,
+   "story": "Chelsea visit Villa Park.",
+   "vids": [],
+   "tv": [
+    "Sky Sports"
+   ],
+   "hype": 83
+  },
+  {
+   "id": "epl-2027-02-28-manchester-united",
+   "sport": "epl",
+   "date": "2027-02-28",
+   "ko": "2027-02-28T16:30:00Z",
+   "home": "Manchester United",
+   "away": "Arsenal",
+   "comp": "Premier League",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 28,
+   "num": 10,
+   "story": "Arsenal visit Old Trafford.",
+   "vids": [],
+   "tv": [
+    "Sky Sports"
+   ],
+   "hype": 86,
+   "big": 1
+  },
+  {
+   "id": "laliga-2027-02-28-athletic-club",
+   "sport": "laliga",
+   "date": "2027-02-28",
+   "ko": "2027-02-28T20:00:00Z",
+   "home": "Athletic Club",
+   "away": "Barcelona",
+   "comp": "La Liga",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 26,
+   "num": 1,
+   "story": "Barcelona visit San Mamés.",
+   "vids": [],
+   "hype": 98,
+   "big": 1
+  },
+  {
+   "id": "laliga-2027-02-28-celta-vigo",
+   "sport": "laliga",
+   "date": "2027-02-28",
+   "ko": "2027-02-28T20:00:00Z",
+   "home": "Celta Vigo",
+   "away": "Espanyol",
+   "comp": "La Liga",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 26,
+   "num": 2,
+   "story": "Espanyol visit Balaidos.",
+   "vids": [],
+   "hype": 5
+  },
+  {
+   "id": "laliga-2027-02-28-getafe",
+   "sport": "laliga",
+   "date": "2027-02-28",
+   "ko": "2027-02-28T20:00:00Z",
+   "home": "Getafe",
+   "away": "Alavés",
+   "comp": "La Liga",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 26,
+   "num": 3,
+   "story": "Alavés visit Estadio Coliseum.",
+   "vids": [],
+   "hype": 17
+  },
+  {
+   "id": "laliga-2027-02-28-levante",
+   "sport": "laliga",
+   "date": "2027-02-28",
+   "ko": "2027-02-28T20:00:00Z",
+   "home": "Levante",
+   "away": "Deportivo",
+   "comp": "La Liga",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 26,
+   "num": 4,
+   "story": "Deportivo visit Estadi Ciutat de València.",
+   "vids": [],
+   "hype": 21
+  },
+  {
+   "id": "laliga-2027-02-28-malaga",
+   "sport": "laliga",
+   "date": "2027-02-28",
+   "ko": "2027-02-28T20:00:00Z",
+   "home": "Málaga",
+   "away": "Atlético Madrid",
+   "comp": "La Liga",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 26,
+   "num": 5,
+   "story": "Atlético Madrid visit La Rosaleda.",
+   "vids": [],
+   "hype": 52
+  },
+  {
+   "id": "laliga-2027-02-28-osasuna",
+   "sport": "laliga",
+   "date": "2027-02-28",
+   "ko": "2027-02-28T20:00:00Z",
+   "home": "Osasuna",
+   "away": "Sevilla",
+   "comp": "La Liga",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 26,
+   "num": 6,
+   "story": "Sevilla visit El Sadar.",
+   "vids": [],
+   "hype": 44
+  },
+  {
+   "id": "laliga-2027-02-28-racing-santander",
+   "sport": "laliga",
+   "date": "2027-02-28",
+   "ko": "2027-02-28T20:00:00Z",
+   "home": "Racing Santander",
+   "away": "Rayo Vallecano",
+   "comp": "La Liga",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 26,
+   "num": 7,
+   "story": "Rayo Vallecano visit El Sardineros.",
+   "vids": [],
+   "hype": 43
+  },
+  {
+   "id": "laliga-2027-02-28-real-betis",
+   "sport": "laliga",
+   "date": "2027-02-28",
+   "ko": "2027-02-28T20:00:00Z",
+   "home": "Real Betis",
+   "away": "Villarreal",
+   "comp": "La Liga",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 26,
+   "num": 8,
+   "story": "Villarreal visit Estadio La Cartuja.",
+   "vids": [],
+   "hype": 54
+  },
+  {
+   "id": "laliga-2027-02-28-real-madrid",
+   "sport": "laliga",
+   "date": "2027-02-28",
+   "ko": "2027-02-28T20:00:00Z",
+   "home": "Real Madrid",
+   "away": "Valencia",
+   "comp": "La Liga",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 26,
+   "num": 9,
+   "story": "Valencia visit Santiago Bernabéu.",
+   "vids": [],
+   "hype": 51
+  },
+  {
+   "id": "laliga-2027-02-28-real-sociedad",
+   "sport": "laliga",
+   "date": "2027-02-28",
+   "ko": "2027-02-28T20:00:00Z",
+   "home": "Real Sociedad",
+   "away": "Elche",
+   "comp": "La Liga",
+   "state": "pre",
+   "vid": "",
+   "season": "2026-27",
+   "week": 26,
+   "num": 10,
+   "story": "Elche visit Reale Arena.",
+   "vids": [],
+   "hype": 30
   }
  ],
  "teams": {
