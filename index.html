@@ -886,6 +886,11 @@ body.dock .m .hlt{grid-row:5}
 .nx-wh{justify-self:start;font:700 14px "Space Mono",ui-monospace,monospace;letter-spacing:.05em;color:#fff;background:#1d1712;border-radius:99px;padding:7px 14px}
 @media(min-width:600px){.nxb{margin-top:16px;padding:24px 28px 24px 30px;gap:14px}.nx-nm{font-size:24px}.nx-nm em{font-size:22px}.nx-cr .tlc{width:60px;height:60px}.nx-row{gap:18px}.nx-wh{font-size:16px;padding:8px 18px}.nx-eb{font-size:13px}}
 .nxb .tlc{background:#fffdf8;color:#1d1712}
+.ncar{margin-top:0}.nxs{flex:0 0 100%;margin:0;scroll-snap-align:start;min-width:0;cursor:pointer;align-content:space-between}
+.nx-ft{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+.nx-go{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:99px;border:2px solid #1d1712;background:transparent;color:#1d1712;font:700 13px "Space Grotesk",system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:background .25s,color .25s}
+@media(hover:hover){.nx-go:hover{background:#1d1712;color:#f6d27a}}
+.nx-go:focus-visible{outline:2px solid #1d1712;outline-offset:3px}
 /* v1.32 league page banner: the same strip as the home cards, larger */
 .lb{display:block;margin:18px 0 4px;border-radius:16px;overflow:hidden;background:var(--c);box-shadow:0 10px 26px rgba(0,0,0,.24)}
 .lb .sa-strip{display:grid;gap:12px;padding:16px 16px 18px;border-top:0;background:rgba(0,0,0,.28);color:#fff}
@@ -1022,7 +1027,7 @@ if(window.animOn)document.querySelectorAll('style').forEach(t=>{t.textContent=t.
 </div>
 <footer>
 <details><summary>Animations</summary><p><label class="sw"><input type="checkbox" id="animOn" role="switch">Always play animations</label></p><p id="animNote"></p></details>
-<details id="chg"><summary>Version <span id="ver">1.50.0</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.51.0</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 <details><summary>Legal notice</summary><p>Don't Tell Me the Score is an independent, unofficial, personal project. It is not affiliated with, endorsed by or sponsored by any league, club, broadcaster, ESPN or YouTube.</p><p>All league and team names, crests, logos and other trade marks, including the league logos shown on the home page, menu and league pages, belong to their owners and appear only to identify leagues and teams. Fixture information comes from third party sources and may be wrong or out of date. Highlight videos are embedded from YouTube, where they stay the property of the channels that published them, and are shown under YouTube's own terms.</p><p>The app is provided as it is, with no promise that it is accurate, complete or always available, and no liability for any loss from using it. This notice is general information, not legal advice.</p></details>
@@ -1192,14 +1197,14 @@ function carousel(){ /* up to four slides: 1 the biggest game live now or starti
  if(!sl.length)return'';
  return`<div class="hcar" role="region" aria-roledescription="carousel" aria-label="Spotlight"><div class="hct">${sl.join('')}</div>${sl.length>1?`<div class="hcd">${sl.map((_,i)=>`<button type="button" class="${i?'':'on'}" data-hc="${i}" aria-label="Slide ${i+1} of ${sl.length}"><i></i></button>`).join('')}<button type="button" class="hcp" aria-pressed="false" aria-label="Pause automatic slides"><svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path class="pp" d="M3 2h2v8H3zM7 2h2v8H7z" fill="currentColor"/><path class="pl" d="M3 2l7 4-7 4z" fill="currentColor"/></svg></button></div>`:''}</div>`}
 /* swipe or tap the dots; it moves on by itself every 3 seconds until you touch it or press pause, and never moves for people who ask for less motion */
-let carT=0,carPause=0,carOff=0;
-function initCar(){const c=document.querySelector('#out .hcar'),t=c?.querySelector('.hct');if(!t)return;const d=[...c.querySelectorAll('.hcd button[data-hc]')],n=d.length,pb=c.querySelector('.hcp');if(n<2)return;
+const carTs=[];
+function initCar(sel='.hcar',ms=3000){let carPause=0,carOff=0;const c=document.querySelector('#out '+sel),t=c?.querySelector('.hct');if(!t)return;const d=[...c.querySelectorAll('.hcd button[data-hc]')],n=d.length,pb=c.querySelector('.hcp');if(n<2)return;
  if(pb)pb.addEventListener('click',()=>{carOff=!carOff;pb.setAttribute('aria-pressed',carOff?'true':'false');pb.setAttribute('aria-label',carOff?'Play automatic slides':'Pause automatic slides')});
  const cur=()=>Math.round(t.scrollLeft/t.clientWidth),go=i=>t.scrollTo({left:i*t.clientWidth,behavior:reduceMotion()?'auto':'smooth'}),mark=()=>{const i=cur();d.forEach((b,k)=>b.classList.toggle('on',k===i))};
  t.addEventListener('scroll',()=>{clearTimeout(t._m);t._m=setTimeout(mark,60)},{passive:true});
  d.forEach(b=>b.addEventListener('click',()=>{carPause=Date.now()+12e3;go(+b.dataset.hc)}));
  const hold=()=>{carPause=Date.now()+12e3};['pointerdown','touchstart','wheel','focusin','mouseenter'].forEach(e=>c.addEventListener(e,hold,{passive:true}));
- clearInterval(carT);carT=setInterval(()=>{if(!document.body.contains(c)){clearInterval(carT);return}if(document.hidden||reduceMotion()||carOff||Date.now()<carPause)return;go((cur()+1)%n)},3000)}
+ const my=setInterval(()=>{if(!document.body.contains(c)){clearInterval(my);return}if(document.hidden||reduceMotion()||carOff||Date.now()<carPause)return;go((cur()+1)%n)},ms)}
 const DN={ucl:'UEFA Champions League'},dn=s=>DN[s.key]||s.name,brandC=s=>s.key==='ucl'?'#2f5bc4':s.colour;
 const REGION={epl:'England',laliga:'Spain',ucl:'Europe',nba:'United States',nfl:'United States',f1:'World championship'};
 const SOON=[{n:'FA Cup',d:'England',c:'#9b1b30',f:'en'},{n:'UEFA Nations League',d:'International',c:'#0d6b8a',f:'eu'}];
@@ -1230,6 +1235,10 @@ const nxWhen=f=>{const k=new Date(f.ko),uk=(o)=>k.toLocaleString('en-GB',Object.
  if(dg===1)return h<5?'Early tomorrow morning':'Tomorrow '+part;
  if(dg<=6)return'This '+wd+' '+part;if(dg<=13)return'Next '+wd+' '+part;return tlWhen(f)};
 const nextCard=f=>{const F=f.sport==='f1',[h,a]=F?[f.home,f.away]:vs(f);return`<div class="nxb" role="note" aria-label="Next big match"><span class="nx-eb"><b aria-hidden="true">⚡</b>Next ${esc(lg(f.sport).big)}</span><div class="nx-row"><span class="nx-cr">${F?F1flag(f,'tlc'):tlCrest(f.sport,h)+tlCrest(f.sport,a)}</span><span class="nx-nm"><b>${esc(h)}</b><em>${F?'·':'v'}</em><b>${esc(a)}</b></span></div><span class="nx-wh">${esc(nxWhen(f))} · ${esc(ukClock(f.ko))} UK</span></div>`};
+/* v1.51 home: a second carousel with the next big game in each league (not F1). Pre-game only. Tap opens the pre-game report, or the league page when there is no report yet */
+function nextCar(){const sl=['epl','laliga','ucl','nba','nfl'].filter(k=>sports.some(s=>s.key===k)).map(k=>nextBig(k)).filter(Boolean).sort((x,y)=>x.ko.localeCompare(y.ko));if(!sl.length)return'';
+ const card=f=>{const[h,a]=vs(f),s=sports.find(x=>x.key===f.sport),has=!!rp[f.id];return`<article class="nxb nxs" data-nx="${esc(f.id)}" style="--c:${esc(brandC(s))}"><span class="nx-eb"><b aria-hidden="true">⚡</b>${esc(lg(f.sport).big)} · ${esc(dn(s))}</span><div class="nx-row"><span class="nx-cr">${tlCrest(f.sport,h)+tlCrest(f.sport,a)}</span><span class="nx-nm"><b>${esc(h)}</b><em>v</em><b>${esc(a)}</b></span></div><div class="nx-ft"><span class="nx-wh">${esc(nxWhen(f))} · ${esc(ukClock(f.ko))} UK</span>${has?`<button type="button" class="nx-go" data-rpt="${esc(f.id)}">Pre-game report</button>`:`<a class="nx-go" href="#${esc(f.sport)}">View ${esc(dn(s))}</a>`}</div></article>`};
+ return`<h2 class="lm-h"><span>Next big games</span><span>${sl.length} leagues</span></h2><div class="hcar ncar" role="region" aria-roledescription="carousel" aria-label="Next big game in each league"><div class="hct">${sl.map(card).join('')}</div>${sl.length>1?`<div class="hcd">${sl.map((_,i)=>`<button type="button" class="${i?'':'on'}" data-hc="${i}" aria-label="Game ${i+1} of ${sl.length}"><i></i></button>`).join('')}<button type="button" class="hcp" aria-pressed="false" aria-label="Pause automatic slides"><svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path class="pp" d="M3 2h2v8H3zM7 2h2v8H7z" fill="currentColor"/><path class="pl" d="M3 2l7 4-7 4z" fill="currentColor"/></svg></button></div>`:''}</div>`}
 function leagueBanner(k){ /* same strip as the home league cards, shown above the games on a league page, with the next big match under it. Needs Ratings on */
  const o=$('out');o.querySelectorAll('.lb,.nxb').forEach(e=>e.remove());if(!opts.showR||$('q').value.trim()||(opts.teams[k]||[]).length)return;
  const f=leagueSpot(k),n=nextBig(k);if(!f&&!n)return;const s=sports.find(x=>x.key===k),g=o.querySelector('.grp'),h=(f?`<div class="lb" style="--c:${esc(brandC(s))}">${spotStrip(f)}</div>`:'')+(n?nextCard(n):'');
@@ -1237,11 +1246,11 @@ function leagueBanner(k){ /* same strip as the home league cards, shown above th
 function home(){
  /* home: a menu of leagues, available now and coming soon. Counts only say how many highlights are waiting, never anything about a result. On desktop each league card carries its own Spotlight strip */
  const ord=['epl','laliga','ucl','nba','nfl'],rk=k=>ord.indexOf(k)+1||9;
- $('out').innerHTML=carousel()+`<h2 class="lm-h"><span>Available now</span><span>${sports.length} leagues</span></h2><nav class="lmenu sa-grid" aria-label="Leagues">`+[...sports].sort((a,b)=>rk(a.key)-rk(b.key)).map(s=>{
+ $('out').innerHTML=carousel()+nextCar()+`<h2 class="lm-h"><span>Available now</span><span>${sports.length} leagues</span></h2><nav class="lmenu sa-grid" aria-label="Leagues">`+[...sports].sort((a,b)=>rk(a.key)-rk(b.key)).map(s=>{
   const f=opts.showR?leagueSpot(s.key):null,[h,a]=f?vs(f):[],
   strip=f?spotStrip(f):'';
   return`<div class="sa" style="--c:${esc(brandC(s))}"><a class="lcard" href="#${esc(s.key)}" style="--c:${esc(brandC(s))}"><span class="lc-logo">${logo(s)}</span><span class="lc-t"><b>${esc(dn(s))}</b><small>${esc(REGION[s.key]||'')}</small></span><span class="lc-go" aria-hidden="true">${ICON.chev}</span></a>${strip}</div>`}).join('')+`</nav>`
- +`<h2 class="lm-h"><span>Coming soon</span><span>${SOON.length} more</span></h2><div class="lmenu lsoon">`+SOON.map(x=>`<div class="lcs" style="--c:${x.c}"><span class="lc-t"><b>${fl(x.f)}${esc(x.n)}</b><small>${esc(x.d)}</small></span><span class="lcs-tag">Soon</span></div>`).join('')+`</div>`;initCar()}
+ +`<h2 class="lm-h"><span>Coming soon</span><span>${SOON.length} more</span></h2><div class="lmenu lsoon">`+SOON.map(x=>`<div class="lcs" style="--c:${x.c}"><span class="lc-t"><b>${fl(x.f)}${esc(x.n)}</b><small>${esc(x.d)}</small></span><span class="lcs-tag">Soon</span></div>`).join('')+`</div>`;initCar('.hcar:not(.ncar)');initCar('.ncar',5000)}
 
 
 /* NBA page: weeks run Monday to Sunday, Week 1 = 19 Oct 2026 (US dates). Each game is a ticket in its home team's colour */
@@ -1442,6 +1451,7 @@ $('showR').addEventListener('change',()=>{opts.showR=$('showR').checked;saveOpts
 $('out').addEventListener('change',e=>{if(e.target.matches('[data-r]')){opts.showR=e.target.checked;$('showR').checked=opts.showR;saveOpts();render()}});
 $('out').addEventListener('click',e=>{const fb=e.target.closest('[data-fold]')||(e.target.closest('a,button,input,select,label')?null:e.target.closest('.gh,.dayh')?.querySelector('[data-fold]'));if(fb){setFold(fb.dataset.fold,fb.getAttribute('aria-expanded')==='true');return}
  const c=e.target.closest('[data-md]');if(c){setFold(route()+':w'+c.dataset.md,false);document.getElementById('md-'+c.dataset.md)?.scrollIntoView({behavior:reduceMotion()?'auto':'smooth',block:'start'});return}
+ const nxc=e.target.closest('.nxs');if(nxc&&!e.target.closest('a,button')){const i=nxc.dataset.nx;if(rp[i])openReport(i);else{const g=fx.find(f=>f.id===i);if(g)location.hash='#'+g.sport}return}
  const rb=e.target.closest('[data-rpt]');if(rb){openReport(rb.dataset.rpt);return}
  const p=e.target.closest('[data-play]');if(p){const g=!route()&&p.closest('.hb,.sa-strip')&&fx.find(f=>f.id===p.dataset.play);
   if(g&&sports.some(x=>x.key===g.sport)){pendPlay=g.id;location.hash='#'+g.sport;return} /* a Spotlight on the home page opens the league page with the game playing, as if clicked there */
