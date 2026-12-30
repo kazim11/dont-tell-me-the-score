@@ -89,18 +89,47 @@ def stakes_only(sport, fx):
                 if f: rows.append((f, S.nba_score(ev, stakes_only=True)[0], 0, 0))
     return rows
 
+def nfl_rows(fx):
+    """NFL: stakes from the records printed in the story (taken before kick-off) and the TV slot. No network."""
+    import re
+    rows = []
+    for f in fx:
+        r = [int(a) / max(int(a) + int(b), 1) for a, b in re.findall(r"(\d+)-(\d+)(?:-\d+)?", f.get("story", ""))][:2]
+        st = 0
+        if len(r) == 2:
+            if min(r) >= .6: st += 50
+            elif max(r) >= .6: st += 15
+            if (f.get("week") or 0) >= 12 and min(r) >= .5: st += 15
+        if (f.get("week") or 0) > 18: st += 50
+        if any("Main Event" in t or "Prime" in t for t in f.get("tv", [])): st += 20
+        rows.append((f, min(st, 100), 0, 0))
+    return rows
+
+def ensure_each(data, cand, big):
+    """Every matchday (NFL week, NBA week, football matchday) that has not started gets at least one big game,
+    even if the table or scoreboard lookup failed. Picks the highest hype, else the earliest game."""
+    wk = lambda f: f.get("week") or day(f["date"]).isocalendar()[:2]
+    started = {(f["sport"], wk(f)) for f in data["fixtures"] if f["state"] != "pre" or f.get("vid")}
+    groups = {}
+    for sport, fx in cand.items():
+        for f in fx: groups.setdefault((sport, wk(f)), []).append(f)
+    for k, g in groups.items():
+        if k in started or any(f["id"] in big for f in g): continue
+        big.add(max(g, key=lambda f: (HY.get(f["id"], f.get("hype", -1)), -day(f["date"]).toordinal()))["id"])
+
 def main():
     path = sys.argv[1]; data = json.load(open(path)); today = datetime.date.today()
     cand = candidates(data, today); big = set(); counts = {}
     for sport, fx in cand.items():
         try:
-            rows = football(sport, fx, today) if sport in FOOT else stakes_only(sport, fx)
+            rows = football(sport, fx, today) if sport in FOOT else nfl_rows(fx) if sport == "nfl" else stakes_only(sport, fx)
         except Exception as e:
             print("hype skipped for", sport, type(e).__name__); continue
         if sport not in FOOT:
             ids = pick([(r[0], r[1], r[1], r[1]) for r in rows])
         else: ids = pick(rows)
         big |= ids; counts[sport] = (len(rows), len(ids))
+    ensure_each(data, cand, big)
     for f in data["fixtures"]:
         if f["id"] in HY: f["hype"] = HY[f["id"]]
         elif f["state"] != "pre" or f.get("vid"): f.pop("hype", None)
