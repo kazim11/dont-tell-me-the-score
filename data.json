@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T03:44:11Z",
+ "updated": "2026-12-30T03:47:06Z",
  "sports": [
   {
    "key": "laliga",
@@ -1051,7 +1051,7 @@
    ],
    "vid": "JzvfqvC2iMs",
    "rating": 3,
-   "score": 7.3
+   "score": 7.4
   },
   {
    "sport": "nba",
@@ -1097,7 +1097,7 @@
    ],
    "vid": "S-bAAt7FE9g",
    "rating": 5,
-   "score": 9.1
+   "score": 9.0
   },
   {
    "sport": "nba",
@@ -1304,7 +1304,7 @@
    ],
    "vid": "2uUbxGT-ZDE",
    "rating": 2,
-   "score": 4.5
+   "score": 4.4
   },
   {
    "sport": "nba",
@@ -3752,7 +3752,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.9,
+   "score": 5.8,
    "ko": "2026-12-04T03:00:00Z"
   },
   {
@@ -4028,7 +4028,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.5,
+   "score": 5.6,
    "ko": "2026-12-08T00:00:00Z"
   },
   {
@@ -4051,7 +4051,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.2,
+   "score": 7.1,
    "ko": "2026-12-08T00:30:00Z"
   },
   {
@@ -4120,7 +4120,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.1,
+   "score": 7.2,
    "ko": "2026-12-09T00:00:00Z"
   },
   {
@@ -4143,7 +4143,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.4,
+   "score": 6.3,
    "ko": "2026-12-09T02:30:00Z"
   },
   {
@@ -4235,7 +4235,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.8,
+   "score": 5.9,
    "ko": "2026-12-11T00:00:00Z"
   },
   {
@@ -9914,7 +9914,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.6
+   "score": 6.5
   },
   {
    "id": "nba-2026-12-20-cleveland-cavaliers",
@@ -10236,7 +10236,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.4
+   "score": 4.5
   },
   {
    "id": "nba-2026-12-21-san-antonio-spurs",
@@ -10351,7 +10351,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.8
+   "score": 6.9
   },
   {
    "id": "nba-2026-12-22-golden-state-warriors",
@@ -10766,7 +10766,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.1
+   "score": 7.2
   },
   {
    "id": "nba-2026-12-23-miami-heat",
@@ -10904,7 +10904,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.6
+   "score": 5.5
   },
   {
    "id": "nba-2026-12-23-phoenix-suns",
@@ -16512,7 +16512,7 @@
     }
    ],
    "rating": 5,
-   "score": 9.0
+   "score": 9.1
   },
   {
    "id": "nba-2026-12-25-boston-celtics",
@@ -16650,7 +16650,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.5
+   "score": 7.6
   },
   {
    "id": "nba-2026-12-26-utah-jazz",
@@ -17143,7 +17143,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.6
+   "score": 6.7
   },
   {
    "id": "nba-2026-12-28-denver-nuggets",
@@ -17270,17 +17270,17 @@
    "home": "Dallas Mavericks",
    "away": "Miami Heat",
    "comp": "NBA",
-   "state": "pre",
+   "state": "done",
    "vid": "",
    "season": "2026-27",
-   "story": "Miami Heat visit American Airlines Center.",
+   "story": "Miami Heat visit Dallas Mavericks. Records before tip-off: Dallas Mavericks 19-11 and Miami Heat 20-12. Head-to-head: Second meeting of the season.",
    "vids": [],
-   "hype": 98,
-   "big": 1,
    "tv": [
     "Sky Sports Main Event",
     "Sky Sports+"
-   ]
+   ],
+   "rating": 3,
+   "score": 6.6
   },
   {
    "id": "nba-2026-12-29-memphis-grizzlies",
@@ -17342,7 +17342,7 @@
    "season": "2026-27",
    "story": "Philadelphia 76ers visit Golden 1 Center.",
    "vids": [],
-   "hype": 30
+   "hype": 31
   },
   {
    "id": "nba-2026-12-29-los-angeles-lakers",
@@ -17357,7 +17357,7 @@
    "season": "2026-27",
    "story": "Houston Rockets visit crypto.com Arena.",
    "vids": [],
-   "hype": 98,
+   "hype": 99,
    "big": 1,
    "tv": [
     "Sky Sports Main Event",
@@ -17422,7 +17422,7 @@
    "season": "2026-27",
    "story": "Boston Celtics visit United Center.",
    "vids": [],
-   "hype": 54
+   "hype": 56
   },
   {
    "id": "nba-2026-12-30-phoenix-suns",
@@ -17437,7 +17437,7 @@
    "season": "2026-27",
    "story": "Philadelphia 76ers visit Mortgage Matchup Center.",
    "vids": [],
-   "hype": 52
+   "hype": 54
   },
   {
    "id": "nba-2026-12-30-utah-jazz",
@@ -17452,7 +17452,7 @@
    "season": "2026-27",
    "story": "New York Knicks visit Delta Center.",
    "vids": [],
-   "hype": 21
+   "hype": 22
   },
   {
    "id": "nba-2026-12-30-golden-state-warriors",
@@ -17467,7 +17467,7 @@
    "season": "2026-27",
    "story": "Houston Rockets visit Chase Center.",
    "vids": [],
-   "hype": 44
+   "hype": 45
   },
   {
    "id": "epl-2027-02-26-fulham",
@@ -17517,7 +17517,7 @@
    "season": "2026-27",
    "story": "San Antonio Spurs visit Spectrum Center.",
    "vids": [],
-   "hype": 30
+   "hype": 31
   },
   {
    "id": "nba-2026-12-31-atlanta-hawks",
@@ -17577,7 +17577,7 @@
    "season": "2026-27",
    "story": "Denver Nuggets visit Target Center.",
    "vids": [],
-   "hype": 73
+   "hype": 75
   },
   {
    "id": "nba-2026-12-31-sacramento-kings",
@@ -17607,7 +17607,7 @@
    "season": "2026-27",
    "story": "Los Angeles Lakers visit Smoothie King Center.",
    "vids": [],
-   "hype": 44
+   "hype": 45
   },
   {
    "id": "nba-2026-12-31-oklahoma-city-thunder",
@@ -17622,7 +17622,7 @@
    "season": "2026-27",
    "story": "Miami Heat visit Paycom Center.",
    "vids": [],
-   "hype": 60
+   "hype": 62
   },
   {
    "id": "nba-2026-12-31-phoenix-suns",
@@ -17637,7 +17637,7 @@
    "season": "2026-27",
    "story": "New York Knicks visit Mortgage Matchup Center.",
    "vids": [],
-   "hype": 44
+   "hype": 45
   },
   {
    "id": "epl-2027-02-27-hull-city",
@@ -17777,7 +17777,7 @@
    "season": "2026-27",
    "story": "San Antonio Spurs visit Capital One Arena.",
    "vids": [],
-   "hype": 30
+   "hype": 31
   },
   {
    "id": "nba-2027-01-01-detroit-pistons",
@@ -17792,7 +17792,7 @@
    "season": "2026-27",
    "story": "Orlando Magic visit Little Caesars Arena.",
    "vids": [],
-   "hype": 30
+   "hype": 31
   },
   {
    "id": "nba-2027-01-01-toronto-raptors",
@@ -17822,7 +17822,7 @@
    "season": "2026-27",
    "story": "Philadelphia 76ers visit Fiserv Forum.",
    "vids": [],
-   "hype": 30
+   "hype": 31
   },
   {
    "id": "nba-2027-01-01-houston-rockets",
@@ -17837,7 +17837,8 @@
    "season": "2026-27",
    "story": "Dallas Mavericks visit Toyota Center (Houston).",
    "vids": [],
-   "hype": 78
+   "hype": 79,
+   "big": 1
   },
   {
    "id": "nba-2027-01-01-utah-jazz",
@@ -17852,7 +17853,7 @@
    "season": "2026-27",
    "story": "Boston Celtics visit Delta Center.",
    "vids": [],
-   "hype": 44
+   "hype": 45
   },
   {
    "id": "laliga-2027-01-15-levante",
