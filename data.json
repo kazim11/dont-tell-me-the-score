@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T03:05:00Z",
+ "updated": "2026-12-30T03:08:56Z",
  "sports": [
   {
    "key": "laliga",
@@ -17209,10 +17209,17 @@
    "away": "Chicago Bulls",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "5yC4wE7L4xU",
    "season": "2026-27",
    "story": "Chicago Bulls visit Atlanta Hawks. Records before tip-off: Atlanta Hawks 18-13 and Chicago Bulls 13-18. Head-to-head: Second meeting of the season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "5yC4wE7L4xU",
+     "src": "Gametime Highlights",
+     "len": 596,
+     "pub": "2026-12-30T03:05:13Z"
+    }
+   ],
    "rating": 3,
    "score": 7.4
   },
