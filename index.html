@@ -848,6 +848,7 @@ body.dock #cover:not(.err) #coverMsg{top:calc(50% + 70px)}
 .tl .hlt{margin-top:auto;padding-top:2px}/* pinned to the bottom of the stub so timelines line up across a row */.tl .hlt .lab{display:flex;justify-content:space-between;align-items:flex-start;gap:4px;font-size:7.5px;line-height:1.25;letter-spacing:.01em;white-space:nowrap}
 .tl .hlt .lab span,.tl .hlt .lab span:nth-child(n){text-align:left}.tl .hlt .lab span:nth-child(3){text-align:right}.tl .hlt .lab b{font-size:12px;line-height:1.3}
 .hlt .ln{display:none}.tl .hlt .ln{display:inline}.tl .hlt .lg{display:none}.hlt b i{font-style:normal}
+.hlt .rg{font:500 7px "Space Mono",ui-monospace,Menlo,monospace;font-style:normal;text-transform:uppercase;color:var(--faint);margin:0 3px}.tl .hlt .lab .hl b{white-space:normal;text-align:right}.tl .hlt .rg{display:block;font-size:0;margin:0;line-height:0}
 .hlt .es{font:500 7px "Space Mono",ui-monospace,Menlo,monospace;font-style:normal;letter-spacing:.02em;text-transform:uppercase;color:var(--faint);margin-left:3px}
 @container (max-width:165px){.hlt .es{display:none}.tl .hlt .lab{font-size:7px;letter-spacing:0}.tl .hlt .lab b{font-size:11.5px}}
 @container (max-width:150px){.tl .hlt .lab{font-size:6.5px;gap:2px}.tl .hlt .lab b{font-size:11px}}
@@ -998,7 +999,7 @@ if(window.animOn)document.querySelectorAll('style').forEach(t=>{t.textContent=t.
 </div>
 <footer>
 <details><summary>Animations</summary><p><label class="sw"><input type="checkbox" id="animOn" role="switch">Always play animations</label></p><p id="animNote"></p></details>
-<details id="chg"><summary>Version <span id="ver">1.47.3</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.48.1</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 <details><summary>Legal notice</summary><p>Don't Tell Me the Score is an independent, unofficial, personal project. It is not affiliated with, endorsed by or sponsored by any league, club, broadcaster, ESPN or YouTube.</p><p>All league and team names, crests, logos and other trade marks, including the league logos shown on the home page, menu and league pages, belong to their owners and appear only to identify leagues and teams. Fixture information comes from third party sources and may be wrong or out of date. Highlight videos are embedded from YouTube, where they stay the property of the channels that published them, and are shown under YouTube's own terms.</p><p>The app is provided as it is, with no promise that it is accurate, complete or always available, and no liability for any loss from using it. This notice is general information, not legal advice.</p></details>
@@ -1069,7 +1070,9 @@ const r5=ms=>Math.round(ms/3e5)*3e5;
 const hlEst=f=>!hlStat[f.sport]||hlStat[f.sport].est||!(hlStat[f.sport].n>=HLN);
 const hlMin=f=>hlEst(f)?60:hlStat[f.sport].min; /* fewer than HLN measured games: a one hour holding estimate */
 const hlOk=f=>Number.isFinite(hlMin(f));
-const hlAt=f=>{const ko=Date.parse(f.ko),ft=r5(ko+(HLG[f.sport]||115)*6e4);return{ko,ft,hl:r5(ft+hlMin(f)*6e4)}};
+const HLR=new Set(['nba','laliga']); /* NBA and La Liga upload times vary a lot: show the middle half of real uploads as a range, not one time */
+const hlRange=f=>HLR.has(f.sport)&&!hlEst(f)&&Number.isFinite(hlStat[f.sport].p25)&&Number.isFinite(hlStat[f.sport].p75)&&hlStat[f.sport].p75>hlStat[f.sport].p25;
+const hlAt=f=>{const ko=Date.parse(f.ko),ft=r5(ko+(HLG[f.sport]||115)*6e4),o={ko,ft,hl:r5(ft+hlMin(f)*6e4)};if(hlRange(f)){o.lo=r5(ft+hlStat[f.sport].p25*6e4);o.hi=r5(ft+hlStat[f.sport].p75*6e4);o.hl=o.hi}return o};
 /* every game that is coming up, live, or finished and still waiting for its highlights gets the timeline (not postponed, not already linked, not given up on) */
 const showHlt=f=>!!f.ko&&hlOk(f)&&!f.vid&&!f.ext?.length&&f.state!=='postponed'&&!noHl(f);
 const NEWMS=12*36e5;
@@ -1083,7 +1086,7 @@ const isBig=f=>opts.showR&&f.big===1&&f.state==='pre'&&!f.vid&&!played(f);  /* h
 const bigTag=f=>isBig(f)?`<span class="bg" title="${lg(f.sport).big}"><b aria-hidden="true">⚡</b>${lg(f.sport).big}</span>`:'';
 const hlClock=ms=>ukClock(new Date(ms).toISOString());
 const hltBox=f=>{if(!showHlt(f))return'';const t=hlAt(f),sp=t.hl-t.ko,pc=Math.max(0,Math.min(1,(Date.now()-t.ko)/sp))*100,fp=(t.ft-t.ko)/sp*100,late=Date.now()>=t.hl; /* expected time passed: say so calmly instead of showing a past time */
- return`<div class="hlt" aria-label="${late?'Highlights should be posted any minute now':'Highlights usually appear around '+hlClock(t.hl)+' UK'}${hlEst(f)?" (estimate)":""}"><div class="rail"><i class="fill" style="width:${pc.toFixed(1)}%"></i><i class="dot k"></i><i class="dot" style="left:${fp.toFixed(1)}%"></i><i class="dot h"></i></div><div class="lab"><span>${lg(f.sport).ko}<b>${hlClock(t.ko)}</b></span><span>${lg(f.sport).ft}<b>${hlClock(t.ft)}</b></span><span class="hl">Highlights<b>${late?'<i class="ln">Soon</i><i class="lg">Any minute now</i>':hlClock(t.hl)+(hlEst(f)?'<i class="es">est</i>':'')}</b></span></div></div>`};
+ return`<div class="hlt" aria-label="${late?'Highlights should be posted any minute now':'Highlights usually appear '+(t.lo?'between '+hlClock(t.lo)+' and '+hlClock(t.hi):'around '+hlClock(t.hl))+' UK'}${hlEst(f)?" (estimate)":""}"><div class="rail"><i class="fill" style="width:${pc.toFixed(1)}%"></i><i class="dot k"></i><i class="dot" style="left:${fp.toFixed(1)}%"></i><i class="dot h"></i></div><div class="lab"><span>${lg(f.sport).ko}<b>${hlClock(t.ko)}</b></span><span>${lg(f.sport).ft}<b>${hlClock(t.ft)}</b></span><span class="hl">Highlights<b>${late?'<i class="ln">Soon</i><i class="lg">Any minute now</i>':(t.lo?hlClock(t.lo)+'<i class="rg"> to </i>'+hlClock(t.hi):hlClock(t.hl))+(hlEst(f)?'<i class="es">est</i>':'')}</b></span></div></div>`};
 const whenRow=f=>liveNow(f)?`<b>${LIVE}</b>`:`<b>${esc(ukClock(f.ko))}</b>${esc(ukDay(f.ko))} UK`;
 /* US sports (NBA, NFL) name the visiting team first: 'Bills v Packers'. Data keeps home and away as ESPN has them. */
 const NFLW=w=>({19:'Wild Card round',20:'Divisional round',21:'Conference championships',22:'Super Bowl'})[w]||'Week '+w;
