@@ -844,6 +844,9 @@ body.dock #cover:not(.err) #coverMsg{top:calc(50% + 70px)}
 /* big game pill sits in the top half of the ticket, just above the team names, on a dark chip so it reads on any team colour */
 .tl-nm .bg{justify-self:start;height:17px;margin:0 0 7px;padding:0 8px 0 5px;font-size:9px;letter-spacing:.08em;color:#f3d27a;background:rgba(20,16,13,.62);border-color:#d4a84a;backdrop-filter:blur(2px)}.tl-nm .bg b{font-size:11px}
 .tl .tl-stub{padding-bottom:14px}
+/* unplayed tickets: TBC says it already, so the small label goes and the bottom half breathes */
+.tl-rt:has(.tbc) .tl-wl{display:none}
+.tl .hlt .lab i.lg,.tl .hlt .lab i.ln{font-style:normal}
 /* expected highlights timeline (kick-off, full time, highlights); built from kick-off time only */
 .hlt{grid-column:1/-1;margin-top:12px}
 .hlt .rail{position:relative;height:3px;background:var(--fill);border-radius:3px;margin:6px 6px 10px}
@@ -1038,7 +1041,7 @@ if(window.animOn)document.querySelectorAll('style').forEach(t=>{t.textContent=t.
 </div>
 <footer>
 <details><summary>Animations</summary><p><label class="sw"><input type="checkbox" id="animOn" role="switch">Always play animations</label></p><p id="animNote"></p></details>
-<details id="chg"><summary>Version <span id="ver">1.52.0</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.52.1</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 <details><summary>Legal notice</summary><p>Don't Tell Me the Score is an independent, unofficial, personal project. It is not affiliated with, endorsed by or sponsored by any league, club, broadcaster, ESPN or YouTube.</p><p>All league and team names, crests, logos and other trade marks, including the league logos shown on the home page, menu and league pages, belong to their owners and appear only to identify leagues and teams. Fixture information comes from third party sources and may be wrong or out of date. Highlight videos are embedded from YouTube, where they stay the property of the channels that published them, and are shown under YouTube's own terms.</p><p>The app is provided as it is, with no promise that it is accurate, complete or always available, and no liability for any loss from using it. This notice is general information, not legal advice.</p></details>
@@ -1124,7 +1127,7 @@ const bigTag=f=>isBig(f)?`<span class="bg" title="${lg(f.sport).big}"><b aria-hi
 const hlClock=ms=>ukClock(new Date(ms).toISOString());
 const ftLab=f=>{const t=lg(f.sport).ft;return t.length>9?`<i class="lg">${t}</i><i class="ln">${f.sport==='f1'?'End':'Final'}</i>`:t};
 const hltBox=f=>{if(!showHlt(f))return'';const t=hlAt(f),sp=t.hl-t.ko,pc=Math.max(0,Math.min(1,(Date.now()-t.ko)/sp))*100,fp=(t.ft-t.ko)/sp*100,late=Date.now()>=t.hl; /* expected time passed: say so calmly instead of showing a past time */
- return`<div class="hlt" aria-label="${late?'Highlights should be posted any minute now':'Highlights usually appear around '+hlClock(t.hl)+' UK'}${hlEst(f)?" (estimate)":""}"><div class="rail"><i class="fill" style="width:${pc.toFixed(1)}%"></i><i class="dot k"></i><i class="dot" style="left:${fp.toFixed(1)}%"></i><i class="dot h"></i></div><div class="lab"><span>${lg(f.sport).ko}<b>${hlClock(t.ko)}</b></span><span>${ftLab(f)}<b>${hlClock(t.ft)}</b></span><span class="hl">Highlights<b>${late?'<i class="ln">Soon</i><i class="lg">Any minute now</i>':hlClock(t.hl)+(hlEst(f)?'<i class="es">est</i>':'')}</b></span></div></div>`};
+ return`<div class="hlt" aria-label="${late?'Highlights should be posted any minute now':'Highlights usually appear around '+hlClock(t.hl)+' UK'}${hlEst(f)?" (estimate)":""}"><div class="rail"><i class="fill" style="width:${pc.toFixed(1)}%"></i><i class="dot k"></i>${100-fp<9?'':`<i class="dot" style="left:${fp.toFixed(1)}%"></i>`}<i class="dot h"></i></div><div class="lab"><span>${lg(f.sport).ko}<b>${hlClock(t.ko)}</b></span><span>${ftLab(f)}<b>${hlClock(t.ft)}</b></span><span class="hl">Highlights<b>${late?'<i class="ln">Soon</i><i class="lg">Any minute now</i>':hlClock(t.hl)+(hlEst(f)?'<i class="es">est</i>':'')}</b></span></div></div>`};
 const whenRow=f=>liveNow(f)?`<b>${LIVE}</b>`:`<b>${esc(ukClock(f.ko))}</b>${esc(ukDay(f.ko))} UK`;
 /* US sports (NBA, NFL) name the visiting team first: 'Bills v Packers'. Data keeps home and away as ESPN has them. */
 const NFLW=w=>({19:'Wild Card round',20:'Divisional round',21:'Conference championships',22:'Super Bowl'})[w]||'Week '+w;
