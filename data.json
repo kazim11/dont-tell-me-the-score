@@ -19657,32 +19657,12 @@
   "laliga": {
    "min": 34,
    "p25": 16,
-   "p75": 107,
-   "n": 21,
+   "p75": 156,
+   "n": 15,
    "src": {
     "Premier Sports": {
      "min": 34,
      "n": 15
-    },
-    "ESPN UK": {
-     "min": 12,
-     "n": 2
-    },
-    "Sevilla FC": {
-     "min": 36,
-     "n": 1
-    },
-    "RC Celta": {
-     "min": 27,
-     "n": 1
-    },
-    "Levante UD": {
-     "min": 803,
-     "n": 1
-    },
-    "Athletic Club": {
-     "min": 107,
-     "n": 1
     }
    }
   },

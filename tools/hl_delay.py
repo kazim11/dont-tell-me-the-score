@@ -48,6 +48,7 @@ print('measured', len(todo), 'new games,', len(ids), 'videos, units', ytapi.UNIT
 byid = {f['id']: f for f in d['fixtures']}
 for sp in GL:
     a = [(m, s) for g, (m, s) in games.items() if g in byid and byid[g]['sport'] == sp and -60 <= m <= MAXD]
+    if sp == 'laliga': a = [x for x in a if x[1] == 'Premier Sports']  # La Liga timing uses Premier Sports alone (club channels skew it)
     if not a: hl[sp] = {'min': HOLD, 'n': 0, 'est': True}; continue
     m = sorted(x for x, _ in a); q = lambda p: m[min(len(m) - 1, int(p * len(m)))]
     srcs = {}
