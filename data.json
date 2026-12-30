@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:49:43Z",
+ "updated": "2026-12-30T11:55:53Z",
  "sports": [
   {
    "key": "laliga",
@@ -7615,11 +7615,11 @@
    "week": 17,
    "story": "Baltimore Ravens visit Paycor Stadium. Records before kick-off: Cincinnati Bengals 10-5 and Baltimore Ravens 5-9-1.",
    "vids": [],
+   "hype": 60,
    "tv": [
     "Sky Sports Main Event",
     "Sky Sports NFL"
-   ],
-   "hype": 60
+   ]
   },
   {
    "id": "epl-2027-01-16-coventry-city",
@@ -9797,10 +9797,10 @@
    "week": 17,
    "story": "Philadelphia Eagles visit Levi's Stadium. Records before kick-off: San Francisco 49ers 13-2 and Philadelphia Eagles 4-11.",
    "vids": [],
+   "hype": 41,
    "tv": [
     "Sky Sports NFL"
-   ],
-   "hype": 41
+   ]
   },
   {
    "id": "nfl-2027-01-04-green-bay-packers",
@@ -9816,11 +9816,11 @@
    "week": 17,
    "story": "Houston Texans visit Lambeau Field. Records before kick-off: Green Bay Packers 8-7 and Houston Texans 6-9.",
    "vids": [],
+   "hype": 47,
    "tv": [
     "Sky Sports Main Event",
     "Sky Sports NFL"
-   ],
-   "hype": 47
+   ]
   },
   {
    "id": "nba-2026-12-19-dallas-mavericks",
