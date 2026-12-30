@@ -877,14 +877,14 @@ body.dock .m .hlt{grid-row:5}
 .sa .fire{background:#fffdf8;flex:none;white-space:nowrap;font-size:11px;padding:5px 8px;gap:4px}.sa .fire .sc{font-size:12px}.sa .fire.r5{color:#1d6785}.sa .fire.r4{color:#a8402c}.sa .fire.r3{color:#94702a}.sa .fire.r2{color:#5d6d38}.sa .fire.r1{color:#7d7262}
 .sa-pb{position:static;flex:none;width:44px;height:44px}.sa-soon{flex:none;font:700 10px "Space Mono",ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:#fff}
 }
-/* v1.49 next big match card under the league Spotlight: outlined and quiet, gold accent, so it reads as a different thing from the filled Spotlight */
-.nxb{display:grid;gap:8px;margin:12px 0 4px;padding:14px 16px 15px;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:14px;background:transparent}
-.nx-eb{display:inline-flex;align-items:center;gap:6px;font:700 10.5px "Space Mono",ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}.nx-eb b{font-size:12px}
-.nx-row{display:flex;align-items:center;gap:12px;min-width:0}.nx-cr{display:flex;gap:6px;flex:none}.nx-cr .tlc{width:34px;height:34px}.nx-cr .tlc img{width:100%;height:100%}
-.nx-nm{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 8px;font-size:17px;min-width:0}.nx-nm b{font-weight:600;overflow-wrap:anywhere}.nx-nm em{font:italic 500 15px "Newsreader",Georgia,serif;color:var(--mute)}
-.nx-wh{font-size:12px;letter-spacing:.04em;color:var(--mute)}
-@media(min-width:600px){.nxb{margin-top:14px;padding:16px 22px 17px}.nx-nm{font-size:20px}.nx-cr .tlc{width:38px;height:38px}}
-:root[data-theme=light] .nx-eb{color:#7a5a1a}
+/* v1.49 next big match card under the league Spotlight: gold-edged and bold, so it stands out but reads as different from the filled Spotlight */
+.nxb{position:relative;display:grid;gap:12px;margin:14px 0 4px;padding:20px 18px 20px 22px;border:0;border-radius:16px;background:linear-gradient(135deg,#f6d27a,#e0a92f);color:#1d1712;box-shadow:0 10px 26px rgba(224,169,47,.35)}
+.nx-eb{display:inline-flex;align-items:center;gap:8px;font:700 12px "Space Mono",ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase;color:#3b2a06}.nx-eb b{font-size:18px}
+.nx-row{display:flex;align-items:center;gap:14px;min-width:0}.nx-cr{display:flex;gap:8px;flex:none}.nx-cr .tlc{width:48px;height:48px}.nx-cr .tlc img{width:100%;height:100%}
+.nx-nm{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 10px;font-size:21px;line-height:1.2;min-width:0}.nx-nm b{font-weight:700;overflow-wrap:anywhere}.nx-nm em{font:italic 500 17px "Newsreader",Georgia,serif;color:#4a3710}
+.nx-wh{justify-self:start;font:700 14px "Space Mono",ui-monospace,monospace;letter-spacing:.05em;color:#fff;background:#1d1712;border-radius:99px;padding:7px 14px}
+@media(min-width:600px){.nxb{margin-top:16px;padding:24px 28px 24px 30px;gap:14px}.nx-nm{font-size:24px}.nx-nm em{font-size:22px}.nx-cr .tlc{width:60px;height:60px}.nx-row{gap:18px}.nx-wh{font-size:16px;padding:8px 18px}.nx-eb{font-size:13px}}
+.nxb .tlc{background:#fffdf8;color:#1d1712}
 /* v1.32 league page banner: the same strip as the home cards, larger */
 .lb{display:block;margin:18px 0 4px;border-radius:16px;overflow:hidden;background:var(--c);box-shadow:0 10px 26px rgba(0,0,0,.24)}
 .lb .sa-strip{display:grid;gap:12px;padding:16px 16px 18px;border-top:0;background:rgba(0,0,0,.28);color:#fff}
@@ -1015,7 +1015,7 @@ if(window.animOn)document.querySelectorAll('style').forEach(t=>{t.textContent=t.
 </div>
 <footer>
 <details><summary>Animations</summary><p><label class="sw"><input type="checkbox" id="animOn" role="switch">Always play animations</label></p><p id="animNote"></p></details>
-<details id="chg"><summary>Version <span id="ver">1.49.0</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.49.1</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 <details><summary>Legal notice</summary><p>Don't Tell Me the Score is an independent, unofficial, personal project. It is not affiliated with, endorsed by or sponsored by any league, club, broadcaster, ESPN or YouTube.</p><p>All league and team names, crests, logos and other trade marks, including the league logos shown on the home page, menu and league pages, belong to their owners and appear only to identify leagues and teams. Fixture information comes from third party sources and may be wrong or out of date. Highlight videos are embedded from YouTube, where they stay the property of the channels that published them, and are shown under YouTube's own terms.</p><p>The app is provided as it is, with no promise that it is accurate, complete or always available, and no liability for any loss from using it. This notice is general information, not legal advice.</p></details>
