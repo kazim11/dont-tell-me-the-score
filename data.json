@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T04:06:26Z",
+ "updated": "2026-12-30T04:10:31Z",
  "sports": [
   {
    "key": "laliga",
@@ -17278,10 +17278,17 @@
    "away": "Miami Heat",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "3mu2c3aFr5c",
    "season": "2026-27",
    "story": "Miami Heat visit Dallas Mavericks. Records before tip-off: Dallas Mavericks 19-11 and Miami Heat 20-12. Head-to-head: Second meeting of the season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "3mu2c3aFr5c",
+     "src": "Gametime Highlights",
+     "len": 580,
+     "pub": "2026-12-30T04:09:32Z"
+    }
+   ],
    "tv": [
     "Sky Sports Main Event",
     "Sky Sports+"
