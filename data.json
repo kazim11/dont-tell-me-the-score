@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:27:49Z",
+ "updated": "2026-12-30T22:45:26Z",
  "sports": [
   {
    "key": "laliga",
@@ -5857,7 +5857,14 @@
     }
    ],
    "rating": 1,
-   "score": 3.0
+   "score": 3.0,
+   "ext": [
+    {
+     "src": "BBC iPlayer",
+     "url": "https://www.bbc.co.uk/iplayer/episode/m0036qc5",
+     "len": 360
+    }
+   ]
   },
   {
    "id": "epl-2026-12-30-newcastle-united",
@@ -5908,12 +5915,22 @@
    "away": "Chelsea",
    "comp": "Premier League",
    "state": "done",
-   "vid": "",
+   "vid": "EFihChSDKiI",
    "season": "2026-27",
    "week": 18,
    "num": 10,
    "story": "Chelsea visit Portman Road.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "EFihChSDKiI",
+     "src": "Sky Sports Premier League",
+     "len": 178,
+     "pub": "2026-12-30T22:39:09Z",
+     "no": [
+      "US"
+     ]
+    }
+   ],
    "tv": [
     "Sky Sports"
    ],
@@ -19590,6 +19607,14 @@
   }
  },
  "motd": [
+  {
+   "url": "https://www.bbc.co.uk/iplayer/episode/m0035zxm",
+   "len": 5640,
+   "date": "2026-12-30",
+   "expires": "2026-12-31",
+   "live": true,
+   "end": "2026-12-31T00:05:00Z"
+  },
   {
    "url": "https://www.bbc.co.uk/iplayer/episode/m0035zc4",
    "len": 3540,
