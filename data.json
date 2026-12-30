@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:00:30Z",
+ "updated": "2026-12-30T22:07:09Z",
  "sports": [
   {
    "key": "laliga",
@@ -5729,12 +5729,22 @@
    "away": "Brentford",
    "comp": "Premier League",
    "state": "done",
-   "vid": "",
+   "vid": "l5tFFHc6Dgw",
    "season": "2026-27",
    "week": 18,
    "num": 4,
    "story": "Brentford visit Coventry Building Society Arena.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "l5tFFHc6Dgw",
+     "src": "Sky Sports Premier League",
+     "len": 192,
+     "pub": "2026-12-30T22:04:24Z",
+     "no": [
+      "US"
+     ]
+    }
+   ],
    "rating": 3,
    "score": 6.4
   },
@@ -5765,12 +5775,31 @@
    "away": "Arsenal",
    "comp": "Premier League",
    "state": "done",
-   "vid": "",
+   "vid": "GVwLzWdKc8E",
    "season": "2026-27",
    "week": 18,
    "num": 6,
    "story": "Arsenal visit Craven Cottage.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "GVwLzWdKc8E",
+     "src": "Sky Sports Premier League",
+     "len": 184,
+     "pub": "2026-12-30T22:00:07Z",
+     "no": [
+      "US"
+     ]
+    },
+    {
+     "id": "uayIccobeSM",
+     "src": "NBC Sports",
+     "len": 515,
+     "pub": "2026-12-30T22:04:52Z",
+     "no": [
+      "GB"
+     ]
+    }
+   ],
    "rating": 3,
    "score": 6.1
   },
@@ -5916,7 +5945,7 @@
    "num": 3,
    "story": "Ipswich Town visit Emirates Stadium.",
    "vids": [],
-   "hype": 50
+   "hype": 51
   },
   {
    "id": "epl-2027-01-02-brentford",
@@ -7840,7 +7869,7 @@
    "num": 2,
    "story": "Hull City visit Portman Road.",
    "vids": [],
-   "hype": 19
+   "hype": 20
   },
   {
    "id": "epl-2027-01-23-arsenal",
@@ -7981,7 +8010,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 81
+   "hype": 80
   },
   {
    "id": "epl-2027-01-25-leeds-united",
@@ -8001,7 +8030,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 67
+   "hype": 74
   },
   {
    "id": "epl-2027-01-30-liverpool",
@@ -8075,7 +8104,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 49
+   "hype": 50
   },
   {
    "id": "epl-2027-01-31-afc-bournemouth",
@@ -8230,7 +8259,7 @@
    "num": 3,
    "story": "Coventry City visit Selhurst Park.",
    "vids": [],
-   "hype": 59
+   "hype": 58
   },
   {
    "id": "epl-2027-02-06-ipswich-town",
@@ -16096,7 +16125,7 @@
    "tv": [
     "TNT Sports"
    ],
-   "hype": 49
+   "hype": 48
   },
   {
    "id": "epl-2027-02-09-hull-city",
@@ -16245,7 +16274,7 @@
    "num": 5,
    "story": "Aston Villa visit Elland Road.",
    "vids": [],
-   "hype": 51
+   "hype": 44
   },
   {
    "id": "epl-2027-02-20-sunderland",
@@ -17794,7 +17823,7 @@
    "num": 4,
    "story": "Sunderland visit Selhurst Park.",
    "vids": [],
-   "hype": 47
+   "hype": 54
   },
   {
    "id": "epl-2027-02-27-everton",
@@ -20728,7 +20757,7 @@
   ],
   "epl:19": [
    "⚽ Matchweek 19 starts Friday 1 January.",
-   "🔥 Chelsea (8th) v Newcastle United (9th), Sunday 2pm.",
+   "🔥 Chelsea (7th) v Newcastle United (9th), Sunday 2pm.",
    "⭐ Also: Manchester City (2nd) v Tottenham Hotspur (12th), Sunday 4:30pm.",
    "📺 Highlights land after full time."
   ],
@@ -20927,7 +20956,7 @@
     "Live on Sky Sports."
    ],
    "stakes": [
-    "Aston Villa, 7th: chasing the European places.",
+    "Aston Villa, 8th: chasing the European places.",
     "Liverpool, 5th: chasing the European places."
    ],
    "rv": "",
@@ -20935,7 +20964,7 @@
    "st": {
     "h": {
      "n": "Aston Villa",
-     "pos": 7,
+     "pos": 8,
      "gp": 17,
      "gf": 1.8,
      "ga": 1.4,
@@ -21038,7 +21067,7 @@
     "Live on Sky Sports."
    ],
    "stakes": [
-    "Chelsea, 8th: chasing the European places.",
+    "Chelsea, 7th: chasing the European places.",
     "Newcastle United, 9th: in mid-table."
    ],
    "rv": "",
@@ -21048,10 +21077,10 @@
    "st": {
     "h": {
      "n": "Chelsea",
-     "pos": 8,
-     "gp": 17,
-     "gf": 1.9,
-     "ga": 1.8,
+     "pos": 7,
+     "gp": 18,
+     "gf": 2.1,
+     "ga": 1.7,
      "ar": 2,
      "dr": 16,
      "vr": "5-1-3"
@@ -21512,7 +21541,7 @@
     "Live on Sky Sports."
    ],
    "stakes": [
-    "Aston Villa, 7th: chasing the European places.",
+    "Aston Villa, 8th: chasing the European places.",
     "Manchester United, 15th: in mid-table."
    ],
    "rv": "",
@@ -21520,7 +21549,7 @@
    "st": {
     "h": {
      "n": "Aston Villa",
-     "pos": 7,
+     "pos": 8,
      "gp": 17,
      "gf": 1.8,
      "ga": 1.4,
@@ -21882,7 +21911,7 @@
    ],
    "stakes": [
     "Manchester United, 15th: in mid-table.",
-    "Chelsea, 8th: chasing the European places."
+    "Chelsea, 7th: chasing the European places."
    ],
    "rv": "",
    "fx": [
@@ -21901,10 +21930,10 @@
     },
     "a": {
      "n": "Chelsea",
-     "pos": 8,
-     "gp": 17,
-     "gf": 1.9,
-     "ga": 1.8,
+     "pos": 7,
+     "gp": 18,
+     "gf": 2.1,
+     "ga": 1.7,
      "ar": 2,
      "dr": 16,
      "vr": "3-1-4"
