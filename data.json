@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:05:42Z",
+ "updated": "2026-12-30T23:47:07Z",
  "sports": [
   {
    "key": "laliga",
@@ -5755,7 +5755,14 @@
     }
    ],
    "rating": 3,
-   "score": 6.3
+   "score": 6.3,
+   "ext": [
+    {
+     "src": "BBC iPlayer",
+     "url": "https://www.bbc.co.uk/iplayer/episode/m0036q9l",
+     "len": 420
+    }
+   ]
   },
   {
    "id": "epl-2026-12-30-crystal-palace",
@@ -5792,7 +5799,14 @@
     }
    ],
    "rating": 1,
-   "score": 2.3
+   "score": 2.3,
+   "ext": [
+    {
+     "src": "BBC iPlayer",
+     "url": "https://www.bbc.co.uk/iplayer/episode/m0036q9q",
+     "len": 660
+    }
+   ]
   },
   {
    "id": "epl-2026-12-30-fulham",
@@ -5829,7 +5843,14 @@
     }
    ],
    "rating": 3,
-   "score": 6.1
+   "score": 6.1,
+   "ext": [
+    {
+     "src": "BBC iPlayer",
+     "url": "https://www.bbc.co.uk/iplayer/episode/m0036q9y",
+     "len": 420
+    }
+   ]
   },
   {
    "id": "epl-2026-12-30-manchester-united",
@@ -5926,10 +5947,16 @@
      "no": [
       "US"
      ]
+    },
+    {
+     "id": "9hzZOpj72Ug",
+     "src": "NBC Sports",
+     "len": 886,
+     "pub": "2026-12-30T23:24:12Z",
+     "no": [
+      "GB"
+     ]
     }
-   ],
-   "tv": [
-    "Sky Sports"
    ],
    "big": 1,
    "rating": 5,
@@ -5958,13 +5985,26 @@
      "no": [
       "US"
      ]
+    },
+    {
+     "id": "BdJW3mrj7e0",
+     "src": "NBC Sports",
+     "len": 629,
+     "pub": "2026-12-30T23:10:49Z",
+     "no": [
+      "GB"
+     ]
     }
    ],
-   "tv": [
-    "Sky Sports"
-   ],
    "rating": 2,
-   "score": 4.1
+   "score": 4.1,
+   "ext": [
+    {
+     "src": "BBC iPlayer",
+     "url": "https://www.bbc.co.uk/iplayer/episode/m0036qcj",
+     "len": 480
+    }
+   ]
   },
   {
    "id": "epl-2027-01-01-leeds-united",
@@ -7720,11 +7760,11 @@
    "week": 17,
    "story": "Baltimore Ravens visit Paycor Stadium. Records before kick-off: Cincinnati Bengals 10-5 and Baltimore Ravens 5-9-1.",
    "vids": [],
+   "hype": 60,
    "tv": [
     "Sky Sports Main Event",
     "Sky Sports NFL"
-   ],
-   "hype": 60
+   ]
   },
   {
    "id": "epl-2027-01-16-coventry-city",
@@ -9901,10 +9941,10 @@
    "week": 17,
    "story": "Philadelphia Eagles visit Levi's Stadium. Records before kick-off: San Francisco 49ers 13-2 and Philadelphia Eagles 4-11.",
    "vids": [],
+   "hype": 41,
    "tv": [
     "Sky Sports NFL"
-   ],
-   "hype": 41
+   ]
   },
   {
    "id": "nfl-2027-01-04-green-bay-packers",
@@ -9920,11 +9960,11 @@
    "week": 17,
    "story": "Houston Texans visit Lambeau Field. Records before kick-off: Green Bay Packers 8-7 and Houston Texans 6-9.",
    "vids": [],
+   "hype": 47,
    "tv": [
     "Sky Sports Main Event",
     "Sky Sports NFL"
-   ],
-   "hype": 47
+   ]
   },
   {
    "id": "nba-2026-12-19-dallas-mavericks",
@@ -18846,12 +18886,12 @@
    "season": "2026-27",
    "story": "Minnesota Timberwolves visit Toyota Center (Houston).",
    "vids": [],
+   "hype": 96,
+   "big": 1,
    "tv": [
     "Sky Sports Main Event",
     "Sky Sports+"
-   ],
-   "hype": 96,
-   "big": 1
+   ]
   },
   {
    "id": "nba-2027-01-05-denver-nuggets",
@@ -18866,11 +18906,11 @@
    "season": "2026-27",
    "story": "Phoenix Suns visit Ball Arena.",
    "vids": [],
+   "hype": 65,
    "tv": [
     "Sky Sports Main Event",
     "Sky Sports+"
-   ],
-   "hype": 65
+   ]
   },
   {
    "id": "nba-2027-01-05-sacramento-kings",
@@ -19158,12 +19198,12 @@
    "season": "2026-27",
    "story": "Miami Heat visit Xfinity Mobile Arena.",
    "vids": [],
+   "hype": 99,
+   "big": 1,
    "tv": [
     "Sky Sports Main Event",
     "Sky Sports+"
-   ],
-   "hype": 99,
-   "big": 1
+   ]
   },
   {
    "id": "nba-2027-01-08-washington-wizards",
@@ -19284,10 +19324,10 @@
    "season": "2026-27",
    "story": "Denver Nuggets visit Rocket Arena.",
    "vids": [],
+   "hype": 9,
    "tv": [
     "Sky Sports+"
-   ],
-   "hype": 9
+   ]
   },
   {
    "id": "nba-2027-01-09-brooklyn-nets",
@@ -20764,21 +20804,49 @@
    "nba-2026-12-29-los-angeles-lakers": [
     8,
     "Gametime Highlights"
+   ],
+   "epl-2026-12-30-coventry-city": [
+    39,
+    "Sky Sports Premier League"
+   ],
+   "epl-2026-12-30-crystal-palace": [
+    45,
+    "Sky Sports Premier League"
+   ],
+   "epl-2026-12-30-fulham": [
+    35,
+    "Sky Sports Premier League"
+   ],
+   "epl-2026-12-30-manchester-united": [
+    25,
+    "Sky Sports Premier League"
+   ],
+   "epl-2026-12-30-newcastle-united": [
+    92,
+    "NBC Sports"
+   ],
+   "epl-2026-12-30-aston-villa": [
+    55,
+    "Sky Sports Premier League"
+   ],
+   "epl-2026-12-30-ipswich-town": [
+    29,
+    "Sky Sports Premier League"
    ]
   },
   "epl": {
-   "min": 29,
-   "p25": 23,
-   "p75": 37,
-   "n": 53,
+   "min": 30,
+   "p25": 24,
+   "p75": 38,
+   "n": 60,
    "src": {
     "Sky Sports Premier League": {
-     "min": 28,
-     "n": 51
+     "min": 29,
+     "n": 57
     },
     "NBC Sports": {
-     "min": 40,
-     "n": 2
+     "min": 48,
+     "n": 3
     }
    }
   },
