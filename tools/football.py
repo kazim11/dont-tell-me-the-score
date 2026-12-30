@@ -81,10 +81,11 @@ def build(fixtures, sport, start, end, skip_ucl_knockouts=True):
     return new
 
 
-def build_nba_upcoming(fixtures, days=3):
-    """Upcoming NBA games for the next few US Eastern days: teams, tip-off time and venue only. No records and no results."""
+def build_nba_upcoming(fixtures, days=None):
+    """Upcoming NBA games from today to the end of next Monday to Sunday week (US Eastern), so the next week that has not started can show folded: teams, tip-off time and venue only. No records and no results."""
     have = {f['id'] for f in fixtures}; new = []
     et = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=5)).date()
+    if days is None: days = (6 - et.weekday()) + 7  # to the Sunday of next week
     for n in range(days + 1):
         day = et + datetime.timedelta(days=n)
         try: evs = get(f"https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates={day:%Y%m%d}").get('events', [])
