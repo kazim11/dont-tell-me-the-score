@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:55:06Z",
+ "updated": "2026-12-30T23:00:53Z",
  "sports": [
   {
    "key": "laliga",
@@ -5743,6 +5743,15 @@
      "no": [
       "US"
      ]
+    },
+    {
+     "id": "QoyvYDgBMDI",
+     "src": "NBC Sports",
+     "len": 711,
+     "pub": "2026-12-30T22:58:26Z",
+     "no": [
+      "GB"
+     ]
     }
    ],
    "rating": 3,
@@ -5880,7 +5889,17 @@
    "week": 18,
    "num": 8,
    "story": "Nottingham Forest visit St. James' Park.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "45yLdjmMyCI",
+     "src": "NBC Sports",
+     "len": 688,
+     "pub": "2026-12-30T22:56:46Z",
+     "no": [
+      "GB"
+     ]
+    }
+   ],
    "rating": 3,
    "score": 7.1
   },
