@@ -99,5 +99,29 @@ def motd(old=None):
         e = x.get('end') or (x['expires'] if len(x['expires']) > 10 else x['expires'] + 'T23:59:59Z')
         t = datetime.datetime.fromisoformat(e.replace('Z', '+00:00'))
         return (t if t.tzinfo else t.replace(tzinfo=datetime.timezone.utc)) > now
-    keep = [{'url': x['url'], 'len': x['len'], 'date': x['date'], 'expires': x['expires'][:10], **({'live': True} if x.get('live') else {})} for x in out.values() if alive(x)]
+    keep = [{'url': x['url'], 'len': x['len'], 'date': x['date'], 'expires': x['expires'][:10], **({'live': True, **({'end': x['end']} if x.get('end') else {})} if x.get('live') else {})} for x in out.values() if alive(x)]
     return sorted(keep, key=lambda x: x['date'], reverse=True)
+
+
+SCHED = {'BBC One': 'p00fzl6p', 'BBC Two': 'p00fzl97'}  # BBC One London and BBC Two England schedule pages (BBC robots.txt allows /schedules)
+MOTD_SERIES = 'b007t9y1'
+
+def schedule(days=8):
+    """Upcoming first airings of Match of the Day as [{date, start, ch}], from the BBC's own schedule pages (read-only, public).
+    date = the programme's own date, start = UTC start time, ch = BBC One or BBC Two. Repeats are skipped (a first airing has the
+    programme's date equal to the UK date it starts on). Only times and the channel are kept, never titles or descriptions."""
+    from zoneinfo import ZoneInfo
+    uk = ZoneInfo('Europe/London'); today = datetime.date.today(); out = {}
+    for ch, sid in SCHED.items():
+        for n in range(days):
+            day = today + datetime.timedelta(days=n)
+            h = urllib.request.urlopen(urllib.request.Request(f'https://www.bbc.co.uk/schedules/{sid}/{day:%Y/%m/%d}', headers={'User-Agent': UA}), timeout=30).read().decode('utf8', 'ignore')
+            for m in re.finditer(r'<script type="application/ld\+json">(.*?)</script>', h, re.S):
+                try: g = json.loads(m.group(1)).get('@graph') or []
+                except ValueError: continue
+                for e in g:
+                    if (e.get('partOfSeries') or {}).get('identifier') != MOTD_SERIES: continue
+                    st = datetime.datetime.fromisoformat(e['publication']['startDate']).astimezone(datetime.timezone.utc)
+                    if e.get('name') != st.astimezone(uk).strftime('%d/%m/%Y'): continue
+                    out[(st.isoformat(), ch)] = {'date': st.astimezone(uk).strftime('%Y-%m-%d'), 'start': st.strftime('%Y-%m-%dT%H:%MZ'), 'ch': ch}
+    return sorted(out.values(), key=lambda x: x['start'])
