@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T00:09:56Z",
+ "updated": "2026-12-30T00:14:23Z",
  "sports": [
   {
    "key": "laliga",
@@ -5872,7 +5872,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 25
+   "hype": 28
   },
   {
    "id": "epl-2027-01-02-brighton-hove-albion",
@@ -5892,7 +5892,7 @@
    "tv": [
     "TNT Sports"
    ],
-   "hype": 59
+   "hype": 62
   },
   {
    "id": "epl-2027-01-02-arsenal",
@@ -5909,7 +5909,7 @@
    "num": 3,
    "story": "Ipswich Town visit Emirates Stadium.",
    "vids": [],
-   "hype": 46
+   "hype": 48
   },
   {
    "id": "epl-2027-01-02-brentford",
@@ -5926,7 +5926,7 @@
    "num": 4,
    "story": "Crystal Palace visit Gtech Community Stadium.",
    "vids": [],
-   "hype": 41
+   "hype": 44
   },
   {
    "id": "epl-2027-01-02-liverpool",
@@ -5943,7 +5943,7 @@
    "num": 5,
    "story": "Coventry City visit Anfield.",
    "vids": [],
-   "hype": 43
+   "hype": 45
   },
   {
    "id": "epl-2027-01-02-nottingham-forest",
@@ -5960,7 +5960,7 @@
    "num": 6,
    "story": "Fulham visit The City Ground.",
    "vids": [],
-   "hype": 6
+   "hype": 9
   },
   {
    "id": "epl-2027-01-02-sunderland",
@@ -5977,7 +5977,7 @@
    "num": 7,
    "story": "Hull City visit Stadium of Light.",
    "vids": [],
-   "hype": 11
+   "hype": 13
   },
   {
    "id": "epl-2027-01-02-afc-bournemouth",
@@ -5997,7 +5997,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 40
+   "hype": 43
   },
   {
    "id": "epl-2027-01-03-chelsea",
