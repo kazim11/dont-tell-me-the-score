@@ -297,6 +297,7 @@ footer p{margin:6px 0}footer .lg-note{font-size:12px;margin-top:14px}footer #lgT
  body.dock .m{grid-template-columns:minmax(0,1fr)}
  body.dock .m .t{grid-row:1}body.dock .m .meta{grid-row:2}body.dock .m .acts{grid-row:3;grid-column:1;margin-top:12px;flex-wrap:wrap}body.dock .m .story{grid-row:4}
  #pinfo .story{max-width:none;margin:14px 0 22px}
+
  #pinfo .pfoot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding-top:18px}
  #pinfo .upn{background:none;border:0;color:var(--mute);font:500 13px "Space Mono",ui-monospace,Menlo,monospace;cursor:pointer;padding:8px 0;text-align:right}
  #pinfo .upn b{color:var(--ink);font-weight:600}#pinfo .upn:hover b{color:var(--gold)}
@@ -980,6 +981,12 @@ main:focus{outline:none}
 .mdtag.nx{border-color:var(--line);color:var(--mute)}
 .mdh .mdl{display:flex;align-items:center;gap:10px;min-width:0}
 @media(max-width:470px){.mdh .mdl{gap:6px}.mdtag{font-size:9px;padding:2px 6px;letter-spacing:.08em}}
+body.pin #pl.rep #pinfo{display:block;max-height:60vh;overflow-y:auto;padding:0 16px}
+#pl.rep #stage,#pl.rep #box,#pl.rep #cover,#pl.rep #adnote,#pl.rep #sndPill,#pl.rep #snd,#pl.rep #abTip,#pl.rep #pc,#pl.rep #src,#pl.rep #keys,#pl.rep #abNote{display:none!important}
+.rpt{padding:22px 4px 28px;max-width:60ch}.rpt .kick{display:block;font-size:10px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+.rpt h3{font:600 11px/1.2 "Space Grotesk",system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);margin:20px 0 8px}
+.rpt ul{list-style:none;margin:0;padding:0}.rpt li{font:400 17px/1.5 "Space Grotesk",system-ui,sans-serif;color:var(--ink);padding:8px 0 8px 14px;border-left:2px solid var(--brass);margin-bottom:8px}
+.rpt .rpn{font-size:12px;color:var(--faint);margin-top:22px}
 </style>
 <script>/* Animations: Auto follows the device's reduce motion setting; "on" plays them anyway (switch in the footer) */
 window.animOn=(()=>{try{return localStorage.getItem('sfh-anim')==='on'}catch(e){return false}})();
@@ -1015,7 +1022,7 @@ if(window.animOn)document.querySelectorAll('style').forEach(t=>{t.textContent=t.
 </div>
 <footer>
 <details><summary>Animations</summary><p><label class="sw"><input type="checkbox" id="animOn" role="switch">Always play animations</label></p><p id="animNote"></p></details>
-<details id="chg"><summary>Version <span id="ver">1.49.5</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.50.0</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 <details><summary>Legal notice</summary><p>Don't Tell Me the Score is an independent, unofficial, personal project. It is not affiliated with, endorsed by or sponsored by any league, club, broadcaster, ESPN or YouTube.</p><p>All league and team names, crests, logos and other trade marks, including the league logos shown on the home page, menu and league pages, belong to their owners and appear only to identify leagues and teams. Fixture information comes from third party sources and may be wrong or out of date. Highlight videos are embedded from YouTube, where they stay the property of the channels that published them, and are shown under YouTube's own terms.</p><p>The app is provided as it is, with no promise that it is accurate, complete or always available, and no liability for any loss from using it. This notice is general information, not legal advice.</p></details>
@@ -1040,7 +1047,7 @@ if(window.animOn)document.querySelectorAll('style').forEach(t=>{t.textContent=t.
 {
 const $=i=>document.getElementById(i);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let sports=[],fx=[],motd=[],motdN=[],pv={},teams={},updated=null,loaded=false,nowId=null,pendPlay=null;
+let sports=[],fx=[],motd=[],motdN=[],pv={},rp={},teams={},updated=null,loaded=false,nowId=null,pendPlay=null;
 const LS=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem(k)||'null');localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}};
 /* Region (Kazim 25 Dec): which country's highlight sources you get. Guessed from the browser's language and time zone only (no IP lookup, nothing sent anywhere); the flag button lets you pick. A video's no:[country codes] lists where it cannot be watched (from the YouTube API); no list = viewable everywhere. */
 const REGS={uk:{cc:'GB',name:'United Kingdom',flag:'f-gb'},us:{cc:'US',name:'United States',flag:'f-us'}};
@@ -1268,11 +1275,12 @@ const inkAll=()=>{  /* read every colour first, then write the classes, so the b
 new MutationObserver(inkAll).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
 async function paintTiles(){let dirty=false;for(const t of document.querySelectorAll('.tl[data-hc]')){const n=t.dataset.hc;if(!n)continue;const sp=t.dataset.id.split('-')[0];if(teamCol[n]===undefined){const u=teams[sp]?.[n];teamCol[n]=u?await domCol(u):'';dirty=true}const c=teamCol[n];if(c){const m=muteC(c);t.style.setProperty('--h',m);t.classList.toggle('lt',lumOf(m)>.18)}}if(dirty)LS('sfh-tc',teamCol);inkAll()}
 const holes=v=>{let h='';for(let k=0;k<10;k++){const p=Math.max(0,Math.min(1,v-k));h+=`<i${p>=1?' class="on"':p>0?' class="pt"':''}></i>`}return`<span class="tl-hl" aria-hidden="true">${h}</span>`};
+const RPI='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 4h12M6 9h12M6 14h8M6 19h6"/></svg>';
 function tile(f){const w=watched.has(f.id),p=played(f),sp=sports.find(x=>x.key===f.sport),nb=f.sport==='nba'||f.sport==='nfl',c=muteC(nb?(NBAC[f.home]||'#1d428a'):(teamCol[f.home]||sp?.colour||'#4a4238')),lt=lumOf(c)>.18;
  const r=opts.showR&&f.rating?Math.max(1,Math.min(5,f.rating|0)):0,sc=r&&Number.isFinite(f.score)?Math.max(0,Math.min(10,f.score)).toFixed(1):'';
  const F1=f.sport==='f1',rt=r?`<div class="tl-rt"><span class="tl-wl">Watch score</span><span class="tl-sc">${sc?`<b>${sc}</b>`:''}<i aria-hidden="true">${RE[r-1]}</i></span><span class="tl-vd">${RL[r-1]}</span>${sc?holes(+sc):''}</div>`:opts.showR?`<div class="tl-rt"><span class="tl-wl">Watch score</span><span class="tl-sc"><b class="tbc">TBC</b></span></div>`:'';
  const tick=false?`<button class="tick tl-chk" data-t="${esc(f.id)}" aria-pressed="${w}" aria-label="${w?'Watched. Press to undo':'Mark as watched'}" title="${w?'Watched. Click to undo':'Mark as watched'}"><i class="box">${ICON.tick}</i></button>`:'';
- const play=f.vid?`<button class="tl-pb" data-play="${esc(f.id)}" aria-label="Watch ${esc(vt(f))}">${TLPLAY}</button>`:isExt(f)?`<button class="tl-pb" data-play="${esc(f.id)}" aria-label="Watch ${esc(vt(f))}">${TLPLAY}</button>`:f.ext?.length?`<a class="tl-pb tl-ext" data-yt="1" href="${esc(f.ext[0].url)}" target="_blank" rel="noopener" aria-label="Open ${esc(vt(f))} on ${esc(f.ext[0].src)} (opens in a new tab)" title="Open on ${esc(f.ext[0].src)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>`:'';
+ const play=f.vid?`<button class="tl-pb" data-play="${esc(f.id)}" aria-label="Watch ${esc(vt(f))}">${TLPLAY}</button>`:isExt(f)?`<button class="tl-pb" data-play="${esc(f.id)}" aria-label="Watch ${esc(vt(f))}">${TLPLAY}</button>`:rp[f.id]&&notYet(f)?`<button class="tl-pb tl-rp" data-rpt="${esc(f.id)}" aria-label="Pre-game report: ${esc(vt(f))}" title="Pre-game report">${RPI}</button>`:f.ext?.length?`<a class="tl-pb tl-ext" data-yt="1" href="${esc(f.ext[0].url)}" target="_blank" rel="noopener" aria-label="Open ${esc(vt(f))} on ${esc(f.ext[0].src)} (opens in a new tab)" title="Open on ${esc(f.ext[0].src)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>`:'';
  return`<article data-id="${esc(f.id)}" data-pill="${pillOf(f)}" class="tl rv${w?' w':''}${notYet(f)?' up':''}${soonF(f)?' soon':''}${liveNow(f)?' lvn':''}${nowId===f.id?' now':''}${lt?' lt':''}${nb?'':' fbl'}" data-hc="${nb?'':esc(f.home)}" style="--h:${c}"><div class="tl-up"><div class="tl-top"><span class="tl-cr">${F1?`<span class="tlc f1s" aria-hidden="true">${/^[a-z]{2}$/.test(f.cc||'')?`<img src="logos/flags/${f.cc}.svg" alt="" width="30" height="30" loading="lazy" decoding="async">`:''}</span>`:tlCrest(f.sport,vs(f)[0])+tlCrest(f.sport,vs(f)[1])}</span>${tick}</div><div class="tl-nm" aria-label="${esc(vt(f))}">${bigTag(f)}${F1?`<b>${esc(f.away)}</b><b>${esc(f.home)}</b>`:`<b>${esc(nb?nbaTeam(vs(f)[0]):vs(f)[0])}</b><b>v ${esc(nb?nbaTeam(vs(f)[1]):vs(f)[1])}</b>`}</div>${play}</div><div class="tl-perf" aria-hidden="true"></div><div class="tl-stub">${newPill(f)}${rt}<div class="tl-when">${F1?`<span class="tl-dt2">${esc(shortDay(f.date))}</span>`:''}${F1?whenTile(f).replace(' UK',''):whenTile(f)}</div>${hltBox(f)}</div></article>`}
 const LBL={epl:'Matchweek',laliga:'Matchday',ucl:'Matchday',nfl:'Week'};  /* Formula 1: the round is the group, each session is a card */
 function top3(){ /* three best-rated played games with a video from the last 30 days (NBA) */
@@ -1394,7 +1402,7 @@ async function load(){try{const r=await fetch('data.json',{cache:'no-cache'});co
   for(const f of all){if(f.state==='done'||f.state==='postponed'||played(f))continue;const t=f.ko?Date.parse(f.ko):Date.parse(f.date);if(!nx[f.sport]||t<nx[f.sport].t)nx[f.sport]={t,k:key(f)}}
   const hasDone=new Set(all.filter(f=>f.state==='done').map(f=>f.sport+key(f))),nx2={};  /* the first matchday with no played game yet is always loaded too, so it can sit above a matchday still being played */
   for(const f of all){if(f.state!=='pre'||hasDone.has(f.sport+key(f)))continue;const t=f.ko?Date.parse(f.ko):Date.parse(f.date);if(!nx2[f.sport]||t<nx2[f.sport].t)nx2[f.sport]={t,k:key(f)}}
-  fx=all.filter(f=>f.state==='done'||(f.ko?Date.parse(f.ko)<=lim:f.date<=dl)||(nx[f.sport]&&nx[f.sport].k===key(f))||(nx2[f.sport]&&nx2[f.sport].k===key(f))||(f.sport==='nba'&&f.state==='pre'&&nbaWk(ukDate(f))<=nbaWk(new Date(Date.now()-5*36e5).toISOString().slice(0,10))+1));}regionApply();updated=d.updated||null;hlStat=d.hl||{};motd=Array.isArray(d.motd)?d.motd.filter(m=>m&&!(m.live&&m.end&&Date.parse(m.end)<Date.now())&&/^https:\/\/www\.bbc\.co\.uk\//.test(m.url||'')&&m.date):[];motdN=Array.isArray(d.motd_next)?d.motd_next.filter(m=>m&&(m.ch==='BBC One'||m.ch==='BBC Two')&&/^\d{4}-\d\d-\d\dT\d\d:\d\dZ$/.test(m.start||'')&&m.date):[];teams=d.teams||{};pv=d.preview||{};loaded=true;render()}
+  fx=all.filter(f=>f.state==='done'||(f.ko?Date.parse(f.ko)<=lim:f.date<=dl)||(nx[f.sport]&&nx[f.sport].k===key(f))||(nx2[f.sport]&&nx2[f.sport].k===key(f))||(f.sport==='nba'&&f.state==='pre'&&nbaWk(ukDate(f))<=nbaWk(new Date(Date.now()-5*36e5).toISOString().slice(0,10))+1));}regionApply();updated=d.updated||null;hlStat=d.hl||{};motd=Array.isArray(d.motd)?d.motd.filter(m=>m&&!(m.live&&m.end&&Date.parse(m.end)<Date.now())&&/^https:\/\/www\.bbc\.co\.uk\//.test(m.url||'')&&m.date):[];motdN=Array.isArray(d.motd_next)?d.motd_next.filter(m=>m&&(m.ch==='BBC One'||m.ch==='BBC Two')&&/^\d{4}-\d\d-\d\dT\d\d:\d\dZ$/.test(m.start||'')&&m.date):[];teams=d.teams||{};pv=d.preview||{};rp=d.report||{};loaded=true;render()}
  catch(e){if(!loaded)$('sub').textContent='Could not load fixtures. Try reloading.'}}
 const pos={};let lastR=location.hash;addEventListener('scroll',()=>{pos[lastR]=scrollY},{passive:true});
 /* each league is its own space: switching closes and stops the video pane, clears team filters and search, and starts at the top */
@@ -1434,6 +1442,7 @@ $('showR').addEventListener('change',()=>{opts.showR=$('showR').checked;saveOpts
 $('out').addEventListener('change',e=>{if(e.target.matches('[data-r]')){opts.showR=e.target.checked;$('showR').checked=opts.showR;saveOpts();render()}});
 $('out').addEventListener('click',e=>{const fb=e.target.closest('[data-fold]')||(e.target.closest('a,button,input,select,label')?null:e.target.closest('.gh,.dayh')?.querySelector('[data-fold]'));if(fb){setFold(fb.dataset.fold,fb.getAttribute('aria-expanded')==='true');return}
  const c=e.target.closest('[data-md]');if(c){setFold(route()+':w'+c.dataset.md,false);document.getElementById('md-'+c.dataset.md)?.scrollIntoView({behavior:reduceMotion()?'auto':'smooth',block:'start'});return}
+ const rb=e.target.closest('[data-rpt]');if(rb){openReport(rb.dataset.rpt);return}
  const p=e.target.closest('[data-play]');if(p){const g=!route()&&p.closest('.hb,.sa-strip')&&fx.find(f=>f.id===p.dataset.play);
   if(g&&sports.some(x=>x.key===g.sport)){pendPlay=g.id;location.hash='#'+g.sport;return} /* a Spotlight on the home page opens the league page with the game playing, as if clicked there */
   openPlayer(p.dataset.play);return}
@@ -1616,7 +1625,14 @@ $('lgBtn').addEventListener('click',e=>{e.stopPropagation();m(!document.body.cla
 document.addEventListener('click',e=>{if(document.body.classList.contains('menu')&&!e.target.closest('#tabs'))m(false)});
 $('tabs').addEventListener('click',e=>{if(e.target.closest('a'))m(false)});
 addEventListener('hashchange',()=>m(false));addEventListener('keydown',e=>{if(e.key==='Escape')m(false)})}
-function closeP(){try{player?.stopVideo()}catch(e){}$('pl').classList.remove('on','isp');document.body.style.overflow='';document.body.classList.remove('dock','pin');plh();nowId=null;markNow();segs();cover(true,'Tap to play')}
+function openReport(id){const f=fx.find(x=>x.id===id),r=rp[id];if(!f||!r)return;try{player?.stopVideo()}catch(e){}cur=null;
+ const pl=$('pl'),[h,a]=vs(f),spn=sports.find(x=>x.key===f.sport),tk=document.querySelector(`.tl[data-id="${CSS.escape(id)}"] .tl-up`);
+ pl.style.setProperty('--h',tk?getComputedStyle(tk).backgroundColor:(spn?.colour||'#4a4a4e'));pl.style.setProperty('--lc',spn?brandC(spn):'var(--gold)');
+ const pt=$('plT');pt.textContent='';const k=document.createElement('small');k.textContent=[spn?.short||spn?.name,'Pre-game report',tlWhen(f)].filter(Boolean).join(' · ');pt.append(k,vt(f));
+ const li=x=>`<li>${esc(x)}</li>`;
+ $('pinfo').innerHTML=`<div class="rpt"><span class="kick">${esc(lg(f.sport).big)}${f.ko?' · '+esc(ukClock(f.ko))+' UK':''}${f.tv?.length?' · '+esc(f.tv[0]):''}</span><h3>Why it matters</h3><ul>${r.why.map(li).join('')}</ul>${r.stakes.length?`<h3>What is at stake</h3><ul>${r.stakes.map(li).join('')}</ul>`:''}<p class="rpn">Based on league positions before kick-off. No form, results or scores are shown, so nothing is given away.</p></div>`;
+ pl.classList.add('on','rep');nowId=null;dockSet();markNow();segs();sizeBox();$('close').focus?.()}
+function closeP(){try{player?.stopVideo()}catch(e){}$('pl').classList.remove('on','isp','rep');document.body.style.overflow='';document.body.classList.remove('dock','pin');plh();nowId=null;markNow();segs();cover(true,'Tap to play')}
 $('close').addEventListener('click',closeP);
 // Keyboard: works wherever focus is in the page. Focus is pulled back out of YouTube's frame after a click on it,
 // so the same keys behave the same either way.

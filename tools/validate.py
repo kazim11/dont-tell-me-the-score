@@ -2,7 +2,7 @@
 import sys, json, re
 old, new = (json.load(open(p)) for p in sys.argv[1:3])
 bad = []
-if set(old) - set(new) - {'preview'} or set(new) - set(old) - {'motd', 'motd_next', 'hl', 'preview'}: bad.append('top-level keys changed')
+if set(old) - set(new) - {'preview', 'report'} or set(new) - set(old) - {'motd', 'motd_next', 'hl', 'preview', 'report'}: bad.append('top-level keys changed')
 for x in new.get('motd', []):
     if not ({'url', 'len', 'date', 'expires'} <= set(x) <= {'url', 'len', 'date', 'expires', 'live', 'end'}) or not x['url'].startswith('https://www.bbc.co.uk/iplayer/episode/'): bad.append('bad Match of the Day entry')
 for x in new.get('motd_next', []):
@@ -14,6 +14,12 @@ else:
     for k, v in pv.items():
         if not re.fullmatch(r'[a-z0-9]+:\d+', k) or not isinstance(v, list) or not 1 <= len(v) <= 4 or any(not isinstance(x, str) or len(x) > 140 for x in v): bad.append('bad preview entry')
         elif any(PV.search(x) for x in v): bad.append('result wording in a preview')
+rp = new.get('report', {})
+if not isinstance(rp, dict): bad.append('bad report')
+else:
+    for k, v in rp.items():
+        if k not in {f['id'] for f in new['fixtures']} or set(v) != {'why', 'stakes', 'rv'} or not all(isinstance(x, str) and len(x) < 160 for x in v['why'] + v['stakes'] + [v['rv']]) or len(v['why']) > 3 or len(v['stakes']) > 2: bad.append('bad report entry')
+        elif any(PV.search(x) or re.search(r'\d+-\d+', x) for x in v['why'] + v['stakes'] + [v['rv']]): bad.append('result wording in a report')
 keys = set().union(*[set(f) for f in old['fixtures']]) | {'ext', 'big', 'tv', 'hype'}
 oldf = {f['id']: f for f in old['fixtures']}; newf = {f['id']: f for f in new['fixtures']}
 if any(oldf[i]['state'] != 'pre' for i in set(oldf) - set(newf)): bad.append('a played game was removed')  # moved or cancelled upcoming games may go

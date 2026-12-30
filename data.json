@@ -20705,5 +20705,302 @@
    "start": "2027-01-06T22:40Z",
    "ch": "BBC One"
   }
- ]
+ ],
+ "report": {
+  "ucl-2027-01-20-manchester-united": {
+   "why": [
+    "One of the most anticipated games of the matchday.",
+    "Live on TNT Sports."
+   ],
+   "stakes": [
+    "Manchester United, 20th: in the play-off places.",
+    "Bayern Munich, 18th: in the play-off places."
+   ],
+   "rv": ""
+  },
+  "epl-2026-12-30-aston-villa": {
+   "why": [
+    "One of the most anticipated games of the matchday.",
+    "Live on Sky Sports."
+   ],
+   "stakes": [
+    "Aston Villa, 6th: chasing the European places.",
+    "Liverpool, 5th: chasing the European places."
+   ],
+   "rv": ""
+  },
+  "epl-2027-01-03-chelsea": {
+   "why": [
+    "Live on Sky Sports."
+   ],
+   "stakes": [
+    "Chelsea, 8th: chasing the European places.",
+    "Newcastle United, 9th: in mid-table."
+   ],
+   "rv": ""
+  },
+  "epl-2027-01-06-leeds-united": {
+   "why": [
+    "Two sides in the top five.",
+    "One of the most anticipated games of the matchday.",
+    "Live on Sky Sports."
+   ],
+   "stakes": [
+    "Leeds United, 4th: on the edge of the Champions League places.",
+    "Manchester City, 2nd: in the title race."
+   ],
+   "rv": ""
+  },
+  "laliga-2027-01-02-espanyol": {
+   "why": [
+    "It is the Barcelona derby.",
+    "One of the most anticipated games of the matchday."
+   ],
+   "stakes": [
+    "Espanyol, 10th: in mid-table.",
+    "Barcelona, 1st: top of the table."
+   ],
+   "rv": "the Barcelona derby"
+  },
+  "epl-2027-01-16-aston-villa": {
+   "why": [
+    "Live on Sky Sports."
+   ],
+   "stakes": [
+    "Aston Villa, 6th: chasing the European places.",
+    "Manchester United, 17th: in a relegation battle."
+   ],
+   "rv": ""
+  },
+  "epl-2027-01-23-brighton-hove-albion": {
+   "why": [
+    "Two sides in the top five.",
+    "One of the most anticipated games of the matchday.",
+    "Live on TNT Sports."
+   ],
+   "stakes": [
+    "Brighton & Hove Albion, 3rd: in the title race.",
+    "Manchester City, 2nd: in the title race."
+   ],
+   "rv": ""
+  },
+  "epl-2027-01-31-manchester-city": {
+   "why": [
+    "Two sides in the top five.",
+    "One of the most anticipated games of the matchday.",
+    "Live on Sky Sports."
+   ],
+   "stakes": [
+    "Manchester City, 2nd: in the title race.",
+    "Arsenal, 1st: top of the table."
+   ],
+   "rv": ""
+  },
+  "epl-2027-02-06-manchester-united": {
+   "why": [
+    "One of the most anticipated games of the matchday.",
+    "Live on Sky Sports."
+   ],
+   "stakes": [
+    "Manchester United, 17th: in a relegation battle.",
+    "Chelsea, 8th: chasing the European places."
+   ],
+   "rv": ""
+  },
+  "epl-2027-02-10-newcastle-united": {
+   "why": [
+    "Live on TNT Sports."
+   ],
+   "stakes": [
+    "Newcastle United, 9th: in mid-table.",
+    "Chelsea, 8th: chasing the European places."
+   ],
+   "rv": ""
+  },
+  "laliga-2027-01-10-alaves": {
+   "why": [
+    "One of the most anticipated games of the matchday."
+   ],
+   "stakes": [
+    "Alavés, 9th: in mid-table.",
+    "Real Sociedad, 8th: chasing the European places."
+   ],
+   "rv": ""
+  },
+  "laliga-2027-01-17-barcelona": {
+   "why": [
+    "Marked as a big game by the numbers, before kick-off."
+   ],
+   "stakes": [
+    "Barcelona, 1st: top of the table.",
+    "Elche, 19th: in a relegation battle."
+   ],
+   "rv": ""
+  },
+  "laliga-2027-01-24-real-madrid": {
+   "why": [
+    "Two sides in the top five.",
+    "One of the most anticipated games of the matchday."
+   ],
+   "stakes": [
+    "Real Madrid, 2nd: in the title race.",
+    "Real Betis, 4th: on the edge of the Champions League places."
+   ],
+   "rv": ""
+  },
+  "laliga-2027-01-31-rayo-vallecano": {
+   "why": [
+    "It is a Madrid derby.",
+    "One of the most anticipated games of the matchday."
+   ],
+   "stakes": [
+    "Rayo Vallecano, 11th: in mid-table.",
+    "Real Madrid, 2nd: in the title race."
+   ],
+   "rv": "a Madrid derby"
+  },
+  "laliga-2027-02-07-real-betis": {
+   "why": [
+    "It is the Seville derby.",
+    "Two sides in the top five.",
+    "One of the most anticipated games of the matchday."
+   ],
+   "stakes": [
+    "Real Betis, 4th: on the edge of the Champions League places.",
+    "Sevilla, 5th: chasing the European places."
+   ],
+   "rv": "the Seville derby"
+  },
+  "laliga-2027-02-14-villarreal": {
+   "why": [
+    "One of the most anticipated games of the matchday."
+   ],
+   "stakes": [
+    "Villarreal, 7th: chasing the European places.",
+    "Barcelona, 1st: top of the table."
+   ],
+   "rv": ""
+  },
+  "ucl-2027-01-27-barcelona": {
+   "why": [
+    "Two sides in the top eight.",
+    "One of the most anticipated games of the matchday.",
+    "Live on TNT Sports."
+   ],
+   "stakes": [
+    "Barcelona, 2nd: among the top eight, who skip the play-offs.",
+    "Como, 4th: among the top eight, who skip the play-offs."
+   ],
+   "rv": ""
+  },
+  "nfl-2027-01-03-carolina-panthers": {
+   "why": [
+    "One of the most anticipated games of the matchday."
+   ],
+   "stakes": [
+    "Seattle Seahawks, 7th seed: in a playoff spot.",
+    "Carolina Panthers, 3rd seed: in a playoff spot."
+   ],
+   "rv": ""
+  },
+  "nfl-2027-01-03-chicago-bears": {
+   "why": [
+    "One of the most anticipated games of the matchday."
+   ],
+   "stakes": [
+    "Detroit Lions, 5th seed: in a playoff spot.",
+    "Chicago Bears, 2nd seed: in a playoff spot."
+   ],
+   "rv": ""
+  },
+  "nfl-2027-01-10-buffalo-bills": {
+   "why": [
+    "Marked as a big game by the numbers, before kick-off."
+   ],
+   "stakes": [
+    "New York Jets, 9th seed: outside the playoff places.",
+    "Buffalo Bills, 1st seed: in a playoff spot."
+   ],
+   "rv": ""
+  },
+  "epl-2027-02-09-manchester-united": {
+   "why": [
+    "Live on TNT Sports."
+   ],
+   "stakes": [
+    "Manchester United, 17th: in a relegation battle.",
+    "Brighton & Hove Albion, 3rd: in the title race."
+   ],
+   "rv": ""
+  },
+  "epl-2027-02-20-leeds-united": {
+   "why": [
+    "Marked as a big game by the numbers, before kick-off."
+   ],
+   "stakes": [
+    "Leeds United, 4th: on the edge of the Champions League places.",
+    "Aston Villa, 6th: chasing the European places."
+   ],
+   "rv": ""
+  },
+  "laliga-2027-02-21-sevilla": {
+   "why": [
+    "Two sides in the top five.",
+    "One of the most anticipated games of the matchday."
+   ],
+   "stakes": [
+    "Sevilla, 5th: chasing the European places.",
+    "Real Madrid, 2nd: in the title race."
+   ],
+   "rv": ""
+  },
+  "nfl-2027-01-16-tbd": {
+   "why": [
+    "Marked as a big game by the numbers, before kick-off."
+   ],
+   "stakes": [],
+   "rv": ""
+  },
+  "nba-2026-12-31-minnesota-timberwolves": {
+   "why": [
+    "One of the most anticipated games of the matchday."
+   ],
+   "stakes": [
+    "Denver Nuggets, 7th seed: in the play-in places.",
+    "Minnesota Timberwolves, 4th seed: in a top-six playoff spot."
+   ],
+   "rv": ""
+  },
+  "nba-2027-01-01-houston-rockets": {
+   "why": [
+    "One of the most anticipated games of the matchday."
+   ],
+   "stakes": [
+    "Dallas Mavericks, 5th seed: in a top-six playoff spot.",
+    "Houston Rockets, 3rd seed: in a top-six playoff spot."
+   ],
+   "rv": ""
+  },
+  "epl-2027-02-28-manchester-united": {
+   "why": [
+    "One of the most anticipated games of the matchday.",
+    "Live on Sky Sports."
+   ],
+   "stakes": [
+    "Manchester United, 17th: in a relegation battle.",
+    "Arsenal, 1st: top of the table."
+   ],
+   "rv": ""
+  },
+  "laliga-2027-02-28-athletic-club": {
+   "why": [
+    "One of the most anticipated games of the matchday."
+   ],
+   "stakes": [
+    "Athletic Club, 6th: chasing the European places.",
+    "Barcelona, 1st: top of the table."
+   ],
+   "rv": ""
+  }
+ }
 }
