@@ -134,7 +134,8 @@ def main():
         if f["id"] in HY: f["hype"] = HY[f["id"]]
         elif f["state"] != "pre" or f.get("vid"): f.pop("hype", None)
         if f["id"] in big: f["big"] = 1
-        elif f["state"] != "pre" or f.get("vid") or day(f["date"]) < today - datetime.timedelta(days=1): f.pop("big", None)
+        elif f["state"] != "pre" or f.get("vid"): pass  # a played game keeps the mark it had before kick-off (Kazim, 30 Dec)
+        elif day(f["date"]) < today - datetime.timedelta(days=1): f.pop("big", None)
         elif f["sport"] in cand and f["id"] in {x["id"] for x in cand[f["sport"]]} and f["sport"] in counts: f.pop("big", None)
     json.dump(data, open(path, "w"), ensure_ascii=False, indent=1)
     print("big game marks (games considered, marked):", counts)
