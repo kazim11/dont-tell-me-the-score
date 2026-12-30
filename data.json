@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T04:22:44Z",
+ "updated": "2026-12-30T04:26:57Z",
  "sports": [
   {
    "key": "laliga",
@@ -17328,10 +17328,17 @@
    "away": "Milwaukee Bucks",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "PZtRVg9dQNM",
    "season": "2026-27",
    "story": "Milwaukee Bucks visit Oklahoma City Thunder. Records before tip-off: Oklahoma City Thunder 18-14 and Milwaukee Bucks 5-28. Head-to-head: Second meeting of the season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "PZtRVg9dQNM",
+     "src": "Gametime Highlights",
+     "len": 592,
+     "pub": "2026-12-30T04:25:26Z"
+    }
+   ],
    "rating": 2,
    "score": 4.2
   },
