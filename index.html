@@ -877,6 +877,14 @@ body.dock .m .hlt{grid-row:5}
 .sa .fire{background:#fffdf8;flex:none;white-space:nowrap;font-size:11px;padding:5px 8px;gap:4px}.sa .fire .sc{font-size:12px}.sa .fire.r5{color:#1d6785}.sa .fire.r4{color:#a8402c}.sa .fire.r3{color:#94702a}.sa .fire.r2{color:#5d6d38}.sa .fire.r1{color:#7d7262}
 .sa-pb{position:static;flex:none;width:44px;height:44px}.sa-soon{flex:none;font:700 10px "Space Mono",ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:#fff}
 }
+/* v1.49 next big match card under the league Spotlight: outlined and quiet, gold accent, so it reads as a different thing from the filled Spotlight */
+.nxb{display:grid;gap:8px;margin:12px 0 4px;padding:14px 16px 15px;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:14px;background:transparent}
+.nx-eb{display:inline-flex;align-items:center;gap:6px;font:700 10.5px "Space Mono",ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}.nx-eb b{font-size:12px}
+.nx-row{display:flex;align-items:center;gap:12px;min-width:0}.nx-cr{display:flex;gap:6px;flex:none}.nx-cr .tlc{width:34px;height:34px}.nx-cr .tlc img{width:100%;height:100%}
+.nx-nm{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 8px;font-size:17px;min-width:0}.nx-nm b{font-weight:600;overflow-wrap:anywhere}.nx-nm em{font:italic 500 15px "Newsreader",Georgia,serif;color:var(--mute)}
+.nx-wh{font-size:12px;letter-spacing:.04em;color:var(--mute)}
+@media(min-width:600px){.nxb{margin-top:14px;padding:16px 22px 17px}.nx-nm{font-size:20px}.nx-cr .tlc{width:38px;height:38px}}
+:root[data-theme=light] .nx-eb{color:#7a5a1a}
 /* v1.32 league page banner: the same strip as the home cards, larger */
 .lb{display:block;margin:18px 0 4px;border-radius:16px;overflow:hidden;background:var(--c);box-shadow:0 10px 26px rgba(0,0,0,.24)}
 .lb .sa-strip{display:grid;gap:12px;padding:16px 16px 18px;border-top:0;background:rgba(0,0,0,.28);color:#fff}
@@ -1007,7 +1015,7 @@ if(window.animOn)document.querySelectorAll('style').forEach(t=>{t.textContent=t.
 </div>
 <footer>
 <details><summary>Animations</summary><p><label class="sw"><input type="checkbox" id="animOn" role="switch">Always play animations</label></p><p id="animNote"></p></details>
-<details id="chg"><summary>Version <span id="ver">1.48.9</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.49.0</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 <details><summary>Legal notice</summary><p>Don't Tell Me the Score is an independent, unofficial, personal project. It is not affiliated with, endorsed by or sponsored by any league, club, broadcaster, ESPN or YouTube.</p><p>All league and team names, crests, logos and other trade marks, including the league logos shown on the home page, menu and league pages, belong to their owners and appear only to identify leagues and teams. Fixture information comes from third party sources and may be wrong or out of date. Highlight videos are embedded from YouTube, where they stay the property of the channels that published them, and are shown under YouTube's own terms.</p><p>The app is provided as it is, with no promise that it is accurate, complete or always available, and no liability for any loss from using it. This notice is general information, not legal advice.</p></details>
@@ -1206,9 +1214,14 @@ const spotGo=f=>{const[h,a]=vs(f),nm=esc(h)+' v '+esc(a);
  if(f.ext?.length)return`<a class="tl-pb sa-pb tl-ext" data-yt="1" href="${esc(f.ext[0].url)}" target="_blank" rel="noopener" aria-label="Open ${nm} on ${esc(f.ext[0].src)} (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>`;
  return`<span class="sa-soon">Highlights soon</span>`};
 const spotStrip=f=>{const F=f.sport==='f1',[h,a]=F?[f.home,f.away]:vs(f);return`<div class="sa-strip"><span class="sa-eb">Spotlight</span><div class="sa-row"><span class="sa-cr">${F?F1flag(f,'tlc'):tlCrest(f.sport,h)+tlCrest(f.sport,a)}</span><span class="sa-nm"><b>${esc(h)}</b><em${F?' class="f1sep"':''}>${F?'·':'v'}</em><b>${esc(a)}</b></span>${rating(f)}${spotGo(f)}</div></div>`};
-function leagueBanner(k){ /* same strip as the home league cards, shown above the games on a league page. Desktop only (CSS), needs Ratings on */
- const o=$('out');o.querySelector('.lb')?.remove();if(!opts.showR||$('q').value.trim()||(opts.teams[k]||[]).length)return;
- const f=leagueSpot(k);if(!f)return;const s=sports.find(x=>x.key===k),g=o.querySelector('.grp'),h=`<div class="lb" style="--c:${esc(brandC(s))}">${spotStrip(f)}</div>`;
+function nextBig(k){ /* the next big game coming up: the earliest one marked big, otherwise the highest hype in the next 14 days. Prediction only, never a result */
+ const t=Date.now(),c=fx.filter(f=>f.sport===k&&f.state==='pre'&&!f.vid&&!played(f)&&!liveNow(f)&&f.ko&&Date.parse(f.ko)>t);if(!c.length)return null;
+ const b=c.filter(f=>f.big===1).sort((x,y)=>x.ko.localeCompare(y.ko))[0];if(b)return b;
+ return c.filter(f=>Date.parse(f.ko)-t<=12096e5&&hypeOf(f)>0).sort((x,y)=>hypeOf(y)-hypeOf(x)||x.ko.localeCompare(y.ko))[0]||null}
+const nextCard=f=>{const F=f.sport==='f1',[h,a]=F?[f.home,f.away]:vs(f);return`<div class="nxb" role="note" aria-label="Next big match"><span class="nx-eb"><b aria-hidden="true">⚡</b>Next ${esc(lg(f.sport).big)}</span><div class="nx-row"><span class="nx-cr">${F?F1flag(f,'tlc'):tlCrest(f.sport,h)+tlCrest(f.sport,a)}</span><span class="nx-nm"><b>${esc(h)}</b><em>${F?'·':'v'}</em><b>${esc(a)}</b></span></div><span class="nx-wh">${esc(tlWhen(f))} · ${esc(ukClock(f.ko))} UK</span></div>`};
+function leagueBanner(k){ /* same strip as the home league cards, shown above the games on a league page, with the next big match under it. Needs Ratings on */
+ const o=$('out');o.querySelectorAll('.lb,.nxb').forEach(e=>e.remove());if(!opts.showR||$('q').value.trim()||(opts.teams[k]||[]).length)return;
+ const f=leagueSpot(k),n=nextBig(k);if(!f&&!n)return;const s=sports.find(x=>x.key===k),g=o.querySelector('.grp'),h=(f?`<div class="lb" style="--c:${esc(brandC(s))}">${spotStrip(f)}</div>`:'')+(n?nextCard(n):'');
  g?g.insertAdjacentHTML('beforebegin',h):o.insertAdjacentHTML('afterbegin',h)}
 function home(){
  /* home: a menu of leagues, available now and coming soon. Counts only say how many highlights are waiting, never anything about a result. On desktop each league card carries its own Spotlight strip */
