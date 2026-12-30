@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T04:18:03Z",
+ "updated": "2026-12-30T04:22:44Z",
  "sports": [
   {
    "key": "laliga",
@@ -17305,10 +17305,17 @@
    "away": "San Antonio Spurs",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "8Z62Fdy1Zng",
    "season": "2026-27",
    "story": "San Antonio Spurs visit Memphis Grizzlies. Records before tip-off: Memphis Grizzlies 22-12 and San Antonio Spurs 28-7. Head-to-head: Second meeting of the season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "8Z62Fdy1Zng",
+     "src": "Gametime Highlights",
+     "len": 596,
+     "pub": "2026-12-30T04:19:55Z"
+    }
+   ],
    "rating": 2,
    "score": 5.7
   },
