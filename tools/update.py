@@ -2,7 +2,7 @@
 never titles, teams, scores or results.  Usage: python3 -I tools/update.py data.json
 Steps: 1 mark finished or postponed games, 2 add new NBA games, 3 link highlight videos (14-day window, no
 fallback), 4 re-rate. Needs env YOUTUBE_API_KEY."""
-import sys, os, re, json, subprocess, datetime, unicodedata, urllib.request
+import sys, time, os, re, json, subprocess, datetime, unicodedata, urllib.request
 FAST = '--fast' in sys.argv
 LITE = '--lite' in sys.argv  # test-branch pushes: cheap run (newest uploads only, no second-source search)
 SPORTS = next((a.split('=', 1)[1] for a in sys.argv if a.startswith('--sports=')), None)  # fast lane: only these leagues are due  # fast lane: only flips, new NBA games at night, videos (newest 50 uploads), ratings if a game finished
@@ -21,7 +21,10 @@ def slug(t):
     return re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFKD", t['displayName']).encode("ascii", "ignore").decode().lower()).strip("-")
 
 def run(*cmd, quiet=False):
-    r = subprocess.run([sys.executable, '-I', *cmd], capture_output=True, text=True, cwd=here)
+    for attempt in range(3):  # a dropped connection or a one-off API error is retried twice before the step counts as failed
+        r = subprocess.run([sys.executable, '-I', *cmd], capture_output=True, text=True, cwd=here)
+        if r.returncode in (0, 3) or attempt == 2: break
+        time.sleep(30 * (attempt + 1))
     if r.returncode == 3 and ('collect_api' in cmd[0] or 'hl_delay' in cmd[0] or 'regions' in cmd[0]):  # every YouTube key is out of quota: skip the video step, keep the rest
         print('YouTube quota used up: video step skipped until 08:00 UK'); return ''
     if r.returncode:  # only the last line of the error is shown (error type, never data)
