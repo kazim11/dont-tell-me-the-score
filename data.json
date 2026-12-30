@@ -17491,7 +17491,7 @@
    "season": "2026-27",
    "story": "New Orleans Pelicans visit Little Caesars Arena.",
    "vids": [],
-   "hype": 8
+   "hype": 9
   },
   {
    "id": "nba-2026-12-30-toronto-raptors",
@@ -17506,7 +17506,7 @@
    "season": "2026-27",
    "story": "Washington Wizards visit Scotiabank Arena.",
    "vids": [],
-   "hype": 8
+   "hype": 9
   },
   {
    "id": "nba-2026-12-30-chicago-bulls",
@@ -17521,7 +17521,7 @@
    "season": "2026-27",
    "story": "Boston Celtics visit United Center.",
    "vids": [],
-   "hype": 57
+   "hype": 54
   },
   {
    "id": "nba-2026-12-30-phoenix-suns",
@@ -17536,7 +17536,7 @@
    "season": "2026-27",
    "story": "Philadelphia 76ers visit Mortgage Matchup Center.",
    "vids": [],
-   "hype": 54
+   "hype": 52
   },
   {
    "id": "nba-2026-12-30-utah-jazz",
@@ -17551,7 +17551,7 @@
    "season": "2026-27",
    "story": "New York Knicks visit Delta Center.",
    "vids": [],
-   "hype": 22
+   "hype": 23
   },
   {
    "id": "nba-2026-12-30-golden-state-warriors",
@@ -17566,7 +17566,7 @@
    "season": "2026-27",
    "story": "Houston Rockets visit Chase Center.",
    "vids": [],
-   "hype": 44
+   "hype": 43
   },
   {
    "id": "epl-2027-02-26-fulham",
@@ -17617,7 +17617,7 @@
    "season": "2026-27",
    "story": "San Antonio Spurs visit Spectrum Center.",
    "vids": [],
-   "hype": 31
+   "hype": 32
   },
   {
    "id": "nba-2026-12-31-atlanta-hawks",
@@ -17632,7 +17632,7 @@
    "season": "2026-27",
    "story": "Milwaukee Bucks visit State Farm Arena.",
    "vids": [],
-   "hype": 8
+   "hype": 9
   },
   {
    "id": "nba-2026-12-31-cleveland-cavaliers",
@@ -17647,7 +17647,7 @@
    "season": "2026-27",
    "story": "LA Clippers visit Rocket Arena.",
    "vids": [],
-   "hype": 8
+   "hype": 9
   },
   {
    "id": "nba-2026-12-31-indiana-pacers",
@@ -17662,7 +17662,7 @@
    "season": "2026-27",
    "story": "Orlando Magic visit Gainbridge Fieldhouse.",
    "vids": [],
-   "hype": 8
+   "hype": 9
   },
   {
    "id": "nba-2026-12-31-minnesota-timberwolves",
@@ -17677,7 +17677,7 @@
    "season": "2026-27",
    "story": "Denver Nuggets visit Target Center.",
    "vids": [],
-   "hype": 78,
+   "hype": 74,
    "big": 1
   },
   {
@@ -17693,7 +17693,7 @@
    "season": "2026-27",
    "story": "Brooklyn Nets visit Golden 1 Center.",
    "vids": [],
-   "hype": 8
+   "hype": 9
   },
   {
    "id": "nba-2026-12-31-new-orleans-pelicans",
@@ -17708,7 +17708,7 @@
    "season": "2026-27",
    "story": "Los Angeles Lakers visit Smoothie King Center.",
    "vids": [],
-   "hype": 44
+   "hype": 43
   },
   {
    "id": "nba-2026-12-31-oklahoma-city-thunder",
@@ -17723,7 +17723,8 @@
    "season": "2026-27",
    "story": "Miami Heat visit Paycom Center.",
    "vids": [],
-   "hype": 64
+   "hype": 60,
+   "big": 1
   },
   {
    "id": "nba-2026-12-31-phoenix-suns",
@@ -17738,7 +17739,7 @@
    "season": "2026-27",
    "story": "New York Knicks visit Mortgage Matchup Center.",
    "vids": [],
-   "hype": 44
+   "hype": 43
   },
   {
    "id": "epl-2027-02-27-hull-city",
@@ -17878,7 +17879,7 @@
    "season": "2026-27",
    "story": "San Antonio Spurs visit Capital One Arena.",
    "vids": [],
-   "hype": 31
+   "hype": 32
   },
   {
    "id": "nba-2027-01-01-detroit-pistons",
@@ -17893,7 +17894,7 @@
    "season": "2026-27",
    "story": "Orlando Magic visit Little Caesars Arena.",
    "vids": [],
-   "hype": 31
+   "hype": 32
   },
   {
    "id": "nba-2027-01-01-toronto-raptors",
@@ -17908,7 +17909,7 @@
    "season": "2026-27",
    "story": "LA Clippers visit Scotiabank Arena.",
    "vids": [],
-   "hype": 8
+   "hype": 9
   },
   {
    "id": "nba-2027-01-01-milwaukee-bucks",
@@ -17923,7 +17924,7 @@
    "season": "2026-27",
    "story": "Philadelphia 76ers visit Fiserv Forum.",
    "vids": [],
-   "hype": 31
+   "hype": 32
   },
   {
    "id": "nba-2027-01-01-houston-rockets",
@@ -17938,7 +17939,7 @@
    "season": "2026-27",
    "story": "Dallas Mavericks visit Toyota Center (Houston).",
    "vids": [],
-   "hype": 82,
+   "hype": 79,
    "big": 1
   },
   {
@@ -17954,7 +17955,7 @@
    "season": "2026-27",
    "story": "Boston Celtics visit Delta Center.",
    "vids": [],
-   "hype": 44
+   "hype": 43
   },
   {
    "id": "laliga-2027-01-15-levante",
@@ -18283,7 +18284,7 @@
    "season": "2026-27",
    "story": "Cleveland Cavaliers visit Spectrum Center.",
    "vids": [],
-   "hype": 8,
+   "hype": 9,
    "tv": [
     "Sky Sports"
    ]
@@ -18301,7 +18302,7 @@
    "season": "2026-27",
    "story": "New York Knicks visit Ball Arena.",
    "vids": [],
-   "hype": 44
+   "hype": 43
   },
   {
    "id": "nba-2027-01-02-indiana-pacers",
@@ -18316,7 +18317,7 @@
    "season": "2026-27",
    "story": "Minnesota Timberwolves visit Gainbridge Fieldhouse.",
    "vids": [],
-   "hype": 31
+   "hype": 32
   },
   {
    "id": "nba-2027-01-02-new-orleans-pelicans",
@@ -18331,7 +18332,7 @@
    "season": "2026-27",
    "story": "Miami Heat visit Smoothie King Center.",
    "vids": [],
-   "hype": 44
+   "hype": 43
   },
   {
    "id": "nba-2027-01-02-atlanta-hawks",
@@ -18346,7 +18347,7 @@
    "season": "2026-27",
    "story": "Dallas Mavericks visit State Farm Arena.",
    "vids": [],
-   "hype": 54
+   "hype": 52
   },
   {
    "id": "nba-2027-01-02-chicago-bulls",
@@ -18361,7 +18362,7 @@
    "season": "2026-27",
    "story": "Los Angeles Lakers visit United Center.",
    "vids": [],
-   "hype": 57
+   "hype": 54
   },
   {
    "id": "nba-2027-01-02-oklahoma-city-thunder",
@@ -18376,7 +18377,7 @@
    "season": "2026-27",
    "story": "Utah Jazz visit Paycom Center.",
    "vids": [],
-   "hype": 8
+   "hype": 9
   },
   {
    "id": "nba-2027-01-02-golden-state-warriors",
@@ -18391,7 +18392,7 @@
    "season": "2026-27",
    "story": "Brooklyn Nets visit Chase Center.",
    "vids": [],
-   "hype": 22
+   "hype": 23
   },
   {
    "id": "nba-2027-01-02-phoenix-suns",
@@ -18406,7 +18407,7 @@
    "season": "2026-27",
    "story": "Sacramento Kings visit Mortgage Matchup Center.",
    "vids": [],
-   "hype": 8
+   "hype": 9
   },
   {
    "id": "nba-2027-01-02-portland-trail-blazers",
@@ -18421,7 +18422,8 @@
    "season": "2026-27",
    "story": "Boston Celtics visit Moda Center.",
    "vids": [],
-   "hype": 64
+   "hype": 60,
+   "big": 1
   },
   {
    "id": "nba-2027-01-03-denver-nuggets",
@@ -18435,7 +18437,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "Detroit Pistons visit Ball Arena.",
-   "vids": []
+   "vids": [],
+   "hype": 32
   },
   {
    "id": "nba-2027-01-03-milwaukee-bucks",
@@ -18449,7 +18452,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "Charlotte Hornets visit Fiserv Forum.",
-   "vids": []
+   "vids": [],
+   "hype": 9
   },
   {
    "id": "nba-2027-01-03-orlando-magic",
@@ -18463,7 +18467,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "Memphis Grizzlies visit Kia Center.",
-   "vids": []
+   "vids": [],
+   "hype": 52
   },
   {
    "id": "nba-2027-01-03-toronto-raptors",
@@ -18477,7 +18482,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "Los Angeles Lakers visit Scotiabank Arena.",
-   "vids": []
+   "vids": [],
+   "hype": 43
   },
   {
    "id": "nba-2027-01-03-washington-wizards",
@@ -18491,7 +18497,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "LA Clippers visit Capital One Arena.",
-   "vids": []
+   "vids": [],
+   "hype": 9
   },
   {
    "id": "nba-2027-01-03-houston-rockets",
@@ -18505,7 +18512,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "Cleveland Cavaliers visit Toyota Center (Houston).",
-   "vids": []
+   "vids": [],
+   "hype": 32
   },
   {
    "id": "nba-2027-01-03-minnesota-timberwolves",
@@ -18519,7 +18527,9 @@
    "vid": "",
    "season": "2026-27",
    "story": "San Antonio Spurs visit Target Center.",
-   "vids": []
+   "vids": [],
+   "hype": 79,
+   "big": 1
   },
   {
    "id": "nba-2027-01-03-oklahoma-city-thunder",
@@ -18533,7 +18543,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "Sacramento Kings visit Paycom Center.",
-   "vids": []
+   "vids": [],
+   "hype": 9
   },
   {
    "id": "nba-2027-01-04-indiana-pacers",
@@ -18547,7 +18558,9 @@
    "vid": "",
    "season": "2026-27",
    "story": "Chicago Bulls visit Gainbridge Fieldhouse.",
-   "vids": []
+   "vids": [],
+   "hype": 60,
+   "big": 1
   },
   {
    "id": "nba-2027-01-04-philadelphia-76ers",
@@ -18561,7 +18574,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "Atlanta Hawks visit Xfinity Mobile Arena.",
-   "vids": []
+   "vids": [],
+   "hype": 52
   },
   {
    "id": "nba-2027-01-04-new-orleans-pelicans",
@@ -18575,7 +18589,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "Dallas Mavericks visit Smoothie King Center.",
-   "vids": []
+   "vids": [],
+   "hype": 32
   },
   {
    "id": "nba-2027-01-04-phoenix-suns",
@@ -18589,7 +18604,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "Boston Celtics visit Mortgage Matchup Center.",
-   "vids": []
+   "vids": [],
+   "hype": 60
   },
   {
    "id": "nba-2027-01-04-utah-jazz",
@@ -18603,7 +18619,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "Brooklyn Nets visit Delta Center.",
-   "vids": []
+   "vids": [],
+   "hype": 9
   },
   {
    "id": "nba-2027-01-04-portland-trail-blazers",
@@ -18617,7 +18634,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "New York Knicks visit Moda Center.",
-   "vids": []
+   "vids": [],
+   "hype": 43
   },
   {
    "id": "nba-2027-01-05-charlotte-hornets",
@@ -18631,7 +18649,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "Atlanta Hawks visit Spectrum Center.",
-   "vids": []
+   "vids": [],
+   "hype": 9
   },
   {
    "id": "nba-2027-01-05-cleveland-cavaliers",
@@ -18645,7 +18664,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "Toronto Raptors visit Rocket Arena.",
-   "vids": []
+   "vids": [],
+   "hype": 9
   },
   {
    "id": "nba-2027-01-05-orlando-magic",
@@ -18659,7 +18679,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "LA Clippers visit Kia Center.",
-   "vids": []
+   "vids": [],
+   "hype": 9
   },
   {
    "id": "nba-2027-01-05-washington-wizards",
@@ -18673,7 +18694,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "Los Angeles Lakers visit Capital One Arena.",
-   "vids": []
+   "vids": [],
+   "hype": 43
   },
   {
    "id": "nba-2027-01-05-miami-heat",
@@ -18687,7 +18709,9 @@
    "vid": "",
    "season": "2026-27",
    "story": "Memphis Grizzlies visit Kaseya Center.",
-   "vids": []
+   "vids": [],
+   "hype": 85,
+   "big": 1
   },
   {
    "id": "nba-2027-01-05-chicago-bulls",
@@ -18701,7 +18725,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "Milwaukee Bucks visit United Center.",
-   "vids": []
+   "vids": [],
+   "hype": 23
   },
   {
    "id": "nba-2027-01-05-houston-rockets",
@@ -18715,7 +18740,9 @@
    "vid": "",
    "season": "2026-27",
    "story": "Minnesota Timberwolves visit Toyota Center (Houston).",
-   "vids": []
+   "vids": [],
+   "hype": 96,
+   "big": 1
   },
   {
    "id": "nba-2027-01-05-denver-nuggets",
@@ -18729,7 +18756,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "Phoenix Suns visit Ball Arena.",
-   "vids": []
+   "vids": [],
+   "hype": 65
   },
   {
    "id": "nba-2027-01-05-sacramento-kings",
@@ -18743,7 +18771,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "Detroit Pistons visit Golden 1 Center.",
-   "vids": []
+   "vids": [],
+   "hype": 9
   },
   {
    "id": "nba-2027-01-06-brooklyn-nets",
@@ -18757,7 +18786,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "Utah Jazz visit Barclays Center.",
-   "vids": []
+   "vids": [],
+   "hype": 9
   },
   {
    "id": "nba-2027-01-06-philadelphia-76ers",
@@ -18771,7 +18801,9 @@
    "vid": "",
    "season": "2026-27",
    "story": "Oklahoma City Thunder visit Xfinity Mobile Arena.",
-   "vids": []
+   "vids": [],
+   "hype": 74,
+   "big": 1
   },
   {
    "id": "nba-2027-01-06-new-orleans-pelicans",
@@ -18785,7 +18817,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "Portland Trail Blazers visit Smoothie King Center.",
-   "vids": []
+   "vids": [],
+   "hype": 9
   },
   {
    "id": "nba-2027-01-06-san-antonio-spurs",
@@ -18799,7 +18832,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "Indiana Pacers visit Frost Bank Center.",
-   "vids": []
+   "vids": [],
+   "hype": 32
   },
   {
    "id": "nba-2027-01-06-golden-state-warriors",
@@ -18813,7 +18847,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "New York Knicks visit Chase Center.",
-   "vids": []
+   "vids": [],
+   "hype": 66
   },
   {
    "id": "nba-2027-01-07-atlanta-hawks",
@@ -18827,7 +18862,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "Indiana Pacers visit State Farm Arena.",
-   "vids": []
+   "vids": [],
+   "hype": 9
   },
   {
    "id": "nba-2027-01-07-charlotte-hornets",
@@ -18841,7 +18877,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "Denver Nuggets visit Spectrum Center.",
-   "vids": []
+   "vids": [],
+   "hype": 9
   },
   {
    "id": "nba-2027-01-07-orlando-magic",
@@ -18855,7 +18892,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "Cleveland Cavaliers visit Kia Center.",
-   "vids": []
+   "vids": [],
+   "hype": 9
   },
   {
    "id": "nba-2027-01-07-washington-wizards",
@@ -18869,7 +18907,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "Oklahoma City Thunder visit Capital One Arena.",
-   "vids": []
+   "vids": [],
+   "hype": 9
   },
   {
    "id": "nba-2027-01-07-brooklyn-nets",
@@ -18883,7 +18922,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "Miami Heat visit Barclays Center.",
-   "vids": []
+   "vids": [],
+   "hype": 43
   },
   {
    "id": "nba-2027-01-07-toronto-raptors",
@@ -18897,7 +18937,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "Minnesota Timberwolves visit Scotiabank Arena.",
-   "vids": []
+   "vids": [],
+   "hype": 65
   },
   {
    "id": "nba-2027-01-07-dallas-mavericks",
@@ -18911,7 +18952,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "Portland Trail Blazers visit American Airlines Center.",
-   "vids": []
+   "vids": [],
+   "hype": 52
   },
   {
    "id": "nba-2027-01-07-milwaukee-bucks",
@@ -18925,7 +18967,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "LA Clippers visit Fiserv Forum.",
-   "vids": []
+   "vids": [],
+   "hype": 9
   },
   {
    "id": "nba-2027-01-07-houston-rockets",
@@ -18939,7 +18982,9 @@
    "vid": "",
    "season": "2026-27",
    "story": "Memphis Grizzlies visit Toyota Center (Houston).",
-   "vids": []
+   "vids": [],
+   "hype": 79,
+   "big": 1
   },
   {
    "id": "nba-2027-01-07-golden-state-warriors",
@@ -18953,7 +18998,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "Detroit Pistons visit Chase Center.",
-   "vids": []
+   "vids": [],
+   "hype": 23
   },
   {
    "id": "nba-2027-01-07-los-angeles-lakers",
@@ -18967,7 +19013,9 @@
    "vid": "",
    "season": "2026-27",
    "story": "Boston Celtics visit crypto.com Arena.",
-   "vids": []
+   "vids": [],
+   "hype": 99,
+   "big": 1
   },
   {
    "id": "nba-2027-01-07-sacramento-kings",
@@ -18981,7 +19029,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "Chicago Bulls visit Golden 1 Center.",
-   "vids": []
+   "vids": [],
+   "hype": 23
   },
   {
    "id": "nba-2027-01-08-philadelphia-76ers",
@@ -18995,7 +19044,9 @@
    "vid": "",
    "season": "2026-27",
    "story": "Miami Heat visit Xfinity Mobile Arena.",
-   "vids": []
+   "vids": [],
+   "hype": 99,
+   "big": 1
   },
   {
    "id": "nba-2027-01-08-washington-wizards",
@@ -19009,7 +19060,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "Minnesota Timberwolves visit Capital One Arena.",
-   "vids": []
+   "vids": [],
+   "hype": 32
   },
   {
    "id": "nba-2027-01-08-toronto-raptors",
@@ -19023,7 +19075,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "Utah Jazz visit Scotiabank Arena.",
-   "vids": []
+   "vids": [],
+   "hype": 9
   },
   {
    "id": "nba-2027-01-08-new-orleans-pelicans",
@@ -19037,7 +19090,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "Orlando Magic visit Smoothie King Center.",
-   "vids": []
+   "vids": [],
+   "hype": 9
   },
   {
    "id": "nba-2027-01-08-san-antonio-spurs",
@@ -19051,7 +19105,9 @@
    "vid": "",
    "season": "2026-27",
    "story": "Memphis Grizzlies visit Frost Bank Center.",
-   "vids": []
+   "vids": [],
+   "hype": 79,
+   "big": 1
   },
   {
    "id": "nba-2027-01-08-dallas-mavericks",
@@ -19065,7 +19121,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "Phoenix Suns visit American Airlines Center.",
-   "vids": []
+   "vids": [],
+   "hype": 74
   },
   {
    "id": "nba-2027-01-08-los-angeles-lakers",
@@ -19079,7 +19136,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "Detroit Pistons visit crypto.com Arena.",
-   "vids": []
+   "vids": [],
+   "hype": 60
   },
   {
    "id": "nba-2027-01-08-sacramento-kings",
@@ -19093,7 +19151,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "New York Knicks visit Golden 1 Center.",
-   "vids": []
+   "vids": [],
+   "hype": 23
   },
   {
    "id": "nba-2027-01-09-cleveland-cavaliers",
@@ -19107,7 +19166,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "Denver Nuggets visit Rocket Arena.",
-   "vids": []
+   "vids": [],
+   "hype": 9
   },
   {
    "id": "nba-2027-01-09-brooklyn-nets",
@@ -19121,7 +19181,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "Houston Rockets visit Barclays Center.",
-   "vids": []
+   "vids": [],
+   "hype": 32
   },
   {
    "id": "nba-2027-01-09-indiana-pacers",
@@ -19135,7 +19196,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "Milwaukee Bucks visit Gainbridge Fieldhouse.",
-   "vids": []
+   "vids": [],
+   "hype": 9
   },
   {
    "id": "nba-2027-01-09-golden-state-warriors",
@@ -19149,7 +19211,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "Chicago Bulls visit Chase Center.",
-   "vids": []
+   "vids": [],
+   "hype": 36
   },
   {
    "id": "nba-2027-01-09-portland-trail-blazers",
@@ -19163,7 +19226,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "Charlotte Hornets visit Moda Center.",
-   "vids": []
+   "vids": [],
+   "hype": 9
   },
   {
    "id": "nba-2027-01-09-la-clippers",
@@ -19177,7 +19241,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "Boston Celtics visit Intuit Dome.",
-   "vids": []
+   "vids": [],
+   "hype": 43
   },
   {
    "id": "nba-2027-01-10-atlanta-hawks",
@@ -19191,7 +19256,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "San Antonio Spurs visit State Farm Arena.",
-   "vids": []
+   "vids": [],
+   "hype": 52
   },
   {
    "id": "nba-2027-01-10-detroit-pistons",
@@ -19205,7 +19271,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "Utah Jazz visit Little Caesars Arena.",
-   "vids": []
+   "vids": [],
+   "hype": 9
   },
   {
    "id": "nba-2027-01-10-miami-heat",
@@ -19219,7 +19286,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "New Orleans Pelicans visit Kaseya Center.",
-   "vids": []
+   "vids": [],
+   "hype": 43
   },
   {
    "id": "nba-2027-01-10-orlando-magic",
@@ -19233,7 +19301,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "Oklahoma City Thunder visit Kia Center.",
-   "vids": []
+   "vids": [],
+   "hype": 32
   },
   {
    "id": "nba-2027-01-10-toronto-raptors",
@@ -19247,7 +19316,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "Philadelphia 76ers visit Scotiabank Arena.",
-   "vids": []
+   "vids": [],
+   "hype": 32
   },
   {
    "id": "nba-2027-01-10-memphis-grizzlies",
@@ -19261,7 +19331,9 @@
    "vid": "",
    "season": "2026-27",
    "story": "Dallas Mavericks visit FedExForum.",
-   "vids": []
+   "vids": [],
+   "hype": 79,
+   "big": 1
   },
   {
    "id": "nba-2027-01-10-phoenix-suns",
@@ -19275,7 +19347,9 @@
    "vid": "",
    "season": "2026-27",
    "story": "Chicago Bulls visit Mortgage Matchup Center.",
-   "vids": []
+   "vids": [],
+   "hype": 23,
+   "big": 1
   },
   {
    "id": "nba-2027-01-10-sacramento-kings",
@@ -19289,7 +19363,8 @@
    "vid": "",
    "season": "2026-27",
    "story": "Charlotte Hornets visit Golden 1 Center.",
-   "vids": []
+   "vids": [],
+   "hype": 9
   }
  ],
  "teams": {

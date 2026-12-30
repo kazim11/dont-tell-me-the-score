@@ -26,6 +26,13 @@ def form_ppg(c):
 
 def day(s): return datetime.date.fromisoformat(s)
 
+def grp(f):
+    """The matchday a game belongs to: its week number, for the NBA its UK game day (the day bar on the page), else the Monday to Sunday week."""
+    if f["sport"] == "nba" and f.get("ko"):
+        from zoneinfo import ZoneInfo
+        return datetime.datetime.fromisoformat(f["ko"].replace("Z", "+00:00")).astimezone(ZoneInfo("Europe/London")).date().isoformat()
+    return f.get("week") or day(f["date"]).isocalendar()[:2]
+
 def candidates(data, today):
     end = today + datetime.timedelta(days=WINDOW_DAYS)
     out = {}
@@ -66,7 +73,7 @@ def pick(rows):
     for h, f, _ in H: HY[f["id"]] = round(h)
     near = [x for x in H if day(x[1]["date"]) <= datetime.date.today() + datetime.timedelta(days=SHARE_DAYS)]
     n = max(1, round(len(near) * SHARE)); per = {}; out = set()
-    wk = lambda f: f.get("week") or (lambda d: d.isocalendar()[:2])(day(f["date"]))  # no matchweek (NBA): the Monday to Sunday week
+    wk = grp
     for h, f, stakes in near:
         if len(out) >= n: break
         if stakes < MIN_STAKES: continue
@@ -108,7 +115,7 @@ def nfl_rows(fx):
 def ensure_each(data, cand, big):
     """Every matchday (NFL week, NBA week, football matchday) that has not started gets at least one big game,
     even if the table or scoreboard lookup failed. Picks the highest hype, else the earliest game."""
-    wk = lambda f: f.get("week") or day(f["date"]).isocalendar()[:2]
+    wk = grp
     started = {(f["sport"], wk(f)) for f in data["fixtures"] if f["state"] != "pre" or f.get("vid")}
     groups = {}
     for sport, fx in cand.items():
