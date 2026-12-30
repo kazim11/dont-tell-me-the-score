@@ -2,7 +2,7 @@
 import sys, json, re
 old, new = (json.load(open(p)) for p in sys.argv[1:3])
 bad = []
-if set(old) - set(new) - {'preview'} or set(new) - set(old) - {'motd', 'motd_next', 'hl', 'preview'}: bad.append('top-level keys changed')
+if set(old) - set(new) - {'preview', 'report'} or set(new) - set(old) - {'motd', 'motd_next', 'hl', 'preview', 'report'}: bad.append('top-level keys changed')
 for x in new.get('motd', []):
     if not ({'url', 'len', 'date', 'expires'} <= set(x) <= {'url', 'len', 'date', 'expires', 'live', 'end'}) or not x['url'].startswith('https://www.bbc.co.uk/iplayer/episode/'): bad.append('bad Match of the Day entry')
 for x in new.get('motd_next', []):
@@ -14,8 +14,20 @@ else:
     for k, v in pv.items():
         if not re.fullmatch(r'[a-z0-9]+:\d+', k) or not isinstance(v, list) or not 1 <= len(v) <= 4 or any(not isinstance(x, str) or len(x) > 140 for x in v): bad.append('bad preview entry')
         elif any(PV.search(x) for x in v): bad.append('result wording in a preview')
-keys = set().union(*[set(f) for f in old['fixtures']]) | {'ext', 'big', 'tv', 'hype'}
 oldf = {f['id']: f for f in old['fixtures']}; newf = {f['id']: f for f in new['fixtures']}
+rp = new.get('report', {})
+SIDE = {'n', 'pos', 'gp', 'gf', 'ga', 'ar', 'dr', 'vr'}
+def okrow(x): return isinstance(x, dict) and set(x) == {'r', 'o', 's', 'v', 'd'} and x['r'] in 'WDL' and x['v'] in 'HA' and re.fullmatch(r'\d{1,3}-\d{1,3}', str(x['s'])) and re.fullmatch(r'\d{4}-\d\d-\d\d', str(x['d'])) and isinstance(x['o'], str) and len(x['o']) < 40
+if not isinstance(rp, dict): bad.append('bad report')
+else:
+    ids = {f['id'] for f in new['fixtures']}
+    for k, v in rp.items():
+        txt = v.get('why', []) + v.get('stakes', []) + v.get('fx', []) + [v.get('rv', '')] if isinstance(v, dict) else []
+        if k not in ids or not isinstance(v, dict) or not {'why', 'stakes', 'rv'} <= set(v) <= {'why', 'stakes', 'rv', 'fx', 'st', 'fm'} or not all(isinstance(x, str) and len(x) < 160 for x in txt) or len(v['why']) > 3 or len(v['stakes']) > 2: bad.append('bad report entry')
+        elif any(PV.search(x) or re.search(r'\d+-\d+', x) for x in txt): bad.append('result wording in a report')
+        elif 'st' in v and (set(v['st']) != {'h', 'a', 'n'} or any(set(v['st'][z]) != SIDE or not re.fullmatch(r'\d+-\d+(-\d+)?|', str(v['st'][z]['vr'])) for z in 'ha')): bad.append('bad report stats')
+        elif 'fm' in v and (set(v['fm']) != {'h', 'a', 'm'} or not all(okrow(x) and x['d'] < newf[k]['ko'][:10] for z in v['fm'] for x in v['fm'][z])): bad.append('bad report form')  # form rows must be games played before this one
+keys = set().union(*[set(f) for f in old['fixtures']]) | {'ext', 'big', 'tv', 'hype'}
 if any(oldf[i]['state'] != 'pre' for i in set(oldf) - set(newf)): bad.append('a played game was removed')  # moved or cancelled upcoming games may go
 if old.get('sports') != new.get('sports') or old.get('teams') != new.get('teams'): bad.append('sports or teams changed')
 WORDS = re.compile(r"\b(won|win|wins|winner|beat|beats|defeat|defeated|lost|loss|comeback|thriller|upset|final score|scored|goal)\b", re.I)

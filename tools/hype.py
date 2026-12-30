@@ -26,6 +26,13 @@ def form_ppg(c):
 
 def day(s): return datetime.date.fromisoformat(s)
 
+def grp(f):
+    """The matchday a game belongs to: its week number, for the NBA its UK game day (the day bar on the page), else the Monday to Sunday week."""
+    if f["sport"] == "nba" and f.get("ko"):
+        from zoneinfo import ZoneInfo
+        return datetime.datetime.fromisoformat(f["ko"].replace("Z", "+00:00")).astimezone(ZoneInfo("Europe/London")).date().isoformat()
+    return f.get("week") or day(f["date"]).isocalendar()[:2]
+
 def candidates(data, today):
     end = today + datetime.timedelta(days=WINDOW_DAYS)
     out = {}
@@ -66,7 +73,7 @@ def pick(rows):
     for h, f, _ in H: HY[f["id"]] = round(h)
     near = [x for x in H if day(x[1]["date"]) <= datetime.date.today() + datetime.timedelta(days=SHARE_DAYS)]
     n = max(1, round(len(near) * SHARE)); per = {}; out = set()
-    wk = lambda f: f.get("week") or (lambda d: d.isocalendar()[:2])(day(f["date"]))  # no matchweek (NBA): the Monday to Sunday week
+    wk = grp
     for h, f, stakes in near:
         if len(out) >= n: break
         if stakes < MIN_STAKES: continue
@@ -89,23 +96,64 @@ def stakes_only(sport, fx):
                 if f: rows.append((f, S.nba_score(ev, stakes_only=True)[0], 0, 0))
     return rows
 
+def nfl_rows(fx):
+    """NFL: stakes from the records printed in the story (taken before kick-off) and the TV slot. No network."""
+    import re
+    rows = []
+    for f in fx:
+        r = [int(a) / max(int(a) + int(b), 1) for a, b in re.findall(r"(\d+)-(\d+)(?:-\d+)?", f.get("story", ""))][:2]
+        st = 0
+        if len(r) == 2:
+            if min(r) >= .6: st += 50
+            elif max(r) >= .6: st += 15
+            if (f.get("week") or 0) >= 12 and min(r) >= .5: st += 15
+        if (f.get("week") or 0) > 18: st += 50
+        if any("Main Event" in t or "Prime" in t for t in f.get("tv", [])): st += 20
+        rows.append((f, min(st, 100), 0, 0))
+    return rows
+
+def ensure_each(data, cand, big):
+    """Every matchday (NFL week, NBA week, football matchday) that has not started gets at least one big game,
+    even if the table or scoreboard lookup failed. Picks the highest hype, else the earliest game."""
+    wk = grp
+    started = {(f["sport"], wk(f)) for f in data["fixtures"] if f["state"] != "pre" or f.get("vid")}
+    groups = {}
+    for sport, fx in cand.items():
+        for f in fx: groups.setdefault((sport, wk(f)), []).append(f)
+    for k, g in groups.items():
+        if k in started or any(f["id"] in big for f in g): continue
+        big.add(max(g, key=lambda f: (HY.get(f["id"], f.get("hype", -1)), -day(f["date"]).toordinal()))["id"])
+
+def backfill_nfl(data):
+    """NFL weeks already played that never got a mark: use the records printed before kick-off in the story and the TV slot."""
+    by = {}
+    for f in data["fixtures"]:
+        if f["sport"] == "nfl" and f.get("week"): by.setdefault(f["week"], []).append(f)
+    for wk, g in by.items():
+        if any(f.get("big") for f in g): continue
+        rows = nfl_rows(g)
+        if rows: max(rows, key=lambda r: (r[1], -day(r[0]["date"]).toordinal()))[0]["big"] = 1
+
 def main():
     path = sys.argv[1]; data = json.load(open(path)); today = datetime.date.today()
     cand = candidates(data, today); big = set(); counts = {}
     for sport, fx in cand.items():
         try:
-            rows = football(sport, fx, today) if sport in FOOT else stakes_only(sport, fx)
+            rows = football(sport, fx, today) if sport in FOOT else nfl_rows(fx) if sport == "nfl" else stakes_only(sport, fx)
         except Exception as e:
             print("hype skipped for", sport, type(e).__name__); continue
         if sport not in FOOT:
             ids = pick([(r[0], r[1], r[1], r[1]) for r in rows])
         else: ids = pick(rows)
         big |= ids; counts[sport] = (len(rows), len(ids))
+    ensure_each(data, cand, big)
+    backfill_nfl(data)
     for f in data["fixtures"]:
         if f["id"] in HY: f["hype"] = HY[f["id"]]
         elif f["state"] != "pre" or f.get("vid"): f.pop("hype", None)
         if f["id"] in big: f["big"] = 1
-        elif f["state"] != "pre" or f.get("vid") or day(f["date"]) < today - datetime.timedelta(days=1): f.pop("big", None)
+        elif f["state"] != "pre" or f.get("vid"): pass  # a played game keeps the mark it had before kick-off (Kazim, 30 Dec)
+        elif day(f["date"]) < today - datetime.timedelta(days=1): f.pop("big", None)
         elif f["sport"] in cand and f["id"] in {x["id"] for x in cand[f["sport"]]} and f["sport"] in counts: f.pop("big", None)
     json.dump(data, open(path, "w"), ensure_ascii=False, indent=1)
     print("big game marks (games considered, marked):", counts)
