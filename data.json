@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T03:21:06Z",
+ "updated": "2026-12-30T03:25:30Z",
  "sports": [
   {
    "key": "laliga",
@@ -788,7 +788,7 @@
    "season": "2026-27",
    "rating": 2,
    "story": "Phoenix visit Little Caesars Arena. Records before tip-off: Detroit 15-10, in the East playoff picture, and Phoenix 11-14. Head-to-head: First meeting of the season.",
-   "score": 4.7,
+   "score": 4.8,
    "vid": "nvci52pEHBE",
    "vids": [
     {
@@ -1304,7 +1304,7 @@
    ],
    "vid": "2uUbxGT-ZDE",
    "rating": 2,
-   "score": 4.4
+   "score": 4.5
   },
   {
    "sport": "nba",
@@ -3729,7 +3729,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.6,
+   "score": 4.7,
    "ko": "2026-12-04T01:00:00Z"
   },
   {
@@ -3752,7 +3752,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.8,
+   "score": 5.9,
    "ko": "2026-12-04T03:00:00Z"
   },
   {
@@ -3959,7 +3959,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.2,
+   "score": 8.3,
    "ko": "2026-12-07T00:00:00Z"
   },
   {
@@ -4166,7 +4166,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.9,
+   "score": 5.0,
    "ko": "2026-12-11T00:00:00Z"
   },
   {
@@ -4235,7 +4235,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.9,
+   "score": 5.8,
    "ko": "2026-12-11T00:00:00Z"
   },
   {
@@ -4350,7 +4350,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.4,
+   "score": 4.5,
    "ko": "2026-12-11T02:00:00Z"
   },
   {
@@ -4780,7 +4780,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.3,
+   "score": 4.4,
    "ko": "2026-12-14T02:00:00Z"
   },
   {
@@ -10006,7 +10006,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.5
+   "score": 4.6
   },
   {
    "id": "nba-2026-12-20-boston-celtics",
@@ -10236,7 +10236,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.5
+   "score": 4.4
   },
   {
    "id": "nba-2026-12-21-san-antonio-spurs",
@@ -10259,7 +10259,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.8
+   "score": 4.9
   },
   {
    "id": "nba-2026-12-21-los-angeles-lakers",
@@ -10835,7 +10835,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.4
+   "score": 6.3
   },
   {
    "id": "nba-2026-12-23-memphis-grizzlies",
@@ -10904,7 +10904,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.5
+   "score": 5.6
   },
   {
    "id": "nba-2026-12-23-phoenix-suns",
@@ -16558,7 +16558,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.3
+   "score": 8.2
   },
   {
    "id": "nba-2026-12-25-minnesota-timberwolves",
@@ -16627,7 +16627,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.2
+   "score": 4.3
   },
   {
    "id": "nba-2026-12-26-atlanta-hawks",
@@ -16943,7 +16943,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.3
+   "score": 6.4
   },
   {
    "id": "nba-2026-12-27-detroit-pistons",
@@ -17166,7 +17166,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.6
+   "score": 5.5
   },
   {
    "id": "laliga-2027-01-08-elche",
@@ -17305,12 +17305,13 @@
    "home": "Oklahoma City Thunder",
    "away": "Milwaukee Bucks",
    "comp": "NBA",
-   "state": "pre",
+   "state": "done",
    "vid": "",
    "season": "2026-27",
-   "story": "Milwaukee Bucks visit Paycom Center.",
+   "story": "Milwaukee Bucks visit Oklahoma City Thunder. Records before tip-off: Oklahoma City Thunder 18-14 and Milwaukee Bucks 5-28. Head-to-head: Second meeting of the season.",
    "vids": [],
-   "hype": 8
+   "rating": 2,
+   "score": 4.2
   },
   {
    "id": "nba-2026-12-29-portland-trail-blazers",
@@ -17340,7 +17341,7 @@
    "season": "2026-27",
    "story": "Philadelphia 76ers visit Golden 1 Center.",
    "vids": [],
-   "hype": 31
+   "hype": 30
   },
   {
    "id": "nba-2026-12-29-los-angeles-lakers",
@@ -17450,7 +17451,7 @@
    "season": "2026-27",
    "story": "New York Knicks visit Delta Center.",
    "vids": [],
-   "hype": 22
+   "hype": 20
   },
   {
    "id": "nba-2026-12-30-golden-state-warriors",
@@ -17465,7 +17466,7 @@
    "season": "2026-27",
    "story": "Houston Rockets visit Chase Center.",
    "vids": [],
-   "hype": 43
+   "hype": 42
   },
   {
    "id": "epl-2027-02-26-fulham",
@@ -17515,7 +17516,7 @@
    "season": "2026-27",
    "story": "San Antonio Spurs visit Spectrum Center.",
    "vids": [],
-   "hype": 31
+   "hype": 30
   },
   {
    "id": "nba-2026-12-31-atlanta-hawks",
@@ -17575,7 +17576,7 @@
    "season": "2026-27",
    "story": "Denver Nuggets visit Target Center.",
    "vids": [],
-   "hype": 72
+   "hype": 71
   },
   {
    "id": "nba-2026-12-31-sacramento-kings",
@@ -17605,7 +17606,7 @@
    "season": "2026-27",
    "story": "Los Angeles Lakers visit Smoothie King Center.",
    "vids": [],
-   "hype": 43
+   "hype": 42
   },
   {
    "id": "nba-2026-12-31-oklahoma-city-thunder",
@@ -17620,7 +17621,7 @@
    "season": "2026-27",
    "story": "Miami Heat visit Paycom Center.",
    "vids": [],
-   "hype": 59
+   "hype": 58
   },
   {
    "id": "nba-2026-12-31-phoenix-suns",
@@ -17635,7 +17636,7 @@
    "season": "2026-27",
    "story": "New York Knicks visit Mortgage Matchup Center.",
    "vids": [],
-   "hype": 43
+   "hype": 42
   },
   {
    "id": "epl-2027-02-27-hull-city",
@@ -17775,7 +17776,7 @@
    "season": "2026-27",
    "story": "San Antonio Spurs visit Capital One Arena.",
    "vids": [],
-   "hype": 31
+   "hype": 30
   },
   {
    "id": "nba-2027-01-01-detroit-pistons",
@@ -17790,7 +17791,7 @@
    "season": "2026-27",
    "story": "Orlando Magic visit Little Caesars Arena.",
    "vids": [],
-   "hype": 31
+   "hype": 30
   },
   {
    "id": "nba-2027-01-01-toronto-raptors",
@@ -17820,7 +17821,7 @@
    "season": "2026-27",
    "story": "Philadelphia 76ers visit Fiserv Forum.",
    "vids": [],
-   "hype": 31
+   "hype": 30
   },
   {
    "id": "nba-2027-01-01-houston-rockets",
@@ -17850,7 +17851,7 @@
    "season": "2026-27",
    "story": "Boston Celtics visit Delta Center.",
    "vids": [],
-   "hype": 43
+   "hype": 42
   },
   {
    "id": "laliga-2027-01-15-levante",
