@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:07:09Z",
+ "updated": "2026-12-30T22:15:50Z",
  "sports": [
   {
    "key": "laliga",
@@ -1867,7 +1867,7 @@
    "story": "Brentford visit Craven Cottage. This is a West London derby. Table: Fulham are 16th on 13 points and Brentford are 6th on 22. Head-to-head: Last 5 meetings, Fulham won 3, 2 drawn. Most recent, April 2026: a draw.",
    "num": 1,
    "rating": 2,
-   "score": 4.2,
+   "score": 4.4,
    "vids": [
     {
      "id": "VHh5iRImTiw",
@@ -1941,7 +1941,7 @@
    "story": "Leeds United visit Anfield. Table: Liverpool are 3rd on 25 points and Leeds United are 5th on 23. Head-to-head: Last 5 meetings, Liverpool won 1, Leeds United won 2, 2 drawn. Most recent, August 2026: Leeds United won.",
    "num": 3,
    "rating": 2,
-   "score": 5.4,
+   "score": 5.5,
    "vids": [
     {
      "id": "HPXkPNdYqPU",
@@ -2064,7 +2064,7 @@
    "story": "Everton visit American Express Stadium. Table: Brighton & Hove Albion are 5th on 24 points and Everton are 13th on 18. Head-to-head: Last 5 meetings, Brighton & Hove Albion won 1, Everton won 2, 2 drawn. Most recent, January 2026: a draw.",
    "num": 6,
    "rating": 2,
-   "score": 4.1,
+   "score": 4.2,
    "vids": [
     {
      "id": "JfIOeL7mJnc",
@@ -2108,7 +2108,7 @@
    "story": "Nottingham Forest visit Stadium of Light. Table: Sunderland are 17th on 12 points and Nottingham Forest are 15th on 14. Head-to-head: Last 5 meetings, Sunderland won 2, Nottingham Forest won 2, 1 draw. Most recent, April 2026: Nottingham Forest won.",
    "num": 7,
    "rating": 3,
-   "score": 6.7,
+   "score": 6.8,
    "vids": [
     {
      "id": "S5YThjAXWDg",
@@ -2158,7 +2158,7 @@
    "story": "Aston Villa visit Coventry Building Society Arena. Table: Coventry City are 15th on 15 points and Aston Villa are 12th on 19. Head-to-head: One previous meeting, September 2026: Aston Villa won.",
    "num": 8,
    "rating": 3,
-   "score": 6.8,
+   "score": 6.9,
    "vids": [
     {
      "id": "ABDt8BrBzow",
@@ -2208,7 +2208,7 @@
    "story": "Manchester United visit Selhurst Park. Table: Crystal Palace are 20th on 8 points and Manchester United are 19th on 11. Points matter at the wrong end of the table. Head-to-head: Last 5 meetings, Crystal Palace won 2, Manchester United won 2, 1 draw. Most recent, March 2026: Manchester United won.",
    "num": 9,
    "rating": 2,
-   "score": 4.5,
+   "score": 4.6,
    "vids": [
     {
      "id": "mGJKlDdIks8",
@@ -2258,7 +2258,7 @@
    "story": "Tottenham Hotspur visit The MKM Stadium. Table: Hull City are 11th on 21 points and Tottenham Hotspur are 12th on 20. Head-to-head: Last 5 meetings, Tottenham Hotspur won 4, 1 draw. Most recent, May 2017: Tottenham Hotspur won.",
    "num": 10,
    "rating": 1,
-   "score": 3.4,
+   "score": 3.6,
    "vids": [
     {
      "id": "tDR5SoVwB_U",
@@ -2334,7 +2334,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.6,
+   "score": 8.4,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -2378,7 +2378,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.3
+   "score": 5.4
   },
   {
    "id": "epl-2026-12-19-leeds-united",
@@ -2420,8 +2420,8 @@
      ]
     }
    ],
-   "rating": 2,
-   "score": 5.9,
+   "rating": 3,
+   "score": 6.0,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -2471,7 +2471,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.6
+   "score": 6.7
   },
   {
    "id": "epl-2026-12-19-liverpool",
@@ -2614,7 +2614,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.6,
+   "score": 5.0,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -2664,7 +2664,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.3
+   "score": 8.6
   },
   {
    "id": "epl-2026-12-20-arsenal",
@@ -3145,7 +3145,7 @@
    "story": "Crystal Palace visit Stamford Bridge. This is a London derby. Table: Chelsea are 11th on 16 points and Crystal Palace are 20th on 7. Head-to-head: Last 5 meetings, Chelsea won 2, 3 drawn. Most recent, January 2026: Chelsea won.",
    "num": 2,
    "rating": 3,
-   "score": 7.5,
+   "score": 7.6,
    "vids": [
     {
      "id": "KiKsF7pZyp0",
@@ -3179,7 +3179,7 @@
    "story": "Nottingham Forest visit The MKM Stadium. Table: Hull City are 9th on 17 points and Nottingham Forest are 14th on 12. Head-to-head: Last 5 meetings, Hull City won 1, Nottingham Forest won 3, 1 draw. Most recent, May 2022: a draw.",
    "num": 3,
    "rating": 2,
-   "score": 5.0,
+   "score": 5.1,
    "vids": [
     {
      "id": "zyKFTdDde7o",
@@ -3241,7 +3241,7 @@
    "story": "Leeds United visit Etihad Stadium. Table: Manchester City are 2nd on 23 points and Leeds United are 7th on 20. Head-to-head: Last 5 meetings, Manchester City won 5. Most recent, February 2026: Manchester City won.",
    "num": 5,
    "rating": 2,
-   "score": 5.8,
+   "score": 5.9,
    "vids": [
     {
      "id": "_SU3kzPwNQc",
@@ -3353,7 +3353,7 @@
    "story": "Manchester United visit St. James' Park. Table: Newcastle United are 12th on 16 points and Manchester United are 19th on 8. Head-to-head: Last 5 meetings, Newcastle United won 3, Manchester United won 2. Most recent, March 2026: Newcastle United won.",
    "num": 9,
    "rating": 3,
-   "score": 6.2,
+   "score": 6.3,
    "vids": [
     {
      "id": "ByF7wk7r4pc",
@@ -3381,7 +3381,7 @@
    "story": "Fulham visit Tottenham Hotspur Stadium. This is a London derby. Table: Tottenham Hotspur are 8th on 18 points and Fulham are 17th on 11. Head-to-head: Last 5 meetings, Fulham won 4, 1 draw. Most recent, March 2026: Fulham won.",
    "num": 10,
    "rating": 3,
-   "score": 6.0,
+   "score": 6.1,
    "vids": [
     {
      "id": "DWj6G0JWc_k",
@@ -3645,7 +3645,7 @@
    "story": "Sunderland visit St. James' Park. This is the Tyne-Wear derby. Table: Newcastle United are 10th on 19 points and Sunderland are 18th on 9. Head-to-head: Last 5 meetings, Newcastle United won 1, Sunderland won 3, 1 draw. Most recent, March 2026: Sunderland won.",
    "num": 9,
    "rating": 3,
-   "score": 7.4,
+   "score": 7.5,
    "vids": [
     {
      "id": "yYOmHSv4Oog",
@@ -5123,7 +5123,7 @@
     }
    ],
    "rating": 1,
-   "score": 3.6,
+   "score": 2.7,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -5273,7 +5273,7 @@
     }
    ],
    "rating": 1,
-   "score": 2.7,
+   "score": 2.9,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -5317,7 +5317,7 @@
     }
    ],
    "rating": 1,
-   "score": 3.2,
+   "score": 3.4,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -5367,7 +5367,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.7,
+   "score": 5.8,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -5467,7 +5467,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.4,
+   "score": 4.5,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -5517,7 +5517,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.2,
+   "score": 5.3,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -5567,7 +5567,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.4,
+   "score": 8.3,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -5617,7 +5617,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.5,
+   "score": 5.7,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -5667,7 +5667,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.5,
+   "score": 6.6,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -5711,7 +5711,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.1,
+   "score": 5.2,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -5757,12 +5757,22 @@
    "away": "AFC Bournemouth",
    "comp": "Premier League",
    "state": "done",
-   "vid": "",
+   "vid": "aNMgfk7XCiM",
    "season": "2026-27",
    "week": 18,
    "num": 5,
    "story": "AFC Bournemouth visit Selhurst Park.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "aNMgfk7XCiM",
+     "src": "Sky Sports Premier League",
+     "len": 188,
+     "pub": "2026-12-30T22:10:00Z",
+     "no": [
+      "US"
+     ]
+    }
+   ],
    "rating": 1,
    "score": 2.3
   },
@@ -5801,7 +5811,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.1
+   "score": 6.2
   },
   {
    "id": "epl-2026-12-30-manchester-united",
@@ -5829,7 +5839,7 @@
     }
    ],
    "rating": 1,
-   "score": 2.9
+   "score": 3.2
   },
   {
    "id": "epl-2026-12-30-newcastle-united",
@@ -5878,7 +5888,7 @@
    "home": "Ipswich Town",
    "away": "Chelsea",
    "comp": "Premier League",
-   "state": "pre",
+   "state": "done",
    "vid": "",
    "season": "2026-27",
    "week": 18,
@@ -5888,7 +5898,8 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 50
+   "rating": 2,
+   "score": 4.1
   },
   {
    "id": "epl-2027-01-01-leeds-united",
@@ -6054,7 +6065,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 70
+   "hype": 71
   },
   {
    "id": "epl-2027-01-03-manchester-city",
@@ -6276,7 +6287,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 56
+   "hype": 57
   },
   {
    "id": "laliga-2027-01-02-rayo-vallecano",
@@ -7686,7 +7697,7 @@
    "num": 2,
    "story": "Sunderland visit Stamford Bridge.",
    "vids": [],
-   "hype": 47
+   "hype": 48
   },
   {
    "id": "epl-2027-01-16-hull-city",
@@ -7703,7 +7714,7 @@
    "num": 3,
    "story": "Arsenal visit The MKM Stadium.",
    "vids": [],
-   "hype": 42
+   "hype": 43
   },
   {
    "id": "epl-2027-01-16-liverpool",
@@ -7720,7 +7731,7 @@
    "num": 4,
    "story": "Crystal Palace visit Anfield.",
    "vids": [],
-   "hype": 53
+   "hype": 54
   },
   {
    "id": "epl-2027-01-16-manchester-city",
@@ -7795,7 +7806,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 22
+   "hype": 23
   },
   {
    "id": "epl-2027-01-17-tottenham-hotspur",
@@ -8067,7 +8078,7 @@
    "num": 2,
    "story": "Ipswich Town visit Villa Park.",
    "vids": [],
-   "hype": 40
+   "hype": 41
   },
   {
    "id": "epl-2027-01-30-newcastle-united",
@@ -8242,7 +8253,7 @@
    "num": 2,
    "story": "Hull City visit American Express Stadium.",
    "vids": [],
-   "hype": 31
+   "hype": 32
   },
   {
    "id": "epl-2027-02-06-crystal-palace",
@@ -8411,10 +8422,11 @@
    "num": 9,
    "story": "Chelsea visit St. James' Park.",
    "vids": [],
-   "hype": 70,
+   "hype": 71,
    "tv": [
     "TNT Sports"
-   ]
+   ],
+   "big": 1
   },
   {
    "id": "epl-2027-02-10-tottenham-hotspur",
@@ -16084,8 +16096,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 70,
-   "big": 1
+   "hype": 70
   },
   {
    "id": "epl-2027-02-09-aston-villa",
@@ -16105,7 +16116,7 @@
    "tv": [
     "TNT Sports"
    ],
-   "hype": 43
+   "hype": 44
   },
   {
    "id": "epl-2027-02-09-crystal-palace",
@@ -16257,7 +16268,7 @@
    "num": 4,
    "story": "Ipswich Town visit Stamford Bridge.",
    "vids": [],
-   "hype": 47
+   "hype": 48
   },
   {
    "id": "epl-2027-02-20-leeds-united",
@@ -21101,6 +21112,13 @@
     "h": [
      {
       "r": "W",
+      "o": "Ipswich Town",
+      "s": "4-0",
+      "v": "A",
+      "d": "2026-12-30"
+     },
+     {
+      "r": "W",
       "o": "Coventry City",
       "s": "3-1",
       "v": "A",
@@ -21126,13 +21144,6 @@
       "s": "3-0",
       "v": "H",
       "d": "2026-12-05"
-     },
-     {
-      "r": "W",
-      "o": "Crystal Palace",
-      "s": "2-1",
-      "v": "H",
-      "d": "2026-12-02"
      }
     ],
     "a": [
@@ -21936,7 +21947,7 @@
      "ga": 1.7,
      "ar": 2,
      "dr": 16,
-     "vr": "3-1-4"
+     "vr": "4-1-4"
     },
     "n": 20
    },
@@ -21981,6 +21992,13 @@
     "a": [
      {
       "r": "W",
+      "o": "Ipswich Town",
+      "s": "4-0",
+      "v": "A",
+      "d": "2026-12-30"
+     },
+     {
+      "r": "W",
       "o": "Coventry City",
       "s": "3-1",
       "v": "A",
@@ -22006,13 +22024,6 @@
       "s": "3-0",
       "v": "H",
       "d": "2026-12-05"
-     },
-     {
-      "r": "W",
-      "o": "Crystal Palace",
-      "s": "2-1",
-      "v": "H",
-      "d": "2026-12-02"
      }
     ],
     "m": [
@@ -22024,6 +22035,119 @@
       "d": "2026-10-31"
      }
     ]
+   }
+  },
+  "epl-2027-02-10-newcastle-united": {
+   "why": [
+    "Live on TNT Sports."
+   ],
+   "stakes": [
+    "Newcastle United, 9th: in mid-table.",
+    "Chelsea, 7th: chasing the European places."
+   ],
+   "rv": "",
+   "fx": [
+    "Chelsea have a top-three attack."
+   ],
+   "st": {
+    "h": {
+     "n": "Newcastle United",
+     "pos": 9,
+     "gp": 18,
+     "gf": 1.6,
+     "ga": 1.4,
+     "ar": 7,
+     "dr": 11,
+     "vr": "2-4-4"
+    },
+    "a": {
+     "n": "Chelsea",
+     "pos": 7,
+     "gp": 18,
+     "gf": 2.1,
+     "ga": 1.7,
+     "ar": 2,
+     "dr": 16,
+     "vr": "4-1-4"
+    },
+    "n": 20
+   },
+   "fm": {
+    "h": [
+     {
+      "r": "D",
+      "o": "Nottingham Forest",
+      "s": "2-2",
+      "v": "H",
+      "d": "2026-12-30"
+     },
+     {
+      "r": "L",
+      "o": "Manchester City",
+      "s": "1-2",
+      "v": "H",
+      "d": "2026-12-26"
+     },
+     {
+      "r": "W",
+      "o": "Brentford",
+      "s": "4-1",
+      "v": "A",
+      "d": "2026-12-19"
+     },
+     {
+      "r": "W",
+      "o": "Ipswich Town",
+      "s": "3-0",
+      "v": "A",
+      "d": "2026-12-12"
+     },
+     {
+      "r": "L",
+      "o": "Sunderland",
+      "s": "0-1",
+      "v": "H",
+      "d": "2026-12-06"
+     }
+    ],
+    "a": [
+     {
+      "r": "W",
+      "o": "Ipswich Town",
+      "s": "4-0",
+      "v": "A",
+      "d": "2026-12-30"
+     },
+     {
+      "r": "W",
+      "o": "Coventry City",
+      "s": "3-1",
+      "v": "A",
+      "d": "2026-12-27"
+     },
+     {
+      "r": "L",
+      "o": "Aston Villa",
+      "s": "0-2",
+      "v": "H",
+      "d": "2026-12-21"
+     },
+     {
+      "r": "D",
+      "o": "Manchester City",
+      "s": "3-3",
+      "v": "A",
+      "d": "2026-12-12"
+     },
+     {
+      "r": "W",
+      "o": "Liverpool",
+      "s": "3-0",
+      "v": "H",
+      "d": "2026-12-05"
+     }
+    ],
+    "m": []
    }
   },
   "laliga-2027-01-10-alaves": {
@@ -23213,128 +23337,6 @@
       "s": "31-12",
       "v": "A",
       "d": "2026-11-15"
-     }
-    ]
-   }
-  },
-  "epl-2027-02-07-arsenal": {
-   "why": [
-    "Two sides in the top five.",
-    "Live on Sky Sports."
-   ],
-   "stakes": [
-    "Arsenal, 1st: top of the table.",
-    "Liverpool, 5th: chasing the European places."
-   ],
-   "rv": "",
-   "fx": [
-    "Arsenal have a top-three defence."
-   ],
-   "st": {
-    "h": {
-     "n": "Arsenal",
-     "pos": 1,
-     "gp": 18,
-     "gf": 1.7,
-     "ga": 0.9,
-     "ar": 6,
-     "dr": 3,
-     "vr": "7-1-0"
-    },
-    "a": {
-     "n": "Liverpool",
-     "pos": 5,
-     "gp": 17,
-     "gf": 1.4,
-     "ga": 1.0,
-     "ar": 9,
-     "dr": 4,
-     "vr": "4-3-1"
-    },
-    "n": 20
-   },
-   "fm": {
-    "h": [
-     {
-      "r": "W",
-      "o": "Fulham",
-      "s": "2-1",
-      "v": "A",
-      "d": "2026-12-30"
-     },
-     {
-      "r": "D",
-      "o": "Crystal Palace",
-      "s": "1-1",
-      "v": "A",
-      "d": "2026-12-27"
-     },
-     {
-      "r": "W",
-      "o": "Manchester United",
-      "s": "3-2",
-      "v": "H",
-      "d": "2026-12-20"
-     },
-     {
-      "r": "W",
-      "o": "AFC Bournemouth",
-      "s": "4-1",
-      "v": "H",
-      "d": "2026-12-13"
-     },
-     {
-      "r": "D",
-      "o": "Tottenham Hotspur",
-      "s": "1-1",
-      "v": "A",
-      "d": "2026-12-06"
-     }
-    ],
-    "a": [
-     {
-      "r": "D",
-      "o": "Hull City",
-      "s": "1-1",
-      "v": "A",
-      "d": "2026-12-26"
-     },
-     {
-      "r": "W",
-      "o": "Tottenham Hotspur",
-      "s": "2-1",
-      "v": "H",
-      "d": "2026-12-19"
-     },
-     {
-      "r": "D",
-      "o": "Leeds United",
-      "s": "0-0",
-      "v": "H",
-      "d": "2026-12-12"
-     },
-     {
-      "r": "L",
-      "o": "Chelsea",
-      "s": "0-3",
-      "v": "A",
-      "d": "2026-12-05"
-     },
-     {
-      "r": "W",
-      "o": "Sunderland",
-      "s": "2-1",
-      "v": "H",
-      "d": "2026-12-02"
-     }
-    ],
-    "m": [
-     {
-      "r": "W",
-      "o": "Liverpool",
-      "s": "1-0",
-      "v": "A",
-      "d": "2026-11-01"
      }
     ]
    }
