@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T14:12:33Z",
+ "updated": "2026-12-30T15:15:20Z",
  "sports": [
   {
    "key": "laliga",
@@ -18226,10 +18226,10 @@
    "season": "2026-27",
    "story": "Cleveland Cavaliers visit Spectrum Center.",
    "vids": [],
+   "hype": 8,
    "tv": [
     "Sky Sports"
-   ],
-   "hype": 8
+   ]
   },
   {
    "id": "nba-2027-01-02-denver-nuggets",
