@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:00:45Z",
+ "updated": "2026-12-30T06:05:09Z",
  "sports": [
   {
    "key": "laliga",
@@ -17351,10 +17351,17 @@
    "away": "Brooklyn Nets",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "E1uo5Si9UBA",
    "season": "2026-27",
    "story": "Brooklyn Nets visit Portland Trail Blazers. Records before tip-off: Portland Trail Blazers 17-15 and Brooklyn Nets 12-20. Head-to-head: Second meeting of the season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "E1uo5Si9UBA",
+     "src": "Gametime Highlights",
+     "len": 591,
+     "pub": "2026-12-30T06:01:52Z"
+    }
+   ],
    "rating": 2,
    "score": 5.3
   },
