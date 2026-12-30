@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:32:25Z",
+ "updated": "2026-12-30T11:55:53Z",
  "sports": [
   {
    "key": "laliga",
@@ -6516,7 +6516,8 @@
      "url": "https://www.youtube.com/watch?v=iV5xpvlL5TA",
      "len": 932
     }
-   ]
+   ],
+   "big": 1
   },
   {
    "id": "nfl-2026-12-13-cleveland-browns",
@@ -6900,7 +6901,8 @@
      "url": "https://www.youtube.com/watch?v=V1hrKd8DQQU",
      "len": 1242
     }
-   ]
+   ],
+   "big": 1
   },
   {
    "id": "nfl-2026-12-20-green-bay-packers",
@@ -7284,7 +7286,8 @@
      "url": "https://www.youtube.com/watch?v=TXUpESg0_fE",
      "len": 914
     }
-   ]
+   ],
+   "big": 1
   },
   {
    "id": "nfl-2026-12-25-seattle-seahawks",
@@ -7612,6 +7615,7 @@
    "week": 17,
    "story": "Baltimore Ravens visit Paycor Stadium. Records before kick-off: Cincinnati Bengals 10-5 and Baltimore Ravens 5-9-1.",
    "vids": [],
+   "hype": 60,
    "tv": [
     "Sky Sports Main Event",
     "Sky Sports NFL"
@@ -9582,7 +9586,8 @@
    "season": "2026",
    "week": 17,
    "story": "Denver Broncos visit Gillette Stadium. Records before kick-off: New England Patriots 8-7 and Denver Broncos 11-4.",
-   "vids": []
+   "vids": [],
+   "hype": 55
   },
   {
    "id": "nfl-2027-01-03-los-angeles-chargers",
@@ -9597,7 +9602,8 @@
    "season": "2026",
    "week": 17,
    "story": "Kansas City Chiefs visit SoFi Stadium. Records before kick-off: Los Angeles Chargers 3-12 and Kansas City Chiefs 10-5.",
-   "vids": []
+   "vids": [],
+   "hype": 41
   },
   {
    "id": "nfl-2027-01-03-tampa-bay-buccaneers",
@@ -9612,7 +9618,8 @@
    "season": "2026",
    "week": 17,
    "story": "Los Angeles Rams visit Raymond James Stadium. Records before kick-off: Tampa Bay Buccaneers 6-9 and Los Angeles Rams 8-7.",
-   "vids": []
+   "vids": [],
+   "hype": 15
   },
   {
    "id": "nfl-2027-01-03-jacksonville-jaguars",
@@ -9627,7 +9634,8 @@
    "season": "2026",
    "week": 17,
    "story": "Washington Commanders visit EverBank Stadium. Records before kick-off: Jacksonville Jaguars 11-4 and Washington Commanders 7-7-1.",
-   "vids": []
+   "vids": [],
+   "hype": 55
   },
   {
    "id": "nfl-2027-01-03-atlanta-falcons",
@@ -9642,7 +9650,8 @@
    "season": "2026",
    "week": 17,
    "story": "New Orleans Saints visit Mercedes-Benz Stadium. Records before kick-off: Atlanta Falcons 4-11 and New Orleans Saints 5-10.",
-   "vids": []
+   "vids": [],
+   "hype": 15
   },
   {
    "id": "nfl-2027-01-03-cleveland-browns",
@@ -9657,7 +9666,8 @@
    "season": "2026",
    "week": 17,
    "story": "Indianapolis Colts visit Huntington Bank Field. Records before kick-off: Cleveland Browns 8-7 and Indianapolis Colts 4-11.",
-   "vids": []
+   "vids": [],
+   "hype": 15
   },
   {
    "id": "nfl-2027-01-03-dallas-cowboys",
@@ -9672,7 +9682,8 @@
    "season": "2026",
    "week": 17,
    "story": "New York Giants visit AT&T Stadium. Records before kick-off: Dallas Cowboys 5-10 and New York Giants 8-6-1.",
-   "vids": []
+   "vids": [],
+   "hype": 15
   },
   {
    "id": "nfl-2027-01-03-tennessee-titans",
@@ -9687,7 +9698,8 @@
    "season": "2026",
    "week": 17,
    "story": "Pittsburgh Steelers visit Nissan Stadium. Records before kick-off: Tennessee Titans 3-12 and Pittsburgh Steelers 8-6-1.",
-   "vids": []
+   "vids": [],
+   "hype": 15
   },
   {
    "id": "nfl-2027-01-03-miami-dolphins",
@@ -9702,7 +9714,8 @@
    "season": "2026",
    "week": 17,
    "story": "Buffalo Bills visit Hard Rock Stadium. Records before kick-off: Miami Dolphins 1-14 and Buffalo Bills 13-2.",
-   "vids": []
+   "vids": [],
+   "hype": 41
   },
   {
    "id": "nfl-2027-01-03-new-york-jets",
@@ -9717,7 +9730,8 @@
    "season": "2026",
    "week": 17,
    "story": "Minnesota Vikings visit MetLife Stadium. Records before kick-off: New York Jets 6-9 and Minnesota Vikings 10-5.",
-   "vids": []
+   "vids": [],
+   "hype": 41
   },
   {
    "id": "nfl-2027-01-03-carolina-panthers",
@@ -9732,7 +9746,9 @@
    "season": "2026",
    "week": 17,
    "story": "Seattle Seahawks visit Bank of America Stadium. Records before kick-off: Carolina Panthers 9-6 and Seattle Seahawks 10-5.",
-   "vids": []
+   "vids": [],
+   "hype": 81,
+   "big": 1
   },
   {
    "id": "nfl-2027-01-03-arizona-cardinals",
@@ -9747,7 +9763,8 @@
    "season": "2026",
    "week": 17,
    "story": "Las Vegas Raiders visit State Farm Stadium. Records before kick-off: Arizona Cardinals 4-11 and Las Vegas Raiders 6-9.",
-   "vids": []
+   "vids": [],
+   "hype": 15
   },
   {
    "id": "nfl-2027-01-03-chicago-bears",
@@ -9762,7 +9779,9 @@
    "season": "2026",
    "week": 17,
    "story": "Detroit Lions visit Soldier Field. Records before kick-off: Chicago Bears 12-3 and Detroit Lions 12-3.",
-   "vids": []
+   "vids": [],
+   "hype": 81,
+   "big": 1
   },
   {
    "id": "nfl-2027-01-03-san-francisco-49ers",
@@ -9778,6 +9797,7 @@
    "week": 17,
    "story": "Philadelphia Eagles visit Levi's Stadium. Records before kick-off: San Francisco 49ers 13-2 and Philadelphia Eagles 4-11.",
    "vids": [],
+   "hype": 41,
    "tv": [
     "Sky Sports NFL"
    ]
@@ -9796,6 +9816,7 @@
    "week": 17,
    "story": "Houston Texans visit Lambeau Field. Records before kick-off: Green Bay Packers 8-7 and Houston Texans 6-9.",
    "vids": [],
+   "hype": 47,
    "tv": [
     "Sky Sports Main Event",
     "Sky Sports NFL"
@@ -10426,7 +10447,9 @@
    "season": "2026",
    "week": 18,
    "story": "New York Jets visit Highmark Stadium.",
-   "vids": []
+   "vids": [],
+   "hype": 15,
+   "big": 1
   },
   {
    "id": "nfl-2027-01-10-cincinnati-bengals",
@@ -10441,7 +10464,8 @@
    "season": "2026",
    "week": 18,
    "story": "Cleveland Browns visit Paycor Stadium.",
-   "vids": []
+   "vids": [],
+   "hype": 15
   },
   {
    "id": "nfl-2027-01-10-denver-broncos",
@@ -10456,7 +10480,8 @@
    "season": "2026",
    "week": 18,
    "story": "Los Angeles Chargers visit Empower Field at Mile High.",
-   "vids": []
+   "vids": [],
+   "hype": 15
   },
   {
    "id": "nfl-2027-01-10-green-bay-packers",
@@ -10471,7 +10496,8 @@
    "season": "2026",
    "week": 18,
    "story": "Detroit Lions visit Lambeau Field.",
-   "vids": []
+   "vids": [],
+   "hype": 15
   },
   {
    "id": "nfl-2027-01-10-indianapolis-colts",
@@ -10486,7 +10512,8 @@
    "season": "2026",
    "week": 18,
    "story": "Jacksonville Jaguars visit Lucas Oil Stadium.",
-   "vids": []
+   "vids": [],
+   "hype": 15
   },
   {
    "id": "nfl-2027-01-10-kansas-city-chiefs",
@@ -10501,7 +10528,8 @@
    "season": "2026",
    "week": 18,
    "story": "Las Vegas Raiders visit Arrowhead Stadium.",
-   "vids": []
+   "vids": [],
+   "hype": 15
   },
   {
    "id": "nfl-2027-01-10-los-angeles-rams",
@@ -10516,7 +10544,8 @@
    "season": "2026",
    "week": 18,
    "story": "Seattle Seahawks visit SoFi Stadium.",
-   "vids": []
+   "vids": [],
+   "hype": 15
   },
   {
    "id": "nfl-2027-01-10-minnesota-vikings",
@@ -10531,7 +10560,8 @@
    "season": "2026",
    "week": 18,
    "story": "Chicago Bears visit U.S. Bank Stadium.",
-   "vids": []
+   "vids": [],
+   "hype": 15
   },
   {
    "id": "nfl-2027-01-10-new-england-patriots",
@@ -10546,7 +10576,8 @@
    "season": "2026",
    "week": 18,
    "story": "Miami Dolphins visit Gillette Stadium.",
-   "vids": []
+   "vids": [],
+   "hype": 15
   },
   {
    "id": "nfl-2027-01-10-new-orleans-saints",
@@ -10561,7 +10592,8 @@
    "season": "2026",
    "week": 18,
    "story": "Tampa Bay Buccaneers visit Caesars Superdome.",
-   "vids": []
+   "vids": [],
+   "hype": 15
   },
   {
    "id": "nfl-2027-01-10-new-york-giants",
@@ -10576,7 +10608,8 @@
    "season": "2026",
    "week": 18,
    "story": "Philadelphia Eagles visit MetLife Stadium.",
-   "vids": []
+   "vids": [],
+   "hype": 15
   },
   {
    "id": "nfl-2027-01-10-arizona-cardinals",
@@ -10591,7 +10624,8 @@
    "season": "2026",
    "week": 18,
    "story": "San Francisco 49ers visit State Farm Stadium.",
-   "vids": []
+   "vids": [],
+   "hype": 15
   },
   {
    "id": "nfl-2027-01-10-washington-commanders",
@@ -10606,7 +10640,8 @@
    "season": "2026",
    "week": 18,
    "story": "Dallas Cowboys visit Northwest Stadium.",
-   "vids": []
+   "vids": [],
+   "hype": 15
   },
   {
    "id": "nfl-2027-01-10-carolina-panthers",
@@ -10621,7 +10656,8 @@
    "season": "2026",
    "week": 18,
    "story": "Atlanta Falcons visit Bank of America Stadium.",
-   "vids": []
+   "vids": [],
+   "hype": 15
   },
   {
    "id": "nfl-2027-01-10-baltimore-ravens",
@@ -10636,7 +10672,8 @@
    "season": "2026",
    "week": 18,
    "story": "Pittsburgh Steelers visit M&T Bank Stadium.",
-   "vids": []
+   "vids": [],
+   "hype": 15
   },
   {
    "id": "nfl-2027-01-10-houston-texans",
@@ -10651,7 +10688,8 @@
    "season": "2026",
    "week": 18,
    "story": "Tennessee Titans visit Reliant Stadium.",
-   "vids": []
+   "vids": [],
+   "hype": 15
   },
   {
    "id": "nba-2026-12-23-atlanta-hawks",
@@ -11043,7 +11081,8 @@
      "url": "https://www.youtube.com/watch?v=hyEng1b5j8o",
      "len": 951
     }
-   ]
+   ],
+   "big": 1
   },
   {
    "id": "nfl-2026-09-10-los-angeles-rams",
@@ -11427,7 +11466,8 @@
      "url": "https://www.youtube.com/watch?v=ULjOfKcZl4o",
      "len": 913
     }
-   ]
+   ],
+   "big": 1
   },
   {
    "id": "nfl-2026-09-20-atlanta-falcons",
@@ -11828,7 +11868,8 @@
      "url": "https://www.youtube.com/watch?v=v__pg6qIYL4",
      "len": 919
     }
-   ]
+   ],
+   "big": 1
   },
   {
    "id": "nfl-2026-09-27-cleveland-browns",
@@ -12188,7 +12229,8 @@
      "url": "https://www.youtube.com/watch?v=qJn2zHTs9BY",
      "len": 1189
     }
-   ]
+   ],
+   "big": 1
   },
   {
    "id": "nfl-2026-10-04-washington-commanders",
@@ -12853,7 +12895,8 @@
      "url": "https://www.youtube.com/watch?v=B1hjRUzIduc",
      "len": 1122
     }
-   ]
+   ],
+   "big": 1
   },
   {
    "id": "nfl-2026-10-11-atlanta-falcons",
@@ -12925,7 +12968,8 @@
      "url": "https://www.youtube.com/watch?v=6uFD3NGt0GE",
      "len": 1239
     }
-   ]
+   ],
+   "big": 1
   },
   {
    "id": "nfl-2026-10-18-jacksonville-jaguars",
@@ -13261,7 +13305,8 @@
      "url": "https://www.youtube.com/watch?v=Urfce838vEc",
      "len": 1191
     }
-   ]
+   ],
+   "big": 1
   },
   {
    "id": "nfl-2026-10-25-new-orleans-saints",
@@ -13693,7 +13738,8 @@
      "url": "https://www.youtube.com/watch?v=pB59Bt0uklY",
      "len": 897
     }
-   ]
+   ],
+   "big": 1
   },
   {
    "id": "nfl-2026-11-01-new-york-jets",
@@ -14173,7 +14219,8 @@
      "url": "https://www.youtube.com/watch?v=ONX73PsPFD8",
      "len": 1053
     }
-   ]
+   ],
+   "big": 1
   },
   {
    "id": "nfl-2026-11-08-san-francisco-49ers",
@@ -14389,7 +14436,8 @@
      "url": "https://www.youtube.com/watch?v=l8WKDp6IfQA",
      "len": 893
     }
-   ]
+   ],
+   "big": 1
   },
   {
    "id": "nfl-2026-11-15-tennessee-titans",
@@ -14869,7 +14917,8 @@
      "url": "https://www.youtube.com/watch?v=VFJ5DTTNN9A",
      "len": 991
     }
-   ]
+   ],
+   "big": 1
   },
   {
    "id": "nfl-2026-11-22-san-francisco-49ers",
@@ -14941,7 +14990,8 @@
      "url": "https://www.youtube.com/watch?v=__40m4hxmdA",
      "len": 758
     }
-   ]
+   ],
+   "big": 1
   },
   {
    "id": "nfl-2026-11-26-detroit-lions",
@@ -15325,7 +15375,8 @@
      "url": "https://www.youtube.com/watch?v=Aqp5ymHFC0o",
      "len": 762
     }
-   ]
+   ],
+   "big": 1
   },
   {
    "id": "nfl-2026-12-06-atlanta-falcons",
@@ -16474,7 +16525,8 @@
    "season": "2026",
    "week": 17,
    "story": "Washington Commanders visit EverBank Stadium. Records before kick-off: Jacksonville Jaguars 11-4 and Washington Commanders 7-7-1.",
-   "vids": []
+   "vids": [],
+   "hype": 55
   },
   {
    "id": "nfl-2027-01-02-los-angeles-chargers",
@@ -16489,7 +16541,8 @@
    "season": "2026",
    "week": 17,
    "story": "Kansas City Chiefs visit SoFi Stadium. Records before kick-off: Los Angeles Chargers 3-12 and Kansas City Chiefs 10-5.",
-   "vids": []
+   "vids": [],
+   "hype": 41
   },
   {
    "id": "nba-2026-12-25-new-york-knicks",
@@ -17198,7 +17251,9 @@
    "season": "2026",
    "week": 19,
    "story": "TBD visit TBD.",
-   "vids": []
+   "vids": [],
+   "hype": 70,
+   "big": 1
   },
   {
    "id": "nba-2026-12-29-atlanta-hawks",
@@ -17420,7 +17475,8 @@
    "season": "2026",
    "week": 19,
    "story": "TBD visit TBD.",
-   "vids": []
+   "vids": [],
+   "hype": 70
   },
   {
    "id": "nba-2026-12-30-detroit-pistons",
@@ -17545,7 +17601,8 @@
    "season": "2026",
    "week": 19,
    "story": "TBD visit TBD.",
-   "vids": []
+   "vids": [],
+   "hype": 70
   },
   {
    "id": "nba-2026-12-31-charlotte-hornets",
@@ -19707,7 +19764,7 @@
   "nfl:17": [
    "🏈 Week 17 starts Friday 1 January.",
    "🔥 New York Giants at Dallas Cowboys, a divisional rivalry, Sunday 6pm.",
-   "⭐ Also: Detroit Lions at Chicago Bears, Sunday 9:25pm.",
+   "⭐ Also: Seattle Seahawks at Carolina Panthers, Sunday 6pm.",
    "📺 Highlights land after full time."
   ],
   "epl:19": [

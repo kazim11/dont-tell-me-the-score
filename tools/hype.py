@@ -117,6 +117,16 @@ def ensure_each(data, cand, big):
         if k in started or any(f["id"] in big for f in g): continue
         big.add(max(g, key=lambda f: (HY.get(f["id"], f.get("hype", -1)), -day(f["date"]).toordinal()))["id"])
 
+def backfill_nfl(data):
+    """NFL weeks already played that never got a mark: use the records printed before kick-off in the story and the TV slot."""
+    by = {}
+    for f in data["fixtures"]:
+        if f["sport"] == "nfl" and f.get("week"): by.setdefault(f["week"], []).append(f)
+    for wk, g in by.items():
+        if any(f.get("big") for f in g): continue
+        rows = nfl_rows(g)
+        if rows: max(rows, key=lambda r: (r[1], -day(r[0]["date"]).toordinal()))[0]["big"] = 1
+
 def main():
     path = sys.argv[1]; data = json.load(open(path)); today = datetime.date.today()
     cand = candidates(data, today); big = set(); counts = {}
@@ -130,11 +140,13 @@ def main():
         else: ids = pick(rows)
         big |= ids; counts[sport] = (len(rows), len(ids))
     ensure_each(data, cand, big)
+    backfill_nfl(data)
     for f in data["fixtures"]:
         if f["id"] in HY: f["hype"] = HY[f["id"]]
         elif f["state"] != "pre" or f.get("vid"): f.pop("hype", None)
         if f["id"] in big: f["big"] = 1
-        elif f["state"] != "pre" or f.get("vid") or day(f["date"]) < today - datetime.timedelta(days=1): f.pop("big", None)
+        elif f["state"] != "pre" or f.get("vid"): pass  # a played game keeps the mark it had before kick-off (Kazim, 30 Dec)
+        elif day(f["date"]) < today - datetime.timedelta(days=1): f.pop("big", None)
         elif f["sport"] in cand and f["id"] in {x["id"] for x in cand[f["sport"]]} and f["sport"] in counts: f.pop("big", None)
     json.dump(data, open(path, "w"), ensure_ascii=False, indent=1)
     print("big game marks (games considered, marked):", counts)
