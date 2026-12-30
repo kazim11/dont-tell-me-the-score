@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:15:58Z",
+ "updated": "2026-12-30T06:20:29Z",
  "sports": [
   {
    "key": "laliga",
@@ -17397,10 +17397,17 @@
    "away": "Houston Rockets",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "IM2nrW7PRq4",
    "season": "2026-27",
    "story": "Houston Rockets visit Los Angeles Lakers. Records before tip-off: Los Angeles Lakers 24-8 and Houston Rockets 22-9. Head-to-head: Second meeting of the season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "IM2nrW7PRq4",
+     "src": "Gametime Highlights",
+     "len": 585,
+     "pub": "2026-12-30T06:12:45Z"
+    }
+   ],
    "tv": [
     "Sky Sports Main Event",
     "Sky Sports+"
