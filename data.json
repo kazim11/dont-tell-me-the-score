@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T03:16:26Z",
+ "updated": "2026-12-30T03:21:06Z",
  "sports": [
   {
    "key": "laliga",
@@ -17232,10 +17232,17 @@
    "away": "Orlando Magic",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "nL9CgJ0HuaY",
    "season": "2026-27",
    "story": "Orlando Magic visit Charlotte Hornets. Records before tip-off: Charlotte Hornets 13-18 and Orlando Magic 17-14. Head-to-head: Second meeting of the season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "nL9CgJ0HuaY",
+     "src": "Gametime Highlights",
+     "len": 592,
+     "pub": "2026-12-30T03:19:06Z"
+    }
+   ],
    "rating": 1,
    "score": 2.0
   },
