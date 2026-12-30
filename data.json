@@ -20791,7 +20791,108 @@
     "Manchester United, 20th: in the play-off places.",
     "Bayern Munich, 18th: in the play-off places."
    ],
-   "rv": ""
+   "rv": "",
+   "fx": [],
+   "st": {
+    "h": {
+     "n": "Manchester United",
+     "pos": 20,
+     "gp": 6,
+     "gf": 1.8,
+     "ga": 1.8,
+     "ar": 17,
+     "dr": 18,
+     "vr": "2-1-0"
+    },
+    "a": {
+     "n": "Bayern Munich",
+     "pos": 18,
+     "gp": 6,
+     "gf": 2.7,
+     "ga": 2.0,
+     "ar": 6,
+     "dr": 23,
+     "vr": "1-1-1"
+    },
+    "n": 36
+   },
+   "fm": {
+    "h": [
+     {
+      "r": "D",
+      "o": "RB Leipzig",
+      "s": "1-1",
+      "v": "H",
+      "d": "2026-12-08"
+     },
+     {
+      "r": "D",
+      "o": "Sporting CP",
+      "s": "2-2",
+      "v": "A",
+      "d": "2026-11-25"
+     },
+     {
+      "r": "W",
+      "o": "AS Roma",
+      "s": "3-2",
+      "v": "H",
+      "d": "2026-11-03"
+     },
+     {
+      "r": "L",
+      "o": "Como",
+      "s": "1-4",
+      "v": "A",
+      "d": "2026-10-21"
+     },
+     {
+      "r": "L",
+      "o": "Atlético Madrid",
+      "s": "0-2",
+      "v": "A",
+      "d": "2026-10-13"
+     }
+    ],
+    "a": [
+     {
+      "r": "L",
+      "o": "Slavia Prague",
+      "s": "3-5",
+      "v": "H",
+      "d": "2026-12-08"
+     },
+     {
+      "r": "L",
+      "o": "Lille",
+      "s": "1-2",
+      "v": "A",
+      "d": "2026-11-25"
+     },
+     {
+      "r": "W",
+      "o": "Atlético Madrid",
+      "s": "2-0",
+      "v": "A",
+      "d": "2026-11-03"
+     },
+     {
+      "r": "D",
+      "o": "Arsenal",
+      "s": "2-2",
+      "v": "H",
+      "d": "2026-10-21"
+     },
+     {
+      "r": "D",
+      "o": "Viking FK",
+      "s": "3-3",
+      "v": "A",
+      "d": "2026-10-13"
+     }
+    ],
+    "m": []
+   }
   },
   "epl-2026-12-30-aston-villa": {
    "why": [
@@ -20802,7 +20903,108 @@
     "Aston Villa, 6th: chasing the European places.",
     "Liverpool, 5th: chasing the European places."
    ],
-   "rv": ""
+   "rv": "",
+   "fx": [],
+   "st": {
+    "h": {
+     "n": "Aston Villa",
+     "pos": 6,
+     "gp": 17,
+     "gf": 1.8,
+     "ga": 1.4,
+     "ar": 4,
+     "dr": 9,
+     "vr": "3-4-2"
+    },
+    "a": {
+     "n": "Liverpool",
+     "pos": 5,
+     "gp": 17,
+     "gf": 1.4,
+     "ga": 1.0,
+     "ar": 9,
+     "dr": 4,
+     "vr": "4-3-1"
+    },
+    "n": 20
+   },
+   "fm": {
+    "h": [
+     {
+      "r": "W",
+      "o": "Leeds United",
+      "s": "2-0",
+      "v": "H",
+      "d": "2026-12-26"
+     },
+     {
+      "r": "W",
+      "o": "Chelsea",
+      "s": "2-0",
+      "v": "A",
+      "d": "2026-12-21"
+     },
+     {
+      "r": "W",
+      "o": "Coventry City",
+      "s": "6-0",
+      "v": "A",
+      "d": "2026-12-13"
+     },
+     {
+      "r": "D",
+      "o": "Crystal Palace",
+      "s": "3-3",
+      "v": "H",
+      "d": "2026-12-05"
+     },
+     {
+      "r": "W",
+      "o": "Everton",
+      "s": "2-1",
+      "v": "H",
+      "d": "2026-12-02"
+     }
+    ],
+    "a": [
+     {
+      "r": "D",
+      "o": "Hull City",
+      "s": "1-1",
+      "v": "A",
+      "d": "2026-12-26"
+     },
+     {
+      "r": "W",
+      "o": "Tottenham Hotspur",
+      "s": "2-1",
+      "v": "H",
+      "d": "2026-12-19"
+     },
+     {
+      "r": "D",
+      "o": "Leeds United",
+      "s": "0-0",
+      "v": "H",
+      "d": "2026-12-12"
+     },
+     {
+      "r": "L",
+      "o": "Chelsea",
+      "s": "0-3",
+      "v": "A",
+      "d": "2026-12-05"
+     },
+     {
+      "r": "W",
+      "o": "Sunderland",
+      "s": "2-1",
+      "v": "H",
+      "d": "2026-12-02"
+     }
+    ],
+    "m": []
+   }
   },
   "epl-2027-01-03-chelsea": {
    "why": [
@@ -20812,7 +21014,110 @@
     "Chelsea, 8th: chasing the European places.",
     "Newcastle United, 9th: in mid-table."
    ],
-   "rv": ""
+   "rv": "",
+   "fx": [
+    "Chelsea have a top-three attack."
+   ],
+   "st": {
+    "h": {
+     "n": "Chelsea",
+     "pos": 8,
+     "gp": 17,
+     "gf": 1.9,
+     "ga": 1.8,
+     "ar": 2,
+     "dr": 16,
+     "vr": "5-1-3"
+    },
+    "a": {
+     "n": "Newcastle United",
+     "pos": 9,
+     "gp": 17,
+     "gf": 1.5,
+     "ga": 1.4,
+     "ar": 7,
+     "dr": 10,
+     "vr": "5-1-2"
+    },
+    "n": 20
+   },
+   "fm": {
+    "h": [
+     {
+      "r": "W",
+      "o": "Coventry City",
+      "s": "3-1",
+      "v": "A",
+      "d": "2026-12-27"
+     },
+     {
+      "r": "L",
+      "o": "Aston Villa",
+      "s": "0-2",
+      "v": "H",
+      "d": "2026-12-21"
+     },
+     {
+      "r": "D",
+      "o": "Manchester City",
+      "s": "3-3",
+      "v": "A",
+      "d": "2026-12-12"
+     },
+     {
+      "r": "W",
+      "o": "Liverpool",
+      "s": "3-0",
+      "v": "H",
+      "d": "2026-12-05"
+     },
+     {
+      "r": "W",
+      "o": "Crystal Palace",
+      "s": "2-1",
+      "v": "H",
+      "d": "2026-12-02"
+     }
+    ],
+    "a": [
+     {
+      "r": "L",
+      "o": "Manchester City",
+      "s": "1-2",
+      "v": "H",
+      "d": "2026-12-26"
+     },
+     {
+      "r": "W",
+      "o": "Brentford",
+      "s": "4-1",
+      "v": "A",
+      "d": "2026-12-19"
+     },
+     {
+      "r": "W",
+      "o": "Ipswich Town",
+      "s": "3-0",
+      "v": "A",
+      "d": "2026-12-12"
+     },
+     {
+      "r": "L",
+      "o": "Sunderland",
+      "s": "0-1",
+      "v": "H",
+      "d": "2026-12-06"
+     },
+     {
+      "r": "W",
+      "o": "Manchester United",
+      "s": "2-1",
+      "v": "H",
+      "d": "2026-12-02"
+     }
+    ],
+    "m": []
+   }
   },
   "epl-2027-01-06-leeds-united": {
    "why": [
@@ -20824,7 +21129,119 @@
     "Leeds United, 4th: on the edge of the Champions League places.",
     "Manchester City, 2nd: in the title race."
    ],
-   "rv": ""
+   "rv": "",
+   "fx": [
+    "Leeds United have a top-three defence.",
+    "Manchester City have a top-three attack."
+   ],
+   "st": {
+    "h": {
+     "n": "Leeds United",
+     "pos": 4,
+     "gp": 18,
+     "gf": 1.5,
+     "ga": 0.8,
+     "ar": 8,
+     "dr": 2,
+     "vr": "5-3-0"
+    },
+    "a": {
+     "n": "Manchester City",
+     "pos": 2,
+     "gp": 18,
+     "gf": 1.9,
+     "ga": 1.2,
+     "ar": 3,
+     "dr": 7,
+     "vr": "4-3-2"
+    },
+    "n": 20
+   },
+   "fm": {
+    "h": [
+     {
+      "r": "W",
+      "o": "Hull City",
+      "s": "5-0",
+      "v": "A",
+      "d": "2026-12-29"
+     },
+     {
+      "r": "L",
+      "o": "Aston Villa",
+      "s": "0-2",
+      "v": "A",
+      "d": "2026-12-26"
+     },
+     {
+      "r": "W",
+      "o": "Fulham",
+      "s": "3-0",
+      "v": "H",
+      "d": "2026-12-19"
+     },
+     {
+      "r": "D",
+      "o": "Liverpool",
+      "s": "0-0",
+      "v": "A",
+      "d": "2026-12-12"
+     },
+     {
+      "r": "W",
+      "o": "Ipswich Town",
+      "s": "2-1",
+      "v": "H",
+      "d": "2026-12-05"
+     }
+    ],
+    "a": [
+     {
+      "r": "D",
+      "o": "Everton",
+      "s": "0-0",
+      "v": "A",
+      "d": "2026-12-29"
+     },
+     {
+      "r": "W",
+      "o": "Newcastle United",
+      "s": "2-1",
+      "v": "A",
+      "d": "2026-12-26"
+     },
+     {
+      "r": "W",
+      "o": "Hull City",
+      "s": "2-1",
+      "v": "H",
+      "d": "2026-12-19"
+     },
+     {
+      "r": "D",
+      "o": "Chelsea",
+      "s": "3-3",
+      "v": "H",
+      "d": "2026-12-12"
+     },
+     {
+      "r": "D",
+      "o": "Brentford",
+      "s": "1-1",
+      "v": "A",
+      "d": "2026-12-05"
+     }
+    ],
+    "m": [
+     {
+      "r": "L",
+      "o": "Manchester City",
+      "s": "0-2",
+      "v": "A",
+      "d": "2026-12-02"
+     }
+    ]
+   }
   },
   "laliga-2027-01-02-espanyol": {
    "why": [
@@ -20835,7 +21252,112 @@
     "Espanyol, 10th: in mid-table.",
     "Barcelona, 1st: top of the table."
    ],
-   "rv": "the Barcelona derby"
+   "rv": "the Barcelona derby",
+   "fx": [
+    "Espanyol have a top-three defence.",
+    "Barcelona have the best attack in the league.",
+    "Barcelona have a top-three defence."
+   ],
+   "st": {
+    "h": {
+     "n": "Espanyol",
+     "pos": 10,
+     "gp": 17,
+     "gf": 1.1,
+     "ga": 1.0,
+     "ar": 14,
+     "dr": 3,
+     "vr": "1-4-3"
+    },
+    "a": {
+     "n": "Barcelona",
+     "pos": 1,
+     "gp": 18,
+     "gf": 3.9,
+     "ga": 1.0,
+     "ar": 1,
+     "dr": 2,
+     "vr": "8-0-0"
+    },
+    "n": 20
+   },
+   "fm": {
+    "h": [
+     {
+      "r": "W",
+      "o": "Valencia",
+      "s": "2-0",
+      "v": "A",
+      "d": "2026-12-19"
+     },
+     {
+      "r": "D",
+      "o": "Celta Vigo",
+      "s": "1-1",
+      "v": "H",
+      "d": "2026-12-14"
+     },
+     {
+      "r": "D",
+      "o": "Alavés",
+      "s": "2-2",
+      "v": "A",
+      "d": "2026-12-04"
+     },
+     {
+      "r": "D",
+      "o": "Getafe",
+      "s": "0-0",
+      "v": "H",
+      "d": "2026-11-30"
+     },
+     {
+      "r": "W",
+      "o": "Athletic Club",
+      "s": "1-0",
+      "v": "A",
+      "d": "2026-11-20"
+     }
+    ],
+    "a": [
+     {
+      "r": "W",
+      "o": "Real Sociedad",
+      "s": "3-0",
+      "v": "H",
+      "d": "2026-12-19"
+     },
+     {
+      "r": "W",
+      "o": "Málaga",
+      "s": "6-0",
+      "v": "A",
+      "d": "2026-12-12"
+     },
+     {
+      "r": "W",
+      "o": "Celta Vigo",
+      "s": "4-1",
+      "v": "H",
+      "d": "2026-12-05"
+     },
+     {
+      "r": "W",
+      "o": "Atlético Madrid",
+      "s": "2-1",
+      "v": "H",
+      "d": "2026-12-02"
+     },
+     {
+      "r": "W",
+      "o": "Deportivo",
+      "s": "5-1",
+      "v": "A",
+      "d": "2026-11-29"
+     }
+    ],
+    "m": []
+   }
   },
   "epl-2027-01-16-aston-villa": {
    "why": [
@@ -20845,7 +21367,116 @@
     "Aston Villa, 6th: chasing the European places.",
     "Manchester United, 17th: in a relegation battle."
    ],
-   "rv": ""
+   "rv": "",
+   "fx": [],
+   "st": {
+    "h": {
+     "n": "Aston Villa",
+     "pos": 6,
+     "gp": 17,
+     "gf": 1.8,
+     "ga": 1.4,
+     "ar": 4,
+     "dr": 9,
+     "vr": "3-4-2"
+    },
+    "a": {
+     "n": "Manchester United",
+     "pos": 17,
+     "gp": 17,
+     "gf": 1.4,
+     "ga": 2.1,
+     "ar": 10,
+     "dr": 17,
+     "vr": "0-3-6"
+    },
+    "n": 20
+   },
+   "fm": {
+    "h": [
+     {
+      "r": "W",
+      "o": "Leeds United",
+      "s": "2-0",
+      "v": "H",
+      "d": "2026-12-26"
+     },
+     {
+      "r": "W",
+      "o": "Chelsea",
+      "s": "2-0",
+      "v": "A",
+      "d": "2026-12-21"
+     },
+     {
+      "r": "W",
+      "o": "Coventry City",
+      "s": "6-0",
+      "v": "A",
+      "d": "2026-12-13"
+     },
+     {
+      "r": "D",
+      "o": "Crystal Palace",
+      "s": "3-3",
+      "v": "H",
+      "d": "2026-12-05"
+     },
+     {
+      "r": "W",
+      "o": "Everton",
+      "s": "2-1",
+      "v": "H",
+      "d": "2026-12-02"
+     }
+    ],
+    "a": [
+     {
+      "r": "W",
+      "o": "Nottingham Forest",
+      "s": "2-0",
+      "v": "H",
+      "d": "2026-12-27"
+     },
+     {
+      "r": "L",
+      "o": "Arsenal",
+      "s": "2-3",
+      "v": "A",
+      "d": "2026-12-20"
+     },
+     {
+      "r": "L",
+      "o": "Crystal Palace",
+      "s": "1-2",
+      "v": "A",
+      "d": "2026-12-13"
+     },
+     {
+      "r": "W",
+      "o": "Coventry City",
+      "s": "3-1",
+      "v": "H",
+      "d": "2026-12-05"
+     },
+     {
+      "r": "L",
+      "o": "Newcastle United",
+      "s": "1-2",
+      "v": "A",
+      "d": "2026-12-02"
+     }
+    ],
+    "m": [
+     {
+      "r": "D",
+      "o": "Manchester United",
+      "s": "4-4",
+      "v": "A",
+      "d": "2026-11-08"
+     }
+    ]
+   }
   },
   "epl-2027-01-23-brighton-hove-albion": {
    "why": [
@@ -20857,7 +21488,120 @@
     "Brighton & Hove Albion, 3rd: in the title race.",
     "Manchester City, 2nd: in the title race."
    ],
-   "rv": ""
+   "rv": "",
+   "fx": [
+    "Brighton & Hove Albion have the best attack in the league.",
+    "Brighton & Hove Albion have the tightest defence in the league.",
+    "Manchester City have a top-three attack."
+   ],
+   "st": {
+    "h": {
+     "n": "Brighton & Hove Albion",
+     "pos": 3,
+     "gp": 18,
+     "gf": 2.1,
+     "ga": 0.7,
+     "ar": 1,
+     "dr": 1,
+     "vr": "6-1-1"
+    },
+    "a": {
+     "n": "Manchester City",
+     "pos": 2,
+     "gp": 18,
+     "gf": 1.9,
+     "ga": 1.2,
+     "ar": 3,
+     "dr": 7,
+     "vr": "4-3-2"
+    },
+    "n": 20
+   },
+   "fm": {
+    "h": [
+     {
+      "r": "D",
+      "o": "Tottenham Hotspur",
+      "s": "1-1",
+      "v": "A",
+      "d": "2026-12-29"
+     },
+     {
+      "r": "W",
+      "o": "Fulham",
+      "s": "4-0",
+      "v": "A",
+      "d": "2026-12-26"
+     },
+     {
+      "r": "W",
+      "o": "Ipswich Town",
+      "s": "4-0",
+      "v": "H",
+      "d": "2026-12-20"
+     },
+     {
+      "r": "W",
+      "o": "Everton",
+      "s": "2-1",
+      "v": "H",
+      "d": "2026-12-13"
+     },
+     {
+      "r": "D",
+      "o": "Nottingham Forest",
+      "s": "0-0",
+      "v": "A",
+      "d": "2026-12-05"
+     }
+    ],
+    "a": [
+     {
+      "r": "D",
+      "o": "Everton",
+      "s": "0-0",
+      "v": "A",
+      "d": "2026-12-29"
+     },
+     {
+      "r": "W",
+      "o": "Newcastle United",
+      "s": "2-1",
+      "v": "A",
+      "d": "2026-12-26"
+     },
+     {
+      "r": "W",
+      "o": "Hull City",
+      "s": "2-1",
+      "v": "H",
+      "d": "2026-12-19"
+     },
+     {
+      "r": "D",
+      "o": "Chelsea",
+      "s": "3-3",
+      "v": "H",
+      "d": "2026-12-12"
+     },
+     {
+      "r": "D",
+      "o": "Brentford",
+      "s": "1-1",
+      "v": "A",
+      "d": "2026-12-05"
+     }
+    ],
+    "m": [
+     {
+      "r": "W",
+      "o": "Manchester City",
+      "s": "1-0",
+      "v": "A",
+      "d": "2026-10-31"
+     }
+    ]
+   }
   },
   "epl-2027-01-31-manchester-city": {
    "why": [
@@ -20869,7 +21613,119 @@
     "Manchester City, 2nd: in the title race.",
     "Arsenal, 1st: top of the table."
    ],
-   "rv": ""
+   "rv": "",
+   "fx": [
+    "Manchester City have a top-three attack.",
+    "Arsenal have a top-three defence."
+   ],
+   "st": {
+    "h": {
+     "n": "Manchester City",
+     "pos": 2,
+     "gp": 18,
+     "gf": 1.9,
+     "ga": 1.2,
+     "ar": 3,
+     "dr": 7,
+     "vr": "6-2-1"
+    },
+    "a": {
+     "n": "Arsenal",
+     "pos": 1,
+     "gp": 17,
+     "gf": 1.7,
+     "ga": 0.9,
+     "ar": 5,
+     "dr": 3,
+     "vr": "4-4-1"
+    },
+    "n": 20
+   },
+   "fm": {
+    "h": [
+     {
+      "r": "D",
+      "o": "Everton",
+      "s": "0-0",
+      "v": "A",
+      "d": "2026-12-29"
+     },
+     {
+      "r": "W",
+      "o": "Newcastle United",
+      "s": "2-1",
+      "v": "A",
+      "d": "2026-12-26"
+     },
+     {
+      "r": "W",
+      "o": "Hull City",
+      "s": "2-1",
+      "v": "H",
+      "d": "2026-12-19"
+     },
+     {
+      "r": "D",
+      "o": "Chelsea",
+      "s": "3-3",
+      "v": "H",
+      "d": "2026-12-12"
+     },
+     {
+      "r": "D",
+      "o": "Brentford",
+      "s": "1-1",
+      "v": "A",
+      "d": "2026-12-05"
+     }
+    ],
+    "a": [
+     {
+      "r": "D",
+      "o": "Crystal Palace",
+      "s": "1-1",
+      "v": "A",
+      "d": "2026-12-27"
+     },
+     {
+      "r": "W",
+      "o": "Manchester United",
+      "s": "3-2",
+      "v": "H",
+      "d": "2026-12-20"
+     },
+     {
+      "r": "W",
+      "o": "AFC Bournemouth",
+      "s": "4-1",
+      "v": "H",
+      "d": "2026-12-13"
+     },
+     {
+      "r": "D",
+      "o": "Tottenham Hotspur",
+      "s": "1-1",
+      "v": "A",
+      "d": "2026-12-06"
+     },
+     {
+      "r": "D",
+      "o": "Brentford",
+      "s": "1-1",
+      "v": "A",
+      "d": "2026-12-02"
+     }
+    ],
+    "m": [
+     {
+      "r": "D",
+      "o": "Arsenal",
+      "s": "2-2",
+      "v": "A",
+      "d": "2026-11-29"
+     }
+    ]
+   }
   },
   "epl-2027-02-06-manchester-united": {
    "why": [
@@ -20880,7 +21736,118 @@
     "Manchester United, 17th: in a relegation battle.",
     "Chelsea, 8th: chasing the European places."
    ],
-   "rv": ""
+   "rv": "",
+   "fx": [
+    "Chelsea have a top-three attack."
+   ],
+   "st": {
+    "h": {
+     "n": "Manchester United",
+     "pos": 17,
+     "gp": 17,
+     "gf": 1.4,
+     "ga": 2.1,
+     "ar": 10,
+     "dr": 17,
+     "vr": "3-2-3"
+    },
+    "a": {
+     "n": "Chelsea",
+     "pos": 8,
+     "gp": 17,
+     "gf": 1.9,
+     "ga": 1.8,
+     "ar": 2,
+     "dr": 16,
+     "vr": "3-1-4"
+    },
+    "n": 20
+   },
+   "fm": {
+    "h": [
+     {
+      "r": "W",
+      "o": "Nottingham Forest",
+      "s": "2-0",
+      "v": "H",
+      "d": "2026-12-27"
+     },
+     {
+      "r": "L",
+      "o": "Arsenal",
+      "s": "2-3",
+      "v": "A",
+      "d": "2026-12-20"
+     },
+     {
+      "r": "L",
+      "o": "Crystal Palace",
+      "s": "1-2",
+      "v": "A",
+      "d": "2026-12-13"
+     },
+     {
+      "r": "W",
+      "o": "Coventry City",
+      "s": "3-1",
+      "v": "H",
+      "d": "2026-12-05"
+     },
+     {
+      "r": "L",
+      "o": "Newcastle United",
+      "s": "1-2",
+      "v": "A",
+      "d": "2026-12-02"
+     }
+    ],
+    "a": [
+     {
+      "r": "W",
+      "o": "Coventry City",
+      "s": "3-1",
+      "v": "A",
+      "d": "2026-12-27"
+     },
+     {
+      "r": "L",
+      "o": "Aston Villa",
+      "s": "0-2",
+      "v": "H",
+      "d": "2026-12-21"
+     },
+     {
+      "r": "D",
+      "o": "Manchester City",
+      "s": "3-3",
+      "v": "A",
+      "d": "2026-12-12"
+     },
+     {
+      "r": "W",
+      "o": "Liverpool",
+      "s": "3-0",
+      "v": "H",
+      "d": "2026-12-05"
+     },
+     {
+      "r": "W",
+      "o": "Crystal Palace",
+      "s": "2-1",
+      "v": "H",
+      "d": "2026-12-02"
+     }
+    ],
+    "m": [
+     {
+      "r": "L",
+      "o": "Chelsea",
+      "s": "0-2",
+      "v": "A",
+      "d": "2026-10-31"
+     }
+    ]
+   }
   },
   "epl-2027-02-10-newcastle-united": {
    "why": [
@@ -20890,7 +21857,110 @@
     "Newcastle United, 9th: in mid-table.",
     "Chelsea, 8th: chasing the European places."
    ],
-   "rv": ""
+   "rv": "",
+   "fx": [
+    "Chelsea have a top-three attack."
+   ],
+   "st": {
+    "h": {
+     "n": "Newcastle United",
+     "pos": 9,
+     "gp": 17,
+     "gf": 1.5,
+     "ga": 1.4,
+     "ar": 7,
+     "dr": 10,
+     "vr": "2-3-4"
+    },
+    "a": {
+     "n": "Chelsea",
+     "pos": 8,
+     "gp": 17,
+     "gf": 1.9,
+     "ga": 1.8,
+     "ar": 2,
+     "dr": 16,
+     "vr": "3-1-4"
+    },
+    "n": 20
+   },
+   "fm": {
+    "h": [
+     {
+      "r": "L",
+      "o": "Manchester City",
+      "s": "1-2",
+      "v": "H",
+      "d": "2026-12-26"
+     },
+     {
+      "r": "W",
+      "o": "Brentford",
+      "s": "4-1",
+      "v": "A",
+      "d": "2026-12-19"
+     },
+     {
+      "r": "W",
+      "o": "Ipswich Town",
+      "s": "3-0",
+      "v": "A",
+      "d": "2026-12-12"
+     },
+     {
+      "r": "L",
+      "o": "Sunderland",
+      "s": "0-1",
+      "v": "H",
+      "d": "2026-12-06"
+     },
+     {
+      "r": "W",
+      "o": "Manchester United",
+      "s": "2-1",
+      "v": "H",
+      "d": "2026-12-02"
+     }
+    ],
+    "a": [
+     {
+      "r": "W",
+      "o": "Coventry City",
+      "s": "3-1",
+      "v": "A",
+      "d": "2026-12-27"
+     },
+     {
+      "r": "L",
+      "o": "Aston Villa",
+      "s": "0-2",
+      "v": "H",
+      "d": "2026-12-21"
+     },
+     {
+      "r": "D",
+      "o": "Manchester City",
+      "s": "3-3",
+      "v": "A",
+      "d": "2026-12-12"
+     },
+     {
+      "r": "W",
+      "o": "Liverpool",
+      "s": "3-0",
+      "v": "H",
+      "d": "2026-12-05"
+     },
+     {
+      "r": "W",
+      "o": "Crystal Palace",
+      "s": "2-1",
+      "v": "H",
+      "d": "2026-12-02"
+     }
+    ],
+    "m": []
+   }
   },
   "laliga-2027-01-10-alaves": {
    "why": [
@@ -20900,7 +21970,108 @@
     "Alavés, 9th: in mid-table.",
     "Real Sociedad, 8th: chasing the European places."
    ],
-   "rv": ""
+   "rv": "",
+   "fx": [],
+   "st": {
+    "h": {
+     "n": "Alavés",
+     "pos": 9,
+     "gp": 17,
+     "gf": 1.6,
+     "ga": 1.4,
+     "ar": 8,
+     "dr": 9,
+     "vr": "5-2-2"
+    },
+    "a": {
+     "n": "Real Sociedad",
+     "pos": 8,
+     "gp": 18,
+     "gf": 1.6,
+     "ga": 2.1,
+     "ar": 9,
+     "dr": 18,
+     "vr": "3-0-6"
+    },
+    "n": 20
+   },
+   "fm": {
+    "h": [
+     {
+      "r": "W",
+      "o": "Elche",
+      "s": "2-0",
+      "v": "H",
+      "d": "2026-12-20"
+     },
+     {
+      "r": "D",
+      "o": "Levante",
+      "s": "3-3",
+      "v": "A",
+      "d": "2026-12-12"
+     },
+     {
+      "r": "D",
+      "o": "Espanyol",
+      "s": "2-2",
+      "v": "H",
+      "d": "2026-12-04"
+     },
+     {
+      "r": "W",
+      "o": "Real Madrid",
+      "s": "2-1",
+      "v": "A",
+      "d": "2026-11-28"
+     },
+     {
+      "r": "W",
+      "o": "Deportivo",
+      "s": "3-1",
+      "v": "H",
+      "d": "2026-11-21"
+     }
+    ],
+    "a": [
+     {
+      "r": "L",
+      "o": "Barcelona",
+      "s": "0-3",
+      "v": "A",
+      "d": "2026-12-19"
+     },
+     {
+      "r": "W",
+      "o": "Getafe",
+      "s": "2-0",
+      "v": "H",
+      "d": "2026-12-13"
+     },
+     {
+      "r": "L",
+      "o": "Villarreal",
+      "s": "1-3",
+      "v": "A",
+      "d": "2026-12-05"
+     },
+     {
+      "r": "L",
+      "o": "Real Madrid",
+      "s": "0-4",
+      "v": "H",
+      "d": "2026-12-02"
+     },
+     {
+      "r": "L",
+      "o": "Sevilla",
+      "s": "2-4",
+      "v": "H",
+      "d": "2026-11-29"
+     }
+    ],
+    "m": []
+   }
   },
   "laliga-2027-01-17-barcelona": {
    "why": [
@@ -20910,7 +22081,119 @@
     "Barcelona, 1st: top of the table.",
     "Elche, 19th: in a relegation battle."
    ],
-   "rv": ""
+   "rv": "",
+   "fx": [
+    "Barcelona have the best attack in the league.",
+    "Barcelona have a top-three defence."
+   ],
+   "st": {
+    "h": {
+     "n": "Barcelona",
+     "pos": 1,
+     "gp": 18,
+     "gf": 3.9,
+     "ga": 1.0,
+     "ar": 1,
+     "dr": 2,
+     "vr": "9-0-1"
+    },
+    "a": {
+     "n": "Elche",
+     "pos": 19,
+     "gp": 17,
+     "gf": 1.0,
+     "ga": 1.6,
+     "ar": 16,
+     "dr": 14,
+     "vr": "2-4-3"
+    },
+    "n": 20
+   },
+   "fm": {
+    "h": [
+     {
+      "r": "W",
+      "o": "Real Sociedad",
+      "s": "3-0",
+      "v": "H",
+      "d": "2026-12-19"
+     },
+     {
+      "r": "W",
+      "o": "Málaga",
+      "s": "6-0",
+      "v": "A",
+      "d": "2026-12-12"
+     },
+     {
+      "r": "W",
+      "o": "Celta Vigo",
+      "s": "4-1",
+      "v": "H",
+      "d": "2026-12-05"
+     },
+     {
+      "r": "W",
+      "o": "Atlético Madrid",
+      "s": "2-1",
+      "v": "H",
+      "d": "2026-12-02"
+     },
+     {
+      "r": "W",
+      "o": "Deportivo",
+      "s": "5-1",
+      "v": "A",
+      "d": "2026-11-29"
+     }
+    ],
+    "a": [
+     {
+      "r": "L",
+      "o": "Alavés",
+      "s": "0-2",
+      "v": "A",
+      "d": "2026-12-20"
+     },
+     {
+      "r": "D",
+      "o": "Sevilla",
+      "s": "0-0",
+      "v": "H",
+      "d": "2026-12-11"
+     },
+     {
+      "r": "L",
+      "o": "Osasuna",
+      "s": "0-2",
+      "v": "A",
+      "d": "2026-12-06"
+     },
+     {
+      "r": "L",
+      "o": "Atlético Madrid",
+      "s": "2-3",
+      "v": "H",
+      "d": "2026-11-28"
+     },
+     {
+      "r": "D",
+      "o": "Levante",
+      "s": "1-1",
+      "v": "A",
+      "d": "2026-11-23"
+     }
+    ],
+    "m": [
+     {
+      "r": "W",
+      "o": "Elche",
+      "s": "5-0",
+      "v": "A",
+      "d": "2026-08-23"
+     }
+    ]
+   }
   },
   "laliga-2027-01-24-real-madrid": {
    "why": [
@@ -20921,7 +22204,119 @@
     "Real Madrid, 2nd: in the title race.",
     "Real Betis, 4th: on the edge of the Champions League places."
    ],
-   "rv": ""
+   "rv": "",
+   "fx": [
+    "Real Madrid have a top-three attack.",
+    "Real Madrid have the tightest defence in the league."
+   ],
+   "st": {
+    "h": {
+     "n": "Real Madrid",
+     "pos": 2,
+     "gp": 18,
+     "gf": 2.6,
+     "ga": 0.8,
+     "ar": 2,
+     "dr": 1,
+     "vr": "7-0-1"
+    },
+    "a": {
+     "n": "Real Betis",
+     "pos": 4,
+     "gp": 17,
+     "gf": 1.7,
+     "ga": 1.5,
+     "ar": 5,
+     "dr": 10,
+     "vr": "4-3-2"
+    },
+    "n": 20
+   },
+   "fm": {
+    "h": [
+     {
+      "r": "W",
+      "o": "Deportivo",
+      "s": "3-0",
+      "v": "A",
+      "d": "2026-12-20"
+     },
+     {
+      "r": "W",
+      "o": "Osasuna",
+      "s": "5-0",
+      "v": "H",
+      "d": "2026-12-13"
+     },
+     {
+      "r": "D",
+      "o": "Athletic Club",
+      "s": "1-1",
+      "v": "A",
+      "d": "2026-12-06"
+     },
+     {
+      "r": "W",
+      "o": "Real Sociedad",
+      "s": "4-0",
+      "v": "A",
+      "d": "2026-12-02"
+     },
+     {
+      "r": "L",
+      "o": "Alavés",
+      "s": "1-2",
+      "v": "H",
+      "d": "2026-11-28"
+     }
+    ],
+    "a": [
+     {
+      "r": "L",
+      "o": "Athletic Club",
+      "s": "1-2",
+      "v": "A",
+      "d": "2026-12-21"
+     },
+     {
+      "r": "D",
+      "o": "Racing Santander",
+      "s": "1-1",
+      "v": "H",
+      "d": "2026-12-12"
+     },
+     {
+      "r": "W",
+      "o": "Atlético Madrid",
+      "s": "6-5",
+      "v": "A",
+      "d": "2026-12-06"
+     },
+     {
+      "r": "L",
+      "o": "Rayo Vallecano",
+      "s": "0-1",
+      "v": "H",
+      "d": "2026-11-28"
+     },
+     {
+      "r": "D",
+      "o": "Sevilla",
+      "s": "1-1",
+      "v": "A",
+      "d": "2026-11-21"
+     }
+    ],
+    "m": [
+     {
+      "r": "L",
+      "o": "Real Betis",
+      "s": "0-1",
+      "v": "A",
+      "d": "2026-09-04"
+     }
+    ]
+   }
   },
   "laliga-2027-01-31-rayo-vallecano": {
    "why": [
@@ -20932,7 +22327,119 @@
     "Rayo Vallecano, 11th: in mid-table.",
     "Real Madrid, 2nd: in the title race."
    ],
-   "rv": "a Madrid derby"
+   "rv": "a Madrid derby",
+   "fx": [
+    "Real Madrid have a top-three attack.",
+    "Real Madrid have the tightest defence in the league."
+   ],
+   "st": {
+    "h": {
+     "n": "Rayo Vallecano",
+     "pos": 11,
+     "gp": 17,
+     "gf": 1.2,
+     "ga": 1.9,
+     "ar": 12,
+     "dr": 16,
+     "vr": "5-1-3"
+    },
+    "a": {
+     "n": "Real Madrid",
+     "pos": 2,
+     "gp": 18,
+     "gf": 2.6,
+     "ga": 0.8,
+     "ar": 2,
+     "dr": 1,
+     "vr": "7-1-2"
+    },
+    "n": 20
+   },
+   "fm": {
+    "h": [
+     {
+      "r": "W",
+      "o": "Málaga",
+      "s": "3-2",
+      "v": "H",
+      "d": "2026-12-20"
+     },
+     {
+      "r": "L",
+      "o": "Villarreal",
+      "s": "0-2",
+      "v": "A",
+      "d": "2026-12-12"
+     },
+     {
+      "r": "L",
+      "o": "Athletic Club",
+      "s": "0-5",
+      "v": "H",
+      "d": "2026-12-09"
+     },
+     {
+      "r": "W",
+      "o": "Levante",
+      "s": "2-1",
+      "v": "H",
+      "d": "2026-12-05"
+     },
+     {
+      "r": "W",
+      "o": "Real Betis",
+      "s": "1-0",
+      "v": "A",
+      "d": "2026-11-28"
+     }
+    ],
+    "a": [
+     {
+      "r": "W",
+      "o": "Deportivo",
+      "s": "3-0",
+      "v": "A",
+      "d": "2026-12-20"
+     },
+     {
+      "r": "W",
+      "o": "Osasuna",
+      "s": "5-0",
+      "v": "H",
+      "d": "2026-12-13"
+     },
+     {
+      "r": "D",
+      "o": "Athletic Club",
+      "s": "1-1",
+      "v": "A",
+      "d": "2026-12-06"
+     },
+     {
+      "r": "W",
+      "o": "Real Sociedad",
+      "s": "4-0",
+      "v": "A",
+      "d": "2026-12-02"
+     },
+     {
+      "r": "L",
+      "o": "Alavés",
+      "s": "1-2",
+      "v": "H",
+      "d": "2026-11-28"
+     }
+    ],
+    "m": [
+     {
+      "r": "L",
+      "o": "Real Madrid",
+      "s": "1-4",
+      "v": "A",
+      "d": "2026-09-12"
+     }
+    ]
+   }
   },
   "laliga-2027-02-07-real-betis": {
    "why": [
@@ -20944,7 +22451,116 @@
     "Real Betis, 4th: on the edge of the Champions League places.",
     "Sevilla, 5th: chasing the European places."
    ],
-   "rv": "the Seville derby"
+   "rv": "the Seville derby",
+   "fx": [],
+   "st": {
+    "h": {
+     "n": "Real Betis",
+     "pos": 4,
+     "gp": 17,
+     "gf": 1.7,
+     "ga": 1.5,
+     "ar": 5,
+     "dr": 10,
+     "vr": "5-1-2"
+    },
+    "a": {
+     "n": "Sevilla",
+     "pos": 5,
+     "gp": 17,
+     "gf": 1.9,
+     "ga": 1.4,
+     "ar": 4,
+     "dr": 8,
+     "vr": "3-3-2"
+    },
+    "n": 20
+   },
+   "fm": {
+    "h": [
+     {
+      "r": "L",
+      "o": "Athletic Club",
+      "s": "1-2",
+      "v": "A",
+      "d": "2026-12-21"
+     },
+     {
+      "r": "D",
+      "o": "Racing Santander",
+      "s": "1-1",
+      "v": "H",
+      "d": "2026-12-12"
+     },
+     {
+      "r": "W",
+      "o": "Atlético Madrid",
+      "s": "6-5",
+      "v": "A",
+      "d": "2026-12-06"
+     },
+     {
+      "r": "L",
+      "o": "Rayo Vallecano",
+      "s": "0-1",
+      "v": "H",
+      "d": "2026-11-28"
+     },
+     {
+      "r": "D",
+      "o": "Sevilla",
+      "s": "1-1",
+      "v": "A",
+      "d": "2026-11-21"
+     }
+    ],
+    "a": [
+     {
+      "r": "W",
+      "o": "Racing Santander",
+      "s": "4-0",
+      "v": "H",
+      "d": "2026-12-19"
+     },
+     {
+      "r": "D",
+      "o": "Elche",
+      "s": "0-0",
+      "v": "A",
+      "d": "2026-12-11"
+     },
+     {
+      "r": "W",
+      "o": "Málaga",
+      "s": "6-1",
+      "v": "H",
+      "d": "2026-12-07"
+     },
+     {
+      "r": "W",
+      "o": "Real Sociedad",
+      "s": "4-2",
+      "v": "A",
+      "d": "2026-11-29"
+     },
+     {
+      "r": "D",
+      "o": "Real Betis",
+      "s": "1-1",
+      "v": "H",
+      "d": "2026-11-21"
+     }
+    ],
+    "m": [
+     {
+      "r": "D",
+      "o": "Sevilla",
+      "s": "1-1",
+      "v": "A",
+      "d": "2026-11-21"
+     }
+    ]
+   }
   },
   "laliga-2027-02-14-villarreal": {
    "why": [
@@ -20954,7 +22570,119 @@
     "Villarreal, 7th: chasing the European places.",
     "Barcelona, 1st: top of the table."
    ],
-   "rv": ""
+   "rv": "",
+   "fx": [
+    "Barcelona have the best attack in the league.",
+    "Barcelona have a top-three defence."
+   ],
+   "st": {
+    "h": {
+     "n": "Villarreal",
+     "pos": 7,
+     "gp": 17,
+     "gf": 1.7,
+     "ga": 1.2,
+     "ar": 6,
+     "dr": 6,
+     "vr": "4-1-3"
+    },
+    "a": {
+     "n": "Barcelona",
+     "pos": 1,
+     "gp": 18,
+     "gf": 3.9,
+     "ga": 1.0,
+     "ar": 1,
+     "dr": 2,
+     "vr": "8-0-0"
+    },
+    "n": 20
+   },
+   "fm": {
+    "h": [
+     {
+      "r": "W",
+      "o": "Osasuna",
+      "s": "3-1",
+      "v": "A",
+      "d": "2026-12-19"
+     },
+     {
+      "r": "W",
+      "o": "Rayo Vallecano",
+      "s": "2-0",
+      "v": "H",
+      "d": "2026-12-12"
+     },
+     {
+      "r": "W",
+      "o": "Real Sociedad",
+      "s": "3-1",
+      "v": "H",
+      "d": "2026-12-05"
+     },
+     {
+      "r": "W",
+      "o": "Celta Vigo",
+      "s": "2-1",
+      "v": "A",
+      "d": "2026-11-29"
+     },
+     {
+      "r": "L",
+      "o": "Barcelona",
+      "s": "2-3",
+      "v": "A",
+      "d": "2026-11-22"
+     }
+    ],
+    "a": [
+     {
+      "r": "W",
+      "o": "Real Sociedad",
+      "s": "3-0",
+      "v": "H",
+      "d": "2026-12-19"
+     },
+     {
+      "r": "W",
+      "o": "Málaga",
+      "s": "6-0",
+      "v": "A",
+      "d": "2026-12-12"
+     },
+     {
+      "r": "W",
+      "o": "Celta Vigo",
+      "s": "4-1",
+      "v": "H",
+      "d": "2026-12-05"
+     },
+     {
+      "r": "W",
+      "o": "Atlético Madrid",
+      "s": "2-1",
+      "v": "H",
+      "d": "2026-12-02"
+     },
+     {
+      "r": "W",
+      "o": "Deportivo",
+      "s": "5-1",
+      "v": "A",
+      "d": "2026-11-29"
+     }
+    ],
+    "m": [
+     {
+      "r": "L",
+      "o": "Barcelona",
+      "s": "2-3",
+      "v": "A",
+      "d": "2026-11-22"
+     }
+    ]
+   }
   },
   "ucl-2027-01-27-barcelona": {
    "why": [
@@ -20966,7 +22694,111 @@
     "Barcelona, 2nd: among the top eight, who skip the play-offs.",
     "Como, 4th: among the top eight, who skip the play-offs."
    ],
-   "rv": ""
+   "rv": "",
+   "fx": [
+    "Barcelona have a top-three attack.",
+    "Como have a top-three defence."
+   ],
+   "st": {
+    "h": {
+     "n": "Barcelona",
+     "pos": 2,
+     "gp": 6,
+     "gf": 3.3,
+     "ga": 1.3,
+     "ar": 3,
+     "dr": 8,
+     "vr": "3-0-0"
+    },
+    "a": {
+     "n": "Como",
+     "pos": 4,
+     "gp": 6,
+     "gf": 3.3,
+     "ga": 1.0,
+     "ar": 4,
+     "dr": 2,
+     "vr": "1-1-1"
+    },
+    "n": 36
+   },
+   "fm": {
+    "h": [
+     {
+      "r": "W",
+      "o": "Manchester City",
+      "s": "2-1",
+      "v": "H",
+      "d": "2026-12-08"
+     },
+     {
+      "r": "W",
+      "o": "Sabah FK",
+      "s": "4-1",
+      "v": "A",
+      "d": "2026-11-25"
+     },
+     {
+      "r": "W",
+      "o": "Aston Villa",
+      "s": "3-0",
+      "v": "H",
+      "d": "2026-11-03"
+     },
+     {
+      "r": "L",
+      "o": "Paris Saint-Germain",
+      "s": "2-4",
+      "v": "A",
+      "d": "2026-10-20"
+     },
+     {
+      "r": "W",
+      "o": "Galatasaray",
+      "s": "4-1",
+      "v": "A",
+      "d": "2026-10-13"
+     }
+    ],
+    "a": [
+     {
+      "r": "D",
+      "o": "Real Betis",
+      "s": "0-0",
+      "v": "A",
+      "d": "2026-12-09"
+     },
+     {
+      "r": "W",
+      "o": "AEK Athens",
+      "s": "1-0",
+      "v": "H",
+      "d": "2026-11-24"
+     },
+     {
+      "r": "W",
+      "o": "Lens",
+      "s": "9-1",
+      "v": "A",
+      "d": "2026-11-04"
+     },
+     {
+      "r": "W",
+      "o": "Manchester United",
+      "s": "4-1",
+      "v": "H",
+      "d": "2026-10-21"
+     },
+     {
+      "r": "L",
+      "o": "Feyenoord Rotterdam",
+      "s": "2-3",
+      "v": "A",
+      "d": "2026-10-14"
+     }
+    ],
+    "m": []
+   }
   },
   "nfl-2027-01-03-carolina-panthers": {
    "why": [
@@ -20976,7 +22808,110 @@
     "Seattle Seahawks, 7th seed: in a playoff spot.",
     "Carolina Panthers, 3rd seed: in a playoff spot."
    ],
-   "rv": ""
+   "rv": "",
+   "fx": [
+    "Seattle Seahawks have a top-three defence."
+   ],
+   "st": {
+    "h": {
+     "n": "Carolina Panthers",
+     "pos": 3,
+     "gp": 15,
+     "gf": 28.1,
+     "ga": 25.3,
+     "ar": 4,
+     "dr": 21,
+     "vr": "4-3"
+    },
+    "a": {
+     "n": "Seattle Seahawks",
+     "pos": 7,
+     "gp": 15,
+     "gf": 23.9,
+     "ga": 16.3,
+     "ar": 9,
+     "dr": 2,
+     "vr": "3-3"
+    },
+    "n": 32
+   },
+   "fm": {
+    "h": [
+     {
+      "r": "W",
+      "o": "Pittsburgh Steelers",
+      "s": "16-6",
+      "v": "A",
+      "d": "2026-12-27"
+     },
+     {
+      "r": "W",
+      "o": "Cincinnati Bengals",
+      "s": "45-20",
+      "v": "H",
+      "d": "2026-12-20"
+     },
+     {
+      "r": "W",
+      "o": "New Orleans Saints",
+      "s": "52-35",
+      "v": "H",
+      "d": "2026-12-13"
+     },
+     {
+      "r": "L",
+      "o": "Minnesota Vikings",
+      "s": "17-30",
+      "v": "A",
+      "d": "2026-12-06"
+     },
+     {
+      "r": "W",
+      "o": "Tampa Bay Buccaneers",
+      "s": "38-20",
+      "v": "A",
+      "d": "2026-12-01"
+     }
+    ],
+    "a": [
+     {
+      "r": "W",
+      "o": "Los Angeles Rams",
+      "s": "20-13",
+      "v": "H",
+      "d": "2026-12-26"
+     },
+     {
+      "r": "W",
+      "o": "Philadelphia Eagles",
+      "s": "25-17",
+      "v": "A",
+      "d": "2026-12-19"
+     },
+     {
+      "r": "W",
+      "o": "New York Giants",
+      "s": "38-10",
+      "v": "H",
+      "d": "2026-12-13"
+     },
+     {
+      "r": "W",
+      "o": "Dallas Cowboys",
+      "s": "36-10",
+      "v": "H",
+      "d": "2026-12-08"
+     },
+     {
+      "r": "L",
+      "o": "San Francisco 49ers",
+      "s": "17-20",
+      "v": "A",
+      "d": "2026-11-29"
+     }
+    ],
+    "m": []
+   }
   },
   "nfl-2027-01-03-chicago-bears": {
    "why": [
@@ -20986,7 +22921,116 @@
     "Detroit Lions, 5th seed: in a playoff spot.",
     "Chicago Bears, 2nd seed: in a playoff spot."
    ],
-   "rv": ""
+   "rv": "",
+   "fx": [],
+   "st": {
+    "h": {
+     "n": "Chicago Bears",
+     "pos": 2,
+     "gp": 15,
+     "gf": 27.1,
+     "ga": 21.1,
+     "ar": 8,
+     "dr": 10,
+     "vr": "7-1"
+    },
+    "a": {
+     "n": "Detroit Lions",
+     "pos": 5,
+     "gp": 15,
+     "gf": 27.9,
+     "ga": 21.9,
+     "ar": 6,
+     "dr": 14,
+     "vr": "4-2"
+    },
+    "n": 32
+   },
+   "fm": {
+    "h": [
+     {
+      "r": "W",
+      "o": "Green Bay Packers",
+      "s": "21-19",
+      "v": "H",
+      "d": "2026-12-25"
+     },
+     {
+      "r": "L",
+      "o": "Buffalo Bills",
+      "s": "28-34",
+      "v": "A",
+      "d": "2026-12-20"
+     },
+     {
+      "r": "W",
+      "o": "Miami Dolphins",
+      "s": "29-23",
+      "v": "A",
+      "d": "2026-12-13"
+     },
+     {
+      "r": "W",
+      "o": "Jacksonville Jaguars",
+      "s": "27-9",
+      "v": "H",
+      "d": "2026-12-06"
+     },
+     {
+      "r": "W",
+      "o": "Detroit Lions",
+      "s": "39-35",
+      "v": "A",
+      "d": "2026-11-26"
+     }
+    ],
+    "a": [
+     {
+      "r": "W",
+      "o": "New York Giants",
+      "s": "17-10",
+      "v": "H",
+      "d": "2026-12-29"
+     },
+     {
+      "r": "W",
+      "o": "Minnesota Vikings",
+      "s": "27-24",
+      "v": "A",
+      "d": "2026-12-21"
+     },
+     {
+      "r": "W",
+      "o": "Tennessee Titans",
+      "s": "31-24",
+      "v": "H",
+      "d": "2026-12-13"
+     },
+     {
+      "r": "W",
+      "o": "Atlanta Falcons",
+      "s": "20-12",
+      "v": "A",
+      "d": "2026-12-06"
+     },
+     {
+      "r": "L",
+      "o": "Chicago Bears",
+      "s": "35-39",
+      "v": "H",
+      "d": "2026-11-26"
+     }
+    ],
+    "m": [
+     {
+      "r": "W",
+      "o": "Detroit Lions",
+      "s": "39-35",
+      "v": "A",
+      "d": "2026-11-26"
+     }
+    ]
+   }
   },
   "nfl-2027-01-10-buffalo-bills": {
    "why": [
@@ -20996,7 +23040,118 @@
     "New York Jets, 9th seed: outside the playoff places.",
     "Buffalo Bills, 1st seed: in a playoff spot."
    ],
-   "rv": ""
+   "rv": "",
+   "fx": [
+    "Buffalo Bills have the best attack in the league."
+   ],
+   "st": {
+    "h": {
+     "n": "Buffalo Bills",
+     "pos": 1,
+     "gp": 15,
+     "gf": 29.9,
+     "ga": 21.9,
+     "ar": 1,
+     "dr": 13,
+     "vr": "6-1"
+    },
+    "a": {
+     "n": "New York Jets",
+     "pos": 9,
+     "gp": 15,
+     "gf": 22.3,
+     "ga": 21.9,
+     "ar": 18,
+     "dr": 12,
+     "vr": "4-4"
+    },
+    "n": 32
+   },
+   "fm": {
+    "h": [
+     {
+      "r": "W",
+      "o": "Denver Broncos",
+      "s": "24-20",
+      "v": "A",
+      "d": "2026-12-25"
+     },
+     {
+      "r": "W",
+      "o": "Chicago Bears",
+      "s": "34-28",
+      "v": "H",
+      "d": "2026-12-20"
+     },
+     {
+      "r": "W",
+      "o": "Green Bay Packers",
+      "s": "40-37",
+      "v": "A",
+      "d": "2026-12-14"
+     },
+     {
+      "r": "L",
+      "o": "New England Patriots",
+      "s": "24-26",
+      "v": "A",
+      "d": "2026-12-06"
+     },
+     {
+      "r": "W",
+      "o": "Kansas City Chiefs",
+      "s": "13-10",
+      "v": "H",
+      "d": "2026-11-27"
+     }
+    ],
+    "a": [
+     {
+      "r": "W",
+      "o": "New England Patriots",
+      "s": "34-0",
+      "v": "H",
+      "d": "2026-12-27"
+     },
+     {
+      "r": "W",
+      "o": "Arizona Cardinals",
+      "s": "35-14",
+      "v": "A",
+      "d": "2026-12-20"
+     },
+     {
+      "r": "L",
+      "o": "Denver Broncos",
+      "s": "22-24",
+      "v": "H",
+      "d": "2026-12-13"
+     },
+     {
+      "r": "W",
+      "o": "Miami Dolphins",
+      "s": "23-12",
+      "v": "A",
+      "d": "2026-11-29"
+     },
+     {
+      "r": "W",
+      "o": "Los Angeles Chargers",
+      "s": "27-24",
+      "v": "A",
+      "d": "2026-11-22"
+     }
+    ],
+    "m": [
+     {
+      "r": "W",
+      "o": "New York Jets",
+      "s": "31-12",
+      "v": "A",
+      "d": "2026-11-15"
+     }
+    ]
+   }
   },
   "epl-2027-02-09-manchester-united": {
    "why": [
@@ -21006,7 +23161,111 @@
     "Manchester United, 17th: in a relegation battle.",
     "Brighton & Hove Albion, 3rd: in the title race."
    ],
-   "rv": ""
+   "rv": "",
+   "fx": [
+    "Brighton & Hove Albion have the best attack in the league.",
+    "Brighton & Hove Albion have the tightest defence in the league."
+   ],
+   "st": {
+    "h": {
+     "n": "Manchester United",
+     "pos": 17,
+     "gp": 17,
+     "gf": 1.4,
+     "ga": 2.1,
+     "ar": 10,
+     "dr": 17,
+     "vr": "3-2-3"
+    },
+    "a": {
+     "n": "Brighton & Hove Albion",
+     "pos": 3,
+     "gp": 18,
+     "gf": 2.1,
+     "ga": 0.7,
+     "ar": 1,
+     "dr": 1,
+     "vr": "4-3-3"
+    },
+    "n": 20
+   },
+   "fm": {
+    "h": [
+     {
+      "r": "W",
+      "o": "Nottingham Forest",
+      "s": "2-0",
+      "v": "H",
+      "d": "2026-12-27"
+     },
+     {
+      "r": "L",
+      "o": "Arsenal",
+      "s": "2-3",
+      "v": "A",
+      "d": "2026-12-20"
+     },
+     {
+      "r": "L",
+      "o": "Crystal Palace",
+      "s": "1-2",
+      "v": "A",
+      "d": "2026-12-13"
+     },
+     {
+      "r": "W",
+      "o": "Coventry City",
+      "s": "3-1",
+      "v": "H",
+      "d": "2026-12-05"
+     },
+     {
+      "r": "L",
+      "o": "Newcastle United",
+      "s": "1-2",
+      "v": "A",
+      "d": "2026-12-02"
+     }
+    ],
+    "a": [
+     {
+      "r": "D",
+      "o": "Tottenham Hotspur",
+      "s": "1-1",
+      "v": "A",
+      "d": "2026-12-29"
+     },
+     {
+      "r": "W",
+      "o": "Fulham",
+      "s": "4-0",
+      "v": "A",
+      "d": "2026-12-26"
+     },
+     {
+      "r": "W",
+      "o": "Ipswich Town",
+      "s": "4-0",
+      "v": "H",
+      "d": "2026-12-20"
+     },
+     {
+      "r": "W",
+      "o": "Everton",
+      "s": "2-1",
+      "v": "H",
+      "d": "2026-12-13"
+     },
+     {
+      "r": "D",
+      "o": "Nottingham Forest",
+      "s": "0-0",
+      "v": "A",
+      "d": "2026-12-05"
+     }
+    ],
+    "m": []
+   }
   },
   "epl-2027-02-20-leeds-united": {
    "why": [
@@ -21016,7 +23275,118 @@
     "Leeds United, 4th: on the edge of the Champions League places.",
     "Aston Villa, 6th: chasing the European places."
    ],
-   "rv": ""
+   "rv": "",
+   "fx": [
+    "Leeds United have a top-three defence."
+   ],
+   "st": {
+    "h": {
+     "n": "Leeds United",
+     "pos": 4,
+     "gp": 18,
+     "gf": 1.5,
+     "ga": 0.8,
+     "ar": 8,
+     "dr": 2,
+     "vr": "5-3-0"
+    },
+    "a": {
+     "n": "Aston Villa",
+     "pos": 6,
+     "gp": 17,
+     "gf": 1.8,
+     "ga": 1.4,
+     "ar": 4,
+     "dr": 9,
+     "vr": "4-3-1"
+    },
+    "n": 20
+   },
+   "fm": {
+    "h": [
+     {
+      "r": "W",
+      "o": "Hull City",
+      "s": "5-0",
+      "v": "A",
+      "d": "2026-12-29"
+     },
+     {
+      "r": "L",
+      "o": "Aston Villa",
+      "s": "0-2",
+      "v": "A",
+      "d": "2026-12-26"
+     },
+     {
+      "r": "W",
+      "o": "Fulham",
+      "s": "3-0",
+      "v": "H",
+      "d": "2026-12-19"
+     },
+     {
+      "r": "D",
+      "o": "Liverpool",
+      "s": "0-0",
+      "v": "A",
+      "d": "2026-12-12"
+     },
+     {
+      "r": "W",
+      "o": "Ipswich Town",
+      "s": "2-1",
+      "v": "H",
+      "d": "2026-12-05"
+     }
+    ],
+    "a": [
+     {
+      "r": "W",
+      "o": "Leeds United",
+      "s": "2-0",
+      "v": "H",
+      "d": "2026-12-26"
+     },
+     {
+      "r": "W",
+      "o": "Chelsea",
+      "s": "2-0",
+      "v": "A",
+      "d": "2026-12-21"
+     },
+     {
+      "r": "W",
+      "o": "Coventry City",
+      "s": "6-0",
+      "v": "A",
+      "d": "2026-12-13"
+     },
+     {
+      "r": "D",
+      "o": "Crystal Palace",
+      "s": "3-3",
+      "v": "H",
+      "d": "2026-12-05"
+     },
+     {
+      "r": "W",
+      "o": "Everton",
+      "s": "2-1",
+      "v": "H",
+      "d": "2026-12-02"
+     }
+    ],
+    "m": [
+     {
+      "r": "L",
+      "o": "Aston Villa",
+      "s": "0-2",
+      "v": "A",
+      "d": "2026-12-26"
+     }
+    ]
+   }
   },
   "laliga-2027-02-21-sevilla": {
    "why": [
@@ -21027,14 +23397,127 @@
     "Sevilla, 5th: chasing the European places.",
     "Real Madrid, 2nd: in the title race."
    ],
-   "rv": ""
+   "rv": "",
+   "fx": [
+    "Real Madrid have a top-three attack.",
+    "Real Madrid have the tightest defence in the league."
+   ],
+   "st": {
+    "h": {
+     "n": "Sevilla",
+     "pos": 5,
+     "gp": 17,
+     "gf": 1.9,
+     "ga": 1.4,
+     "ar": 4,
+     "dr": 8,
+     "vr": "5-2-2"
+    },
+    "a": {
+     "n": "Real Madrid",
+     "pos": 2,
+     "gp": 18,
+     "gf": 2.6,
+     "ga": 0.8,
+     "ar": 2,
+     "dr": 1,
+     "vr": "7-1-2"
+    },
+    "n": 20
+   },
+   "fm": {
+    "h": [
+     {
+      "r": "W",
+      "o": "Racing Santander",
+      "s": "4-0",
+      "v": "H",
+      "d": "2026-12-19"
+     },
+     {
+      "r": "D",
+      "o": "Elche",
+      "s": "0-0",
+      "v": "A",
+      "d": "2026-12-11"
+     },
+     {
+      "r": "W",
+      "o": "Málaga",
+      "s": "6-1",
+      "v": "H",
+      "d": "2026-12-07"
+     },
+     {
+      "r": "W",
+      "o": "Real Sociedad",
+      "s": "4-2",
+      "v": "A",
+      "d": "2026-11-29"
+     },
+     {
+      "r": "D",
+      "o": "Real Betis",
+      "s": "1-1",
+      "v": "H",
+      "d": "2026-11-21"
+     }
+    ],
+    "a": [
+     {
+      "r": "W",
+      "o": "Deportivo",
+      "s": "3-0",
+      "v": "A",
+      "d": "2026-12-20"
+     },
+     {
+      "r": "W",
+      "o": "Osasuna",
+      "s": "5-0",
+      "v": "H",
+      "d": "2026-12-13"
+     },
+     {
+      "r": "D",
+      "o": "Athletic Club",
+      "s": "1-1",
+      "v": "A",
+      "d": "2026-12-06"
+     },
+     {
+      "r": "W",
+      "o": "Real Sociedad",
+      "s": "4-0",
+      "v": "A",
+      "d": "2026-12-02"
+     },
+     {
+      "r": "L",
+      "o": "Alavés",
+      "s": "1-2",
+      "v": "H",
+      "d": "2026-11-28"
+     }
+    ],
+    "m": [
+     {
+      "r": "L",
+      "o": "Real Madrid",
+      "s": "1-4",
+      "v": "A",
+      "d": "2026-10-18"
+     }
+    ]
+   }
   },
   "nfl-2027-01-16-tbd": {
    "why": [
     "Marked as a big game by the numbers, before kick-off."
    ],
    "stakes": [],
-   "rv": ""
+   "rv": "",
+   "fx": []
   },
   "nba-2026-12-31-minnesota-timberwolves": {
    "why": [
@@ -21044,7 +23527,116 @@
     "Denver Nuggets, 7th seed: in the play-in places.",
     "Minnesota Timberwolves, 4th seed: in a top-six playoff spot."
    ],
-   "rv": ""
+   "rv": "",
+   "fx": [],
+   "st": {
+    "h": {
+     "n": "Minnesota Timberwolves",
+     "pos": 4,
+     "gp": 34,
+     "gf": 114.9,
+     "ga": 108.3,
+     "ar": 8,
+     "dr": 7,
+     "vr": "10-8"
+    },
+    "a": {
+     "n": "Denver Nuggets",
+     "pos": 7,
+     "gp": 31,
+     "gf": 115.9,
+     "ga": 114.2,
+     "ar": 4,
+     "dr": 20,
+     "vr": "12-6"
+    },
+    "n": 30
+   },
+   "fm": {
+    "h": [
+     {
+      "r": "W",
+      "o": "Denver Nuggets",
+      "s": "113-101",
+      "v": "A",
+      "d": "2026-12-29"
+     },
+     {
+      "r": "L",
+      "o": "Golden State Warriors",
+      "s": "104-105",
+      "v": "A",
+      "d": "2026-12-28"
+     },
+     {
+      "r": "L",
+      "o": "Oklahoma City Thunder",
+      "s": "107-114",
+      "v": "H",
+      "d": "2026-12-26"
+     },
+     {
+      "r": "W",
+      "o": "Milwaukee Bucks",
+      "s": "104-96",
+      "v": "A",
+      "d": "2026-12-24"
+     },
+     {
+      "r": "L",
+      "o": "Phoenix Suns",
+      "s": "113-119",
+      "v": "H",
+      "d": "2026-12-22"
+     }
+    ],
+    "a": [
+     {
+      "r": "L",
+      "o": "Minnesota Timberwolves",
+      "s": "101-113",
+      "v": "H",
+      "d": "2026-12-29"
+     },
+     {
+      "r": "W",
+      "o": "Indiana Pacers",
+      "s": "125-102",
+      "v": "H",
+      "d": "2026-12-28"
+     },
+     {
+      "r": "W",
+      "o": "Golden State Warriors",
+      "s": "116-108",
+      "v": "A",
+      "d": "2026-12-26"
+     },
+     {
+      "r": "W",
+      "o": "Los Angeles Lakers",
+      "s": "132-110",
+      "v": "A",
+      "d": "2026-12-24"
+     },
+     {
+      "r": "W",
+      "o": "LA Clippers",
+      "s": "126-88",
+      "v": "A",
+      "d": "2026-12-22"
+     }
+    ],
+    "m": [
+     {
+      "r": "W",
+      "o": "Denver Nuggets",
+      "s": "113-101",
+      "v": "A",
+      "d": "2026-12-29"
+     }
+    ]
+   }
   },
   "nba-2026-12-31-oklahoma-city-thunder": {
    "why": [
@@ -21054,7 +23646,118 @@
     "Miami Heat, 3rd seed: in a top-six playoff spot.",
     "Oklahoma City Thunder, 8th seed: in the play-in places."
    ],
-   "rv": ""
+   "rv": "",
+   "fx": [
+    "Miami Heat have a top-three attack."
+   ],
+   "st": {
+    "h": {
+     "n": "Oklahoma City Thunder",
+     "pos": 8,
+     "gp": 33,
+     "gf": 113.5,
+     "ga": 110.2,
+     "ar": 13,
+     "dr": 10,
+     "vr": "9-5"
+    },
+    "a": {
+     "n": "Miami Heat",
+     "pos": 3,
+     "gp": 33,
+     "gf": 117.0,
+     "ga": 117.5,
+     "ar": 2,
+     "dr": 26,
+     "vr": "7-8"
+    },
+    "n": 30
+   },
+   "fm": {
+    "h": [
+     {
+      "r": "W",
+      "o": "Milwaukee Bucks",
+      "s": "116-104",
+      "v": "H",
+      "d": "2026-12-30"
+     },
+     {
+      "r": "W",
+      "o": "Houston Rockets",
+      "s": "119-102",
+      "v": "A",
+      "d": "2026-12-27"
+     },
+     {
+      "r": "W",
+      "o": "Minnesota Timberwolves",
+      "s": "114-107",
+      "v": "A",
+      "d": "2026-12-26"
+     },
+     {
+      "r": "W",
+      "o": "New Orleans Pelicans",
+      "s": "108-98",
+      "v": "A",
+      "d": "2026-12-24"
+     },
+     {
+      "r": "L",
+      "o": "Detroit Pistons",
+      "s": "117-127",
+      "v": "H",
+      "d": "2026-12-23"
+     }
+    ],
+    "a": [
+     {
+      "r": "L",
+      "o": "Dallas Mavericks",
+      "s": "99-115",
+      "v": "A",
+      "d": "2026-12-30"
+     },
+     {
+      "r": "L",
+      "o": "Charlotte Hornets",
+      "s": "123-129",
+      "v": "H",
+      "d": "2026-12-27"
+     },
+     {
+      "r": "L",
+      "o": "Boston Celtics",
+      "s": "85-131",
+      "v": "A",
+      "d": "2026-12-25"
+     },
+     {
+      "r": "L",
+      "o": "Chicago Bulls",
+      "s": "110-143",
+      "v": "H",
+      "d": "2026-12-24"
+     },
+     {
+      "r": "W",
+      "o": "Chicago Bulls",
+      "s": "128-122",
+      "v": "H",
+      "d": "2026-12-22"
+     }
+    ],
+    "m": [
+     {
+      "r": "L",
+      "o": "Miami Heat",
+      "s": "113-123",
+      "v": "A",
+      "d": "2026-11-22"
+     }
+    ]
+   }
   },
   "nba-2027-01-01-houston-rockets": {
    "why": [
@@ -21064,7 +23767,125 @@
     "Dallas Mavericks, 5th seed: in a top-six playoff spot.",
     "Houston Rockets, 3rd seed: in a top-six playoff spot."
    ],
-   "rv": ""
+   "rv": "",
+   "fx": [
+    "Houston Rockets have the best attack in the league."
+   ],
+   "st": {
+    "h": {
+     "n": "Houston Rockets",
+     "pos": 3,
+     "gp": 32,
+     "gf": 117.6,
+     "ga": 110.0,
+     "ar": 1,
+     "dr": 9,
+     "vr": "14-3"
+    },
+    "a": {
+     "n": "Dallas Mavericks",
+     "pos": 5,
+     "gp": 31,
+     "gf": 114.5,
+     "ga": 111.4,
+     "ar": 11,
+     "dr": 13,
+     "vr": "8-6"
+    },
+    "n": 30
+   },
+   "fm": {
+    "h": [
+     {
+      "r": "L",
+      "o": "Los Angeles Lakers",
+      "s": "113-131",
+      "v": "A",
+      "d": "2026-12-30"
+     },
+     {
+      "r": "L",
+      "o": "Oklahoma City Thunder",
+      "s": "102-119",
+      "v": "H",
+      "d": "2026-12-27"
+     },
+     {
+      "r": "W",
+      "o": "Philadelphia 76ers",
+      "s": "124-97",
+      "v": "A",
+      "d": "2026-12-24"
+     },
+     {
+      "r": "L",
+      "o": "Toronto Raptors",
+      "s": "106-108",
+      "v": "A",
+      "d": "2026-12-20"
+     },
+     {
+      "r": "W",
+      "o": "Memphis Grizzlies",
+      "s": "131-104",
+      "v": "A",
+      "d": "2026-12-19"
+     }
+    ],
+    "a": [
+     {
+      "r": "W",
+      "o": "Miami Heat",
+      "s": "115-99",
+      "v": "H",
+      "d": "2026-12-30"
+     },
+     {
+      "r": "W",
+      "o": "Phoenix Suns",
+      "s": "117-109",
+      "v": "H",
+      "d": "2026-12-27"
+     },
+     {
+      "r": "W",
+      "o": "Sacramento Kings",
+      "s": "117-111",
+      "v": "A",
+      "d": "2026-12-24"
+     },
+     {
+      "r": "W",
+      "o": "Golden State Warriors",
+      "s": "128-118",
+      "v": "A",
+      "d": "2026-12-23"
+     },
+     {
+      "r": "W",
+      "o": "Chicago Bulls",
+      "s": "128-107",
+      "v": "H",
+      "d": "2026-12-20"
+     }
+    ],
+    "m": [
+     {
+      "r": "W",
+      "o": "Dallas Mavericks",
+      "s": "128-110",
+      "v": "H",
+      "d": "2026-10-22"
+     },
+     {
+      "r": "L",
+      "o": "Dallas Mavericks",
+      "s": "111-116",
+      "v": "A",
+      "d": "2026-10-31"
+     }
+    ]
+   }
   },
   "epl-2027-02-28-manchester-united": {
    "why": [
@@ -21075,7 +23896,118 @@
     "Manchester United, 17th: in a relegation battle.",
     "Arsenal, 1st: top of the table."
    ],
-   "rv": ""
+   "rv": "",
+   "fx": [
+    "Arsenal have a top-three defence."
+   ],
+   "st": {
+    "h": {
+     "n": "Manchester United",
+     "pos": 17,
+     "gp": 17,
+     "gf": 1.4,
+     "ga": 2.1,
+     "ar": 10,
+     "dr": 17,
+     "vr": "3-2-3"
+    },
+    "a": {
+     "n": "Arsenal",
+     "pos": 1,
+     "gp": 17,
+     "gf": 1.7,
+     "ga": 0.9,
+     "ar": 5,
+     "dr": 3,
+     "vr": "4-4-1"
+    },
+    "n": 20
+   },
+   "fm": {
+    "h": [
+     {
+      "r": "W",
+      "o": "Nottingham Forest",
+      "s": "2-0",
+      "v": "H",
+      "d": "2026-12-27"
+     },
+     {
+      "r": "L",
+      "o": "Arsenal",
+      "s": "2-3",
+      "v": "A",
+      "d": "2026-12-20"
+     },
+     {
+      "r": "L",
+      "o": "Crystal Palace",
+      "s": "1-2",
+      "v": "A",
+      "d": "2026-12-13"
+     },
+     {
+      "r": "W",
+      "o": "Coventry City",
+      "s": "3-1",
+      "v": "H",
+      "d": "2026-12-05"
+     },
+     {
+      "r": "L",
+      "o": "Newcastle United",
+      "s": "1-2",
+      "v": "A",
+      "d": "2026-12-02"
+     }
+    ],
+    "a": [
+     {
+      "r": "D",
+      "o": "Crystal Palace",
+      "s": "1-1",
+      "v": "A",
+      "d": "2026-12-27"
+     },
+     {
+      "r": "W",
+      "o": "Manchester United",
+      "s": "3-2",
+      "v": "H",
+      "d": "2026-12-20"
+     },
+     {
+      "r": "W",
+      "o": "AFC Bournemouth",
+      "s": "4-1",
+      "v": "H",
+      "d": "2026-12-13"
+     },
+     {
+      "r": "D",
+      "o": "Tottenham Hotspur",
+      "s": "1-1",
+      "v": "A",
+      "d": "2026-12-06"
+     },
+     {
+      "r": "D",
+      "o": "Brentford",
+      "s": "1-1",
+      "v": "A",
+      "d": "2026-12-02"
+     }
+    ],
+    "m": [
+     {
+      "r": "L",
+      "o": "Arsenal",
+      "s": "2-3",
+      "v": "A",
+      "d": "2026-12-20"
+     }
+    ]
+   }
   },
   "laliga-2027-02-28-athletic-club": {
    "why": [
@@ -21085,7 +24017,119 @@
     "Athletic Club, 6th: chasing the European places.",
     "Barcelona, 1st: top of the table."
    ],
-   "rv": ""
+   "rv": "",
+   "fx": [
+    "Barcelona have the best attack in the league.",
+    "Barcelona have a top-three defence."
+   ],
+   "st": {
+    "h": {
+     "n": "Athletic Club",
+     "pos": 6,
+     "gp": 17,
+     "gf": 1.6,
+     "ga": 1.1,
+     "ar": 7,
+     "dr": 4,
+     "vr": "4-3-2"
+    },
+    "a": {
+     "n": "Barcelona",
+     "pos": 1,
+     "gp": 18,
+     "gf": 3.9,
+     "ga": 1.0,
+     "ar": 1,
+     "dr": 2,
+     "vr": "8-0-0"
+    },
+    "n": 20
+   },
+   "fm": {
+    "h": [
+     {
+      "r": "W",
+      "o": "Real Betis",
+      "s": "2-1",
+      "v": "H",
+      "d": "2026-12-21"
+     },
+     {
+      "r": "D",
+      "o": "Deportivo",
+      "s": "1-1",
+      "v": "A",
+      "d": "2026-12-13"
+     },
+     {
+      "r": "W",
+      "o": "Rayo Vallecano",
+      "s": "5-0",
+      "v": "A",
+      "d": "2026-12-09"
+     },
+     {
+      "r": "D",
+      "o": "Real Madrid",
+      "s": "1-1",
+      "v": "H",
+      "d": "2026-12-06"
+     },
+     {
+      "r": "W",
+      "o": "Málaga",
+      "s": "4-3",
+      "v": "A",
+      "d": "2026-11-28"
+     }
+    ],
+    "a": [
+     {
+      "r": "W",
+      "o": "Real Sociedad",
+      "s": "3-0",
+      "v": "H",
+      "d": "2026-12-19"
+     },
+     {
+      "r": "W",
+      "o": "Málaga",
+      "s": "6-0",
+      "v": "A",
+      "d": "2026-12-12"
+     },
+     {
+      "r": "W",
+      "o": "Celta Vigo",
+      "s": "4-1",
+      "v": "H",
+      "d": "2026-12-05"
+     },
+     {
+      "r": "W",
+      "o": "Atlético Madrid",
+      "s": "2-1",
+      "v": "H",
+      "d": "2026-12-02"
+     },
+     {
+      "r": "W",
+      "o": "Deportivo",
+      "s": "5-1",
+      "v": "A",
+      "d": "2026-11-29"
+     }
+    ],
+    "m": [
+     {
+      "r": "L",
+      "o": "Barcelona",
+      "s": "0-2",
+      "v": "A",
+      "d": "2026-08-27"
+     }
+    ]
+   }
   },
   "nba-2027-01-02-portland-trail-blazers": {
    "why": [
@@ -21095,7 +24139,118 @@
     "Boston Celtics, 1st seed: in a top-six playoff spot.",
     "Portland Trail Blazers, 9th seed: in the play-in places."
    ],
-   "rv": ""
+   "rv": "",
+   "fx": [
+    "Boston Celtics have the tightest defence in the league."
+   ],
+   "st": {
+    "h": {
+     "n": "Portland Trail Blazers",
+     "pos": 9,
+     "gp": 33,
+     "gf": 113.0,
+     "ga": 110.8,
+     "ar": 15,
+     "dr": 11,
+     "vr": "8-6"
+    },
+    "a": {
+     "n": "Boston Celtics",
+     "pos": 1,
+     "gp": 32,
+     "gf": 114.8,
+     "ga": 104.4,
+     "ar": 10,
+     "dr": 1,
+     "vr": "10-6"
+    },
+    "n": 30
+   },
+   "fm": {
+    "h": [
+     {
+      "r": "W",
+      "o": "Brooklyn Nets",
+      "s": "132-118",
+      "v": "H",
+      "d": "2026-12-30"
+     },
+     {
+      "r": "L",
+      "o": "Detroit Pistons",
+      "s": "97-104",
+      "v": "A",
+      "d": "2026-12-28"
+     },
+     {
+      "r": "L",
+      "o": "Washington Wizards",
+      "s": "113-123",
+      "v": "A",
+      "d": "2026-12-26"
+     },
+     {
+      "r": "L",
+      "o": "Boston Celtics",
+      "s": "104-107",
+      "v": "A",
+      "d": "2026-12-24"
+     },
+     {
+      "r": "L",
+      "o": "Brooklyn Nets",
+      "s": "95-112",
+      "v": "A",
+      "d": "2026-12-22"
+     }
+    ],
+    "a": [
+     {
+      "r": "W",
+      "o": "Cleveland Cavaliers",
+      "s": "134-120",
+      "v": "H",
+      "d": "2026-12-29"
+     },
+     {
+      "r": "W",
+      "o": "Miami Heat",
+      "s": "131-85",
+      "v": "H",
+      "d": "2026-12-25"
+     },
+     {
+      "r": "W",
+      "o": "Portland Trail Blazers",
+      "s": "107-104",
+      "v": "H",
+      "d": "2026-12-24"
+     },
+     {
+      "r": "W",
+      "o": "Detroit Pistons",
+      "s": "118-115",
+      "v": "H",
+      "d": "2026-12-21"
+     },
+     {
+      "r": "W",
+      "o": "Utah Jazz",
+      "s": "144-129",
+      "v": "H",
+      "d": "2026-12-19"
+     }
+    ],
+    "m": [
+     {
+      "r": "L",
+      "o": "Boston Celtics",
+      "s": "104-107",
+      "v": "A",
+      "d": "2026-12-24"
+     }
+    ]
+   }
   },
   "nba-2027-01-03-minnesota-timberwolves": {
    "why": [
@@ -21105,7 +24260,118 @@
     "San Antonio Spurs, 1st seed: in a top-six playoff spot.",
     "Minnesota Timberwolves, 4th seed: in a top-six playoff spot."
    ],
-   "rv": ""
+   "rv": "",
+   "fx": [
+    "San Antonio Spurs have a top-three defence."
+   ],
+   "st": {
+    "h": {
+     "n": "Minnesota Timberwolves",
+     "pos": 4,
+     "gp": 34,
+     "gf": 114.9,
+     "ga": 108.3,
+     "ar": 8,
+     "dr": 7,
+     "vr": "10-8"
+    },
+    "a": {
+     "n": "San Antonio Spurs",
+     "pos": 1,
+     "gp": 35,
+     "gf": 115.6,
+     "ga": 104.9,
+     "ar": 6,
+     "dr": 2,
+     "vr": "16-3"
+    },
+    "n": 30
+   },
+   "fm": {
+    "h": [
+     {
+      "r": "W",
+      "o": "Denver Nuggets",
+      "s": "113-101",
+      "v": "A",
+      "d": "2026-12-29"
+     },
+     {
+      "r": "L",
+      "o": "Golden State Warriors",
+      "s": "104-105",
+      "v": "A",
+      "d": "2026-12-28"
+     },
+     {
+      "r": "L",
+      "o": "Oklahoma City Thunder",
+      "s": "107-114",
+      "v": "H",
+      "d": "2026-12-26"
+     },
+     {
+      "r": "W",
+      "o": "Milwaukee Bucks",
+      "s": "104-96",
+      "v": "A",
+      "d": "2026-12-24"
+     },
+     {
+      "r": "L",
+      "o": "Phoenix Suns",
+      "s": "113-119",
+      "v": "H",
+      "d": "2026-12-22"
+     }
+    ],
+    "a": [
+     {
+      "r": "W",
+      "o": "Memphis Grizzlies",
+      "s": "123-104",
+      "v": "A",
+      "d": "2026-12-30"
+     },
+     {
+      "r": "W",
+      "o": "Atlanta Hawks",
+      "s": "132-96",
+      "v": "H",
+      "d": "2026-12-28"
+     },
+     {
+      "r": "W",
+      "o": "New York Knicks",
+      "s": "93-91",
+      "v": "A",
+      "d": "2026-12-25"
+     },
+     {
+      "r": "W",
+      "o": "Brooklyn Nets",
+      "s": "94-90",
+      "v": "A",
+      "d": "2026-12-24"
+     },
+     {
+      "r": "W",
+      "o": "Milwaukee Bucks",
+      "s": "118-103",
+      "v": "H",
+      "d": "2026-12-22"
+     }
+    ],
+    "m": [
+     {
+      "r": "L",
+      "o": "San Antonio Spurs",
+      "s": "111-121",
+      "v": "A",
+      "d": "2026-11-01"
+     }
+    ]
+   }
   },
   "nba-2027-01-04-indiana-pacers": {
    "why": [
@@ -21115,7 +24381,116 @@
     "Chicago Bulls, 12th seed: outside the playoff picture.",
     "Indiana Pacers, 9th seed: in the play-in places."
    ],
-   "rv": ""
+   "rv": "",
+   "fx": [],
+   "st": {
+    "h": {
+     "n": "Indiana Pacers",
+     "pos": 9,
+     "gp": 33,
+     "gf": 113.7,
+     "ga": 113.3,
+     "ar": 12,
+     "dr": 17,
+     "vr": "7-8"
+    },
+    "a": {
+     "n": "Chicago Bulls",
+     "pos": 12,
+     "gp": 32,
+     "gf": 115.4,
+     "ga": 118.5,
+     "ar": 7,
+     "dr": 28,
+     "vr": "7-9"
+    },
+    "n": 30
+   },
+   "fm": {
+    "h": [
+     {
+      "r": "W",
+      "o": "LA Clippers",
+      "s": "120-118",
+      "v": "H",
+      "d": "2026-12-30"
+     },
+     {
+      "r": "L",
+      "o": "Denver Nuggets",
+      "s": "102-125",
+      "v": "A",
+      "d": "2026-12-28"
+     },
+     {
+      "r": "W",
+      "o": "Utah Jazz",
+      "s": "118-114",
+      "v": "A",
+      "d": "2026-12-26"
+     },
+     {
+      "r": "W",
+      "o": "Phoenix Suns",
+      "s": "111-82",
+      "v": "A",
+      "d": "2026-12-24"
+     },
+     {
+      "r": "L",
+      "o": "Los Angeles Lakers",
+      "s": "108-109",
+      "v": "A",
+      "d": "2026-12-22"
+     }
+    ],
+    "a": [
+     {
+      "r": "L",
+      "o": "Atlanta Hawks",
+      "s": "111-112",
+      "v": "A",
+      "d": "2026-12-30"
+     },
+     {
+      "r": "L",
+      "o": "Detroit Pistons",
+      "s": "106-115",
+      "v": "H",
+      "d": "2026-12-27"
+     },
+     {
+      "r": "W",
+      "o": "Miami Heat",
+      "s": "143-110",
+      "v": "A",
+      "d": "2026-12-24"
+     },
+     {
+      "r": "L",
+      "o": "Miami Heat",
+      "s": "122-128",
+      "v": "A",
+      "d": "2026-12-22"
+     },
+     {
+      "r": "L",
+      "o": "Dallas Mavericks",
+      "s": "107-128",
+      "v": "A",
+      "d": "2026-12-20"
+     }
+    ],
+    "m": [
+     {
+      "r": "L",
+      "o": "Chicago Bulls",
+      "s": "107-108",
+      "v": "A",
+      "d": "2026-11-29"
+     }
+    ]
+   }
   },
   "nba-2027-01-05-miami-heat": {
    "why": [
@@ -21125,7 +24500,118 @@
     "Memphis Grizzlies, 6th seed: in a top-six playoff spot.",
     "Miami Heat, 3rd seed: in a top-six playoff spot."
    ],
-   "rv": ""
+   "rv": "",
+   "fx": [
+    "Miami Heat have a top-three attack."
+   ],
+   "st": {
+    "h": {
+     "n": "Miami Heat",
+     "pos": 3,
+     "gp": 33,
+     "gf": 117.0,
+     "ga": 117.5,
+     "ar": 2,
+     "dr": 26,
+     "vr": "13-5"
+    },
+    "a": {
+     "n": "Memphis Grizzlies",
+     "pos": 6,
+     "gp": 35,
+     "gf": 114.9,
+     "ga": 108.9,
+     "ar": 9,
+     "dr": 8,
+     "vr": "13-4"
+    },
+    "n": 30
+   },
+   "fm": {
+    "h": [
+     {
+      "r": "L",
+      "o": "Dallas Mavericks",
+      "s": "99-115",
+      "v": "A",
+      "d": "2026-12-30"
+     },
+     {
+      "r": "L",
+      "o": "Charlotte Hornets",
+      "s": "123-129",
+      "v": "H",
+      "d": "2026-12-27"
+     },
+     {
+      "r": "L",
+      "o": "Boston Celtics",
+      "s": "85-131",
+      "v": "A",
+      "d": "2026-12-25"
+     },
+     {
+      "r": "L",
+      "o": "Chicago Bulls",
+      "s": "110-143",
+      "v": "H",
+      "d": "2026-12-24"
+     },
+     {
+      "r": "W",
+      "o": "Chicago Bulls",
+      "s": "128-122",
+      "v": "H",
+      "d": "2026-12-22"
+     }
+    ],
+    "a": [
+     {
+      "r": "L",
+      "o": "San Antonio Spurs",
+      "s": "104-123",
+      "v": "H",
+      "d": "2026-12-30"
+     },
+     {
+      "r": "L",
+      "o": "Los Angeles Lakers",
+      "s": "98-110",
+      "v": "A",
+      "d": "2026-12-28"
+     },
+     {
+      "r": "W",
+      "o": "LA Clippers",
+      "s": "122-100",
+      "v": "A",
+      "d": "2026-12-27"
+     },
+     {
+      "r": "W",
+      "o": "Toronto Raptors",
+      "s": "141-104",
+      "v": "H",
+      "d": "2026-12-24"
+     },
+     {
+      "r": "W",
+      "o": "New Orleans Pelicans",
+      "s": "102-90",
+      "v": "A",
+      "d": "2026-12-22"
+     }
+    ],
+    "m": [
+     {
+      "r": "L",
+      "o": "Memphis Grizzlies",
+      "s": "106-113",
+      "v": "A",
+      "d": "2026-12-17"
+     }
+    ]
+   }
   },
   "nba-2027-01-05-houston-rockets": {
    "why": [
@@ -21135,7 +24621,118 @@
     "Minnesota Timberwolves, 4th seed: in a top-six playoff spot.",
     "Houston Rockets, 3rd seed: in a top-six playoff spot."
    ],
-   "rv": ""
+   "rv": "",
+   "fx": [
+    "Houston Rockets have the best attack in the league."
+   ],
+   "st": {
+    "h": {
+     "n": "Houston Rockets",
+     "pos": 3,
+     "gp": 32,
+     "gf": 117.6,
+     "ga": 110.0,
+     "ar": 1,
+     "dr": 9,
+     "vr": "14-3"
+    },
+    "a": {
+     "n": "Minnesota Timberwolves",
+     "pos": 4,
+     "gp": 34,
+     "gf": 114.9,
+     "ga": 108.3,
+     "ar": 8,
+     "dr": 7,
+     "vr": "12-4"
+    },
+    "n": 30
+   },
+   "fm": {
+    "h": [
+     {
+      "r": "L",
+      "o": "Los Angeles Lakers",
+      "s": "113-131",
+      "v": "A",
+      "d": "2026-12-30"
+     },
+     {
+      "r": "L",
+      "o": "Oklahoma City Thunder",
+      "s": "102-119",
+      "v": "H",
+      "d": "2026-12-27"
+     },
+     {
+      "r": "W",
+      "o": "Philadelphia 76ers",
+      "s": "124-97",
+      "v": "A",
+      "d": "2026-12-24"
+     },
+     {
+      "r": "L",
+      "o": "Toronto Raptors",
+      "s": "106-108",
+      "v": "A",
+      "d": "2026-12-20"
+     },
+     {
+      "r": "W",
+      "o": "Memphis Grizzlies",
+      "s": "131-104",
+      "v": "A",
+      "d": "2026-12-19"
+     }
+    ],
+    "a": [
+     {
+      "r": "W",
+      "o": "Denver Nuggets",
+      "s": "113-101",
+      "v": "A",
+      "d": "2026-12-29"
+     },
+     {
+      "r": "L",
+      "o": "Golden State Warriors",
+      "s": "104-105",
+      "v": "A",
+      "d": "2026-12-28"
+     },
+     {
+      "r": "L",
+      "o": "Oklahoma City Thunder",
+      "s": "107-114",
+      "v": "H",
+      "d": "2026-12-26"
+     },
+     {
+      "r": "W",
+      "o": "Milwaukee Bucks",
+      "s": "104-96",
+      "v": "A",
+      "d": "2026-12-24"
+     },
+     {
+      "r": "L",
+      "o": "Phoenix Suns",
+      "s": "113-119",
+      "v": "H",
+      "d": "2026-12-22"
+     }
+    ],
+    "m": [
+     {
+      "r": "L",
+      "o": "Minnesota Timberwolves",
+      "s": "107-117",
+      "v": "H",
+      "d": "2026-11-05"
+     }
+    ]
+   }
   },
   "nba-2027-01-06-philadelphia-76ers": {
    "why": [
@@ -21145,7 +24742,108 @@
     "Oklahoma City Thunder, 8th seed: in the play-in places.",
     "Philadelphia 76ers, 2nd seed: in a top-six playoff spot."
    ],
-   "rv": ""
+   "rv": "",
+   "fx": [],
+   "st": {
+    "h": {
+     "n": "Philadelphia 76ers",
+     "pos": 2,
+     "gp": 33,
+     "gf": 111.5,
+     "ga": 111.4,
+     "ar": 20,
+     "dr": 14,
+     "vr": "11-6"
+    },
+    "a": {
+     "n": "Oklahoma City Thunder",
+     "pos": 8,
+     "gp": 33,
+     "gf": 113.5,
+     "ga": 110.2,
+     "ar": 13,
+     "dr": 10,
+     "vr": "10-9"
+    },
+    "n": 30
+   },
+   "fm": {
+    "h": [
+     {
+      "r": "W",
+      "o": "Sacramento Kings",
+      "s": "128-85",
+      "v": "A",
+      "d": "2026-12-30"
+     },
+     {
+      "r": "W",
+      "o": "LA Clippers",
+      "s": "119-117",
+      "v": "A",
+      "d": "2026-12-28"
+     },
+     {
+      "r": "W",
+      "o": "Los Angeles Lakers",
+      "s": "126-104",
+      "v": "A",
+      "d": "2026-12-25"
+     },
+     {
+      "r": "L",
+      "o": "Houston Rockets",
+      "s": "97-124",
+      "v": "H",
+      "d": "2026-12-24"
+     },
+     {
+      "r": "L",
+      "o": "Charlotte Hornets",
+      "s": "96-107",
+      "v": "A",
+      "d": "2026-12-22"
+     }
+    ],
+    "a": [
+     {
+      "r": "W",
+      "o": "Milwaukee Bucks",
+      "s": "116-104",
+      "v": "H",
+      "d": "2026-12-30"
+     },
+     {
+      "r": "W",
+      "o": "Houston Rockets",
+      "s": "119-102",
+      "v": "A",
+      "d": "2026-12-27"
+     },
+     {
+      "r": "W",
+      "o": "Minnesota Timberwolves",
+      "s": "114-107",
+      "v": "A",
+      "d": "2026-12-26"
+     },
+     {
+      "r": "W",
+      "o": "New Orleans Pelicans",
+      "s": "108-98",
+      "v": "A",
+      "d": "2026-12-24"
+     },
+     {
+      "r": "L",
+      "o": "Detroit Pistons",
+      "s": "117-127",
+      "v": "H",
+      "d": "2026-12-23"
+     }
+    ],
+    "m": []
+   }
   },
   "nba-2027-01-07-houston-rockets": {
    "why": [
@@ -21155,7 +24853,118 @@
     "Memphis Grizzlies, 6th seed: in a top-six playoff spot.",
     "Houston Rockets, 3rd seed: in a top-six playoff spot."
    ],
-   "rv": ""
+   "rv": "",
+   "fx": [
+    "Houston Rockets have the best attack in the league."
+   ],
+   "st": {
+    "h": {
+     "n": "Houston Rockets",
+     "pos": 3,
+     "gp": 32,
+     "gf": 117.6,
+     "ga": 110.0,
+     "ar": 1,
+     "dr": 9,
+     "vr": "14-3"
+    },
+    "a": {
+     "n": "Memphis Grizzlies",
+     "pos": 6,
+     "gp": 35,
+     "gf": 114.9,
+     "ga": 108.9,
+     "ar": 9,
+     "dr": 8,
+     "vr": "13-4"
+    },
+    "n": 30
+   },
+   "fm": {
+    "h": [
+     {
+      "r": "L",
+      "o": "Los Angeles Lakers",
+      "s": "113-131",
+      "v": "A",
+      "d": "2026-12-30"
+     },
+     {
+      "r": "L",
+      "o": "Oklahoma City Thunder",
+      "s": "102-119",
+      "v": "H",
+      "d": "2026-12-27"
+     },
+     {
+      "r": "W",
+      "o": "Philadelphia 76ers",
+      "s": "124-97",
+      "v": "A",
+      "d": "2026-12-24"
+     },
+     {
+      "r": "L",
+      "o": "Toronto Raptors",
+      "s": "106-108",
+      "v": "A",
+      "d": "2026-12-20"
+     },
+     {
+      "r": "W",
+      "o": "Memphis Grizzlies",
+      "s": "131-104",
+      "v": "A",
+      "d": "2026-12-19"
+     }
+    ],
+    "a": [
+     {
+      "r": "L",
+      "o": "San Antonio Spurs",
+      "s": "104-123",
+      "v": "H",
+      "d": "2026-12-30"
+     },
+     {
+      "r": "L",
+      "o": "Los Angeles Lakers",
+      "s": "98-110",
+      "v": "A",
+      "d": "2026-12-28"
+     },
+     {
+      "r": "W",
+      "o": "LA Clippers",
+      "s": "122-100",
+      "v": "A",
+      "d": "2026-12-27"
+     },
+     {
+      "r": "W",
+      "o": "Toronto Raptors",
+      "s": "141-104",
+      "v": "H",
+      "d": "2026-12-24"
+     },
+     {
+      "r": "W",
+      "o": "New Orleans Pelicans",
+      "s": "102-90",
+      "v": "A",
+      "d": "2026-12-22"
+     }
+    ],
+    "m": [
+     {
+      "r": "W",
+      "o": "Memphis Grizzlies",
+      "s": "131-104",
+      "v": "A",
+      "d": "2026-12-19"
+     }
+    ]
+   }
   },
   "nba-2027-01-07-los-angeles-lakers": {
    "why": [
@@ -21166,7 +24975,111 @@
     "Boston Celtics, 1st seed: in a top-six playoff spot.",
     "Los Angeles Lakers, 2nd seed: in a top-six playoff spot."
    ],
-   "rv": "a historic rivalry"
+   "rv": "a historic rivalry",
+   "fx": [
+    "Boston Celtics have the tightest defence in the league.",
+    "Los Angeles Lakers have a top-three attack."
+   ],
+   "st": {
+    "h": {
+     "n": "Los Angeles Lakers",
+     "pos": 2,
+     "gp": 33,
+     "gf": 116.9,
+     "ga": 112.4,
+     "ar": 3,
+     "dr": 16,
+     "vr": "12-5"
+    },
+    "a": {
+     "n": "Boston Celtics",
+     "pos": 1,
+     "gp": 32,
+     "gf": 114.8,
+     "ga": 104.4,
+     "ar": 10,
+     "dr": 1,
+     "vr": "10-6"
+    },
+    "n": 30
+   },
+   "fm": {
+    "h": [
+     {
+      "r": "W",
+      "o": "Houston Rockets",
+      "s": "131-113",
+      "v": "H",
+      "d": "2026-12-30"
+     },
+     {
+      "r": "W",
+      "o": "Memphis Grizzlies",
+      "s": "110-98",
+      "v": "H",
+      "d": "2026-12-28"
+     },
+     {
+      "r": "L",
+      "o": "Philadelphia 76ers",
+      "s": "104-126",
+      "v": "H",
+      "d": "2026-12-25"
+     },
+     {
+      "r": "L",
+      "o": "Denver Nuggets",
+      "s": "110-132",
+      "v": "H",
+      "d": "2026-12-24"
+     },
+     {
+      "r": "W",
+      "o": "Indiana Pacers",
+      "s": "109-108",
+      "v": "H",
+      "d": "2026-12-22"
+     }
+    ],
+    "a": [
+     {
+      "r": "W",
+      "o": "Cleveland Cavaliers",
+      "s": "134-120",
+      "v": "H",
+      "d": "2026-12-29"
+     },
+     {
+      "r": "W",
+      "o": "Miami Heat",
+      "s": "131-85",
+      "v": "H",
+      "d": "2026-12-25"
+     },
+     {
+      "r": "W",
+      "o": "Portland Trail Blazers",
+      "s": "107-104",
+      "v": "H",
+      "d": "2026-12-24"
+     },
+     {
+      "r": "W",
+      "o": "Detroit Pistons",
+      "s": "118-115",
+      "v": "H",
+      "d": "2026-12-21"
+     },
+     {
+      "r": "W",
+      "o": "Utah Jazz",
+      "s": "144-129",
+      "v": "H",
+      "d": "2026-12-19"
+     }
+    ],
+    "m": []
+   }
   },
   "nba-2027-01-08-philadelphia-76ers": {
    "why": [
@@ -21176,7 +25089,118 @@
     "Miami Heat, 3rd seed: in a top-six playoff spot.",
     "Philadelphia 76ers, 2nd seed: in a top-six playoff spot."
    ],
-   "rv": ""
+   "rv": "",
+   "fx": [
+    "Miami Heat have a top-three attack."
+   ],
+   "st": {
+    "h": {
+     "n": "Philadelphia 76ers",
+     "pos": 2,
+     "gp": 33,
+     "gf": 111.5,
+     "ga": 111.4,
+     "ar": 20,
+     "dr": 14,
+     "vr": "11-6"
+    },
+    "a": {
+     "n": "Miami Heat",
+     "pos": 3,
+     "gp": 33,
+     "gf": 117.0,
+     "ga": 117.5,
+     "ar": 2,
+     "dr": 26,
+     "vr": "7-8"
+    },
+    "n": 30
+   },
+   "fm": {
+    "h": [
+     {
+      "r": "W",
+      "o": "Sacramento Kings",
+      "s": "128-85",
+      "v": "A",
+      "d": "2026-12-30"
+     },
+     {
+      "r": "W",
+      "o": "LA Clippers",
+      "s": "119-117",
+      "v": "A",
+      "d": "2026-12-28"
+     },
+     {
+      "r": "W",
+      "o": "Los Angeles Lakers",
+      "s": "126-104",
+      "v": "A",
+      "d": "2026-12-25"
+     },
+     {
+      "r": "L",
+      "o": "Houston Rockets",
+      "s": "97-124",
+      "v": "H",
+      "d": "2026-12-24"
+     },
+     {
+      "r": "L",
+      "o": "Charlotte Hornets",
+      "s": "96-107",
+      "v": "A",
+      "d": "2026-12-22"
+     }
+    ],
+    "a": [
+     {
+      "r": "L",
+      "o": "Dallas Mavericks",
+      "s": "99-115",
+      "v": "A",
+      "d": "2026-12-30"
+     },
+     {
+      "r": "L",
+      "o": "Charlotte Hornets",
+      "s": "123-129",
+      "v": "H",
+      "d": "2026-12-27"
+     },
+     {
+      "r": "L",
+      "o": "Boston Celtics",
+      "s": "85-131",
+      "v": "A",
+      "d": "2026-12-25"
+     },
+     {
+      "r": "L",
+      "o": "Chicago Bulls",
+      "s": "110-143",
+      "v": "H",
+      "d": "2026-12-24"
+     },
+     {
+      "r": "W",
+      "o": "Chicago Bulls",
+      "s": "128-122",
+      "v": "H",
+      "d": "2026-12-22"
+     }
+    ],
+    "m": [
+     {
+      "r": "W",
+      "o": "Miami Heat",
+      "s": "111-104",
+      "v": "H",
+      "d": "2026-11-25"
+     }
+    ]
+   }
   },
   "nba-2027-01-08-san-antonio-spurs": {
    "why": [
@@ -21186,7 +25210,125 @@
     "Memphis Grizzlies, 6th seed: in a top-six playoff spot.",
     "San Antonio Spurs, 1st seed: in a top-six playoff spot."
    ],
-   "rv": ""
+   "rv": "",
+   "fx": [
+    "San Antonio Spurs have a top-three defence."
+   ],
+   "st": {
+    "h": {
+     "n": "San Antonio Spurs",
+     "pos": 1,
+     "gp": 35,
+     "gf": 115.6,
+     "ga": 104.9,
+     "ar": 6,
+     "dr": 2,
+     "vr": "13-4"
+    },
+    "a": {
+     "n": "Memphis Grizzlies",
+     "pos": 6,
+     "gp": 35,
+     "gf": 114.9,
+     "ga": 108.9,
+     "ar": 9,
+     "dr": 8,
+     "vr": "13-4"
+    },
+    "n": 30
+   },
+   "fm": {
+    "h": [
+     {
+      "r": "W",
+      "o": "Memphis Grizzlies",
+      "s": "123-104",
+      "v": "A",
+      "d": "2026-12-30"
+     },
+     {
+      "r": "W",
+      "o": "Atlanta Hawks",
+      "s": "132-96",
+      "v": "H",
+      "d": "2026-12-28"
+     },
+     {
+      "r": "W",
+      "o": "New York Knicks",
+      "s": "93-91",
+      "v": "A",
+      "d": "2026-12-25"
+     },
+     {
+      "r": "W",
+      "o": "Brooklyn Nets",
+      "s": "94-90",
+      "v": "A",
+      "d": "2026-12-24"
+     },
+     {
+      "r": "W",
+      "o": "Milwaukee Bucks",
+      "s": "118-103",
+      "v": "H",
+      "d": "2026-12-22"
+     }
+    ],
+    "a": [
+     {
+      "r": "L",
+      "o": "San Antonio Spurs",
+      "s": "104-123",
+      "v": "H",
+      "d": "2026-12-30"
+     },
+     {
+      "r": "L",
+      "o": "Los Angeles Lakers",
+      "s": "98-110",
+      "v": "A",
+      "d": "2026-12-28"
+     },
+     {
+      "r": "W",
+      "o": "LA Clippers",
+      "s": "122-100",
+      "v": "A",
+      "d": "2026-12-27"
+     },
+     {
+      "r": "W",
+      "o": "Toronto Raptors",
+      "s": "141-104",
+      "v": "H",
+      "d": "2026-12-24"
+     },
+     {
+      "r": "W",
+      "o": "New Orleans Pelicans",
+      "s": "102-90",
+      "v": "A",
+      "d": "2026-12-22"
+     }
+    ],
+    "m": [
+     {
+      "r": "W",
+      "o": "Memphis Grizzlies",
+      "s": "109-91",
+      "v": "A",
+      "d": "2026-12-09"
+     },
+     {
+      "r": "W",
+      "o": "Memphis Grizzlies",
+      "s": "123-104",
+      "v": "A",
+      "d": "2026-12-30"
+     }
+    ]
+   }
   },
   "nba-2027-01-10-memphis-grizzlies": {
    "why": [
@@ -21196,7 +25338,108 @@
     "Dallas Mavericks, 5th seed: in a top-six playoff spot.",
     "Memphis Grizzlies, 6th seed: in a top-six playoff spot."
    ],
-   "rv": ""
+   "rv": "",
+   "fx": [],
+   "st": {
+    "h": {
+     "n": "Memphis Grizzlies",
+     "pos": 6,
+     "gp": 35,
+     "gf": 114.9,
+     "ga": 108.9,
+     "ar": 9,
+     "dr": 8,
+     "vr": "9-9"
+    },
+    "a": {
+     "n": "Dallas Mavericks",
+     "pos": 5,
+     "gp": 31,
+     "gf": 114.5,
+     "ga": 111.4,
+     "ar": 11,
+     "dr": 13,
+     "vr": "8-6"
+    },
+    "n": 30
+   },
+   "fm": {
+    "h": [
+     {
+      "r": "L",
+      "o": "San Antonio Spurs",
+      "s": "104-123",
+      "v": "H",
+      "d": "2026-12-30"
+     },
+     {
+      "r": "L",
+      "o": "Los Angeles Lakers",
+      "s": "98-110",
+      "v": "A",
+      "d": "2026-12-28"
+     },
+     {
+      "r": "W",
+      "o": "LA Clippers",
+      "s": "122-100",
+      "v": "A",
+      "d": "2026-12-27"
+     },
+     {
+      "r": "W",
+      "o": "Toronto Raptors",
+      "s": "141-104",
+      "v": "H",
+      "d": "2026-12-24"
+     },
+     {
+      "r": "W",
+      "o": "New Orleans Pelicans",
+      "s": "102-90",
+      "v": "A",
+      "d": "2026-12-22"
+     }
+    ],
+    "a": [
+     {
+      "r": "W",
+      "o": "Miami Heat",
+      "s": "115-99",
+      "v": "H",
+      "d": "2026-12-30"
+     },
+     {
+      "r": "W",
+      "o": "Phoenix Suns",
+      "s": "117-109",
+      "v": "H",
+      "d": "2026-12-27"
+     },
+     {
+      "r": "W",
+      "o": "Sacramento Kings",
+      "s": "117-111",
+      "v": "A",
+      "d": "2026-12-24"
+     },
+     {
+      "r": "W",
+      "o": "Golden State Warriors",
+      "s": "128-118",
+      "v": "A",
+      "d": "2026-12-23"
+     },
+     {
+      "r": "W",
+      "o": "Chicago Bulls",
+      "s": "128-107",
+      "v": "H",
+      "d": "2026-12-20"
+     }
+    ],
+    "m": []
+   }
   },
   "nba-2027-01-10-phoenix-suns": {
    "why": [
@@ -21206,7 +25449,108 @@
     "Chicago Bulls, 12th seed: outside the playoff picture.",
     "Phoenix Suns, 10th seed: in the play-in places."
    ],
-   "rv": ""
+   "rv": "",
+   "fx": [],
+   "st": {
+    "h": {
+     "n": "Phoenix Suns",
+     "pos": 10,
+     "gp": 32,
+     "gf": 111.9,
+     "ga": 113.5,
+     "ar": 17,
+     "dr": 19,
+     "vr": "8-9"
+    },
+    "a": {
+     "n": "Chicago Bulls",
+     "pos": 12,
+     "gp": 32,
+     "gf": 115.4,
+     "ga": 118.5,
+     "ar": 7,
+     "dr": 28,
+     "vr": "7-9"
+    },
+    "n": 30
+   },
+   "fm": {
+    "h": [
+     {
+      "r": "W",
+      "o": "Golden State Warriors",
+      "s": "110-107",
+      "v": "H",
+      "d": "2026-12-29"
+     },
+     {
+      "r": "L",
+      "o": "Dallas Mavericks",
+      "s": "109-117",
+      "v": "A",
+      "d": "2026-12-27"
+     },
+     {
+      "r": "L",
+      "o": "Indiana Pacers",
+      "s": "82-111",
+      "v": "H",
+      "d": "2026-12-24"
+     },
+     {
+      "r": "W",
+      "o": "Minnesota Timberwolves",
+      "s": "119-113",
+      "v": "A",
+      "d": "2026-12-22"
+     },
+     {
+      "r": "W",
+      "o": "Memphis Grizzlies",
+      "s": "105-96",
+      "v": "A",
+      "d": "2026-12-20"
+     }
+    ],
+    "a": [
+     {
+      "r": "L",
+      "o": "Atlanta Hawks",
+      "s": "111-112",
+      "v": "A",
+      "d": "2026-12-30"
+     },
+     {
+      "r": "L",
+      "o": "Detroit Pistons",
+      "s": "106-115",
+      "v": "H",
+      "d": "2026-12-27"
+     },
+     {
+      "r": "W",
+      "o": "Miami Heat",
+      "s": "143-110",
+      "v": "A",
+      "d": "2026-12-24"
+     },
+     {
+      "r": "L",
+      "o": "Miami Heat",
+      "s": "122-128",
+      "v": "A",
+      "d": "2026-12-22"
+     },
+     {
+      "r": "L",
+      "o": "Dallas Mavericks",
+      "s": "107-128",
+      "v": "A",
+      "d": "2026-12-20"
+     }
+    ],
+    "m": []
+   }
   }
  }
 }
