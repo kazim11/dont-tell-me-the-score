@@ -1000,7 +1000,7 @@ if(window.animOn)document.querySelectorAll('style').forEach(t=>{t.textContent=t.
 </div>
 <footer>
 <details><summary>Animations</summary><p><label class="sw"><input type="checkbox" id="animOn" role="switch">Always play animations</label></p><p id="animNote"></p></details>
-<details id="chg"><summary>Version <span id="ver">1.48.2</span> · What's new</summary><div id="chgB"></div></details>
+<details id="chg"><summary>Version <span id="ver">1.48.3</span> · What's new</summary><div id="chgB"></div></details>
 <details><summary>How ratings work</summary><p>😴 Skip (2.0 to 3.9 out of 10), 🙂 Casual watch (4.0 to 5.9), 🍿 Worth a watch (6.0 to 7.9), 🔥 Must watch (8.0 to 8.9), 💎 Don't miss (9.0 to 10). Each rating blends how big the game was on paper with how watchable it turned out. Big matchups never get 😴. Turn them off with the Ratings switch if you would rather go in blind. Pre-game tables, records and head-to-heads stay hidden while either team has an earlier game here that you have not watched.</p></details>
 <p>Fixtures from ESPN. Highlights from official broadcaster, league and club YouTube channels. Where there is more than one video, pick the source and length in the player. Watched ticks and settings stay on this device. In the player, Space pauses, the left and right arrows (or J and L) skip 10 seconds, and F goes full screen.</p>
 <details><summary>Legal notice</summary><p>Don't Tell Me the Score is an independent, unofficial, personal project. It is not affiliated with, endorsed by or sponsored by any league, club, broadcaster, ESPN or YouTube.</p><p>All league and team names, crests, logos and other trade marks, including the league logos shown on the home page, menu and league pages, belong to their owners and appear only to identify leagues and teams. Fixture information comes from third party sources and may be wrong or out of date. Highlight videos are embedded from YouTube, where they stay the property of the channels that published them, and are shown under YouTube's own terms.</p><p>The app is provided as it is, with no promise that it is accurate, complete or always available, and no liability for any loss from using it. This notice is general information, not legal advice.</p></details>
@@ -1454,7 +1454,7 @@ const tm={lvl:(()=>{try{return +(localStorage.getItem('sfh-debug')||0)}catch(e){
 // The player uses youtube.com.
 let hostAlt=0;try{hostAlt=localStorage.getItem('sfh-host')==='nc'?1:0}catch(e){}
 const ytHost=()=>hostAlt?'https://www.youtube-nocookie.com':'https://www.youtube.com',hostTry=new Set();  /* some ad-blocking DNS filters block one of the two YouTube hosts and the player then reports error 150: on that error try the other host once */
-let pReady=false,want=false,kick=null,rk=null,rk2=null,rkI=null,stateAt=0,rebuilt=false,muted=false,tried=false,tick=null,soundOn=false,hasVid=false;
+let pReady=false,want=false,kick=null,rk=null,rk2=null,rkI=null,stateAt=0,rebuilt=false,muted=false,tried=false,tick=null,soundOn=true,hasVid=false; /* sound is the default: start with sound, and fall back to muted only if the browser refuses */
 const ERR={2:'the video link is broken',5:'this browser cannot play it',100:'it was removed or made private',101:'it is blocked here (owner setting or not available in your country)',150:'it is blocked here (owner setting or not available in your country)',152:'it is blocked here',153:'YouTube could not check which site is playing it'};
 // desktop: dock beside the list; phones and tablets keep the full-screen player
 const dockMQ=matchMedia('(min-width:1100px)');
@@ -1571,7 +1571,7 @@ function go(load){if(!pReady){want=true;cover(true,'Loading the player…');retu
    if(idle&&!tm.sawAd&&!rebuilt&&now-t>(OPT.soft?25000:20000)){rebuilt=true;clearInterval(rkI);tm.m('Still not started: rebuilding the player');try{player.destroy()}catch(e){}player=null;pReady=false;hasVid=false;want=true;if(!$('yt')){const d=document.createElement('div');d.id='yt';$('box').prepend(d)}cover(true,'Loading the player…');mkPlayer()}},500)}
  if(load||!hasVid||cuedId!==curVid){hasVid=true;cueFresh=false;cuedId=curVid;tm.m('Fresh load of video');player.loadVideoById(curVid)}else{cueFresh=false;tm.m(cuedId===curVid?'Play only':'Play only (cued)');player.playVideo()}
  kick=setTimeout(()=>{if(playing)return;if(player.getPlayerState?.()===3){kick=setTimeout(()=>{if(!playing)muteStart()},6000);return}muteStart()},soundOn?2500:6000)}
-function muteStart(){clearTimeout(kick);if(playing)return;if(!muted){muted=true;player.mute();player.playVideo()}
+function muteStart(){clearTimeout(kick);if(playing||tm.ad||player.getCurrentTime?.()>0.5)return; /* an advert that is playing must keep its sound */if(!muted){muted=true;player.mute();player.playVideo()}
  kick=setTimeout(()=>{if(!playing&&!tm.ad)cover(true,"It won't start. Tap to try again")},6000)}
 function toggle(){if(!player||blocked)return;if(playing)player.pauseVideo();else if(pReady&&player.getPlayerState?.()===2)player.playVideo();else go()}
 $('cover').addEventListener('click',toggle);
