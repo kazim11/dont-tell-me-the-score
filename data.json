@@ -19685,11 +19685,9 @@
  "motd": [
   {
    "url": "https://www.bbc.co.uk/iplayer/episode/m0035zxm",
-   "len": 5640,
+   "len": 5700,
    "date": "2026-12-30",
-   "expires": "2026-12-31",
-   "live": true,
-   "end": "2026-12-31T00:05:00Z"
+   "expires": "2027-01-30"
   },
   {
    "url": "https://www.bbc.co.uk/iplayer/episode/m0035zc4",
