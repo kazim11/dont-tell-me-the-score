@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:47:07Z",
+ "updated": "2026-12-31T00:29:45Z",
  "sports": [
   {
    "key": "laliga",
@@ -5685,21 +5685,12 @@
    "away": "Manchester City",
    "comp": "Premier League",
    "state": "done",
-   "vid": "HCzSa97-F-E",
+   "vid": "j3527Ql4riA",
    "season": "2026-27",
    "week": 18,
    "num": 3,
    "story": "Manchester City visit Hill Dickinson Stadium.",
    "vids": [
-    {
-     "id": "HCzSa97-F-E",
-     "src": "Sky Sports Premier League",
-     "len": 191,
-     "pub": "2026-12-29T22:29:55Z",
-     "no": [
-      "US"
-     ]
-    },
     {
      "id": "j3527Ql4riA",
      "src": "NBC Sports",
@@ -5707,6 +5698,21 @@
      "pub": "2026-12-29T22:57:59Z",
      "no": [
       "GB"
+     ]
+    },
+    {
+     "id": "HusKiIGRLXc",
+     "src": "Man City",
+     "len": 517,
+     "pub": "2026-12-31T00:00:10Z"
+    },
+    {
+     "id": "HCzSa97-F-E",
+     "src": "Sky Sports Premier League",
+     "len": 191,
+     "pub": "2026-12-29T22:29:55Z",
+     "no": [
+      "US"
      ]
     }
    ],
@@ -5861,12 +5867,21 @@
    "away": "Sunderland",
    "comp": "Premier League",
    "state": "done",
-   "vid": "F1bG23vFUgo",
+   "vid": "JDMA17lGSDk",
    "season": "2026-27",
    "week": 18,
    "num": 7,
    "story": "Sunderland visit Old Trafford.",
    "vids": [
+    {
+     "id": "JDMA17lGSDk",
+     "src": "NBC Sports",
+     "len": 589,
+     "pub": "2026-12-30T22:16:09Z",
+     "no": [
+      "GB"
+     ]
+    },
     {
      "id": "F1bG23vFUgo",
      "src": "Sky Sports Premier League",
@@ -5877,13 +5892,10 @@
      ]
     },
     {
-     "id": "JDMA17lGSDk",
-     "src": "NBC Sports",
-     "len": 589,
-     "pub": "2026-12-30T22:16:09Z",
-     "no": [
-      "GB"
-     ]
+     "id": "Z3gnMuCjVRg",
+     "src": "Sunderland AFC",
+     "len": 139,
+     "pub": "2026-12-31T00:00:13Z"
     }
    ],
    "rating": 1,
@@ -5940,12 +5952,21 @@
    "away": "Liverpool",
    "comp": "Premier League",
    "state": "done",
-   "vid": "2mSHPjUulFw",
+   "vid": "9hzZOpj72Ug",
    "season": "2026-27",
    "week": 18,
    "num": 9,
    "story": "Liverpool visit Villa Park.",
    "vids": [
+    {
+     "id": "9hzZOpj72Ug",
+     "src": "NBC Sports",
+     "len": 886,
+     "pub": "2026-12-30T23:24:12Z",
+     "no": [
+      "GB"
+     ]
+    },
     {
      "id": "2mSHPjUulFw",
      "src": "Sky Sports Premier League",
@@ -5956,13 +5977,10 @@
      ]
     },
     {
-     "id": "9hzZOpj72Ug",
-     "src": "NBC Sports",
-     "len": 886,
-     "pub": "2026-12-30T23:24:12Z",
-     "no": [
-      "GB"
-     ]
+     "id": "LF7igwAX98g",
+     "src": "Aston Villa Football Club",
+     "len": 136,
+     "pub": "2026-12-31T00:00:14Z"
     }
    ],
    "big": 1,
@@ -5978,12 +5996,21 @@
    "away": "Chelsea",
    "comp": "Premier League",
    "state": "done",
-   "vid": "EFihChSDKiI",
+   "vid": "BdJW3mrj7e0",
    "season": "2026-27",
    "week": 18,
    "num": 10,
    "story": "Chelsea visit Portman Road.",
    "vids": [
+    {
+     "id": "BdJW3mrj7e0",
+     "src": "NBC Sports",
+     "len": 629,
+     "pub": "2026-12-30T23:10:49Z",
+     "no": [
+      "GB"
+     ]
+    },
     {
      "id": "EFihChSDKiI",
      "src": "Sky Sports Premier League",
@@ -5994,13 +6021,10 @@
      ]
     },
     {
-     "id": "BdJW3mrj7e0",
-     "src": "NBC Sports",
-     "len": 629,
-     "pub": "2026-12-30T23:10:49Z",
-     "no": [
-      "GB"
-     ]
+     "id": "8vxCm-74A6o",
+     "src": "Chelsea Football Club",
+     "len": 126,
+     "pub": "2026-12-31T00:00:18Z"
     }
    ],
    "rating": 2,
