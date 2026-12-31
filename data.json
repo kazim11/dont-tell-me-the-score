@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:04:15Z",
+ "updated": "2026-12-31T23:10:37Z",
  "sports": [
   {
    "key": "laliga",
@@ -17908,10 +17908,17 @@
    "away": "LA Clippers",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "QSs-7-0dsw8",
    "season": "2026-27",
    "story": "LA Clippers visit Cleveland Cavaliers. Records before tip-off: Cleveland Cavaliers 15-18 and LA Clippers 6-26. Head-to-head: First meeting of the season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "QSs-7-0dsw8",
+     "src": "Gametime Highlights",
+     "len": 596,
+     "pub": "2026-12-31T23:05:46Z"
+    }
+   ],
    "rating": 2,
    "score": 4.4
   },
