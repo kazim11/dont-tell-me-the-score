@@ -5922,7 +5922,14 @@
     }
    ],
    "rating": 3,
-   "score": 7.1
+   "score": 7.1,
+   "ext": [
+    {
+     "src": "BBC iPlayer",
+     "url": "https://www.bbc.co.uk/iplayer/episode/m0036qc9",
+     "len": 480
+    }
+   ]
   },
   {
    "id": "epl-2026-12-30-aston-villa",
@@ -20968,11 +20975,6 @@
   ]
  },
  "motd_next": [
-  {
-   "date": "2026-12-30",
-   "start": "2026-12-30T22:30Z",
-   "ch": "BBC One"
-  },
   {
    "date": "2027-01-02",
    "start": "2027-01-02T22:25Z",
