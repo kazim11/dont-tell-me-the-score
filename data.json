@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:21:14Z",
+ "updated": "2026-12-31T05:25:56Z",
  "sports": [
   {
    "key": "laliga",
@@ -17739,10 +17739,17 @@
    "away": "Philadelphia 76ers",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "Bnwl9hNCQZ0",
    "season": "2026-27",
    "story": "Philadelphia 76ers visit Phoenix Suns. Records before tip-off: Phoenix Suns 16-16 and Philadelphia 76ers 22-11. Head-to-head: First meeting of the season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "Bnwl9hNCQZ0",
+     "src": "Gametime Highlights",
+     "len": 586,
+     "pub": "2026-12-31T05:22:42Z"
+    }
+   ],
    "rating": 5,
    "score": 9.0
   },
