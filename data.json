@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:31:48Z",
+ "updated": "2026-12-31T05:36:38Z",
  "sports": [
   {
    "key": "laliga",
@@ -17762,10 +17762,17 @@
    "away": "New York Knicks",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "ikBVaRHxnuo",
    "season": "2026-27",
    "story": "New York Knicks visit Utah Jazz. Records before tip-off: Utah Jazz 9-24 and New York Knicks 16-16. Head-to-head: Second meeting of the season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "ikBVaRHxnuo",
+     "src": "Gametime Highlights",
+     "len": 595,
+     "pub": "2026-12-31T05:31:59Z"
+    }
+   ],
    "rating": 3,
    "score": 6.2
   },
