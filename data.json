@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:15:58Z",
+ "updated": "2026-12-31T23:21:11Z",
  "sports": [
   {
    "key": "laliga",
@@ -283,7 +283,7 @@
    "away": "Athletic Club",
    "comp": "La Liga",
    "state": "done",
-   "vid": "Y29cR5vm5Co",
+   "vid": "",
    "id": "laliga-2026-12-13-deportivo",
    "week": 16,
    "num": 7,
@@ -291,23 +291,7 @@
    "rating": 3,
    "story": "Athletic Club travel to Riazor, Deportivo's home on the Atlantic seafront. Table: Deportivo are 12th on 18 points and Athletic 7th on 23, eyeing a European place. Head-to-head: Last 5 meetings, Deportivo La Coruña won 1, Athletic Club won 3, 1 draw. Most recent, April 2018: Deportivo La Coruña won.",
    "score": 7.1,
-   "vids": [
-    {
-     "id": "Y29cR5vm5Co",
-     "src": "Premier Sports",
-     "len": 365,
-     "pub": "2026-12-13T19:55:43Z",
-     "no": [
-      "US"
-     ]
-    },
-    {
-     "id": "SMFVsNt_24Q",
-     "src": "RC Deportivo",
-     "len": 179,
-     "pub": "2026-12-13T22:00:27Z"
-    }
-   ],
+   "vids": [],
    "ko": "2026-12-13T15:15:00Z"
   },
   {
@@ -673,15 +657,8 @@
    "num": 10,
    "season": "2026-27",
    "story": "Monday night football at San Mamés. Athletic famously pick players only from the Basque Country, which makes every season a test of their homegrown model. Real Betis visit from Seville. Table: Betis are 4th on 31 points, holding the last Champions League place. Athletic are 7th on 24. Head-to-head: Last 5 meetings, Athletic Club won 2, Real Betis won 1, 2 drawn. Most recent, March 2026: Athletic Club won.",
-   "vids": [
-    {
-     "id": "th3kTsI3B20",
-     "src": "Athletic Club",
-     "len": 179,
-     "pub": "2026-12-21T22:41:58Z"
-    }
-   ],
-   "vid": "th3kTsI3B20",
+   "vids": [],
+   "vid": "",
    "rating": 5,
    "score": 9.0
   },
@@ -17939,10 +17916,17 @@
    "away": "Orlando Magic",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "Mpf9a12-sVQ",
    "season": "2026-27",
    "story": "Orlando Magic visit Indiana Pacers. Records before tip-off: Indiana Pacers 15-18 and Orlando Magic 17-15. Head-to-head: First meeting of the season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "Mpf9a12-sVQ",
+     "src": "Gametime Highlights",
+     "len": 584,
+     "pub": "2026-12-31T23:17:21Z"
+    }
+   ],
    "rating": 1,
    "score": 2.0
   },
