@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:15:54Z",
+ "updated": "2026-12-31T07:20:11Z",
  "sports": [
   {
    "key": "laliga",
@@ -5735,12 +5735,21 @@
    "away": "Brentford",
    "comp": "Premier League",
    "state": "done",
-   "vid": "l5tFFHc6Dgw",
+   "vid": "QoyvYDgBMDI",
    "season": "2026-27",
    "week": 18,
    "num": 4,
    "story": "Brentford visit Coventry Building Society Arena.",
    "vids": [
+    {
+     "id": "QoyvYDgBMDI",
+     "src": "NBC Sports",
+     "len": 711,
+     "pub": "2026-12-30T22:58:26Z",
+     "no": [
+      "GB"
+     ]
+    },
     {
      "id": "l5tFFHc6Dgw",
      "src": "Sky Sports Premier League",
@@ -5751,13 +5760,10 @@
      ]
     },
     {
-     "id": "QoyvYDgBMDI",
-     "src": "NBC Sports",
-     "len": 711,
-     "pub": "2026-12-30T22:58:26Z",
-     "no": [
-      "GB"
-     ]
+     "id": "tbPHwmO4L78",
+     "src": "Coventry City FC",
+     "len": 138,
+     "pub": "2026-12-31T00:53:00Z"
     }
    ],
    "rating": 3,
@@ -5779,12 +5785,21 @@
    "away": "AFC Bournemouth",
    "comp": "Premier League",
    "state": "done",
-   "vid": "aNMgfk7XCiM",
+   "vid": "CQe-mOrOD_8",
    "season": "2026-27",
    "week": 18,
    "num": 5,
    "story": "AFC Bournemouth visit Selhurst Park.",
    "vids": [
+    {
+     "id": "CQe-mOrOD_8",
+     "src": "NBC Sports",
+     "len": 637,
+     "pub": "2026-12-30T22:25:03Z",
+     "no": [
+      "GB"
+     ]
+    },
     {
      "id": "aNMgfk7XCiM",
      "src": "Sky Sports Premier League",
@@ -5795,13 +5810,10 @@
      ]
     },
     {
-     "id": "CQe-mOrOD_8",
-     "src": "NBC Sports",
-     "len": 637,
-     "pub": "2026-12-30T22:25:03Z",
-     "no": [
-      "GB"
-     ]
+     "id": "LGvhfiv0jSA",
+     "src": "Crystal Palace FC",
+     "len": 122,
+     "pub": "2026-12-31T01:11:29Z"
     }
    ],
    "rating": 1,
@@ -20916,6 +20928,30 @@
    "epl-2026-12-30-ipswich-town": [
     29,
     "Sky Sports Premier League"
+   ],
+   "nba-2026-12-30-detroit-pistons": [
+    49,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-30-toronto-raptors": [
+    42,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-30-chicago-bulls": [
+    27,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-30-phoenix-suns": [
+    48,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-30-utah-jazz": [
+    57,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-30-golden-state-warriors": [
+    38,
+    "Gametime Highlights"
    ]
   },
   "epl": {
@@ -20947,14 +20983,14 @@
    }
   },
   "nba": {
-   "min": 33,
-   "p25": 19,
-   "p75": 45,
-   "n": 167,
+   "min": 34,
+   "p25": 20,
+   "p75": 46,
+   "n": 173,
    "src": {
     "Gametime Highlights": {
-     "min": 33,
-     "n": 167
+     "min": 34,
+     "n": 173
     }
    }
   },
