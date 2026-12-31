@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T04:51:43Z",
+ "updated": "2026-12-31T04:55:54Z",
  "sports": [
   {
    "key": "laliga",
@@ -720,7 +720,7 @@
    "season": "2026-27",
    "rating": 3,
    "story": "Dallas head to Barclays Center. Records before tip-off: Brooklyn 9-16 and Dallas 14-10, in the thick of the West playoff race. Head-to-head: Season series Mavericks lead 1-0 before tip-off; Mavericks won the last meeting in November 2026.",
-   "score": 6.5,
+   "score": 6.6,
    "vids": [
     {
      "id": "3XkpDlJQ1XM",
@@ -1051,7 +1051,7 @@
    ],
    "vid": "JzvfqvC2iMs",
    "rating": 3,
-   "score": 7.1
+   "score": 7.2
   },
   {
    "sport": "nba",
@@ -1327,7 +1327,7 @@
    ],
    "vid": "_FPzkUgGnHw",
    "rating": 3,
-   "score": 7.7
+   "score": 7.8
   },
   {
    "sport": "nba",
@@ -3752,7 +3752,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.9,
+   "score": 5.8,
    "ko": "2026-12-04T03:00:00Z"
   },
   {
@@ -4097,7 +4097,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.6,
+   "score": 7.7,
    "ko": "2026-12-08T01:00:00Z"
   },
   {
@@ -4143,7 +4143,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.2,
+   "score": 6.1,
    "ko": "2026-12-09T02:30:00Z"
   },
   {
@@ -4166,7 +4166,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.5,
+   "score": 4.4,
    "ko": "2026-12-11T00:00:00Z"
   },
   {
@@ -4235,7 +4235,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.6,
+   "score": 5.7,
    "ko": "2026-12-11T00:00:00Z"
   },
   {
@@ -4458,7 +4458,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.4,
+   "score": 7.5,
    "ko": "2026-12-12T01:00:00Z"
   },
   {
@@ -4642,7 +4642,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.9,
+   "score": 8.7,
    "ko": "2026-12-13T03:00:00Z"
   },
   {
@@ -4665,7 +4665,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.7,
+   "score": 5.6,
    "ko": "2026-12-13T20:00:00Z"
   },
   {
@@ -4849,7 +4849,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.8,
+   "score": 5.9,
    "ko": "2026-12-15T00:00:00Z"
   },
   {
@@ -5056,7 +5056,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.7,
+   "score": 8.8,
    "ko": "2026-12-16T01:00:00Z"
   },
   {
@@ -10117,7 +10117,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.3
+   "score": 6.4
   },
   {
    "id": "nba-2026-12-20-cleveland-cavaliers",
@@ -10416,7 +10416,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.3
+   "score": 7.4
   },
   {
    "id": "nba-2026-12-21-new-orleans-pelicans",
@@ -10577,7 +10577,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.4
+   "score": 7.3
   },
   {
    "id": "laliga-2026-12-20-deportivo",
@@ -11193,7 +11193,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.8
+   "score": 6.9
   },
   {
    "id": "nba-2026-12-23-la-clippers",
@@ -16748,7 +16748,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.8
+   "score": 8.9
   },
   {
    "id": "nba-2026-12-25-boston-celtics",
@@ -16794,7 +16794,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.7
+   "score": 7.6
   },
   {
    "id": "nba-2026-12-25-minnesota-timberwolves",
@@ -16978,7 +16978,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.6
+   "score": 6.7
   },
   {
    "id": "nba-2026-12-26-dallas-mavericks",
@@ -17133,7 +17133,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.2
+   "score": 6.3
   },
   {
    "id": "nba-2026-12-27-orlando-magic",
@@ -17225,7 +17225,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.4
+   "score": 4.5
   },
   {
    "id": "nba-2026-12-27-denver-nuggets",
@@ -17754,12 +17754,13 @@
    "home": "Utah Jazz",
    "away": "New York Knicks",
    "comp": "NBA",
-   "state": "pre",
+   "state": "done",
    "vid": "",
    "season": "2026-27",
-   "story": "New York Knicks visit Delta Center.",
+   "story": "New York Knicks visit Utah Jazz. Records before tip-off: Utah Jazz 9-24 and New York Knicks 16-16. Head-to-head: Second meeting of the season.",
    "vids": [],
-   "hype": 21
+   "rating": 3,
+   "score": 6.2
   },
   {
    "id": "nba-2026-12-30-golden-state-warriors",
@@ -17885,7 +17886,7 @@
    "season": "2026-27",
    "story": "Denver Nuggets visit Target Center.",
    "vids": [],
-   "hype": 74,
+   "hype": 73,
    "big": 1
   },
   {
@@ -19018,7 +19019,7 @@
    "season": "2026-27",
    "story": "Oklahoma City Thunder visit Xfinity Mobile Arena.",
    "vids": [],
-   "hype": 74,
+   "hype": 73,
    "big": 1
   },
   {
@@ -19341,7 +19342,7 @@
    "season": "2026-27",
    "story": "Phoenix Suns visit American Airlines Center.",
    "vids": [],
-   "hype": 74
+   "hype": 73
   },
   {
    "id": "nba-2027-01-08-los-angeles-lakers",
@@ -19435,7 +19436,7 @@
    "season": "2026-27",
    "story": "Chicago Bulls visit Chase Center.",
    "vids": [],
-   "hype": 35
+   "hype": 34
   },
   {
    "id": "nba-2027-01-09-portland-trail-blazers",
