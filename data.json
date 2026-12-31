@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T03:24:09Z",
+ "updated": "2026-12-31T03:29:44Z",
  "sports": [
   {
    "key": "laliga",
@@ -17670,10 +17670,17 @@
    "away": "New Orleans Pelicans",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "PIo6segparg",
    "season": "2026-27",
    "story": "New Orleans Pelicans visit Detroit Pistons. Records before tip-off: Detroit Pistons 19-13 and New Orleans Pelicans 8-26. Head-to-head: Second meeting of the season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "PIo6segparg",
+     "src": "Gametime Highlights",
+     "len": 595,
+     "pub": "2026-12-31T03:24:22Z"
+    }
+   ],
    "rating": 2,
    "score": 5.0
   },
