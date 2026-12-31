@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T04:00:56Z",
+ "updated": "2026-12-31T04:04:54Z",
  "sports": [
   {
    "key": "laliga",
@@ -17716,10 +17716,17 @@
    "away": "Boston Celtics",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "tWmYxOKOY-8",
    "season": "2026-27",
    "story": "Boston Celtics visit Chicago Bulls. Records before tip-off: Chicago Bulls 13-19 and Boston Celtics 25-8. Head-to-head: Meeting number 3 this season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "tWmYxOKOY-8",
+     "src": "Gametime Highlights",
+     "len": 594,
+     "pub": "2026-12-31T04:02:26Z"
+    }
+   ],
    "rating": 2,
    "score": 5.6
   },
