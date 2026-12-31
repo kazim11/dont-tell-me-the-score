@@ -60,13 +60,15 @@ def sides_ok(title, f):
     t = title.lower()
     if f['sport'] == 'football' or f['sport'] in ('epl', 'laliga', 'ucl'):
         if CUP.search(t) and not CUP.search(f.get('comp', '').lower()): return False  # cup words only matter for football; NBA Cup group games are normal NBA games (21 Dec)
-    m = SIDES.search(t)
-    if not m: return True
-    left, right = re.split(r'[|:]', t[:m.start()])[-1], re.split(r'[|:(]|\s[-\u2013]\s', t[m.end():])[0]  # the club name on each side only, not trailing words
-    hl, al, hr, ar = F.has(left, f['home']), F.has(left, f['away']), F.has(right, f['home']), F.has(right, f['away'])
-    if (hl and ar) or (al and hr): return True
-    return hl and al and not hr and not ar  # 'A v B Full Game Highlights - 8 December 2026': the dash only separates a date or suffix, both clubs sit left of it (21 Dec: this wrongly dropped NBA links)
-
+    ms = list(SIDES.finditer(t))
+    if not ms: return True
+    ok_dash = False
+    for m in ms:  # a headline can hold a score-like bit ('blow a 2-0 lead') before the real 'A 2-2 B': any one reading that fits is enough (31 Dec)
+        left, right = re.split(r'[|:]', t[:m.start()])[-1], re.split(r'[|:(]|\s[-\u2013]\s', t[m.end():])[0]  # the club name on each side only, not trailing words
+        hl, al, hr, ar = F.has(left, f['home']), F.has(left, f['away']), F.has(right, f['home']), F.has(right, f['away'])
+        if (hl and ar) or (al and hr): return True
+        if hl and al and not hr and not ar: ok_dash = True
+    return ok_dash
 def match(v, f, names=True):
     t = v['title'].lower()
     if not real_highlight(v['title']) or v['len'] < FLOOR.get(f['sport'], 120) or v['len'] > MAX_LEN or any(re.search(r'(?<![a-z0-9])' + re.escape(b), t) and not (b in ('live', 'mic') and re.search(b + r'[a-z]', t)) for b in BAD) or v['live'] != 'none': return False
