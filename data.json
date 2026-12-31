@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:00:37Z",
+ "updated": "2026-12-31T21:34:35Z",
  "sports": [
   {
    "key": "laliga",
@@ -17862,7 +17862,7 @@
    "state": "done",
    "vid": "kIqAr1QTHqs",
    "season": "2026-27",
-   "story": "San Antonio Spurs visit Spectrum Center.",
+   "story": "San Antonio Spurs visit Charlotte Hornets. Records before tip-off: Charlotte Hornets 14-18 and San Antonio Spurs 29-7. Head-to-head: First meeting of the season.",
    "vids": [
     {
      "id": "kIqAr1QTHqs",
@@ -20964,6 +20964,10 @@
    "nba-2026-12-30-golden-state-warriors": [
     38,
     "Gametime Highlights"
+   ],
+   "nba-2026-12-31-charlotte-hornets": [
+    25,
+    "Gametime Highlights"
    ]
   },
   "epl": {
@@ -20998,11 +21002,11 @@
    "min": 34,
    "p25": 20,
    "p75": 46,
-   "n": 173,
+   "n": 174,
    "src": {
     "Gametime Highlights": {
      "min": 34,
-     "n": 173
+     "n": 174
     }
    }
   },
