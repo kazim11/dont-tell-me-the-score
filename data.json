@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T07:20:11Z",
+ "updated": "2026-12-31T15:20:21Z",
  "sports": [
   {
    "key": "laliga",
@@ -5763,7 +5763,11 @@
      "id": "tbPHwmO4L78",
      "src": "Coventry City FC",
      "len": 138,
-     "pub": "2026-12-31T00:53:00Z"
+     "pub": "2026-12-31T00:53:00Z",
+     "no": [
+      "GB",
+      "US"
+     ]
     }
    ],
    "rating": 3,
