@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:17:13Z",
+ "updated": "2027-01-01T20:00:25Z",
  "sports": [
   {
    "key": "laliga",
@@ -21129,12 +21129,6 @@
   }
  },
  "preview": {
-  "epl:19": [
-   "⚽ Matchweek 19 starts Friday 1 January.",
-   "🔥 Chelsea (7th) v Newcastle United (9th), Sunday 2pm.",
-   "⭐ Also: Manchester City (2nd) v Tottenham Hotspur (12th), Sunday 4:30pm.",
-   "📺 Highlights land after full time."
-  ],
   "laliga:18": [
    "⚽ Matchday 18 starts Saturday 2 January.",
    "🔥 Espanyol (10th) v Barcelona (1st), the Barcelona derby, Saturday 8pm.",
@@ -21175,6 +21169,12 @@
    "🏈 Week 19 starts Saturday 16 January.",
    "🔥 TBD at TBD, Saturday 5am.",
    "⭐ Also: TBD at TBD, Sunday 5am.",
+   "📺 Highlights land after full time."
+  ],
+  "epl:21": [
+   "⚽ Matchweek 21 starts Saturday 16 January.",
+   "🔥 Aston Villa (8th) v Manchester United (15th), Saturday 5:30pm.",
+   "⭐ Also: Brentford (6th) v Brighton & Hove Albion (3rd), Monday 8pm.",
    "📺 Highlights land after full time."
   ],
   "ucl:7": [
