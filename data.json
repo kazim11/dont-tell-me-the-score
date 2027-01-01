@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T03:58:38Z",
+ "updated": "2027-01-01T04:02:04Z",
  "sports": [
   {
    "key": "laliga",
@@ -21010,6 +21010,14 @@
    "nba-2026-12-31-indiana-pacers": [
     42,
     "Gametime Highlights"
+   ],
+   "nba-2026-12-31-minnesota-timberwolves": [
+    91,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-31-sacramento-kings": [
+    29,
+    "Gametime Highlights"
    ]
   },
   "epl": {
@@ -21043,12 +21051,12 @@
   "nba": {
    "min": 34,
    "p25": 20,
-   "p75": 45,
-   "n": 177,
+   "p75": 46,
+   "n": 179,
    "src": {
     "Gametime Highlights": {
      "min": 34,
-     "n": 177
+     "n": 179
     }
    }
   },
