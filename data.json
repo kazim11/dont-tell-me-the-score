@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T20:15:45Z",
+ "updated": "2027-01-01T21:51:03Z",
  "sports": [
   {
    "key": "laliga",
@@ -6118,7 +6118,10 @@
    "num": 4,
    "story": "Crystal Palace visit Gtech Community Stadium.",
    "vids": [],
-   "hype": 51
+   "hype": 51,
+   "tv": [
+    "Sky Sports - Austria"
+   ]
   },
   {
    "id": "epl-2027-01-02-liverpool",
@@ -6135,7 +6138,10 @@
    "num": 5,
    "story": "Coventry City visit Anfield.",
    "vids": [],
-   "hype": 49
+   "hype": 49,
+   "tv": [
+    "Sky Sports - Austria"
+   ]
   },
   {
    "id": "epl-2027-01-02-nottingham-forest",
@@ -6152,7 +6158,10 @@
    "num": 6,
    "story": "Fulham visit The City Ground.",
    "vids": [],
-   "hype": 10
+   "hype": 10,
+   "tv": [
+    "Sky Sports - Austria"
+   ]
   },
   {
    "id": "epl-2027-01-02-sunderland",
@@ -6169,7 +6178,10 @@
    "num": 7,
    "story": "Hull City visit Stadium of Light.",
    "vids": [],
-   "hype": 12
+   "hype": 12,
+   "tv": [
+    "Sky Sports - Austria"
+   ]
   },
   {
    "id": "epl-2027-01-02-afc-bournemouth",
