@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:15:43Z",
+ "updated": "2027-01-01T15:47:25Z",
  "sports": [
   {
    "key": "laliga",
@@ -21057,6 +21057,10 @@
    "nba-2026-12-31-phoenix-suns": [
     30,
     "Gametime Highlights"
+   ],
+   "nfl-2026-12-31-cincinnati-bengals": [
+    35,
+    "NFL"
    ]
   },
   "epl": {
@@ -21100,14 +21104,14 @@
    }
   },
   "nfl": {
-   "min": 8,
+   "min": 10,
    "p25": 4,
    "p75": 20,
-   "n": 8,
+   "n": 9,
    "src": {
     "NFL": {
-     "min": 8,
-     "n": 8
+     "min": 10,
+     "n": 9
     }
    }
   },
