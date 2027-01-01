@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:00:31Z",
+ "updated": "2027-01-01T07:15:58Z",
  "sports": [
   {
    "key": "laliga",
@@ -7801,10 +7801,6 @@
    "week": 17,
    "story": "Baltimore Ravens visit Paycor Stadium. Records before kick-off: Cincinnati Bengals 10-5 and Baltimore Ravens 5-9-1.",
    "vids": [],
-   "tv": [
-    "Sky Sports Main Event",
-    "Sky Sports NFL"
-   ],
    "rating": 5,
    "score": 9.2,
    "ext": [
@@ -21049,6 +21045,18 @@
    "nba-2026-12-31-sacramento-kings": [
     29,
     "Gametime Highlights"
+   ],
+   "nba-2026-12-31-new-orleans-pelicans": [
+    35,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-31-oklahoma-city-thunder": [
+    40,
+    "Gametime Highlights"
+   ],
+   "nba-2026-12-31-phoenix-suns": [
+    30,
+    "Gametime Highlights"
    ]
   },
   "epl": {
@@ -21082,12 +21090,12 @@
   "nba": {
    "min": 34,
    "p25": 20,
-   "p75": 46,
-   "n": 179,
+   "p75": 45,
+   "n": 182,
    "src": {
     "Gametime Highlights": {
      "min": 34,
-     "n": 179
+     "n": 182
     }
    }
   },
