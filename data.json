@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T04:02:04Z",
+ "updated": "2027-01-01T04:15:34Z",
  "sports": [
   {
    "key": "laliga",
@@ -17987,10 +17987,17 @@
    "away": "Los Angeles Lakers",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "H_BIIADJzzk",
    "season": "2026-27",
    "story": "Los Angeles Lakers visit New Orleans Pelicans. Records before tip-off: New Orleans Pelicans 8-27 and Los Angeles Lakers 25-8. Head-to-head: Meeting number 3 this season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "H_BIIADJzzk",
+     "src": "Gametime Highlights",
+     "len": 587,
+     "pub": "2027-01-01T04:10:02Z"
+    }
+   ],
    "rating": 3,
    "score": 6.6
   },
@@ -18003,10 +18010,17 @@
    "away": "Miami Heat",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "AvJZxMVzBvo",
    "season": "2026-27",
    "story": "Miami Heat visit Oklahoma City Thunder. Records before tip-off: Oklahoma City Thunder 19-14 and Miami Heat 20-13. Head-to-head: Second meeting of the season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "AvJZxMVzBvo",
+     "src": "Gametime Highlights",
+     "len": 595,
+     "pub": "2027-01-01T04:15:10Z"
+    }
+   ],
    "big": 1,
    "rating": 4,
    "score": 8.9
