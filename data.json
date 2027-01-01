@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T05:10:25Z",
+ "updated": "2027-01-01T05:16:14Z",
  "sports": [
   {
    "key": "laliga",
@@ -7806,7 +7806,14 @@
     "Sky Sports NFL"
    ],
    "rating": 5,
-   "score": 9.2
+   "score": 9.2,
+   "ext": [
+    {
+     "src": "YouTube",
+     "url": "https://www.youtube.com/watch?v=gHRX_kkJCtE",
+     "len": 840
+    }
+   ]
   },
   {
    "id": "epl-2027-01-16-coventry-city",
