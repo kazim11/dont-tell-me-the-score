@@ -21068,12 +21068,6 @@
   }
  },
  "preview": {
-  "nfl:17": [
-   "🏈 Week 17 starts Friday 1 January.",
-   "🔥 New York Giants at Dallas Cowboys, a divisional rivalry, Sunday 6pm.",
-   "⭐ Also: Seattle Seahawks at Carolina Panthers, Sunday 6pm.",
-   "📺 Highlights land after full time."
-  ],
   "epl:19": [
    "⚽ Matchweek 19 starts Friday 1 January.",
    "🔥 Chelsea (7th) v Newcastle United (9th), Sunday 2pm.",
@@ -21114,6 +21108,12 @@
    "🏀 Week 13 starts Monday 11 January.",
    "🔥 Chicago Bulls at Phoenix Suns, Monday 12am.",
    "⭐ Also: Charlotte Hornets at Sacramento Kings, Monday 2am.",
+   "📺 Highlights land after full time."
+  ],
+  "nfl:19": [
+   "🏈 Week 19 starts Saturday 16 January.",
+   "🔥 TBD at TBD, Saturday 5am.",
+   "⭐ Also: TBD at TBD, Sunday 5am.",
    "📺 Highlights land after full time."
   ],
   "ucl:7": [
