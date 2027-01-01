@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T05:00:55Z",
+ "updated": "2027-01-01T05:05:47Z",
  "sports": [
   {
    "key": "laliga",
@@ -18035,10 +18035,17 @@
    "away": "New York Knicks",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "jGxQHuaCg30",
    "season": "2026-27",
    "story": "New York Knicks visit Phoenix Suns. Records before tip-off: Phoenix Suns 17-16 and New York Knicks 17-16. Head-to-head: First meeting of the season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "jGxQHuaCg30",
+     "src": "Gametime Highlights",
+     "len": 590,
+     "pub": "2027-01-01T05:05:06Z"
+    }
+   ],
    "big": 1,
    "rating": 2,
    "score": 5.6
