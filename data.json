@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:01:03Z",
+ "updated": "2027-01-01T02:06:00Z",
  "sports": [
   {
    "key": "laliga",
@@ -17963,10 +17963,17 @@
    "away": "Brooklyn Nets",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "gobvUm70LgU",
    "season": "2026-27",
    "story": "Brooklyn Nets visit Sacramento Kings. Records before tip-off: Sacramento Kings 4-27 and Brooklyn Nets 12-21. Head-to-head: First meeting of the season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "gobvUm70LgU",
+     "src": "Gametime Highlights",
+     "len": 593,
+     "pub": "2027-01-01T02:04:12Z"
+    }
+   ],
    "big": 1,
    "rating": 1,
    "score": 2.0
