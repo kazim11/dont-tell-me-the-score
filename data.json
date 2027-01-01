@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:47:03Z",
+ "updated": "2027-01-01T00:00:41Z",
  "sports": [
   {
    "key": "laliga",
@@ -6448,7 +6448,8 @@
    "num": 1,
    "story": "Atlético Madrid visit Estadio de Vallecas.",
    "vids": [],
-   "hype": 73
+   "hype": 73,
+   "big": 1
   },
   {
    "id": "laliga-2027-01-02-levante",
@@ -21492,6 +21493,119 @@
       "d": "2026-12-02"
      }
     ]
+   }
+  },
+  "laliga-2027-01-02-rayo-vallecano": {
+   "why": [
+    "It is a Madrid derby."
+   ],
+   "stakes": [
+    "Rayo Vallecano, 11th: in mid-table.",
+    "Atlético Madrid, 3rd: in the title race."
+   ],
+   "rv": "a Madrid derby",
+   "fx": [
+    "Atlético Madrid have a top-three attack."
+   ],
+   "st": {
+    "h": {
+     "n": "Rayo Vallecano",
+     "pos": 11,
+     "gp": 17,
+     "gf": 1.2,
+     "ga": 1.9,
+     "ar": 12,
+     "dr": 16,
+     "vr": "5-1-3"
+    },
+    "a": {
+     "n": "Atlético Madrid",
+     "pos": 3,
+     "gp": 18,
+     "gf": 2.2,
+     "ga": 1.2,
+     "ar": 3,
+     "dr": 5,
+     "vr": "8-0-2"
+    },
+    "n": 20
+   },
+   "fm": {
+    "h": [
+     {
+      "r": "W",
+      "o": "Málaga",
+      "s": "3-2",
+      "v": "H",
+      "d": "2026-12-20"
+     },
+     {
+      "r": "L",
+      "o": "Villarreal",
+      "s": "0-2",
+      "v": "A",
+      "d": "2026-12-12"
+     },
+     {
+      "r": "L",
+      "o": "Athletic Club",
+      "s": "0-5",
+      "v": "H",
+      "d": "2026-12-09"
+     },
+     {
+      "r": "W",
+      "o": "Levante",
+      "s": "2-1",
+      "v": "H",
+      "d": "2026-12-05"
+     },
+     {
+      "r": "W",
+      "o": "Real Betis",
+      "s": "1-0",
+      "v": "A",
+      "d": "2026-11-28"
+     }
+    ],
+    "a": [
+     {
+      "r": "W",
+      "o": "Celta Vigo",
+      "s": "2-0",
+      "v": "A",
+      "d": "2026-12-20"
+     },
+     {
+      "r": "D",
+      "o": "Valencia",
+      "s": "2-2",
+      "v": "H",
+      "d": "2026-12-13"
+     },
+     {
+      "r": "L",
+      "o": "Real Betis",
+      "s": "5-6",
+      "v": "H",
+      "d": "2026-12-06"
+     },
+     {
+      "r": "L",
+      "o": "Barcelona",
+      "s": "1-2",
+      "v": "A",
+      "d": "2026-12-02"
+     },
+     {
+      "r": "W",
+      "o": "Elche",
+      "s": "3-2",
+      "v": "A",
+      "d": "2026-11-28"
+     }
+    ],
+    "m": []
    }
   },
   "laliga-2027-01-02-espanyol": {
