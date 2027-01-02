@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T17:38:53Z",
+ "updated": "2027-01-02T17:46:05Z",
  "sports": [
   {
    "key": "laliga",
@@ -6142,12 +6142,22 @@
    "away": "Ipswich Town",
    "comp": "Premier League",
    "state": "done",
-   "vid": "",
+   "vid": "qtBeWSCo8iI",
    "season": "2026-27",
    "week": 19,
    "num": 3,
    "story": "Ipswich Town visit Emirates Stadium.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "qtBeWSCo8iI",
+     "src": "Sky Sports Premier League",
+     "len": 191,
+     "pub": "2027-01-02T17:29:36Z",
+     "no": [
+      "US"
+     ]
+    }
+   ],
    "rating": 2,
    "score": 4.7
   },
@@ -6160,12 +6170,22 @@
    "away": "Crystal Palace",
    "comp": "Premier League",
    "state": "done",
-   "vid": "",
+   "vid": "DYbE0Cj4SgU",
    "season": "2026-27",
    "week": 19,
    "num": 4,
    "story": "Crystal Palace visit Gtech Community Stadium.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "DYbE0Cj4SgU",
+     "src": "Sky Sports Premier League",
+     "len": 192,
+     "pub": "2027-01-02T17:43:29Z",
+     "no": [
+      "US"
+     ]
+    }
+   ],
    "tv": [
     "Sky Sports - Austria"
    ],
