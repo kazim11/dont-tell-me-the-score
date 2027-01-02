@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T14:51:03Z",
+ "updated": "2027-01-02T14:55:46Z",
  "sports": [
   {
    "key": "laliga",
@@ -116,7 +116,7 @@
    "season": "2026-27",
    "rating": 3,
    "story": "Levante host Alavés at the Ciutat de València. Table: Levante are 18th on 12 points, in the drop zone, and Alavés are 9th on 20 in mid-table. Head-to-head: Last 5 meetings, Levante won 1, Alavés won 2, 2 drawn. Most recent, February 2026: Levante won.",
-   "score": 7.9,
+   "score": 7.6,
    "vid": "oqOG1vlsDHY",
    "vids": [
     {
@@ -187,7 +187,7 @@
    "season": "2026-27",
    "rating": 2,
    "story": "Racing Santander, one of the ten founding clubs of La Liga, travel to the Benito Villamarín. Table: Betis are 4th on 30 points, holding a Champions League place, and Racing are 10th on 20. Head-to-head: Last 5 meetings, Real Betis won 4, 1 draw. Most recent, December 2018: Real Betis won.",
-   "score": 5.6,
+   "score": 5.9,
    "ko": "2026-12-12T20:00:00Z",
    "vids": [
     {
@@ -290,7 +290,7 @@
    "season": "2026-27",
    "rating": 3,
    "story": "Athletic Club travel to Riazor, Deportivo's home on the Atlantic seafront. Table: Deportivo are 12th on 18 points and Athletic 7th on 23, eyeing a European place. Head-to-head: Last 5 meetings, Deportivo La Coruña won 1, Athletic Club won 3, 1 draw. Most recent, April 2018: Deportivo La Coruña won.",
-   "score": 7.1,
+   "score": 7.0,
    "vids": [],
    "ko": "2026-12-13T15:15:00Z"
   },
@@ -308,7 +308,7 @@
    "season": "2026-27",
    "rating": 3,
    "story": "Osasuna visit the Bernabéu. Table: Real Madrid are 2nd on 37 points, chasing Barcelona at the top, and Osasuna are 12th on 19. Head-to-head: Last 5 meetings, Real Madrid won 3, Osasuna won 1, 1 draw. Most recent, February 2026: Osasuna won.",
-   "score": 7.5,
+   "score": 7.3,
    "vids": [
     {
      "id": "eFlzdKct01o",
@@ -375,7 +375,7 @@
    "season": "2026-27",
    "rating": 2,
    "story": "Monday night closes Matchday 16 in Barcelona. Table: Espanyol are 14th on 17 points and Celta 16th on 13, so both want breathing space above the bottom three. Head-to-head: Last 5 meetings, Espanyol won 3, Celta Vigo won 1, 1 draw. Most recent, February 2026: a draw.",
-   "score": 5.0,
+   "score": 5.3,
    "ko": "2026-12-14T20:00:00Z",
    "vids": [
     {
@@ -487,7 +487,7 @@
    ],
    "vid": "r8jZPhz2x6o",
    "rating": 2,
-   "score": 5.3
+   "score": 5.6
   },
   {
    "sport": "laliga",
@@ -515,7 +515,7 @@
    ],
    "vid": "mW3jn8k9kRQ",
    "rating": 3,
-   "score": 6.4
+   "score": 6.3
   },
   {
    "sport": "laliga",
@@ -549,7 +549,7 @@
    ],
    "vid": "OaVHwkWh0cM",
    "rating": 3,
-   "score": 6.8
+   "score": 6.6
   },
   {
    "sport": "laliga",
@@ -2750,7 +2750,7 @@
    "week": 7,
    "story": "Atlético Madrid visit Aspmyra Stadion. Table: in the 36-team league phase, Bodo/Glimt are 28th on 7 points, outside the knockout places, and Atlético Madrid are 19th on 8, in the play-off places. Head-to-head: One previous meeting, January 2026: Bodo/Glimt won.",
    "num": 1,
-   "hype": 30,
+   "hype": 32,
    "tv": [
     "TNT Sports"
    ]
@@ -2807,7 +2807,7 @@
    "week": 7,
    "story": "Borussia Dortmund visit Villa Park. Table: in the 36-team league phase, Aston Villa are 10th on 10 points, in the play-off places, and Borussia Dortmund are 6th on 13, in the top eight, on course for the last 16. Head-to-head: One previous meeting, August 2024: Borussia Dortmund won.",
    "num": 4,
-   "hype": 54,
+   "hype": 53,
    "tv": [
     "TNT Sports"
    ]
@@ -6482,15 +6482,16 @@
    "home": "Rayo Vallecano",
    "away": "Atlético Madrid",
    "comp": "La Liga",
-   "state": "pre",
+   "state": "done",
    "vid": "",
    "season": "2026-27",
    "week": 18,
    "num": 1,
    "story": "Atlético Madrid visit Estadio de Vallecas.",
    "vids": [],
-   "hype": 73,
-   "big": 1
+   "big": 1,
+   "rating": 3,
+   "score": 7.9
   },
   {
    "id": "laliga-2027-01-02-levante",
@@ -6610,7 +6611,7 @@
    "num": 8,
    "story": "Athletic Club visit El Sardineros.",
    "vids": [],
-   "hype": 47
+   "hype": 46
   },
   {
    "id": "laliga-2027-01-03-celta-vigo",
@@ -6627,7 +6628,7 @@
    "num": 9,
    "story": "Deportivo visit Balaidos.",
    "vids": [],
-   "hype": 9
+   "hype": 8
   },
   {
    "id": "laliga-2027-01-04-real-betis",
@@ -6661,7 +6662,7 @@
    "num": 2,
    "story": "Racing Santander visit Riyadh Air Metropolitano.",
    "vids": [],
-   "hype": 56
+   "hype": 59
   },
   {
    "id": "laliga-2027-01-09-deportivo",
@@ -6695,7 +6696,7 @@
    "num": 5,
    "story": "Levante visit Santiago Bernabéu.",
    "vids": [],
-   "hype": 57
+   "hype": 56
   },
   {
    "id": "nfl-2026-12-10-new-england-patriots",
@@ -8704,7 +8705,8 @@
    "num": 9,
    "story": "Barcelona visit El Sadar.",
    "vids": [],
-   "hype": 72
+   "hype": 72,
+   "big": 1
   },
   {
    "id": "laliga-2027-01-11-sevilla",
@@ -8841,7 +8843,7 @@
    "num": 3,
    "story": "Atlético Madrid visit Riazor.",
    "vids": [],
-   "hype": 49
+   "hype": 52
   },
   {
    "id": "laliga-2027-01-24-elche",
@@ -8892,7 +8894,7 @@
    "num": 6,
    "story": "Osasuna visit Estadio Coliseum.",
    "vids": [],
-   "hype": 19
+   "hype": 18
   },
   {
    "id": "laliga-2027-01-24-racing-santander",
@@ -8978,7 +8980,7 @@
    "num": 1,
    "story": "Espanyol visit Riyadh Air Metropolitano.",
    "vids": [],
-   "hype": 37
+   "hype": 40
   },
   {
    "id": "laliga-2027-01-31-barcelona",
@@ -9081,7 +9083,7 @@
    "story": "Real Madrid visit Estadio de Vallecas.",
    "vids": [],
    "big": 1,
-   "hype": 83
+   "hype": 82
   },
   {
    "id": "laliga-2027-01-31-real-betis",
@@ -9132,7 +9134,7 @@
    "num": 10,
    "story": "Racing Santander visit Estadio de la Cerámica.",
    "vids": [],
-   "hype": 41
+   "hype": 40
   },
   {
    "id": "laliga-2027-02-07-alaves",
@@ -9217,7 +9219,7 @@
    "num": 5,
    "story": "Rayo Vallecano visit RCDE Stadium.",
    "vids": [],
-   "hype": 21
+   "hype": 20
   },
   {
    "id": "laliga-2027-02-07-getafe",
@@ -9252,7 +9254,7 @@
    "story": "Sevilla visit Estadio La Cartuja.",
    "vids": [],
    "big": 1,
-   "hype": 85
+   "hype": 86
   },
   {
    "id": "laliga-2027-02-07-valencia",
@@ -9337,7 +9339,7 @@
    "num": 4,
    "story": "Atlético Madrid visit El Sadar.",
    "vids": [],
-   "hype": 49
+   "hype": 51
   },
   {
    "id": "laliga-2027-02-14-racing-santander",
@@ -9354,7 +9356,7 @@
    "num": 5,
    "story": "Getafe visit El Sardineros.",
    "vids": [],
-   "hype": 21
+   "hype": 20
   },
   {
    "id": "laliga-2027-02-14-real-madrid",
@@ -9497,7 +9499,7 @@
    "num": 3,
    "story": "Fenerbahce visit Riyadh Air Metropolitano.",
    "vids": [],
-   "hype": 36,
+   "hype": 40,
    "tv": [
     "TNT Sports"
    ]
@@ -9518,7 +9520,7 @@
    "story": "Como visit Spotify Camp Nou.",
    "vids": [],
    "big": 1,
-   "hype": 82,
+   "hype": 81,
    "tv": [
     "TNT Sports"
    ]
@@ -9718,7 +9720,7 @@
    "num": 14,
    "story": "VfB Stuttgart visit Philips Stadion.",
    "vids": [],
-   "hype": 17,
+   "hype": 16,
    "tv": [
     "TNT Sports"
    ]
@@ -9738,7 +9740,7 @@
    "num": 15,
    "story": "Real Madrid visit Stamford Bridge.",
    "vids": [],
-   "hype": 52,
+   "hype": 51,
    "tv": [
     "TNT Sports"
    ]
@@ -10662,7 +10664,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.9
+   "score": 5.0
   },
   {
    "id": "nfl-2027-01-10-buffalo-bills",
@@ -16621,7 +16623,7 @@
    "num": 3,
    "story": "Elche visit Riyadh Air Metropolitano.",
    "vids": [],
-   "hype": 39
+   "hype": 41
   },
   {
    "id": "laliga-2027-02-21-barcelona",
@@ -16638,7 +16640,7 @@
    "num": 4,
    "story": "Levante visit Spotify Camp Nou.",
    "vids": [],
-   "hype": 69
+   "hype": 68
   },
   {
    "id": "laliga-2027-02-21-deportivo",
@@ -18409,7 +18411,7 @@
    "num": 12,
    "story": "Real Sociedad visit Riyadh Air Metropolitano.",
    "vids": [],
-   "hype": 69
+   "hype": 71
   },
   {
    "id": "laliga-2027-01-16-real-betis",
@@ -18426,7 +18428,7 @@
    "num": 13,
    "story": "Deportivo visit Estadio La Cartuja.",
    "vids": [],
-   "hype": 41
+   "hype": 40
   },
   {
    "id": "laliga-2027-01-16-malaga",
@@ -18443,7 +18445,7 @@
    "num": 14,
    "story": "Real Madrid visit La Rosaleda.",
    "vids": [],
-   "hype": 63
+   "hype": 62
   },
   {
    "id": "laliga-2027-01-18-racing-santander",
@@ -18460,7 +18462,7 @@
    "num": 9,
    "story": "Osasuna visit El Sardineros.",
    "vids": [],
-   "hype": 41
+   "hype": 40
   },
   {
    "id": "epl-2027-02-28-aston-villa",
@@ -18587,7 +18589,7 @@
    "num": 5,
    "story": "Atlético Madrid visit La Rosaleda.",
    "vids": [],
-   "hype": 52
+   "hype": 55
   },
   {
    "id": "laliga-2027-02-28-osasuna",
@@ -18621,7 +18623,7 @@
    "num": 7,
    "story": "Rayo Vallecano visit El Sardineros.",
    "vids": [],
-   "hype": 43
+   "hype": 42
   },
   {
    "id": "laliga-2027-02-28-real-betis",
@@ -21991,119 +21993,6 @@
     ]
    }
   },
-  "laliga-2027-01-02-rayo-vallecano": {
-   "why": [
-    "It is a Madrid derby."
-   ],
-   "stakes": [
-    "Rayo Vallecano, 11th: in mid-table.",
-    "Atlético Madrid, 3rd: in the title race."
-   ],
-   "rv": "a Madrid derby",
-   "fx": [
-    "Atlético Madrid have a top-three attack."
-   ],
-   "st": {
-    "h": {
-     "n": "Rayo Vallecano",
-     "pos": 11,
-     "gp": 17,
-     "gf": 1.2,
-     "ga": 1.9,
-     "ar": 12,
-     "dr": 16,
-     "vr": "5-1-3"
-    },
-    "a": {
-     "n": "Atlético Madrid",
-     "pos": 3,
-     "gp": 18,
-     "gf": 2.2,
-     "ga": 1.2,
-     "ar": 3,
-     "dr": 5,
-     "vr": "8-0-2"
-    },
-    "n": 20
-   },
-   "fm": {
-    "h": [
-     {
-      "r": "W",
-      "o": "Málaga",
-      "s": "3-2",
-      "v": "H",
-      "d": "2026-12-20"
-     },
-     {
-      "r": "L",
-      "o": "Villarreal",
-      "s": "0-2",
-      "v": "A",
-      "d": "2026-12-12"
-     },
-     {
-      "r": "L",
-      "o": "Athletic Club",
-      "s": "0-5",
-      "v": "H",
-      "d": "2026-12-09"
-     },
-     {
-      "r": "W",
-      "o": "Levante",
-      "s": "2-1",
-      "v": "H",
-      "d": "2026-12-05"
-     },
-     {
-      "r": "W",
-      "o": "Real Betis",
-      "s": "1-0",
-      "v": "A",
-      "d": "2026-11-28"
-     }
-    ],
-    "a": [
-     {
-      "r": "W",
-      "o": "Celta Vigo",
-      "s": "2-0",
-      "v": "A",
-      "d": "2026-12-20"
-     },
-     {
-      "r": "D",
-      "o": "Valencia",
-      "s": "2-2",
-      "v": "H",
-      "d": "2026-12-13"
-     },
-     {
-      "r": "L",
-      "o": "Real Betis",
-      "s": "5-6",
-      "v": "H",
-      "d": "2026-12-06"
-     },
-     {
-      "r": "L",
-      "o": "Barcelona",
-      "s": "1-2",
-      "v": "A",
-      "d": "2026-12-02"
-     },
-     {
-      "r": "W",
-      "o": "Elche",
-      "s": "3-2",
-      "v": "A",
-      "d": "2026-11-28"
-     }
-    ],
-    "m": []
-   }
-  },
   "laliga-2027-01-02-espanyol": {
    "why": [
     "It is the Barcelona derby.",
@@ -22814,6 +22703,120 @@
       "o": "Sevilla",
       "s": "2-4",
       "v": "H",
+      "d": "2026-11-29"
+     }
+    ],
+    "m": []
+   }
+  },
+  "laliga-2027-01-10-osasuna": {
+   "why": [
+    "Marked as a big game by the numbers, before kick-off."
+   ],
+   "stakes": [
+    "Osasuna, 14th: in mid-table.",
+    "Barcelona, 1st: top of the table."
+   ],
+   "rv": "",
+   "fx": [
+    "Barcelona have the best attack in the league.",
+    "Barcelona have a top-three defence."
+   ],
+   "st": {
+    "h": {
+     "n": "Osasuna",
+     "pos": 14,
+     "gp": 17,
+     "gf": 1.0,
+     "ga": 1.9,
+     "ar": 15,
+     "dr": 17,
+     "vr": "4-3-2"
+    },
+    "a": {
+     "n": "Barcelona",
+     "pos": 1,
+     "gp": 18,
+     "gf": 3.9,
+     "ga": 1.0,
+     "ar": 1,
+     "dr": 2,
+     "vr": "8-0-0"
+    },
+    "n": 20
+   },
+   "fm": {
+    "h": [
+     {
+      "r": "L",
+      "o": "Villarreal",
+      "s": "1-3",
+      "v": "H",
+      "d": "2026-12-19"
+     },
+     {
+      "r": "L",
+      "o": "Real Madrid",
+      "s": "0-5",
+      "v": "A",
+      "d": "2026-12-13"
+     },
+     {
+      "r": "W",
+      "o": "Elche",
+      "s": "2-0",
+      "v": "H",
+      "d": "2026-12-06"
+     },
+     {
+      "r": "D",
+      "o": "Valencia",
+      "s": "1-1",
+      "v": "A",
+      "d": "2026-11-29"
+     },
+     {
+      "r": "W",
+      "o": "Málaga",
+      "s": "1-0",
+      "v": "H",
+      "d": "2026-11-22"
+     }
+    ],
+    "a": [
+     {
+      "r": "W",
+      "o": "Real Sociedad",
+      "s": "3-0",
+      "v": "H",
+      "d": "2026-12-19"
+     },
+     {
+      "r": "W",
+      "o": "Málaga",
+      "s": "6-0",
+      "v": "A",
+      "d": "2026-12-12"
+     },
+     {
+      "r": "W",
+      "o": "Celta Vigo",
+      "s": "4-1",
+      "v": "H",
+      "d": "2026-12-05"
+     },
+     {
+      "r": "W",
+      "o": "Atlético Madrid",
+      "s": "2-1",
+      "v": "H",
+      "d": "2026-12-02"
+     },
+     {
+      "r": "W",
+      "o": "Deportivo",
+      "s": "5-1",
+      "v": "A",
       "d": "2026-11-29"
      }
     ],
