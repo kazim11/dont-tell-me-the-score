@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T06:20:03Z",
+ "updated": "2027-01-02T07:20:11Z",
  "sports": [
   {
    "key": "laliga",
@@ -9819,7 +9819,7 @@
    "week": 17,
    "story": "Denver Broncos visit Gillette Stadium. Records before kick-off: New England Patriots 8-7 and Denver Broncos 11-4.",
    "vids": [],
-   "hype": 56
+   "hype": 55
   },
   {
    "id": "nfl-2027-01-03-los-angeles-chargers",
@@ -9835,7 +9835,7 @@
    "week": 17,
    "story": "Kansas City Chiefs visit SoFi Stadium. Records before kick-off: Los Angeles Chargers 3-12 and Kansas City Chiefs 10-5.",
    "vids": [],
-   "hype": 42
+   "hype": 41
   },
   {
    "id": "nfl-2027-01-03-tampa-bay-buccaneers",
@@ -9867,7 +9867,7 @@
    "week": 17,
    "story": "Washington Commanders visit EverBank Stadium. Records before kick-off: Jacksonville Jaguars 11-4 and Washington Commanders 7-7-1.",
    "vids": [],
-   "hype": 56
+   "hype": 55
   },
   {
    "id": "nfl-2027-01-03-atlanta-falcons",
@@ -9947,7 +9947,7 @@
    "week": 17,
    "story": "Buffalo Bills visit Hard Rock Stadium. Records before kick-off: Miami Dolphins 1-14 and Buffalo Bills 13-2.",
    "vids": [],
-   "hype": 42
+   "hype": 41
   },
   {
    "id": "nfl-2027-01-03-new-york-jets",
@@ -9963,7 +9963,7 @@
    "week": 17,
    "story": "Minnesota Vikings visit MetLife Stadium. Records before kick-off: New York Jets 6-9 and Minnesota Vikings 10-5.",
    "vids": [],
-   "hype": 42
+   "hype": 41
   },
   {
    "id": "nfl-2027-01-03-carolina-panthers",
@@ -10029,7 +10029,7 @@
    "week": 17,
    "story": "Philadelphia Eagles visit Levi's Stadium. Records before kick-off: San Francisco 49ers 13-2 and Philadelphia Eagles 4-11.",
    "vids": [],
-   "hype": 42,
+   "hype": 41,
    "tv": [
     "Sky Sports NFL"
    ]
@@ -10048,7 +10048,7 @@
    "week": 17,
    "story": "Houston Texans visit Lambeau Field. Records before kick-off: Green Bay Packers 8-7 and Houston Texans 6-9.",
    "vids": [],
-   "hype": 48,
+   "hype": 47,
    "tv": [
     "Sky Sports Main Event",
     "Sky Sports NFL"
@@ -16759,7 +16759,7 @@
    "week": 17,
    "story": "Washington Commanders visit EverBank Stadium. Records before kick-off: Jacksonville Jaguars 11-4 and Washington Commanders 7-7-1.",
    "vids": [],
-   "hype": 56
+   "hype": 55
   },
   {
    "id": "nfl-2027-01-02-los-angeles-chargers",
@@ -16775,7 +16775,7 @@
    "week": 17,
    "story": "Kansas City Chiefs visit SoFi Stadium. Records before kick-off: Los Angeles Chargers 3-12 and Kansas City Chiefs 10-5.",
    "vids": [],
-   "hype": 42
+   "hype": 41
   },
   {
    "id": "nba-2026-12-25-new-york-knicks",
@@ -19956,6 +19956,23 @@
    "story": "Manchester United visit Stadium of Light.",
    "vids": [],
    "hype": 40
+  },
+  {
+   "id": "nfl-2027-01-23-tbd",
+   "sport": "nfl",
+   "date": "2027-01-23",
+   "ko": "2027-01-23T05:00:00Z",
+   "home": "TBD",
+   "away": "TBD",
+   "comp": "NFL",
+   "state": "pre",
+   "vid": "",
+   "season": "2026",
+   "week": 20,
+   "story": "TBD visit TBD.",
+   "vids": [],
+   "big": 1,
+   "hype": 70
   }
  ],
  "teams": {
@@ -21329,6 +21346,30 @@
    "epl-2027-01-01-leeds-united": [
     34,
     "Sky Sports Premier League"
+   ],
+   "nba-2027-01-01-washington-wizards": [
+    30,
+    "Gametime Highlights"
+   ],
+   "nba-2027-01-01-detroit-pistons": [
+    46,
+    "Gametime Highlights"
+   ],
+   "nba-2027-01-01-toronto-raptors": [
+    34,
+    "Gametime Highlights"
+   ],
+   "nba-2027-01-01-milwaukee-bucks": [
+    22,
+    "Gametime Highlights"
+   ],
+   "nba-2027-01-01-houston-rockets": [
+    60,
+    "Gametime Highlights"
+   ],
+   "nba-2027-01-01-utah-jazz": [
+    28,
+    "Gametime Highlights"
    ]
   },
   "epl": {
@@ -21361,13 +21402,13 @@
   },
   "nba": {
    "min": 34,
-   "p25": 20,
-   "p75": 45,
-   "n": 182,
+   "p25": 22,
+   "p75": 46,
+   "n": 188,
    "src": {
     "Gametime Highlights": {
      "min": 34,
-     "n": 182
+     "n": 188
     }
    }
   },
@@ -26119,6 +26160,14 @@
      }
     ]
    }
+  },
+  "nfl-2027-01-23-tbd": {
+   "why": [
+    "Marked as a big game by the numbers, before kick-off."
+   ],
+   "stakes": [],
+   "rv": "",
+   "fx": []
   }
  }
 }
