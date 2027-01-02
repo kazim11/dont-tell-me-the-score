@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T14:15:43Z",
+ "updated": "2027-01-02T14:31:55Z",
  "sports": [
   {
    "key": "laliga",
@@ -1844,7 +1844,7 @@
    "story": "Brentford visit Craven Cottage. This is a West London derby. Table: Fulham are 16th on 13 points and Brentford are 6th on 22. Head-to-head: Last 5 meetings, Fulham won 3, 2 drawn. Most recent, April 2026: a draw.",
    "num": 1,
    "rating": 2,
-   "score": 4.3,
+   "score": 4.2,
    "vids": [
     {
      "id": "VHh5iRImTiw",
@@ -1881,7 +1881,7 @@
    "story": "Newcastle United visit Portman Road. Table: Ipswich Town are 17th on 12 points and Newcastle United are 12th on 19. Head-to-head: Last 5 meetings, Ipswich Town won 1, Newcastle United won 3, 1 draw. Most recent, April 2025: Newcastle United won.",
    "num": 2,
    "rating": 1,
-   "score": 3.0,
+   "score": 2.9,
    "vids": [
     {
      "id": "0DGSrNt-w14",
@@ -1918,7 +1918,7 @@
    "story": "Leeds United visit Anfield. Table: Liverpool are 3rd on 25 points and Leeds United are 5th on 23. Head-to-head: Last 5 meetings, Liverpool won 1, Leeds United won 2, 2 drawn. Most recent, August 2026: Leeds United won.",
    "num": 3,
    "rating": 2,
-   "score": 5.5,
+   "score": 5.4,
    "vids": [
     {
      "id": "HPXkPNdYqPU",
@@ -1997,8 +1997,8 @@
    "week": 15,
    "story": "AFC Bournemouth visit Emirates Stadium. Table: Arsenal are 1st on 31 points and AFC Bournemouth are 8th on 22. Head-to-head: Last 5 meetings, Arsenal won 2, AFC Bournemouth won 3. Most recent, April 2026: AFC Bournemouth won.",
    "num": 5,
-   "rating": 4,
-   "score": 8.0,
+   "rating": 3,
+   "score": 7.9,
    "vids": [
     {
      "id": "a6osL0MxhjE",
@@ -2041,7 +2041,7 @@
    "story": "Everton visit American Express Stadium. Table: Brighton & Hove Albion are 5th on 24 points and Everton are 13th on 18. Head-to-head: Last 5 meetings, Brighton & Hove Albion won 1, Everton won 2, 2 drawn. Most recent, January 2026: a draw.",
    "num": 6,
    "rating": 2,
-   "score": 4.2,
+   "score": 4.5,
    "vids": [
     {
      "id": "JfIOeL7mJnc",
@@ -2085,7 +2085,7 @@
    "story": "Nottingham Forest visit Stadium of Light. Table: Sunderland are 17th on 12 points and Nottingham Forest are 15th on 14. Head-to-head: Last 5 meetings, Sunderland won 2, Nottingham Forest won 2, 1 draw. Most recent, April 2026: Nottingham Forest won.",
    "num": 7,
    "rating": 3,
-   "score": 6.7,
+   "score": 6.5,
    "vids": [
     {
      "id": "S5YThjAXWDg",
@@ -2135,7 +2135,7 @@
    "story": "Aston Villa visit Coventry Building Society Arena. Table: Coventry City are 15th on 15 points and Aston Villa are 12th on 19. Head-to-head: One previous meeting, September 2026: Aston Villa won.",
    "num": 8,
    "rating": 3,
-   "score": 6.8,
+   "score": 6.6,
    "vids": [
     {
      "id": "ABDt8BrBzow",
@@ -2184,8 +2184,8 @@
    "week": 15,
    "story": "Manchester United visit Selhurst Park. Table: Crystal Palace are 20th on 8 points and Manchester United are 19th on 11. Points matter at the wrong end of the table. Head-to-head: Last 5 meetings, Crystal Palace won 2, Manchester United won 2, 1 draw. Most recent, March 2026: Manchester United won.",
    "num": 9,
-   "rating": 2,
-   "score": 4.7,
+   "rating": 3,
+   "score": 6.7,
    "vids": [
     {
      "id": "mGJKlDdIks8",
@@ -2355,7 +2355,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.3
+   "score": 5.2
   },
   {
    "id": "epl-2026-12-19-leeds-united",
@@ -2398,7 +2398,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.9,
+   "score": 5.8,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -2448,7 +2448,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.6
+   "score": 6.0
   },
   {
    "id": "epl-2026-12-19-liverpool",
@@ -2540,8 +2540,8 @@
      ]
     }
    ],
-   "rating": 1,
-   "score": 3.9,
+   "rating": 2,
+   "score": 4.0,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -2591,7 +2591,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.8,
+   "score": 4.7,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -2640,8 +2640,8 @@
      ]
     }
    ],
-   "rating": 4,
-   "score": 8.4
+   "rating": 3,
+   "score": 7.2
   },
   {
    "id": "epl-2026-12-20-arsenal",
@@ -2845,7 +2845,7 @@
    "week": 7,
    "story": "Liverpool visit San Siro. Table: in the 36-team league phase, Internazionale are 13th on 9 points, in the play-off places, and Liverpool are 7th on 12, in the top eight, on course for the last 16. Head-to-head: Last 5 meetings, Internazionale won 1, Liverpool won 4. Most recent, December 2025: Liverpool won.",
    "num": 6,
-   "hype": 79,
+   "hype": 80,
    "tv": [
     "TNT Sports"
    ]
@@ -2959,7 +2959,7 @@
    "week": 7,
    "story": "Paris Saint-Germain visit Giuseppe Sinigaglia. Table: in the 36-team league phase, Como are 4th on 13 points, in the top eight, on course for the last 16, and Paris Saint-Germain are 3rd on 14, in the top eight, on course for the last 16.",
    "num": 12,
-   "hype": 74,
+   "hype": 75,
    "tv": [
     "TNT Sports"
    ]
@@ -3094,7 +3094,7 @@
    "story": "Ipswich Town visit Coventry Building Society Arena. Table: Coventry City are 16th on 12 points and Ipswich Town are 15th on 12. Head-to-head: Last 5 meetings, Ipswich Town won 5. Most recent, December 2025: Ipswich Town won.",
    "num": 1,
    "rating": 2,
-   "score": 4.5,
+   "score": 4.4,
    "vids": [
     {
      "id": "JkUqJbGTTfA",
@@ -3190,7 +3190,7 @@
    "story": "Sunderland visit Anfield. Table: Liverpool are 4th on 22 points and Sunderland are 18th on 9. Head-to-head: Last 5 meetings, Liverpool won 3, 2 drawn. Most recent, July 2026: Liverpool won.",
    "num": 4,
    "rating": 3,
-   "score": 7.2,
+   "score": 7.3,
    "vids": [
     {
      "id": "hRdVoQOVDlg",
@@ -3218,7 +3218,7 @@
    "story": "Leeds United visit Etihad Stadium. Table: Manchester City are 2nd on 23 points and Leeds United are 7th on 20. Head-to-head: Last 5 meetings, Manchester City won 5. Most recent, February 2026: Manchester City won.",
    "num": 5,
    "rating": 2,
-   "score": 5.8,
+   "score": 5.7,
    "vids": [
     {
      "id": "_SU3kzPwNQc",
@@ -3357,8 +3357,8 @@
    "week": 13,
    "story": "Fulham visit Tottenham Hotspur Stadium. This is a London derby. Table: Tottenham Hotspur are 8th on 18 points and Fulham are 17th on 11. Head-to-head: Last 5 meetings, Fulham won 4, 1 draw. Most recent, March 2026: Fulham won.",
    "num": 10,
-   "rating": 3,
-   "score": 6.0,
+   "rating": 2,
+   "score": 5.9,
    "vids": [
     {
      "id": "DWj6G0JWc_k",
@@ -3413,8 +3413,8 @@
    "week": 14,
    "story": "Hull City visit Vitality Stadium. Table: AFC Bournemouth are 5th on 22 points and Hull City are 11th on 18. Head-to-head: Last 5 meetings, AFC Bournemouth won 1, Hull City won 3, 1 draw. Most recent, January 2022: Hull City won.",
    "num": 2,
-   "rating": 2,
-   "score": 4.0,
+   "rating": 1,
+   "score": 3.7,
    "vids": [
     {
      "id": "YapgMGlHXLc",
@@ -3442,7 +3442,7 @@
    "story": "Crystal Palace visit Villa Park. Table: Aston Villa are 12th on 18 points and Crystal Palace are 20th on 7. Head-to-head: Last 5 meetings, Crystal Palace won 3, 2 drawn. Most recent, January 2026: a draw.",
    "num": 3,
    "rating": 3,
-   "score": 7.9,
+   "score": 7.8,
    "vids": [
     {
      "id": "91p4SgNZ1ZQ",
@@ -3476,7 +3476,7 @@
    "story": "Ipswich Town visit Elland Road. Table: Leeds United are 7th on 20 points and Ipswich Town are 17th on 12. Head-to-head: Last 5 meetings, Leeds United won 3, Ipswich Town won 2. Most recent, December 2023: Leeds United won.",
    "num": 4,
    "rating": 3,
-   "score": 6.9,
+   "score": 7.0,
    "vids": [
     {
      "id": "nx5jTxjOFgQ",
@@ -3503,8 +3503,8 @@
    "week": 14,
    "story": "Coventry City visit Old Trafford. Table: Manchester United are 19th on 8 points and Coventry City are 14th on 15. Head-to-head: Last 2 meetings, Manchester United won 1, Coventry City won 1. Most recent, April 2024: Manchester United won.",
    "num": 5,
-   "rating": 3,
-   "score": 7.8,
+   "rating": 4,
+   "score": 8.6,
    "vids": [
     {
      "id": "1xmuhIapujI",
@@ -3532,7 +3532,7 @@
    "story": "Brighton & Hove Albion visit The City Ground. Table: Nottingham Forest are 15th on 13 points and Brighton & Hove Albion are 4th on 23. Head-to-head: Last 5 meetings, Nottingham Forest won 2, Brighton & Hove Albion won 2, 1 draw. Most recent, March 2026: Brighton & Hove Albion won.",
    "num": 6,
    "rating": 1,
-   "score": 2.5,
+   "score": 3.2,
    "vids": [
     {
      "id": "QmpnwaXovC4",
@@ -3622,7 +3622,7 @@
    "story": "Sunderland visit St. James' Park. This is the Tyne-Wear derby. Table: Newcastle United are 10th on 19 points and Sunderland are 18th on 9. Head-to-head: Last 5 meetings, Newcastle United won 1, Sunderland won 3, 1 draw. Most recent, March 2026: Sunderland won.",
    "num": 9,
    "rating": 3,
-   "score": 7.3,
+   "score": 7.4,
    "vids": [
     {
      "id": "yYOmHSv4Oog",
@@ -3650,7 +3650,7 @@
    "story": "Arsenal visit Tottenham Hotspur Stadium. This is the North London derby. Table: Tottenham Hotspur are 8th on 19 points and Arsenal are 1st on 30. Head-to-head: Last 5 meetings, Tottenham Hotspur won 1, Arsenal won 4. Most recent, February 2026: Arsenal won.",
    "num": 10,
    "rating": 4,
-   "score": 8.6,
+   "score": 8.4,
    "vids": [
     {
      "id": "duFn_kbPavM",
@@ -5100,7 +5100,7 @@
     }
    ],
    "rating": 1,
-   "score": 2.7,
+   "score": 2.5,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -5200,7 +5200,7 @@
     }
    ],
    "rating": 1,
-   "score": 3.7,
+   "score": 3.9,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -5250,7 +5250,7 @@
     }
    ],
    "rating": 1,
-   "score": 2.9,
+   "score": 2.7,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -5344,7 +5344,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.7,
+   "score": 5.6,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -5394,7 +5394,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.0,
+   "score": 6.4,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -5444,7 +5444,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.4,
+   "score": 4.3,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -5494,7 +5494,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.4,
+   "score": 5.3,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -5544,7 +5544,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.2,
+   "score": 8.0,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -5594,7 +5594,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.6,
+   "score": 5.5,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -5644,7 +5644,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.4,
+   "score": 6.8,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -5694,7 +5694,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.2,
+   "score": 4.8,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -5892,7 +5892,7 @@
     }
    ],
    "rating": 1,
-   "score": 3.2,
+   "score": 3.0,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -6104,17 +6104,15 @@
    "home": "Brighton & Hove Albion",
    "away": "Manchester United",
    "comp": "Premier League",
-   "state": "pre",
+   "state": "done",
    "vid": "",
    "season": "2026-27",
    "week": 19,
    "num": 2,
    "story": "Manchester United visit American Express Stadium.",
    "vids": [],
-   "tv": [
-    "TNT Sports"
-   ],
-   "hype": 59
+   "rating": 4,
+   "score": 8.2
   },
   {
    "id": "epl-2027-01-02-arsenal",
@@ -6131,7 +6129,7 @@
    "num": 3,
    "story": "Ipswich Town visit Emirates Stadium.",
    "vids": [],
-   "hype": 49
+   "hype": 48
   },
   {
    "id": "epl-2027-01-02-brentford",
@@ -6148,7 +6146,7 @@
    "num": 4,
    "story": "Crystal Palace visit Gtech Community Stadium.",
    "vids": [],
-   "hype": 51,
+   "hype": 50,
    "tv": [
     "Sky Sports - Austria"
    ]
@@ -6252,7 +6250,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 72
+   "hype": 73
   },
   {
    "id": "epl-2027-01-03-manchester-city",
@@ -6272,7 +6270,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 66
+   "hype": 61
   },
   {
    "id": "epl-2027-01-05-arsenal",
@@ -6292,7 +6290,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 67,
+   "hype": 66,
    "big": 1
   },
   {
@@ -6313,7 +6311,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 28
+   "hype": 35
   },
   {
    "id": "epl-2027-01-05-everton",
@@ -6333,7 +6331,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 37
+   "hype": 36
   },
   {
    "id": "epl-2027-01-05-nottingham-forest",
@@ -6393,7 +6391,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 57
+   "hype": 58
   },
   {
    "id": "epl-2027-01-06-fulham",
@@ -6474,7 +6472,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 57
+   "hype": 56
   },
   {
    "id": "laliga-2027-01-02-rayo-vallecano",
@@ -7872,7 +7870,7 @@
    "tv": [
     "TNT Sports"
    ],
-   "hype": 31
+   "hype": 30
   },
   {
    "id": "epl-2027-01-16-chelsea",
@@ -7889,7 +7887,7 @@
    "num": 2,
    "story": "Sunderland visit Stamford Bridge.",
    "vids": [],
-   "hype": 47
+   "hype": 46
   },
   {
    "id": "epl-2027-01-16-hull-city",
@@ -7923,7 +7921,7 @@
    "num": 4,
    "story": "Crystal Palace visit Anfield.",
    "vids": [],
-   "hype": 61
+   "hype": 60
   },
   {
    "id": "epl-2027-01-16-manchester-city",
@@ -7940,7 +7938,7 @@
    "num": 5,
    "story": "Nottingham Forest visit Etihad Stadium.",
    "vids": [],
-   "hype": 48
+   "hype": 43
   },
   {
    "id": "epl-2027-01-16-newcastle-united",
@@ -7957,7 +7955,7 @@
    "num": 6,
    "story": "Fulham visit St. James' Park.",
    "vids": [],
-   "hype": 19
+   "hype": 18
   },
   {
    "id": "epl-2027-01-16-aston-villa",
@@ -7977,8 +7975,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 63,
-   "big": 1
+   "hype": 62
   },
   {
    "id": "epl-2027-01-17-afc-bournemouth",
@@ -8038,7 +8035,8 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 62
+   "hype": 63,
+   "big": 1
   },
   {
    "id": "epl-2027-01-23-fulham",
@@ -8055,7 +8053,7 @@
    "num": 1,
    "story": "Aston Villa visit Craven Cottage.",
    "vids": [],
-   "hype": 30
+   "hype": 29
   },
   {
    "id": "epl-2027-01-23-ipswich-town",
@@ -8112,7 +8110,7 @@
    "tv": [
     "TNT Sports"
    ],
-   "hype": 86
+   "hype": 89
   },
   {
    "id": "epl-2027-01-24-crystal-palace",
@@ -8152,7 +8150,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 28
+   "hype": 27
   },
   {
    "id": "epl-2027-01-24-nottingham-forest",
@@ -8192,7 +8190,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 40
+   "hype": 25
   },
   {
    "id": "epl-2027-01-24-manchester-united",
@@ -8212,7 +8210,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 88,
+   "hype": 90,
    "big": 1
   },
   {
@@ -8233,7 +8231,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 76
+   "hype": 75
   },
   {
    "id": "epl-2027-01-30-liverpool",
@@ -8270,7 +8268,7 @@
    "num": 2,
    "story": "Ipswich Town visit Villa Park.",
    "vids": [],
-   "hype": 39
+   "hype": 40
   },
   {
    "id": "epl-2027-01-30-newcastle-united",
@@ -8287,7 +8285,7 @@
    "num": 3,
    "story": "Brighton & Hove Albion visit St. James' Park.",
    "vids": [],
-   "hype": 41
+   "hype": 50
   },
   {
    "id": "epl-2027-01-30-chelsea",
@@ -8367,7 +8365,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 35
+   "hype": 34
   },
   {
    "id": "epl-2027-01-31-tottenham-hotspur",
@@ -8387,7 +8385,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 13
+   "hype": 21
   },
   {
    "id": "epl-2027-01-31-manchester-city",
@@ -8428,7 +8426,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 54
+   "hype": 55
   },
   {
    "id": "epl-2027-02-06-brighton-hove-albion",
@@ -8445,7 +8443,7 @@
    "num": 2,
    "story": "Hull City visit American Express Stadium.",
    "vids": [],
-   "hype": 30
+   "hype": 37
   },
   {
    "id": "epl-2027-02-06-crystal-palace",
@@ -8462,7 +8460,7 @@
    "num": 3,
    "story": "Coventry City visit Selhurst Park.",
    "vids": [],
-   "hype": 58
+   "hype": 57
   },
   {
    "id": "epl-2027-02-06-ipswich-town",
@@ -8500,7 +8498,7 @@
    "story": "Chelsea visit Old Trafford.",
    "vids": [],
    "big": 1,
-   "hype": 78,
+   "hype": 77,
    "tv": [
     "Sky Sports"
    ]
@@ -8554,7 +8552,7 @@
    "num": 2,
    "story": "Liverpool visit Coventry Building Society Arena.",
    "vids": [],
-   "hype": 47,
+   "hype": 46,
    "tv": [
     "TNT Sports"
    ]
@@ -8634,7 +8632,7 @@
    "num": 10,
    "story": "Manchester City visit Tottenham Hotspur Stadium.",
    "vids": [],
-   "hype": 64,
+   "hype": 59,
    "tv": [
     "TNT Sports"
    ]
@@ -16267,7 +16265,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 43
+   "hype": 38
   },
   {
    "id": "epl-2027-02-07-arsenal",
@@ -16287,7 +16285,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 76,
+   "hype": 75,
    "big": 1
   },
   {
@@ -16308,7 +16306,7 @@
    "tv": [
     "TNT Sports"
    ],
-   "hype": 44
+   "hype": 43
   },
   {
    "id": "epl-2027-02-09-crystal-palace",
@@ -16368,7 +16366,7 @@
    "tv": [
     "TNT Sports"
    ],
-   "hype": 57,
+   "hype": 65,
    "big": 1
   },
   {
@@ -16426,7 +16424,7 @@
    "num": 2,
    "story": "Crystal Palace visit Vitality Stadium.",
    "vids": [],
-   "hype": 35
+   "hype": 34
   },
   {
    "id": "epl-2027-02-20-brentford",
@@ -16443,7 +16441,7 @@
    "num": 3,
    "story": "Coventry City visit Gtech Community Stadium.",
    "vids": [],
-   "hype": 36
+   "hype": 35
   },
   {
    "id": "epl-2027-02-20-chelsea",
@@ -16514,7 +16512,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 71,
+   "hype": 65,
    "big": 1
   },
   {
@@ -17091,7 +17089,7 @@
    "num": 10,
    "story": "Tottenham Hotspur visit American Express Stadium.",
    "vids": [],
-   "hype": 29
+   "hype": 38
   },
   {
    "id": "nba-2026-12-27-houston-rockets",
@@ -18114,7 +18112,7 @@
    "tv": [
     "TNT Sports"
    ],
-   "hype": 51
+   "hype": 46
   },
   {
    "id": "epl-2027-02-27-coventry-city",
@@ -18131,7 +18129,7 @@
    "num": 3,
    "story": "AFC Bournemouth visit Coventry Building Society Arena.",
    "vids": [],
-   "hype": 23
+   "hype": 22
   },
   {
    "id": "epl-2027-02-27-crystal-palace",
@@ -18148,7 +18146,7 @@
    "num": 4,
    "story": "Sunderland visit Selhurst Park.",
    "vids": [],
-   "hype": 53
+   "hype": 30
   },
   {
    "id": "epl-2027-02-27-everton",
@@ -18165,7 +18163,7 @@
    "num": 5,
    "story": "Nottingham Forest visit Hill Dickinson Stadium.",
    "vids": [],
-   "hype": 19
+   "hype": 18
   },
   {
    "id": "epl-2027-02-27-ipswich-town",
@@ -18182,7 +18180,7 @@
    "num": 6,
    "story": "Brighton & Hove Albion visit Portman Road.",
    "vids": [],
-   "hype": 35
+   "hype": 44
   },
   {
    "id": "epl-2027-02-27-newcastle-united",
@@ -18219,7 +18217,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 51
+   "hype": 52
   },
   {
    "id": "nba-2027-01-01-washington-wizards",
@@ -18502,7 +18500,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 85,
+   "hype": 87,
    "big": 1
   },
   {
@@ -19852,7 +19850,7 @@
    "num": 4,
    "story": "Fulham visit American Express Stadium.",
    "vids": [],
-   "hype": 23
+   "hype": 30
   },
   {
    "id": "epl-2027-03-03-chelsea",
@@ -19903,7 +19901,7 @@
    "num": 7,
    "story": "Aston Villa visit Anfield.",
    "vids": [],
-   "hype": 75,
+   "hype": 74,
    "big": 1
   },
   {
@@ -19921,7 +19919,7 @@
    "num": 8,
    "story": "Everton visit Etihad Stadium.",
    "vids": [],
-   "hype": 55
+   "hype": 50
   },
   {
    "id": "epl-2027-03-03-nottingham-forest",
@@ -19955,7 +19953,7 @@
    "num": 10,
    "story": "Manchester United visit Stadium of Light.",
    "vids": [],
-   "hype": 40
+   "hype": 42
   },
   {
    "id": "nfl-2027-01-23-tbd",
@@ -21446,7 +21444,7 @@
   ],
   "epl:20": [
    "⚽ Matchweek 20 starts Tuesday 5 January.",
-   "🔥 Leeds United (4th) v Manchester City (2nd), a top five clash, Wednesday 8:15pm.",
+   "🔥 Leeds United (4th) v Manchester City (3rd), a top five clash, Wednesday 8:15pm.",
    "⭐ Also: Arsenal (1st) v Brentford (6th), Tuesday 7:30pm.",
    "🏆 Arsenal lead the table."
   ],
@@ -21482,8 +21480,8 @@
   ],
   "epl:21": [
    "⚽ Matchweek 21 starts Saturday 16 January.",
-   "🔥 Aston Villa (8th) v Manchester United (15th), Saturday 5:30pm.",
-   "⭐ Also: Brentford (6th) v Brighton & Hove Albion (3rd), Monday 8pm.",
+   "🔥 Brentford (6th) v Brighton & Hove Albion (2nd), Monday 8pm.",
+   "⭐ Also: Aston Villa (8th) v Manchester United (16th), Saturday 5:30pm.",
    "📺 Highlights land after full time."
   ],
   "ucl:7": [
@@ -21877,7 +21875,7 @@
    ],
    "stakes": [
     "Leeds United, 4th: on the edge of the Champions League places.",
-    "Manchester City, 2nd: in the title race."
+    "Manchester City, 3rd: in the title race."
    ],
    "rv": "",
    "fx": [
@@ -21897,7 +21895,7 @@
     },
     "a": {
      "n": "Manchester City",
-     "pos": 2,
+     "pos": 3,
      "gp": 18,
      "gf": 1.9,
      "ga": 1.2,
@@ -22222,119 +22220,122 @@
     "m": []
    }
   },
-  "epl-2027-01-16-aston-villa": {
+  "epl-2027-01-18-brentford": {
    "why": [
     "Live on Sky Sports."
    ],
    "stakes": [
-    "Aston Villa, 8th: chasing the European places.",
-    "Manchester United, 15th: in mid-table."
+    "Brentford, 6th: chasing the European places.",
+    "Brighton & Hove Albion, 2nd: in the title race."
    ],
    "rv": "",
-   "fx": [],
+   "fx": [
+    "Brighton & Hove Albion have the best attack in the league.",
+    "Brighton & Hove Albion have the tightest defence in the league."
+   ],
    "st": {
     "h": {
-     "n": "Aston Villa",
-     "pos": 8,
+     "n": "Brentford",
+     "pos": 6,
      "gp": 18,
      "gf": 1.8,
-     "ga": 1.6,
-     "ar": 4,
-     "dr": 14,
-     "vr": "3-4-3"
+     "ga": 1.0,
+     "ar": 5,
+     "dr": 4,
+     "vr": "4-3-2"
     },
     "a": {
-     "n": "Manchester United",
-     "pos": 15,
-     "gp": 18,
-     "gf": 1.4,
-     "ga": 1.9,
-     "ar": 10,
-     "dr": 17,
-     "vr": "0-3-6"
+     "n": "Brighton & Hove Albion",
+     "pos": 2,
+     "gp": 19,
+     "gf": 2.2,
+     "ga": 0.7,
+     "ar": 1,
+     "dr": 1,
+     "vr": "4-3-3"
     },
     "n": 20
    },
    "fm": {
     "h": [
      {
-      "r": "L",
-      "o": "Liverpool",
-      "s": "2-5",
-      "v": "H",
+      "r": "W",
+      "o": "Coventry City",
+      "s": "3-1",
+      "v": "A",
       "d": "2026-12-30"
      },
      {
-      "r": "W",
-      "o": "Leeds United",
-      "s": "2-0",
-      "v": "H",
+      "r": "D",
+      "o": "Ipswich Town",
+      "s": "0-0",
+      "v": "A",
       "d": "2026-12-26"
      },
      {
-      "r": "W",
-      "o": "Chelsea",
-      "s": "2-0",
-      "v": "A",
-      "d": "2026-12-21"
+      "r": "L",
+      "o": "Newcastle United",
+      "s": "1-4",
+      "v": "H",
+      "d": "2026-12-19"
      },
      {
       "r": "W",
-      "o": "Coventry City",
-      "s": "6-0",
+      "o": "Fulham",
+      "s": "2-0",
       "v": "A",
-      "d": "2026-12-13"
+      "d": "2026-12-12"
      },
      {
       "r": "D",
-      "o": "Crystal Palace",
-      "s": "3-3",
+      "o": "Manchester City",
+      "s": "1-1",
       "v": "H",
       "d": "2026-12-05"
      }
     ],
     "a": [
      {
-      "r": "W",
-      "o": "Sunderland",
-      "s": "2-0",
-      "v": "H",
-      "d": "2026-12-30"
-     },
-     {
-      "r": "W",
-      "o": "Nottingham Forest",
-      "s": "2-0",
-      "v": "H",
-      "d": "2026-12-27"
-     },
-     {
-      "r": "L",
-      "o": "Arsenal",
-      "s": "2-3",
+      "r": "D",
+      "o": "Tottenham Hotspur",
+      "s": "1-1",
       "v": "A",
+      "d": "2026-12-29"
+     },
+     {
+      "r": "W",
+      "o": "Fulham",
+      "s": "4-0",
+      "v": "A",
+      "d": "2026-12-26"
+     },
+     {
+      "r": "W",
+      "o": "Ipswich Town",
+      "s": "4-0",
+      "v": "H",
       "d": "2026-12-20"
      },
      {
-      "r": "L",
-      "o": "Crystal Palace",
-      "s": "1-2",
-      "v": "A",
+      "r": "W",
+      "o": "Everton",
+      "s": "2-1",
+      "v": "H",
       "d": "2026-12-13"
      },
      {
-      "r": "W",
-      "o": "Coventry City",
-      "s": "3-1",
-      "v": "H",
+      "r": "D",
+      "o": "Nottingham Forest",
+      "s": "0-0",
+      "v": "A",
       "d": "2026-12-05"
      }
     ],
     "m": [
      {
-      "r": "D",
-      "o": "Manchester United",
-      "s": "4-4",
+      "r": "L",
+      "o": "Brighton & Hove Albion",
+      "s": "0-2",
       "v": "A",
       "d": "2026-11-08"
      }
@@ -22348,7 +22349,7 @@
     "Live on Sky Sports."
    ],
    "stakes": [
-    "Manchester United, 15th: in mid-table.",
+    "Manchester United, 16th: in a relegation battle.",
     "Liverpool, 5th: chasing the European places."
    ],
    "rv": "a famous rivalry",
@@ -22356,10 +22357,10 @@
    "st": {
     "h": {
      "n": "Manchester United",
-     "pos": 15,
-     "gp": 18,
+     "pos": 16,
+     "gp": 19,
      "gf": 1.4,
-     "ga": 1.9,
+     "ga": 2.1,
      "ar": 10,
      "dr": 17,
      "vr": "4-2-3"
@@ -22379,6 +22380,13 @@
    "fm": {
     "h": [
      {
+      "r": "L",
+      "o": "Brighton & Hove Albion",
+      "s": "2-4",
+      "v": "A",
+      "d": "2027-01-02"
+     },
+     {
       "r": "W",
       "o": "Sunderland",
       "s": "2-0",
@@ -22405,13 +22413,6 @@
       "s": "1-2",
       "v": "A",
       "d": "2026-12-13"
-     },
-     {
-      "r": "W",
-      "o": "Coventry City",
-      "s": "3-1",
-      "v": "H",
-      "d": "2026-12-05"
      }
     ],
     "a": [
@@ -22469,7 +22470,7 @@
     "Live on Sky Sports."
    ],
    "stakes": [
-    "Manchester City, 2nd: in the title race.",
+    "Manchester City, 3rd: in the title race.",
     "Arsenal, 1st: top of the table."
    ],
    "rv": "",
@@ -22480,7 +22481,7 @@
    "st": {
     "h": {
      "n": "Manchester City",
-     "pos": 2,
+     "pos": 3,
      "gp": 18,
      "gf": 1.9,
      "ga": 1.2,
@@ -22592,7 +22593,7 @@
     "Live on Sky Sports."
    ],
    "stakes": [
-    "Manchester United, 15th: in mid-table.",
+    "Manchester United, 16th: in a relegation battle.",
     "Chelsea, 7th: chasing the European places."
    ],
    "rv": "",
@@ -22602,10 +22603,10 @@
    "st": {
     "h": {
      "n": "Manchester United",
-     "pos": 15,
-     "gp": 18,
+     "pos": 16,
+     "gp": 19,
      "gf": 1.4,
-     "ga": 1.9,
+     "ga": 2.1,
      "ar": 10,
      "dr": 17,
      "vr": "4-2-3"
@@ -22624,6 +22625,13 @@
    },
    "fm": {
     "h": [
+     {
+      "r": "L",
+      "o": "Brighton & Hove Albion",
+      "s": "2-4",
+      "v": "A",
+      "d": "2027-01-02"
+     },
      {
       "r": "W",
       "o": "Sunderland",
@@ -22651,13 +22659,6 @@
       "s": "1-2",
       "v": "A",
       "d": "2026-12-13"
-     },
-     {
-      "r": "W",
-      "o": "Coventry City",
-      "s": "3-1",
-      "v": "H",
-      "d": "2026-12-05"
      }
     ],
     "a": [
@@ -24027,8 +24028,8 @@
     "Live on TNT Sports."
    ],
    "stakes": [
-    "Manchester United, 15th: in mid-table.",
-    "Brighton & Hove Albion, 3rd: in the title race."
+    "Manchester United, 16th: in a relegation battle.",
+    "Brighton & Hove Albion, 2nd: in the title race."
    ],
    "rv": "",
    "fx": [
@@ -24038,19 +24039,19 @@
    "st": {
     "h": {
      "n": "Manchester United",
-     "pos": 15,
-     "gp": 18,
+     "pos": 16,
+     "gp": 19,
      "gf": 1.4,
-     "ga": 1.9,
+     "ga": 2.1,
      "ar": 10,
      "dr": 17,
      "vr": "4-2-3"
     },
     "a": {
      "n": "Brighton & Hove Albion",
-     "pos": 3,
-     "gp": 18,
-     "gf": 2.1,
+     "pos": 2,
+     "gp": 19,
+     "gf": 2.2,
      "ga": 0.7,
      "ar": 1,
      "dr": 1,
@@ -24060,6 +24061,13 @@
    },
    "fm": {
     "h": [
+     {
+      "r": "L",
+      "o": "Brighton & Hove Albion",
+      "s": "2-4",
+      "v": "A",
+      "d": "2027-01-02"
+     },
      {
       "r": "W",
       "o": "Sunderland",
@@ -24087,13 +24095,6 @@
       "s": "1-2",
       "v": "A",
       "d": "2026-12-13"
-     },
-     {
-      "r": "W",
-      "o": "Coventry City",
-      "s": "3-1",
-      "v": "H",
-      "d": "2026-12-05"
      }
     ],
     "a": [
@@ -24133,7 +24134,15 @@
       "d": "2026-12-05"
      }
     ],
-    "m": []
+    "m": [
+     {
+      "r": "L",
+      "o": "Brighton & Hove Albion",
+      "s": "2-4",
+      "v": "A",
+      "d": "2027-01-02"
+     }
+    ]
    }
   },
   "epl-2027-02-20-manchester-city": {
@@ -24141,7 +24150,7 @@
     "Live on Sky Sports."
    ],
    "stakes": [
-    "Manchester City, 2nd: in the title race.",
+    "Manchester City, 3rd: in the title race.",
     "Newcastle United, 9th: in mid-table."
    ],
    "rv": "",
@@ -24151,7 +24160,7 @@
    "st": {
     "h": {
      "n": "Manchester City",
-     "pos": 2,
+     "pos": 3,
      "gp": 18,
      "gf": 1.9,
      "ga": 1.2,
@@ -24394,7 +24403,7 @@
     "Live on Sky Sports."
    ],
    "stakes": [
-    "Manchester United, 15th: in mid-table.",
+    "Manchester United, 16th: in a relegation battle.",
     "Arsenal, 1st: top of the table."
    ],
    "rv": "",
@@ -24404,10 +24413,10 @@
    "st": {
     "h": {
      "n": "Manchester United",
-     "pos": 15,
-     "gp": 18,
+     "pos": 16,
+     "gp": 19,
      "gf": 1.4,
-     "ga": 1.9,
+     "ga": 2.1,
      "ar": 10,
      "dr": 17,
      "vr": "4-2-3"
@@ -24426,6 +24435,13 @@
    },
    "fm": {
     "h": [
+     {
+      "r": "L",
+      "o": "Brighton & Hove Albion",
+      "s": "2-4",
+      "v": "A",
+      "d": "2027-01-02"
+     },
      {
       "r": "W",
       "o": "Sunderland",
@@ -24453,13 +24469,6 @@
       "s": "1-2",
       "v": "A",
       "d": "2026-12-13"
-     },
-     {
-      "r": "W",
-      "o": "Coventry City",
-      "s": "3-1",
-      "v": "H",
-      "d": "2026-12-05"
      }
     ],
     "a": [
@@ -26044,7 +26053,7 @@
   },
   "epl-2027-03-03-liverpool": {
    "why": [
-    "One of the most anticipated games of the matchday."
+    "Marked as a big game by the numbers, before kick-off."
    ],
    "stakes": [
     "Liverpool, 5th: chasing the European places.",
