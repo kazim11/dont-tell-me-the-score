@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T12:15:44Z",
+ "updated": "2027-01-02T14:00:25Z",
  "sports": [
   {
    "key": "laliga",
@@ -21438,12 +21438,6 @@
   }
  },
  "preview": {
-  "laliga:18": [
-   "⚽ Matchday 18 starts Saturday 2 January.",
-   "🔥 Espanyol (10th) v Barcelona (1st), the Barcelona derby, Saturday 8pm.",
-   "⭐ Also: Rayo Vallecano (11th) v Atlético Madrid (3rd), a Madrid derby, Saturday 1pm.",
-   "🏆 Barcelona lead the table."
-  ],
   "nba:12": [
    "🏀 Week 12 starts Monday 4 January.",
    "🔥 Boston Celtics at Los Angeles Lakers, a historic rivalry, Friday 3am.",
@@ -21467,6 +21461,12 @@
    "🔥 Las Vegas Raiders at Kansas City Chiefs, a divisional rivalry, Sunday 5am.",
    "⭐ Also: Philadelphia Eagles at New York Giants, a divisional rivalry, Sunday 5am.",
    "📺 Highlights land after full time."
+  ],
+  "laliga:20": [
+   "⚽ Matchday 20 starts Sunday 10 January.",
+   "🔥 Barcelona (1st) v Elche (19th), Sunday 8pm.",
+   "⭐ Also: Rayo Vallecano (11th) v Sevilla (5th), Sunday 8pm.",
+   "🏆 Barcelona lead the table."
   ],
   "nba:13": [
    "🏀 Week 13 starts Monday 11 January.",
@@ -21508,7 +21508,7 @@
  "motd_next": [
   {
    "date": "2027-01-02",
-   "start": "2027-01-02T22:25Z",
+   "start": "2027-01-02T22:30Z",
    "ch": "BBC One"
   },
   {
