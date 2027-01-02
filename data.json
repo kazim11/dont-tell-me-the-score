@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T15:31:15Z",
+ "updated": "2027-01-02T15:46:38Z",
  "sports": [
   {
    "key": "laliga",
@@ -21390,33 +21390,41 @@
    "nba-2027-01-01-utah-jazz": [
     28,
     "Gametime Highlights"
+   ],
+   "epl-2027-01-02-brighton-hove-albion": [
+    56,
+    "NBC Sports"
+   ],
+   "laliga-2027-01-02-rayo-vallecano": [
+    31,
+    "Premier Sports"
    ]
   },
   "epl": {
    "min": 30,
    "p25": 24,
    "p75": 38,
-   "n": 61,
+   "n": 62,
    "src": {
     "Sky Sports Premier League": {
      "min": 30,
      "n": 58
     },
     "NBC Sports": {
-     "min": 48,
-     "n": 3
+     "min": 52,
+     "n": 4
     }
    }
   },
   "laliga": {
-   "min": 34,
-   "p25": 16,
+   "min": 32,
+   "p25": 18,
    "p75": 156,
-   "n": 15,
+   "n": 16,
    "src": {
     "Premier Sports": {
-     "min": 34,
-     "n": 15
+     "min": 32,
+     "n": 16
     }
    }
   },
