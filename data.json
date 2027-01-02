@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:46:52Z",
+ "updated": "2027-01-02T00:02:23Z",
  "sports": [
   {
    "key": "laliga",
@@ -6286,7 +6286,8 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 67
+   "hype": 67,
+   "big": 1
   },
   {
    "id": "epl-2027-01-05-brighton-hove-albion",
@@ -21477,6 +21478,127 @@
      }
     ],
     "m": []
+   }
+  },
+  "epl-2027-01-05-arsenal": {
+   "why": [
+    "Live on Sky Sports."
+   ],
+   "stakes": [
+    "Arsenal, 1st: top of the table.",
+    "Brentford, 6th: chasing the European places."
+   ],
+   "rv": "",
+   "fx": [
+    "Arsenal have a top-three defence."
+   ],
+   "st": {
+    "h": {
+     "n": "Arsenal",
+     "pos": 1,
+     "gp": 18,
+     "gf": 1.7,
+     "ga": 0.9,
+     "ar": 6,
+     "dr": 3,
+     "vr": "7-1-0"
+    },
+    "a": {
+     "n": "Brentford",
+     "pos": 6,
+     "gp": 18,
+     "gf": 1.8,
+     "ga": 1.0,
+     "ar": 5,
+     "dr": 4,
+     "vr": "3-5-1"
+    },
+    "n": 20
+   },
+   "fm": {
+    "h": [
+     {
+      "r": "W",
+      "o": "Fulham",
+      "s": "2-1",
+      "v": "A",
+      "d": "2026-12-30"
+     },
+     {
+      "r": "D",
+      "o": "Crystal Palace",
+      "s": "1-1",
+      "v": "A",
+      "d": "2026-12-27"
+     },
+     {
+      "r": "W",
+      "o": "Manchester United",
+      "s": "3-2",
+      "v": "H",
+      "d": "2026-12-20"
+     },
+     {
+      "r": "W",
+      "o": "AFC Bournemouth",
+      "s": "4-1",
+      "v": "H",
+      "d": "2026-12-13"
+     },
+     {
+      "r": "D",
+      "o": "Tottenham Hotspur",
+      "s": "1-1",
+      "v": "A",
+      "d": "2026-12-06"
+     }
+    ],
+    "a": [
+     {
+      "r": "W",
+      "o": "Coventry City",
+      "s": "3-1",
+      "v": "A",
+      "d": "2026-12-30"
+     },
+     {
+      "r": "D",
+      "o": "Ipswich Town",
+      "s": "0-0",
+      "v": "A",
+      "d": "2026-12-26"
+     },
+     {
+      "r": "L",
+      "o": "Newcastle United",
+      "s": "1-4",
+      "v": "H",
+      "d": "2026-12-19"
+     },
+     {
+      "r": "W",
+      "o": "Fulham",
+      "s": "2-0",
+      "v": "A",
+      "d": "2026-12-12"
+     },
+     {
+      "r": "D",
+      "o": "Manchester City",
+      "s": "1-1",
+      "v": "H",
+      "d": "2026-12-05"
+     }
+    ],
+    "m": [
+     {
+      "r": "D",
+      "o": "Brentford",
+      "s": "1-1",
+      "v": "A",
+      "d": "2026-12-02"
+     }
+    ]
    }
   },
   "epl-2027-01-06-leeds-united": {
