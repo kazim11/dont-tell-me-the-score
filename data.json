@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T04:57:12Z",
+ "updated": "2027-01-02T05:15:33Z",
  "sports": [
   {
    "key": "laliga",
@@ -18323,10 +18323,17 @@
    "away": "Dallas Mavericks",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "S_hWLv3R3eo",
    "season": "2026-27",
    "story": "Dallas Mavericks visit Houston Rockets. Records before tip-off: Houston Rockets 22-11 and Dallas Mavericks 20-11. Head-to-head: Meeting number 3 this season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "S_hWLv3R3eo",
+     "src": "Gametime Highlights",
+     "len": 589,
+     "pub": "2027-01-02T05:04:50Z"
+    }
+   ],
    "big": 1,
    "rating": 3,
    "score": 6.5
