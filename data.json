@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T17:15:24Z",
+ "updated": "2027-01-02T17:22:58Z",
  "sports": [
   {
    "key": "laliga",
@@ -6105,12 +6105,21 @@
    "away": "Manchester United",
    "comp": "Premier League",
    "state": "done",
-   "vid": "jyICI5NvROk",
+   "vid": "fDH_ghPIjjI",
    "season": "2026-27",
    "week": 19,
    "num": 2,
    "story": "Manchester United visit American Express Stadium.",
    "vids": [
+    {
+     "id": "fDH_ghPIjjI",
+     "src": "Sky Sports Premier League",
+     "len": 195,
+     "pub": "2027-01-02T17:15:20Z",
+     "no": [
+      "US"
+     ]
+    },
     {
      "id": "jyICI5NvROk",
      "src": "NBC Sports",
