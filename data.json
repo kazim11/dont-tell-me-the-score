@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T03:54:37Z",
+ "updated": "2027-01-02T04:00:07Z",
  "sports": [
   {
    "key": "laliga",
@@ -18300,10 +18300,17 @@
    "away": "Philadelphia 76ers",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "sDcC7L7zcXY",
    "season": "2026-27",
    "story": "Philadelphia 76ers visit Milwaukee Bucks. Records before tip-off: Milwaukee Bucks 5-30 and Philadelphia 76ers 22-12. Head-to-head: Meeting number 3 this season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "sDcC7L7zcXY",
+     "src": "Gametime Highlights",
+     "len": 594,
+     "pub": "2027-01-02T03:56:47Z"
+    }
+   ],
    "rating": 2,
    "score": 5.7
   },
