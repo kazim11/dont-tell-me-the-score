@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T19:16:01Z",
+ "updated": "2027-01-02T19:22:40Z",
  "sports": [
   {
    "key": "laliga",
@@ -1881,7 +1881,7 @@
    "story": "Newcastle United visit Portman Road. Table: Ipswich Town are 17th on 12 points and Newcastle United are 12th on 19. Head-to-head: Last 5 meetings, Ipswich Town won 1, Newcastle United won 3, 1 draw. Most recent, April 2025: Newcastle United won.",
    "num": 2,
    "rating": 1,
-   "score": 3.1,
+   "score": 3.0,
    "vids": [
     {
      "id": "0DGSrNt-w14",
@@ -1998,7 +1998,7 @@
    "story": "AFC Bournemouth visit Emirates Stadium. Table: Arsenal are 1st on 31 points and AFC Bournemouth are 8th on 22. Head-to-head: Last 5 meetings, Arsenal won 2, AFC Bournemouth won 3. Most recent, April 2026: AFC Bournemouth won.",
    "num": 5,
    "rating": 4,
-   "score": 8.1,
+   "score": 8.2,
    "vids": [
     {
      "id": "a6osL0MxhjE",
@@ -2041,7 +2041,7 @@
    "story": "Everton visit American Express Stadium. Table: Brighton & Hove Albion are 5th on 24 points and Everton are 13th on 18. Head-to-head: Last 5 meetings, Brighton & Hove Albion won 1, Everton won 2, 2 drawn. Most recent, January 2026: a draw.",
    "num": 6,
    "rating": 2,
-   "score": 4.9,
+   "score": 4.8,
    "vids": [
     {
      "id": "JfIOeL7mJnc",
@@ -2235,7 +2235,7 @@
    "story": "Tottenham Hotspur visit The MKM Stadium. Table: Hull City are 11th on 21 points and Tottenham Hotspur are 12th on 20. Head-to-head: Last 5 meetings, Tottenham Hotspur won 4, 1 draw. Most recent, May 2017: Tottenham Hotspur won.",
    "num": 10,
    "rating": 1,
-   "score": 3.7,
+   "score": 3.6,
    "vids": [
     {
      "id": "tDR5SoVwB_U",
@@ -2310,8 +2310,8 @@
      ]
     }
    ],
-   "rating": 3,
-   "score": 7.9,
+   "rating": 4,
+   "score": 8.0,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -2541,7 +2541,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.1,
+   "score": 4.0,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -2591,7 +2591,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.0,
+   "score": 5.1,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -2641,7 +2641,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.5
+   "score": 8.6
   },
   {
    "id": "epl-2026-12-20-arsenal",
@@ -2708,7 +2708,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.6,
+   "score": 4.5,
    "vids": [
     {
      "id": "RZPvOMSgzcA",
@@ -3094,7 +3094,7 @@
    "story": "Ipswich Town visit Coventry Building Society Arena. Table: Coventry City are 16th on 12 points and Ipswich Town are 15th on 12. Head-to-head: Last 5 meetings, Ipswich Town won 5. Most recent, December 2025: Ipswich Town won.",
    "num": 1,
    "rating": 2,
-   "score": 4.8,
+   "score": 4.7,
    "vids": [
     {
      "id": "JkUqJbGTTfA",
@@ -3122,7 +3122,7 @@
    "story": "Crystal Palace visit Stamford Bridge. This is a London derby. Table: Chelsea are 11th on 16 points and Crystal Palace are 20th on 7. Head-to-head: Last 5 meetings, Chelsea won 2, 3 drawn. Most recent, January 2026: Chelsea won.",
    "num": 2,
    "rating": 3,
-   "score": 7.3,
+   "score": 7.4,
    "vids": [
     {
      "id": "KiKsF7pZyp0",
@@ -3156,7 +3156,7 @@
    "story": "Nottingham Forest visit The MKM Stadium. Table: Hull City are 9th on 17 points and Nottingham Forest are 14th on 12. Head-to-head: Last 5 meetings, Hull City won 1, Nottingham Forest won 3, 1 draw. Most recent, May 2022: a draw.",
    "num": 3,
    "rating": 2,
-   "score": 4.5,
+   "score": 4.4,
    "vids": [
     {
      "id": "zyKFTdDde7o",
@@ -3190,7 +3190,7 @@
    "story": "Sunderland visit Anfield. Table: Liverpool are 4th on 22 points and Sunderland are 18th on 9. Head-to-head: Last 5 meetings, Liverpool won 3, 2 drawn. Most recent, July 2026: Liverpool won.",
    "num": 4,
    "rating": 3,
-   "score": 7.1,
+   "score": 7.2,
    "vids": [
     {
      "id": "hRdVoQOVDlg",
@@ -3246,7 +3246,7 @@
    "story": "Brighton & Hove Albion visit Vitality Stadium. Table: AFC Bournemouth are 5th on 21 points and Brighton & Hove Albion are 3rd on 22. Head-to-head: Last 5 meetings, AFC Bournemouth won 2, Brighton & Hove Albion won 2, 1 draw. Most recent, January 2026: a draw.",
    "num": 6,
    "rating": 1,
-   "score": 2.2,
+   "score": 2.1,
    "vids": [
     {
      "id": "ruOcN-EPq7A",
@@ -3274,7 +3274,7 @@
    "story": "Everton visit Villa Park. Table: Aston Villa are 13th on 15 points and Everton are 10th on 17. Head-to-head: Last 5 meetings, Aston Villa won 2, Everton won 1, 2 drawn. Most recent, January 2026: Everton won.",
    "num": 7,
    "rating": 3,
-   "score": 7.5,
+   "score": 7.6,
    "vids": [
     {
      "id": "TyaZREYiOas",
@@ -3414,7 +3414,7 @@
    "story": "Hull City visit Vitality Stadium. Table: AFC Bournemouth are 5th on 22 points and Hull City are 11th on 18. Head-to-head: Last 5 meetings, AFC Bournemouth won 1, Hull City won 3, 1 draw. Most recent, January 2022: Hull City won.",
    "num": 2,
    "rating": 1,
-   "score": 3.9,
+   "score": 3.8,
    "vids": [
     {
      "id": "YapgMGlHXLc",
@@ -3442,7 +3442,7 @@
    "story": "Crystal Palace visit Villa Park. Table: Aston Villa are 12th on 18 points and Crystal Palace are 20th on 7. Head-to-head: Last 5 meetings, Crystal Palace won 3, 2 drawn. Most recent, January 2026: a draw.",
    "num": 3,
    "rating": 3,
-   "score": 7.7,
+   "score": 7.8,
    "vids": [
     {
      "id": "91p4SgNZ1ZQ",
@@ -3504,7 +3504,7 @@
    "story": "Coventry City visit Old Trafford. Table: Manchester United are 19th on 8 points and Coventry City are 14th on 15. Head-to-head: Last 2 meetings, Manchester United won 1, Coventry City won 1. Most recent, April 2024: Manchester United won.",
    "num": 5,
    "rating": 3,
-   "score": 7.8,
+   "score": 7.9,
    "vids": [
     {
      "id": "1xmuhIapujI",
@@ -3532,7 +3532,7 @@
    "story": "Brighton & Hove Albion visit The City Ground. Table: Nottingham Forest are 15th on 13 points and Brighton & Hove Albion are 4th on 23. Head-to-head: Last 5 meetings, Nottingham Forest won 2, Brighton & Hove Albion won 2, 1 draw. Most recent, March 2026: Brighton & Hove Albion won.",
    "num": 6,
    "rating": 1,
-   "score": 3.3,
+   "score": 3.2,
    "vids": [
     {
      "id": "QmpnwaXovC4",
@@ -3594,7 +3594,7 @@
    "story": "Fulham visit Hill Dickinson Stadium. Table: Everton are 13th on 17 points and Fulham are 16th on 12. Head-to-head: Last 5 meetings, Everton won 3, 2 drawn. Most recent, February 2026: Everton won.",
    "num": 8,
    "rating": 3,
-   "score": 7.6,
+   "score": 7.7,
    "vids": [
     {
      "id": "PAmpOJ7VRMA",
@@ -3622,7 +3622,7 @@
    "story": "Sunderland visit St. James' Park. This is the Tyne-Wear derby. Table: Newcastle United are 10th on 19 points and Sunderland are 18th on 9. Head-to-head: Last 5 meetings, Newcastle United won 1, Sunderland won 3, 1 draw. Most recent, March 2026: Sunderland won.",
    "num": 9,
    "rating": 3,
-   "score": 7.2,
+   "score": 7.3,
    "vids": [
     {
      "id": "yYOmHSv4Oog",
@@ -3650,7 +3650,7 @@
    "story": "Arsenal visit Tottenham Hotspur Stadium. This is the North London derby. Table: Tottenham Hotspur are 8th on 19 points and Arsenal are 1st on 30. Head-to-head: Last 5 meetings, Tottenham Hotspur won 1, Arsenal won 4. Most recent, February 2026: Arsenal won.",
    "num": 10,
    "rating": 4,
-   "score": 8.6,
+   "score": 8.7,
    "vids": [
     {
      "id": "duFn_kbPavM",
@@ -5100,7 +5100,7 @@
     }
    ],
    "rating": 1,
-   "score": 3.6,
+   "score": 3.5,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -5150,7 +5150,7 @@
     }
    ],
    "rating": 1,
-   "score": 2.5,
+   "score": 2.4,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -5199,8 +5199,8 @@
      "pub": "2026-12-26T22:00:16Z"
     }
    ],
-   "rating": 2,
-   "score": 4.0,
+   "rating": 1,
+   "score": 3.9,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -5250,7 +5250,7 @@
     }
    ],
    "rating": 1,
-   "score": 3.0,
+   "score": 2.9,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -5294,7 +5294,7 @@
     }
    ],
    "rating": 1,
-   "score": 3.4,
+   "score": 3.3,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -5444,7 +5444,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.4,
+   "score": 4.3,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -5694,7 +5694,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.1,
+   "score": 5.0,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -5748,7 +5748,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.5,
+   "score": 6.4,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -5842,7 +5842,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.4,
+   "score": 6.5,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -5892,7 +5892,7 @@
     }
    ],
    "rating": 1,
-   "score": 2.8,
+   "score": 2.7,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -5936,7 +5936,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.4,
+   "score": 7.5,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -6037,7 +6037,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.3,
+   "score": 4.1,
    "ext": [
     {
      "src": "BBC iPlayer",
@@ -6168,7 +6168,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.7
+   "score": 4.6
   },
   {
    "id": "epl-2027-01-02-brentford",
@@ -6208,7 +6208,7 @@
     "Sky Sports - Austria"
    ],
    "rating": 4,
-   "score": 8.0
+   "score": 8.1
   },
   {
    "id": "epl-2027-01-02-liverpool",
@@ -6248,7 +6248,7 @@
     "Sky Sports - Austria"
    ],
    "rating": 3,
-   "score": 7.0
+   "score": 7.1
   },
   {
    "id": "epl-2027-01-02-nottingham-forest",
@@ -6338,7 +6338,7 @@
    "home": "AFC Bournemouth",
    "away": "Aston Villa",
    "comp": "Premier League",
-   "state": "pre",
+   "state": "done",
    "vid": "",
    "season": "2026-27",
    "week": 19,
@@ -6348,7 +6348,8 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 44
+   "rating": 2,
+   "score": 4.9
   },
   {
    "id": "epl-2027-01-03-chelsea",
@@ -6369,7 +6370,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 71
+   "hype": 63
   },
   {
    "id": "epl-2027-01-03-manchester-city",
@@ -6450,7 +6451,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 36
+   "hype": 35
   },
   {
    "id": "epl-2027-01-05-nottingham-forest",
@@ -6470,7 +6471,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 12
+   "hype": 11
   },
   {
    "id": "epl-2027-01-05-sunderland",
@@ -6530,7 +6531,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 12
+   "hype": 11
   },
   {
    "id": "epl-2027-01-06-ipswich-town",
@@ -6655,7 +6656,7 @@
    "num": 3,
    "story": "Osasuna visit Reale Arena.",
    "vids": [],
-   "hype": 61
+   "hype": 60
   },
   {
    "id": "laliga-2027-01-02-espanyol",
@@ -6673,7 +6674,7 @@
    "story": "Barcelona visit RCDE Stadium.",
    "vids": [],
    "big": 1,
-   "hype": 92
+   "hype": 93
   },
   {
    "id": "laliga-2027-01-03-villarreal",
@@ -6741,7 +6742,7 @@
    "num": 8,
    "story": "Athletic Club visit El Sardineros.",
    "vids": [],
-   "hype": 46
+   "hype": 47
   },
   {
    "id": "laliga-2027-01-03-celta-vigo",
@@ -6792,7 +6793,7 @@
    "num": 2,
    "story": "Racing Santander visit Riyadh Air Metropolitano.",
    "vids": [],
-   "hype": 59
+   "hype": 60
   },
   {
    "id": "laliga-2027-01-09-deportivo",
@@ -8001,7 +8002,7 @@
    "tv": [
     "TNT Sports"
    ],
-   "hype": 30
+   "hype": 31
   },
   {
    "id": "epl-2027-01-16-chelsea",
@@ -8069,7 +8070,7 @@
    "num": 5,
    "story": "Nottingham Forest visit Etihad Stadium.",
    "vids": [],
-   "hype": 43
+   "hype": 44
   },
   {
    "id": "epl-2027-01-16-newcastle-united",
@@ -8086,7 +8087,7 @@
    "num": 6,
    "story": "Fulham visit St. James' Park.",
    "vids": [],
-   "hype": 16
+   "hype": 17
   },
   {
    "id": "epl-2027-01-16-aston-villa",
@@ -8106,7 +8107,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 62
+   "hype": 61
   },
   {
    "id": "epl-2027-01-17-afc-bournemouth",
@@ -8146,7 +8147,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 36
+   "hype": 35
   },
   {
    "id": "epl-2027-01-18-brentford",
@@ -8241,7 +8242,7 @@
    "tv": [
     "TNT Sports"
    ],
-   "hype": 88
+   "hype": 89
   },
   {
    "id": "epl-2027-01-24-crystal-palace",
@@ -8261,7 +8262,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 35
+   "hype": 36
   },
   {
    "id": "epl-2027-01-24-everton",
@@ -8399,7 +8400,7 @@
    "num": 2,
    "story": "Ipswich Town visit Villa Park.",
    "vids": [],
-   "hype": 40
+   "hype": 39
   },
   {
    "id": "epl-2027-01-30-newcastle-united",
@@ -8416,7 +8417,7 @@
    "num": 3,
    "story": "Brighton & Hove Albion visit St. James' Park.",
    "vids": [],
-   "hype": 48
+   "hype": 49
   },
   {
    "id": "epl-2027-01-30-chelsea",
@@ -8456,7 +8457,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 8
+   "hype": 7
   },
   {
    "id": "epl-2027-01-31-coventry-city",
@@ -8516,7 +8517,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 13
+   "hype": 12
   },
   {
    "id": "epl-2027-01-31-manchester-city",
@@ -8537,7 +8538,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 82
+   "hype": 83
   },
   {
    "id": "epl-2027-02-01-brentford",
@@ -8557,7 +8558,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 56
+   "hype": 55
   },
   {
    "id": "epl-2027-02-06-brighton-hove-albion",
@@ -8629,7 +8630,7 @@
    "story": "Chelsea visit Old Trafford.",
    "vids": [],
    "big": 1,
-   "hype": 77,
+   "hype": 76,
    "tv": [
     "Sky Sports"
    ]
@@ -8666,7 +8667,7 @@
    "num": 10,
    "story": "Aston Villa visit Stadium of Light.",
    "vids": [],
-   "hype": 29
+   "hype": 27
   },
   {
    "id": "epl-2027-02-10-coventry-city",
@@ -8683,7 +8684,7 @@
    "num": 2,
    "story": "Liverpool visit Coventry Building Society Arena.",
    "vids": [],
-   "hype": 47,
+   "hype": 48,
    "tv": [
     "TNT Sports"
    ]
@@ -8743,7 +8744,7 @@
    "num": 9,
    "story": "Chelsea visit St. James' Park.",
    "vids": [],
-   "hype": 69,
+   "hype": 61,
    "tv": [
     "TNT Sports"
    ]
@@ -8784,7 +8785,7 @@
    "story": "Real Sociedad visit Mendizorrotza.",
    "vids": [],
    "big": 1,
-   "hype": 75
+   "hype": 76
   },
   {
    "id": "laliga-2027-01-10-espanyol",
@@ -8835,8 +8836,7 @@
    "num": 9,
    "story": "Barcelona visit El Sadar.",
    "vids": [],
-   "hype": 72,
-   "big": 1
+   "hype": 69
   },
   {
    "id": "laliga-2027-01-11-sevilla",
@@ -8870,7 +8870,7 @@
    "num": 2,
    "story": "Elche visit Spotify Camp Nou.",
    "vids": [],
-   "hype": 65,
+   "hype": 66,
    "big": 1
   },
   {
@@ -8956,7 +8956,7 @@
    "num": 2,
    "story": "Levante visit San Mamés.",
    "vids": [],
-   "hype": 32
+   "hype": 33
   },
   {
    "id": "laliga-2027-01-24-deportivo",
@@ -9024,7 +9024,7 @@
    "num": 6,
    "story": "Osasuna visit Estadio Coliseum.",
    "vids": [],
-   "hype": 19
+   "hype": 16
   },
   {
    "id": "laliga-2027-01-24-racing-santander",
@@ -9076,7 +9076,7 @@
    "num": 9,
    "story": "Málaga visit Reale Arena.",
    "vids": [],
-   "hype": 41
+   "hype": 43
   },
   {
    "id": "laliga-2027-01-24-valencia",
@@ -9161,7 +9161,7 @@
    "num": 4,
    "story": "Real Sociedad visit Estadi Ciutat de València.",
    "vids": [],
-   "hype": 35
+   "hype": 36
   },
   {
    "id": "laliga-2027-01-31-malaga",
@@ -9195,7 +9195,7 @@
    "num": 6,
    "story": "Deportivo visit El Sadar.",
    "vids": [],
-   "hype": 31
+   "hype": 28
   },
   {
    "id": "laliga-2027-01-31-rayo-vallecano",
@@ -9212,7 +9212,6 @@
    "num": 7,
    "story": "Real Madrid visit Estadio de Vallecas.",
    "vids": [],
-   "big": 1,
    "hype": 83
   },
   {
@@ -9264,7 +9263,7 @@
    "num": 10,
    "story": "Racing Santander visit Estadio de la Cerámica.",
    "vids": [],
-   "hype": 40
+   "hype": 41
   },
   {
    "id": "laliga-2027-02-07-alaves",
@@ -16357,7 +16356,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 24
+   "hype": 25
   },
   {
    "id": "epl-2027-02-07-everton",
@@ -16377,7 +16376,7 @@
    "tv": [
     "Sky Sports"
    ],
-   "hype": 24
+   "hype": 31
   },
   {
    "id": "epl-2027-02-07-fulham",
@@ -16519,7 +16518,7 @@
    "tv": [
     "TNT Sports"
    ],
-   "hype": 45
+   "hype": 46
   },
   {
    "id": "epl-2027-02-20-arsenal",
@@ -16539,7 +16538,7 @@
    "tv": [
     "TNT Sports"
    ],
-   "hype": 33
+   "hype": 34
   },
   {
    "id": "epl-2027-02-20-afc-bournemouth",
@@ -16590,7 +16589,7 @@
    "num": 4,
    "story": "Ipswich Town visit Stamford Bridge.",
    "vids": [],
-   "hype": 47
+   "hype": 48
   },
   {
    "id": "epl-2027-02-20-leeds-united",
@@ -16702,7 +16701,7 @@
    "num": 11,
    "story": "Málaga visit Mestalla Stadium.",
    "vids": [],
-   "hype": 17
+   "hype": 18
   },
   {
    "id": "laliga-2027-02-21-alaves",
@@ -16753,7 +16752,7 @@
    "num": 3,
    "story": "Elche visit Riyadh Air Metropolitano.",
    "vids": [],
-   "hype": 41
+   "hype": 42
   },
   {
    "id": "laliga-2027-02-21-barcelona",
@@ -16787,7 +16786,7 @@
    "num": 5,
    "story": "Real Sociedad visit Riazor.",
    "vids": [],
-   "hype": 40
+   "hype": 41
   },
   {
    "id": "laliga-2027-02-21-espanyol",
@@ -16804,7 +16803,7 @@
    "num": 6,
    "story": "Osasuna visit RCDE Stadium.",
    "vids": [],
-   "hype": 12
+   "hype": 9
   },
   {
    "id": "laliga-2027-02-21-malaga",
@@ -17221,7 +17220,7 @@
    "num": 10,
    "story": "Tottenham Hotspur visit American Express Stadium.",
    "vids": [],
-   "hype": 37
+   "hype": 38
   },
   {
    "id": "nba-2026-12-27-houston-rockets",
@@ -17994,7 +17993,7 @@
    "num": 1,
    "story": "Leeds United visit Craven Cottage.",
    "vids": [],
-   "hype": 18,
+   "hype": 17,
    "tv": [
     "Sky Sports"
    ]
@@ -18329,7 +18328,7 @@
    "num": 7,
    "story": "Brentford visit St. James' Park.",
    "vids": [],
-   "hype": 42
+   "hype": 43
   },
   {
    "id": "epl-2027-02-27-tottenham-hotspur",
@@ -18507,7 +18506,7 @@
    "num": 11,
    "story": "Espanyol visit Estadi Ciutat de València.",
    "vids": [],
-   "hype": 9
+   "hype": 10
   },
   {
    "id": "laliga-2027-01-16-villarreal",
@@ -18541,7 +18540,8 @@
    "num": 12,
    "story": "Real Sociedad visit Riyadh Air Metropolitano.",
    "vids": [],
-   "hype": 71
+   "hype": 72,
+   "big": 1
   },
   {
    "id": "laliga-2027-01-16-real-betis",
@@ -18592,7 +18592,7 @@
    "num": 9,
    "story": "Osasuna visit El Sardineros.",
    "vids": [],
-   "hype": 41
+   "hype": 39
   },
   {
    "id": "epl-2027-02-28-aston-villa",
@@ -18753,7 +18753,7 @@
    "num": 7,
    "story": "Rayo Vallecano visit El Sardineros.",
    "vids": [],
-   "hype": 42
+   "hype": 43
   },
   {
    "id": "laliga-2027-02-28-real-betis",
@@ -18804,7 +18804,7 @@
    "num": 10,
    "story": "Elche visit Reale Arena.",
    "vids": [],
-   "hype": 30
+   "hype": 31
   },
   {
    "id": "nba-2027-01-02-charlotte-hornets",
@@ -19931,7 +19931,7 @@
    "num": 1,
    "story": "Tottenham Hotspur visit Vitality Stadium.",
    "vids": [],
-   "hype": 21
+   "hype": 22
   },
   {
    "id": "epl-2027-03-03-arsenal",
@@ -19965,7 +19965,7 @@
    "num": 3,
    "story": "Ipswich Town visit Gtech Community Stadium.",
    "vids": [],
-   "hype": 38
+   "hype": 37
   },
   {
    "id": "epl-2027-03-03-brighton-hove-albion",
@@ -19999,7 +19999,7 @@
    "num": 5,
    "story": "Coventry City visit Stamford Bridge.",
    "vids": [],
-   "hype": 48
+   "hype": 47
   },
   {
    "id": "epl-2027-03-03-leeds-united",
@@ -20033,7 +20033,7 @@
    "num": 7,
    "story": "Aston Villa visit Anfield.",
    "vids": [],
-   "hype": 67,
+   "hype": 65,
    "big": 1
   },
   {
@@ -21621,7 +21621,7 @@
   "epl:21": [
    "⚽ Matchweek 21 starts Saturday 16 January.",
    "🔥 Brentford (6th) v Brighton & Hove Albion (2nd), Monday 8pm.",
-   "⭐ Also: Aston Villa (8th) v Manchester United (15th), Saturday 5:30pm.",
+   "⭐ Also: Liverpool (3rd) v Crystal Palace (18th), Saturday 3pm.",
    "📺 Highlights land after full time."
   ],
   "ucl:7": [
@@ -21779,7 +21779,7 @@
    ],
    "stakes": [
     "Chelsea, 7th: chasing the European places.",
-    "Newcastle United, 10th: in mid-table."
+    "Newcastle United, 11th: in mid-table."
    ],
    "rv": "",
    "fx": [
@@ -21798,7 +21798,7 @@
     },
     "a": {
      "n": "Newcastle United",
-     "pos": 10,
+     "pos": 11,
      "gp": 18,
      "gf": 1.6,
      "ga": 1.4,
@@ -22847,120 +22847,6 @@
     "m": []
    }
   },
-  "laliga-2027-01-10-osasuna": {
-   "why": [
-    "Marked as a big game by the numbers, before kick-off."
-   ],
-   "stakes": [
-    "Osasuna, 14th: in mid-table.",
-    "Barcelona, 1st: top of the table."
-   ],
-   "rv": "",
-   "fx": [
-    "Barcelona have the best attack in the league.",
-    "Barcelona have a top-three defence."
-   ],
-   "st": {
-    "h": {
-     "n": "Osasuna",
-     "pos": 14,
-     "gp": 17,
-     "gf": 1.0,
-     "ga": 1.9,
-     "ar": 15,
-     "dr": 16,
-     "vr": "4-3-2"
-    },
-    "a": {
-     "n": "Barcelona",
-     "pos": 1,
-     "gp": 18,
-     "gf": 3.9,
-     "ga": 1.0,
-     "ar": 1,
-     "dr": 2,
-     "vr": "8-0-0"
-    },
-    "n": 20
-   },
-   "fm": {
-    "h": [
-     {
-      "r": "L",
-      "o": "Villarreal",
-      "s": "1-3",
-      "v": "H",
-      "d": "2026-12-19"
-     },
-     {
-      "r": "L",
-      "o": "Real Madrid",
-      "s": "0-5",
-      "v": "A",
-      "d": "2026-12-13"
-     },
-     {
-      "r": "W",
-      "o": "Elche",
-      "s": "2-0",
-      "v": "H",
-      "d": "2026-12-06"
-     },
-     {
-      "r": "D",
-      "o": "Valencia",
-      "s": "1-1",
-      "v": "A",
-      "d": "2026-11-29"
-     },
-     {
-      "r": "W",
-      "o": "Málaga",
-      "s": "1-0",
-      "v": "H",
-      "d": "2026-11-22"
-     }
-    ],
-    "a": [
-     {
-      "r": "W",
-      "o": "Real Sociedad",
-      "s": "3-0",
-      "v": "H",
-      "d": "2026-12-19"
-     },
-     {
-      "r": "W",
-      "o": "Málaga",
-      "s": "6-0",
-      "v": "A",
-      "d": "2026-12-12"
-     },
-     {
-      "r": "W",
-      "o": "Celta Vigo",
-      "s": "4-1",
-      "v": "H",
-      "d": "2026-12-05"
-     },
-     {
-      "r": "W",
-      "o": "Atlético Madrid",
-      "s": "2-1",
-      "v": "H",
-      "d": "2026-12-02"
-     },
-     {
-      "r": "W",
-      "o": "Deportivo",
-      "s": "5-1",
-      "v": "A",
-      "d": "2026-11-29"
-     }
-    ],
-    "m": []
-   }
-  },
   "laliga-2027-01-17-barcelona": {
    "why": [
     "Marked as a big game by the numbers, before kick-off."
@@ -23202,129 +23088,6 @@
       "s": "0-1",
       "v": "A",
       "d": "2026-09-04"
-     }
-    ]
-   }
-  },
-  "laliga-2027-01-31-rayo-vallecano": {
-   "why": [
-    "It is a Madrid derby.",
-    "One of the most anticipated games of the matchday."
-   ],
-   "stakes": [
-    "Rayo Vallecano, 11th: in mid-table.",
-    "Real Madrid, 2nd: in the title race."
-   ],
-   "rv": "a Madrid derby",
-   "fx": [
-    "Real Madrid have a top-three attack.",
-    "Real Madrid have the tightest defence in the league."
-   ],
-   "st": {
-    "h": {
-     "n": "Rayo Vallecano",
-     "pos": 11,
-     "gp": 18,
-     "gf": 1.2,
-     "ga": 1.9,
-     "ar": 11,
-     "dr": 17,
-     "vr": "5-1-4"
-    },
-    "a": {
-     "n": "Real Madrid",
-     "pos": 2,
-     "gp": 18,
-     "gf": 2.6,
-     "ga": 0.8,
-     "ar": 2,
-     "dr": 1,
-     "vr": "7-1-2"
-    },
-    "n": 20
-   },
-   "fm": {
-    "h": [
-     {
-      "r": "L",
-      "o": "Atlético Madrid",
-      "s": "1-2",
-      "v": "H",
-      "d": "2027-01-02"
-     },
-     {
-      "r": "W",
-      "o": "Málaga",
-      "s": "3-2",
-      "v": "H",
-      "d": "2026-12-20"
-     },
-     {
-      "r": "L",
-      "o": "Villarreal",
-      "s": "0-2",
-      "v": "A",
-      "d": "2026-12-12"
-     },
-     {
-      "r": "L",
-      "o": "Athletic Club",
-      "s": "0-5",
-      "v": "H",
-      "d": "2026-12-09"
-     },
-     {
-      "r": "W",
-      "o": "Levante",
-      "s": "2-1",
-      "v": "H",
-      "d": "2026-12-05"
-     }
-    ],
-    "a": [
-     {
-      "r": "W",
-      "o": "Deportivo",
-      "s": "3-0",
-      "v": "A",
-      "d": "2026-12-20"
-     },
-     {
-      "r": "W",
-      "o": "Osasuna",
-      "s": "5-0",
-      "v": "H",
-      "d": "2026-12-13"
-     },
-     {
-      "r": "D",
-      "o": "Athletic Club",
-      "s": "1-1",
-      "v": "A",
-      "d": "2026-12-06"
-     },
-     {
-      "r": "W",
-      "o": "Real Sociedad",
-      "s": "4-0",
-      "v": "A",
-      "d": "2026-12-02"
-     },
-     {
-      "r": "L",
-      "o": "Alavés",
-      "s": "1-2",
-      "v": "H",
-      "d": "2026-11-28"
-     }
-    ],
-    "m": [
-     {
-      "r": "L",
-      "o": "Real Madrid",
-      "s": "1-4",
-      "v": "A",
-      "d": "2026-09-12"
      }
     ]
    }
@@ -24292,7 +24055,7 @@
    ],
    "stakes": [
     "Manchester City, 4th: on the edge of the Champions League places.",
-    "Newcastle United, 10th: in mid-table."
+    "Newcastle United, 11th: in mid-table."
    ],
    "rv": "",
    "fx": [],
@@ -24309,7 +24072,7 @@
     },
     "a": {
      "n": "Newcastle United",
-     "pos": 10,
+     "pos": 11,
      "gp": 18,
      "gf": 1.6,
      "ga": 1.4,
@@ -24535,6 +24298,127 @@
    "stakes": [],
    "rv": "",
    "fx": []
+  },
+  "laliga-2027-01-16-atletico-madrid": {
+   "why": [
+    "Marked as a big game by the numbers, before kick-off."
+   ],
+   "stakes": [
+    "Atlético Madrid, 3rd: in the title race.",
+    "Real Sociedad, 8th: chasing the European places."
+   ],
+   "rv": "",
+   "fx": [
+    "Atlético Madrid have a top-three attack."
+   ],
+   "st": {
+    "h": {
+     "n": "Atlético Madrid",
+     "pos": 3,
+     "gp": 19,
+     "gf": 2.2,
+     "ga": 1.2,
+     "ar": 3,
+     "dr": 5,
+     "vr": "4-2-2"
+    },
+    "a": {
+     "n": "Real Sociedad",
+     "pos": 8,
+     "gp": 18,
+     "gf": 1.6,
+     "ga": 2.1,
+     "ar": 9,
+     "dr": 18,
+     "vr": "3-0-6"
+    },
+    "n": 20
+   },
+   "fm": {
+    "h": [
+     {
+      "r": "W",
+      "o": "Rayo Vallecano",
+      "s": "2-1",
+      "v": "A",
+      "d": "2027-01-02"
+     },
+     {
+      "r": "W",
+      "o": "Celta Vigo",
+      "s": "2-0",
+      "v": "A",
+      "d": "2026-12-20"
+     },
+     {
+      "r": "D",
+      "o": "Valencia",
+      "s": "2-2",
+      "v": "H",
+      "d": "2026-12-13"
+     },
+     {
+      "r": "L",
+      "o": "Real Betis",
+      "s": "5-6",
+      "v": "H",
+      "d": "2026-12-06"
+     },
+     {
+      "r": "L",
+      "o": "Barcelona",
+      "s": "1-2",
+      "v": "A",
+      "d": "2026-12-02"
+     }
+    ],
+    "a": [
+     {
+      "r": "L",
+      "o": "Barcelona",
+      "s": "0-3",
+      "v": "A",
+      "d": "2026-12-19"
+     },
+     {
+      "r": "W",
+      "o": "Getafe",
+      "s": "2-0",
+      "v": "H",
+      "d": "2026-12-13"
+     },
+     {
+      "r": "L",
+      "o": "Villarreal",
+      "s": "1-3",
+      "v": "A",
+      "d": "2026-12-05"
+     },
+     {
+      "r": "L",
+      "o": "Real Madrid",
+      "s": "0-4",
+      "v": "H",
+      "d": "2026-12-02"
+     },
+     {
+      "r": "L",
+      "o": "Sevilla",
+      "s": "2-4",
+      "v": "H",
+      "d": "2026-11-29"
+     }
+    ],
+    "m": [
+     {
+      "r": "W",
+      "o": "Real Sociedad",
+      "s": "3-0",
+      "v": "A",
+      "d": "2026-09-13"
+     }
+    ]
+   }
   },
   "epl-2027-02-28-manchester-united": {
    "why": [
@@ -26214,12 +26098,12 @@
     "a": {
      "n": "Aston Villa",
      "pos": 8,
-     "gp": 18,
+     "gp": 19,
      "gf": 1.8,
-     "ga": 1.6,
+     "ga": 1.5,
      "ar": 5,
      "dr": 14,
-     "vr": "4-3-1"
+     "vr": "4-4-1"
     },
     "n": 20
    },
@@ -26263,6 +26147,13 @@
     ],
     "a": [
      {
+      "r": "D",
+      "o": "AFC Bournemouth",
+      "s": "1-1",
+      "v": "A",
+      "d": "2027-01-02"
+     },
+     {
       "r": "L",
       "o": "Liverpool",
       "s": "2-5",
@@ -26289,13 +26180,6 @@
       "s": "6-0",
       "v": "A",
       "d": "2026-12-13"
-     },
-     {
-      "r": "D",
-      "o": "Crystal Palace",
-      "s": "3-3",
-      "v": "H",
-      "d": "2026-12-05"
      }
     ],
     "m": [
