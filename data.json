@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T15:22:50Z",
+ "updated": "2027-01-02T15:31:15Z",
  "sports": [
   {
    "key": "laliga",
@@ -6105,7 +6105,7 @@
    "away": "Manchester United",
    "comp": "Premier League",
    "state": "done",
-   "vid": "",
+   "vid": "jyICI5NvROk",
    "season": "2026-27",
    "week": 19,
    "num": 2,
@@ -6493,12 +6493,22 @@
    "away": "Atlético Madrid",
    "comp": "La Liga",
    "state": "done",
-   "vid": "",
+   "vid": "9-UuFBKR_0Q",
    "season": "2026-27",
    "week": 18,
    "num": 1,
    "story": "Atlético Madrid visit Estadio de Vallecas.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "9-UuFBKR_0Q",
+     "src": "Premier Sports",
+     "len": 287,
+     "pub": "2027-01-02T15:26:13Z",
+     "no": [
+      "US"
+     ]
+    }
+   ],
    "big": 1,
    "rating": 3,
    "score": 7.9
