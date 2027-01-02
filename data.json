@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T19:54:26Z",
+ "updated": "2027-01-02T20:01:58Z",
  "sports": [
   {
    "key": "laliga",
@@ -6131,7 +6131,14 @@
     }
    ],
    "rating": 4,
-   "score": 8.4
+   "score": 8.4,
+   "ext": [
+    {
+     "src": "BBC iPlayer",
+     "url": "https://www.bbc.co.uk/iplayer/episode/m0036qz6",
+     "len": 600
+    }
+   ]
   },
   {
    "id": "epl-2027-01-02-arsenal",
@@ -6168,7 +6175,14 @@
     }
    ],
    "rating": 2,
-   "score": 4.6
+   "score": 4.6,
+   "ext": [
+    {
+     "src": "BBC iPlayer",
+     "url": "https://www.bbc.co.uk/iplayer/episode/m0036r01",
+     "len": 480
+    }
+   ]
   },
   {
    "id": "epl-2027-01-02-brentford",
@@ -6208,7 +6222,14 @@
     "Sky Sports - Austria"
    ],
    "rating": 4,
-   "score": 8.1
+   "score": 8.1,
+   "ext": [
+    {
+     "src": "BBC iPlayer",
+     "url": "https://www.bbc.co.uk/iplayer/episode/m0036r04",
+     "len": 660
+    }
+   ]
   },
   {
    "id": "epl-2027-01-02-liverpool",
@@ -6248,7 +6269,14 @@
     "Sky Sports - Austria"
    ],
    "rating": 3,
-   "score": 7.1
+   "score": 7.1,
+   "ext": [
+    {
+     "src": "BBC iPlayer",
+     "url": "https://www.bbc.co.uk/iplayer/episode/m0036r0h",
+     "len": 480
+    }
+   ]
   },
   {
    "id": "epl-2027-01-02-nottingham-forest",
@@ -6288,7 +6316,14 @@
     "Sky Sports - Austria"
    ],
    "rating": 1,
-   "score": 2.3
+   "score": 2.3,
+   "ext": [
+    {
+     "src": "BBC iPlayer",
+     "url": "https://www.bbc.co.uk/iplayer/episode/m0036r1k",
+     "len": 480
+    }
+   ]
   },
   {
    "id": "epl-2027-01-02-sunderland",
@@ -6328,7 +6363,14 @@
     "Sky Sports - Austria"
    ],
    "rating": 1,
-   "score": 2.0
+   "score": 2.0,
+   "ext": [
+    {
+     "src": "BBC iPlayer",
+     "url": "https://www.bbc.co.uk/iplayer/episode/m0036r1n",
+     "len": 360
+    }
+   ]
   },
   {
    "id": "epl-2027-01-02-afc-bournemouth",
@@ -6339,12 +6381,22 @@
    "away": "Aston Villa",
    "comp": "Premier League",
    "state": "done",
-   "vid": "",
+   "vid": "oVfsixrOhJs",
    "season": "2026-27",
    "week": 19,
    "num": 8,
    "story": "Aston Villa visit Vitality Stadium.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "oVfsixrOhJs",
+     "src": "Sky Sports Premier League",
+     "len": 200,
+     "pub": "2027-01-02T19:59:25Z",
+     "no": [
+      "US"
+     ]
+    }
+   ],
    "tv": [
     "Sky Sports"
    ],
