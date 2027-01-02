@@ -926,7 +926,7 @@
    "season": "2026-27",
    "rating": 1,
    "story": "Cleveland visit Kia Center for an Eastern Conference game. Records before tip-off: Orlando 13-11 and Cleveland 10-16. Head-to-head: Season series Magic lead 1-0 before tip-off; Magic won the last meeting in December 2026.",
-   "score": 3.1,
+   "score": 3.2,
    "vid": "E2QwU8UG-gs",
    "vids": [
     {
@@ -950,7 +950,7 @@
    "season": "2026-27",
    "rating": 2,
    "story": "The Spurs, the league's best team, visit Scotiabank Arena. Records before tip-off: Toronto 10-15 and San Antonio 22-5. Head-to-head: Season series Spurs lead 1-0 before tip-off; Spurs won the last meeting in December 2026.",
-   "score": 4.6,
+   "score": 4.7,
    "vids": [
     {
      "id": "JTYdvfEue0s",
@@ -982,7 +982,7 @@
    ],
    "vid": "Xij3gvPkkjE",
    "rating": 1,
-   "score": 3.6
+   "score": 3.7
   },
   {
    "sport": "nba",
@@ -1166,7 +1166,7 @@
    ],
    "vid": "1EvZTtmrXlQ",
    "rating": 2,
-   "score": 4.8
+   "score": 4.9
   },
   {
    "sport": "nba",
@@ -1212,7 +1212,7 @@
    ],
    "vid": "OhnmYXMV0vE",
    "rating": 2,
-   "score": 5.5
+   "score": 5.6
   },
   {
    "sport": "nba",
@@ -1281,7 +1281,7 @@
    ],
    "vid": "2uUbxGT-ZDE",
    "rating": 2,
-   "score": 4.0
+   "score": 4.1
   },
   {
    "sport": "nba",
@@ -3798,7 +3798,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.4,
+   "score": 8.5,
    "ko": "2026-12-06T00:30:00Z"
   },
   {
@@ -4074,7 +4074,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.7,
+   "score": 7.6,
    "ko": "2026-12-08T01:00:00Z"
   },
   {
@@ -4212,7 +4212,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.7,
+   "score": 5.6,
    "ko": "2026-12-11T00:00:00Z"
   },
   {
@@ -4258,7 +4258,7 @@
     }
    ],
    "rating": 1,
-   "score": 3.2,
+   "score": 3.1,
    "ko": "2026-12-11T00:30:00Z"
   },
   {
@@ -4281,7 +4281,7 @@
     }
    ],
    "rating": 1,
-   "score": 3.1,
+   "score": 3.2,
    "ko": "2026-12-11T01:00:00Z"
   },
   {
@@ -4304,7 +4304,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.5,
+   "score": 4.6,
    "ko": "2026-12-11T01:00:00Z"
   },
   {
@@ -4373,7 +4373,7 @@
     }
    ],
    "rating": 4,
-   "score": 8.5,
+   "score": 8.4,
    "ko": "2026-12-11T03:00:00Z"
   },
   {
@@ -4756,8 +4756,8 @@
      "pub": "2026-12-14T05:33:09Z"
     }
    ],
-   "rating": 1,
-   "score": 3.9,
+   "rating": 2,
+   "score": 4.0,
    "ko": "2026-12-14T02:00:00Z"
   },
   {
@@ -4849,7 +4849,7 @@
     }
    ],
    "rating": 1,
-   "score": 3.2,
+   "score": 3.0,
    "ko": "2026-12-15T00:30:00Z"
   },
   {
@@ -4941,7 +4941,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.3,
+   "score": 7.4,
    "ko": "2026-12-15T01:30:00Z"
   },
   {
@@ -5010,7 +5010,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.4,
+   "score": 7.3,
    "ko": "2026-12-15T03:00:00Z"
   },
   {
@@ -10161,7 +10161,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.4
+   "score": 6.5
   },
   {
    "id": "nba-2026-12-20-cleveland-cavaliers",
@@ -10230,7 +10230,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.3
+   "score": 5.4
   },
   {
    "id": "nba-2026-12-20-new-orleans-pelicans",
@@ -10253,7 +10253,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.3
+   "score": 4.4
   },
   {
    "id": "nba-2026-12-20-boston-celtics",
@@ -10299,7 +10299,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.2
+   "score": 4.3
   },
   {
    "id": "nba-2026-12-20-la-clippers",
@@ -10483,7 +10483,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.1
+   "score": 4.2
   },
   {
    "id": "nba-2026-12-21-san-antonio-spurs",
@@ -10506,7 +10506,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.7
+   "score": 4.8
   },
   {
    "id": "nba-2026-12-21-los-angeles-lakers",
@@ -10961,7 +10961,7 @@
     }
    ],
    "rating": 1,
-   "score": 3.0
+   "score": 3.1
   },
   {
    "id": "nba-2026-12-23-washington-wizards",
@@ -11053,7 +11053,7 @@
     }
    ],
    "rating": 1,
-   "score": 3.7
+   "score": 3.6
   },
   {
    "id": "nba-2026-12-23-new-york-knicks",
@@ -11145,7 +11145,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.5
+   "score": 6.4
   },
   {
    "id": "nba-2026-12-23-new-orleans-pelicans",
@@ -11168,7 +11168,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.4
+   "score": 5.5
   },
   {
    "id": "nba-2026-12-23-phoenix-suns",
@@ -16838,7 +16838,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.6
+   "score": 7.7
   },
   {
    "id": "nba-2026-12-25-minnesota-timberwolves",
@@ -17641,7 +17641,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.4
+   "score": 5.3
   },
   {
    "id": "nba-2026-12-29-sacramento-kings",
@@ -17749,7 +17749,7 @@
     }
    ],
    "rating": 1,
-   "score": 3.8
+   "score": 3.9
   },
   {
    "id": "nba-2026-12-30-chicago-bulls",
@@ -17946,7 +17946,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.4
+   "score": 4.3
   },
   {
    "id": "nba-2026-12-31-indiana-pacers",
@@ -18088,7 +18088,7 @@
    ],
    "big": 1,
    "rating": 2,
-   "score": 5.6
+   "score": 5.7
   },
   {
    "id": "epl-2027-02-27-hull-city",
@@ -18223,13 +18223,14 @@
    "home": "Washington Wizards",
    "away": "San Antonio Spurs",
    "comp": "NBA",
-   "state": "pre",
+   "state": "done",
    "vid": "",
    "season": "2026-27",
-   "story": "San Antonio Spurs visit Capital One Arena.",
+   "story": "San Antonio Spurs visit Washington Wizards. Records before tip-off: Washington Wizards 12-22 and San Antonio Spurs 30-7. Head-to-head: First meeting of the season.",
    "vids": [],
-   "hype": 31,
-   "big": 1
+   "big": 1,
+   "rating": 1,
+   "score": 3.8
   },
   {
    "id": "nba-2027-01-01-detroit-pistons",
@@ -19576,7 +19577,7 @@
    "season": "2026-27",
    "story": "Chicago Bulls visit Chase Center.",
    "vids": [],
-   "hype": 37
+   "hype": 36
   },
   {
    "id": "nba-2027-01-09-portland-trail-blazers",
@@ -24120,119 +24121,6 @@
    "rv": "",
    "fx": []
   },
-  "nba-2027-01-01-washington-wizards": {
-   "why": [
-    "Marked as a big game by the numbers, before kick-off."
-   ],
-   "stakes": [
-    "San Antonio Spurs, 1st seed: in a top-six playoff spot.",
-    "Washington Wizards, 14th seed: outside the playoff picture."
-   ],
-   "rv": "",
-   "fx": [
-    "San Antonio Spurs have a top-three defence."
-   ],
-   "st": {
-    "h": {
-     "n": "Washington Wizards",
-     "pos": 14,
-     "gp": 34,
-     "gf": 108.9,
-     "ga": 115.2,
-     "ar": 26,
-     "dr": 22,
-     "vr": "7-9"
-    },
-    "a": {
-     "n": "San Antonio Spurs",
-     "pos": 1,
-     "gp": 36,
-     "gf": 115.6,
-     "ga": 104.6,
-     "ar": 6,
-     "dr": 2,
-     "vr": "17-3"
-    },
-    "n": 30
-   },
-   "fm": {
-    "h": [
-     {
-      "r": "L",
-      "o": "Toronto Raptors",
-      "s": "100-113",
-      "v": "A",
-      "d": "2026-12-31"
-     },
-     {
-      "r": "L",
-      "o": "Cleveland Cavaliers",
-      "s": "104-123",
-      "v": "A",
-      "d": "2026-12-27"
-     },
-     {
-      "r": "W",
-      "o": "Portland Trail Blazers",
-      "s": "123-113",
-      "v": "H",
-      "d": "2026-12-26"
-     },
-     {
-      "r": "L",
-      "o": "Cleveland Cavaliers",
-      "s": "112-125",
-      "v": "H",
-      "d": "2026-12-24"
-     },
-     {
-      "r": "W",
-      "o": "Toronto Raptors",
-      "s": "109-102",
-      "v": "H",
-      "d": "2026-12-23"
-     }
-    ],
-    "a": [
-     {
-      "r": "W",
-      "o": "Charlotte Hornets",
-      "s": "115-93",
-      "v": "A",
-      "d": "2026-12-31"
-     },
-     {
-      "r": "W",
-      "o": "Memphis Grizzlies",
-      "s": "123-104",
-      "v": "A",
-      "d": "2026-12-30"
-     },
-     {
-      "r": "W",
-      "o": "Atlanta Hawks",
-      "s": "132-96",
-      "v": "H",
-      "d": "2026-12-28"
-     },
-     {
-      "r": "W",
-      "o": "New York Knicks",
-      "s": "93-91",
-      "v": "A",
-      "d": "2026-12-25"
-     },
-     {
-      "r": "W",
-      "o": "Brooklyn Nets",
-      "s": "94-90",
-      "v": "A",
-      "d": "2026-12-24"
-     }
-    ],
-    "m": []
-   }
-  },
   "nba-2027-01-01-houston-rockets": {
    "why": [
     "One of the most anticipated games of the matchday."
@@ -24742,12 +24630,12 @@
     "a": {
      "n": "San Antonio Spurs",
      "pos": 1,
-     "gp": 36,
-     "gf": 115.6,
-     "ga": 104.6,
+     "gp": 37,
+     "gf": 115.7,
+     "ga": 104.5,
      "ar": 6,
      "dr": 2,
-     "vr": "17-3"
+     "vr": "18-3"
     },
     "n": 30
    },
@@ -24792,6 +24680,13 @@
     "a": [
      {
       "r": "W",
+      "o": "Washington Wizards",
+      "s": "120-101",
+      "v": "A",
+      "d": "2027-01-01"
+     },
+     {
+      "r": "W",
       "o": "Charlotte Hornets",
       "s": "115-93",
       "v": "A",
@@ -24817,13 +24712,6 @@
       "s": "93-91",
       "v": "A",
       "d": "2026-12-25"
-     },
-     {
-      "r": "W",
-      "o": "Brooklyn Nets",
-      "s": "94-90",
-      "v": "A",
-      "d": "2026-12-24"
      }
     ],
     "m": [
@@ -25107,7 +24995,7 @@
      "gp": 34,
      "gf": 108.8,
      "ga": 107.3,
-     "ar": 27,
+     "ar": 26,
      "dr": 3,
      "vr": "9-9"
     },
@@ -25696,12 +25584,12 @@
     "a": {
      "n": "San Antonio Spurs",
      "pos": 1,
-     "gp": 36,
-     "gf": 115.6,
-     "ga": 104.6,
+     "gp": 37,
+     "gf": 115.7,
+     "ga": 104.5,
      "ar": 6,
      "dr": 2,
-     "vr": "17-3"
+     "vr": "18-3"
     },
     "n": 30
    },
@@ -25746,6 +25634,13 @@
     "a": [
      {
       "r": "W",
+      "o": "Washington Wizards",
+      "s": "120-101",
+      "v": "A",
+      "d": "2027-01-01"
+     },
+     {
+      "r": "W",
       "o": "Charlotte Hornets",
       "s": "115-93",
       "v": "A",
@@ -25771,13 +25666,6 @@
       "s": "93-91",
       "v": "A",
       "d": "2026-12-25"
-     },
-     {
-      "r": "W",
-      "o": "Brooklyn Nets",
-      "s": "94-90",
-      "v": "A",
-      "d": "2026-12-24"
      }
     ],
     "m": [
