@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T15:16:05Z",
+ "updated": "2027-01-02T15:22:50Z",
  "sports": [
   {
    "key": "laliga",
@@ -6110,7 +6110,17 @@
    "week": 19,
    "num": 2,
    "story": "Manchester United visit American Express Stadium.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "jyICI5NvROk",
+     "src": "NBC Sports",
+     "len": 709,
+     "pub": "2027-01-02T15:20:45Z",
+     "no": [
+      "GB"
+     ]
+    }
+   ],
    "rating": 4,
    "score": 8.2
   },
