@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T03:50:29Z",
+ "updated": "2027-01-02T03:54:37Z",
  "sports": [
   {
    "key": "laliga",
@@ -881,7 +881,7 @@
    "season": "2026-27",
    "rating": 3,
    "story": "The Knicks visit Smoothie King Center. Records before tip-off: New Orleans 8-19 and New York 14-12. Head-to-head: First meeting of the season.",
-   "score": 7.6,
+   "score": 7.7,
    "vids": [
     {
      "id": "iPUSkpcsmYg",
@@ -982,7 +982,7 @@
    ],
    "vid": "Xij3gvPkkjE",
    "rating": 1,
-   "score": 3.7
+   "score": 3.6
   },
   {
    "sport": "nba",
@@ -1051,7 +1051,7 @@
    ],
    "vid": "7t5YwdWWtf8",
    "rating": 2,
-   "score": 5.6
+   "score": 5.5
   },
   {
    "sport": "nba",
@@ -4120,7 +4120,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.2,
+   "score": 6.1,
    "ko": "2026-12-09T02:30:00Z"
   },
   {
@@ -4304,7 +4304,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.6,
+   "score": 4.5,
    "ko": "2026-12-11T01:00:00Z"
   },
   {
@@ -4527,7 +4527,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.3,
+   "score": 6.2,
    "ko": "2026-12-13T01:00:00Z"
   },
   {
@@ -4665,7 +4665,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.1,
+   "score": 6.2,
    "ko": "2026-12-13T20:30:00Z"
   },
   {
@@ -4711,7 +4711,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.4,
+   "score": 6.3,
    "ko": "2026-12-13T23:00:00Z"
   },
   {
@@ -4825,8 +4825,8 @@
      "pub": "2026-12-15T02:28:03Z"
     }
    ],
-   "rating": 3,
-   "score": 6.0,
+   "rating": 2,
+   "score": 5.9,
    "ko": "2026-12-15T00:00:00Z"
   },
   {
@@ -10213,7 +10213,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.7
+   "score": 4.6
   },
   {
    "id": "nba-2026-12-20-atlanta-hawks",
@@ -10259,7 +10259,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.4
+   "score": 4.3
   },
   {
    "id": "nba-2026-12-20-boston-celtics",
@@ -10328,7 +10328,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.8
+   "score": 5.7
   },
   {
    "id": "nba-2026-12-21-charlotte-hornets",
@@ -10512,7 +10512,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.8
+   "score": 4.7
   },
   {
    "id": "nba-2026-12-21-los-angeles-lakers",
@@ -10581,7 +10581,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.1
+   "score": 6.0
   },
   {
    "id": "nba-2026-12-22-oklahoma-city-thunder",
@@ -11059,7 +11059,7 @@
     }
    ],
    "rating": 1,
-   "score": 3.6
+   "score": 3.7
   },
   {
    "id": "nba-2026-12-23-new-york-knicks",
@@ -11105,7 +11105,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.2
+   "score": 6.1
   },
   {
    "id": "nba-2026-12-23-memphis-grizzlies",
@@ -11151,7 +11151,7 @@
     }
    ],
    "rating": 3,
-   "score": 6.5
+   "score": 6.4
   },
   {
    "id": "nba-2026-12-23-new-orleans-pelicans",
@@ -11174,7 +11174,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.5
+   "score": 5.4
   },
   {
    "id": "nba-2026-12-23-phoenix-suns",
@@ -16844,7 +16844,7 @@
     }
    ],
    "rating": 3,
-   "score": 7.7
+   "score": 7.6
   },
   {
    "id": "nba-2026-12-25-minnesota-timberwolves",
@@ -16890,7 +16890,7 @@
     }
    ],
    "rating": 2,
-   "score": 5.9
+   "score": 5.8
   },
   {
    "id": "nba-2026-12-26-washington-wizards",
@@ -17732,7 +17732,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.9
+   "score": 4.8
   },
   {
    "id": "nba-2026-12-30-toronto-raptors",
@@ -17952,7 +17952,7 @@
     }
    ],
    "rating": 2,
-   "score": 4.3
+   "score": 4.4
   },
   {
    "id": "nba-2026-12-31-indiana-pacers",
@@ -18254,12 +18254,19 @@
    "away": "Orlando Magic",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "VC8iznSGhf0",
    "season": "2026-27",
    "story": "Orlando Magic visit Detroit Pistons. Records before tip-off: Detroit Pistons 20-13 and Orlando Magic 18-15. Head-to-head: Meeting number 3 this season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "VC8iznSGhf0",
+     "src": "Gametime Highlights",
+     "len": 578,
+     "pub": "2027-01-02T03:50:56Z"
+    }
+   ],
    "rating": 2,
-   "score": 5.7
+   "score": 5.6
   },
   {
    "id": "nba-2027-01-01-toronto-raptors",
@@ -18308,13 +18315,14 @@
    "home": "Houston Rockets",
    "away": "Dallas Mavericks",
    "comp": "NBA",
-   "state": "pre",
+   "state": "done",
    "vid": "",
    "season": "2026-27",
-   "story": "Dallas Mavericks visit Toyota Center (Houston).",
+   "story": "Dallas Mavericks visit Houston Rockets. Records before tip-off: Houston Rockets 22-11 and Dallas Mavericks 20-11. Head-to-head: Meeting number 3 this season.",
    "vids": [],
-   "hype": 77,
-   "big": 1
+   "big": 1,
+   "rating": 3,
+   "score": 6.5
   },
   {
    "id": "nba-2027-01-01-utah-jazz",
@@ -18329,7 +18337,8 @@
    "season": "2026-27",
    "story": "Boston Celtics visit Delta Center.",
    "vids": [],
-   "hype": 42
+   "hype": 42,
+   "big": 1
   },
   {
    "id": "laliga-2027-01-15-levante",
@@ -18737,7 +18746,7 @@
    "season": "2026-27",
    "story": "Los Angeles Lakers visit United Center.",
    "vids": [],
-   "hype": 50
+   "hype": 51
   },
   {
    "id": "nba-2027-01-02-oklahoma-city-thunder",
@@ -18812,7 +18821,7 @@
    "season": "2026-27",
    "story": "Detroit Pistons visit Ball Arena.",
    "vids": [],
-   "hype": 48
+   "hype": 49
   },
   {
    "id": "nba-2027-01-03-milwaukee-bucks",
@@ -18842,7 +18851,7 @@
    "season": "2026-27",
    "story": "Memphis Grizzlies visit Kia Center.",
    "vids": [],
-   "hype": 48
+   "hype": 49
   },
   {
    "id": "nba-2027-01-03-toronto-raptors",
@@ -19228,7 +19237,7 @@
    "season": "2026-27",
    "story": "New York Knicks visit Chase Center.",
    "vids": [],
-   "hype": 72,
+   "hype": 73,
    "big": 1
   },
   {
@@ -19334,7 +19343,7 @@
    "season": "2026-27",
    "story": "Portland Trail Blazers visit American Airlines Center.",
    "vids": [],
-   "hype": 48
+   "hype": 49
   },
   {
    "id": "nba-2027-01-07-milwaukee-bucks",
@@ -24315,38 +24324,38 @@
    "rv": "",
    "fx": []
   },
-  "nba-2027-01-01-houston-rockets": {
+  "nba-2027-01-01-utah-jazz": {
    "why": [
-    "One of the most anticipated games of the matchday."
+    "Marked as a big game by the numbers, before kick-off."
    ],
    "stakes": [
-    "Dallas Mavericks, 4th seed: in a top-six playoff spot.",
-    "Houston Rockets, 3rd seed: in a top-six playoff spot."
+    "Boston Celtics, 1st seed: in a top-six playoff spot.",
+    "Utah Jazz, 12th seed: outside the playoff picture."
    ],
    "rv": "",
    "fx": [
-    "Houston Rockets have the best attack in the league."
+    "Boston Celtics have the tightest defence in the league."
    ],
    "st": {
     "h": {
-     "n": "Houston Rockets",
-     "pos": 3,
-     "gp": 33,
-     "gf": 117.2,
-     "ga": 109.9,
-     "ar": 1,
-     "dr": 9,
-     "vr": "14-3"
+     "n": "Utah Jazz",
+     "pos": 12,
+     "gp": 34,
+     "gf": 111.7,
+     "ga": 117.3,
+     "ar": 19,
+     "dr": 25,
+     "vr": "3-14"
     },
     "a": {
-     "n": "Dallas Mavericks",
-     "pos": 4,
-     "gp": 31,
-     "gf": 114.5,
-     "ga": 111.4,
-     "ar": 11,
-     "dr": 13,
-     "vr": "8-6"
+     "n": "Boston Celtics",
+     "pos": 1,
+     "gp": 33,
+     "gf": 114.8,
+     "ga": 104.2,
+     "ar": 10,
+     "dr": 1,
+     "vr": "11-6"
     },
     "n": 30
    },
@@ -24354,36 +24363,36 @@
     "h": [
      {
       "r": "L",
-      "o": "Golden State Warriors",
-      "s": "105-106",
-      "v": "A",
+      "o": "New York Knicks",
+      "s": "111-115",
+      "v": "H",
       "d": "2026-12-31"
      },
      {
-      "r": "L",
-      "o": "Los Angeles Lakers",
-      "s": "113-131",
+      "r": "W",
+      "o": "Sacramento Kings",
+      "s": "122-117",
       "v": "A",
-      "d": "2026-12-30"
-     },
-     {
-      "r": "L",
-      "o": "Oklahoma City Thunder",
-      "s": "102-119",
-      "v": "H",
       "d": "2026-12-27"
      },
      {
+      "r": "L",
+      "o": "Indiana Pacers",
+      "s": "114-118",
+      "v": "H",
+      "d": "2026-12-26"
+     },
+     {
       "r": "W",
-      "o": "Philadelphia 76ers",
-      "s": "124-97",
+      "o": "New York Knicks",
+      "s": "127-114",
       "v": "A",
       "d": "2026-12-24"
      },
      {
       "r": "L",
-      "o": "Toronto Raptors",
-      "s": "106-108",
+      "o": "Cleveland Cavaliers",
+      "s": "115-119",
       "v": "A",
       "d": "2026-12-20"
      }
@@ -24391,54 +24400,47 @@
     "a": [
      {
       "r": "W",
-      "o": "Miami Heat",
-      "s": "115-99",
-      "v": "H",
-      "d": "2026-12-30"
-     },
-     {
-      "r": "W",
-      "o": "Phoenix Suns",
-      "s": "117-109",
-      "v": "H",
-      "d": "2026-12-27"
-     },
-     {
-      "r": "W",
-      "o": "Sacramento Kings",
-      "s": "117-111",
+      "o": "Chicago Bulls",
+      "s": "115-100",
       "v": "A",
+      "d": "2026-12-31"
+     },
+     {
+      "r": "W",
+      "o": "Cleveland Cavaliers",
+      "s": "134-120",
+      "v": "H",
+      "d": "2026-12-29"
+     },
+     {
+      "r": "W",
+      "o": "Miami Heat",
+      "s": "131-85",
+      "v": "H",
+      "d": "2026-12-25"
+     },
+     {
+      "r": "W",
+      "o": "Portland Trail Blazers",
+      "s": "107-104",
+      "v": "H",
       "d": "2026-12-24"
      },
      {
       "r": "W",
-      "o": "Golden State Warriors",
-      "s": "128-118",
-      "v": "A",
-      "d": "2026-12-23"
-     },
-     {
-      "r": "W",
-      "o": "Chicago Bulls",
-      "s": "128-107",
+      "o": "Detroit Pistons",
+      "s": "118-115",
       "v": "H",
-      "d": "2026-12-20"
+      "d": "2026-12-21"
      }
     ],
     "m": [
      {
-      "r": "W",
-      "o": "Dallas Mavericks",
-      "s": "128-110",
-      "v": "H",
-      "d": "2026-10-22"
-     },
-     {
       "r": "L",
-      "o": "Dallas Mavericks",
-      "s": "111-116",
+      "o": "Boston Celtics",
+      "s": "129-144",
       "v": "A",
-      "d": "2026-10-31"
+      "d": "2026-12-19"
      }
     ]
    }
@@ -24692,7 +24694,7 @@
     "One of the most anticipated games of the matchday."
    ],
    "stakes": [
-    "Dallas Mavericks, 4th seed: in a top-six playoff spot.",
+    "Dallas Mavericks, 3rd seed: in a top-six playoff spot.",
     "Atlanta Hawks, 4th seed: in a top-six playoff spot."
    ],
    "rv": "",
@@ -24710,13 +24712,13 @@
     },
     "a": {
      "n": "Dallas Mavericks",
-     "pos": 4,
-     "gp": 31,
-     "gf": 114.5,
-     "ga": 111.4,
+     "pos": 3,
+     "gp": 32,
+     "gf": 114.4,
+     "ga": 111.1,
      "ar": 11,
      "dr": 13,
-     "vr": "8-6"
+     "vr": "9-6"
     },
     "n": 30
    },
@@ -24761,6 +24763,13 @@
     "a": [
      {
       "r": "W",
+      "o": "Houston Rockets",
+      "s": "114-104",
+      "v": "A",
+      "d": "2027-01-02"
+     },
+     {
+      "r": "W",
       "o": "Miami Heat",
       "s": "115-99",
       "v": "H",
@@ -24786,13 +24795,6 @@
       "s": "128-118",
       "v": "A",
       "d": "2026-12-23"
-     },
-     {
-      "r": "W",
-      "o": "Chicago Bulls",
-      "s": "128-107",
-      "v": "H",
-      "d": "2026-12-20"
      }
     ],
     "m": []
@@ -25045,22 +25047,22 @@
    ],
    "stakes": [
     "Minnesota Timberwolves, 5th seed: in a top-six playoff spot.",
-    "Houston Rockets, 3rd seed: in a top-six playoff spot."
+    "Houston Rockets, 4th seed: in a top-six playoff spot."
    ],
    "rv": "",
    "fx": [
-    "Houston Rockets have the best attack in the league."
+    "Houston Rockets have a top-three attack."
    ],
    "st": {
     "h": {
      "n": "Houston Rockets",
-     "pos": 3,
-     "gp": 33,
-     "gf": 117.2,
-     "ga": 109.9,
-     "ar": 1,
+     "pos": 4,
+     "gp": 34,
+     "gf": 116.8,
+     "ga": 110.0,
+     "ar": 3,
      "dr": 9,
-     "vr": "14-3"
+     "vr": "14-4"
     },
     "a": {
      "n": "Minnesota Timberwolves",
@@ -25076,6 +25078,13 @@
    },
    "fm": {
     "h": [
+     {
+      "r": "L",
+      "o": "Dallas Mavericks",
+      "s": "104-114",
+      "v": "H",
+      "d": "2027-01-02"
+     },
      {
       "r": "L",
       "o": "Golden State Warriors",
@@ -25103,13 +25112,6 @@
       "s": "124-97",
       "v": "A",
       "d": "2026-12-24"
-     },
-     {
-      "r": "L",
-      "o": "Toronto Raptors",
-      "s": "106-108",
-      "v": "A",
-      "d": "2026-12-20"
      }
     ],
     "a": [
@@ -25279,22 +25281,22 @@
    ],
    "stakes": [
     "Memphis Grizzlies, 6th seed: in a top-six playoff spot.",
-    "Houston Rockets, 3rd seed: in a top-six playoff spot."
+    "Houston Rockets, 4th seed: in a top-six playoff spot."
    ],
    "rv": "",
    "fx": [
-    "Houston Rockets have the best attack in the league."
+    "Houston Rockets have a top-three attack."
    ],
    "st": {
     "h": {
      "n": "Houston Rockets",
-     "pos": 3,
-     "gp": 33,
-     "gf": 117.2,
-     "ga": 109.9,
-     "ar": 1,
+     "pos": 4,
+     "gp": 34,
+     "gf": 116.8,
+     "ga": 110.0,
+     "ar": 3,
      "dr": 9,
-     "vr": "14-3"
+     "vr": "14-4"
     },
     "a": {
      "n": "Memphis Grizzlies",
@@ -25310,6 +25312,13 @@
    },
    "fm": {
     "h": [
+     {
+      "r": "L",
+      "o": "Dallas Mavericks",
+      "s": "104-114",
+      "v": "H",
+      "d": "2027-01-02"
+     },
      {
       "r": "L",
       "o": "Golden State Warriors",
@@ -25337,13 +25346,6 @@
       "s": "124-97",
       "v": "A",
       "d": "2026-12-24"
-     },
-     {
-      "r": "L",
-      "o": "Toronto Raptors",
-      "s": "106-108",
-      "v": "A",
-      "d": "2026-12-20"
      }
     ],
     "a": [
@@ -25406,7 +25408,7 @@
    "rv": "a historic rivalry",
    "fx": [
     "Boston Celtics have the tightest defence in the league.",
-    "Los Angeles Lakers have a top-three attack."
+    "Los Angeles Lakers have the best attack in the league."
    ],
    "st": {
     "h": {
@@ -25415,7 +25417,7 @@
      "gp": 34,
      "gf": 116.9,
      "ga": 112.4,
-     "ar": 2,
+     "ar": 1,
      "dr": 16,
      "vr": "12-5"
     },
@@ -25539,7 +25541,7 @@
      "gp": 34,
      "gf": 116.8,
      "ga": 117.4,
-     "ar": 3,
+     "ar": 2,
      "dr": 26,
      "vr": "7-9"
     },
@@ -25641,7 +25643,7 @@
    ],
    "rv": "",
    "fx": [
-    "Los Angeles Lakers have a top-three attack."
+    "Los Angeles Lakers have the best attack in the league."
    ],
    "st": {
     "h": {
@@ -25650,7 +25652,7 @@
      "gp": 34,
      "gf": 116.9,
      "ga": 112.4,
-     "ar": 2,
+     "ar": 1,
      "dr": 16,
      "vr": "12-5"
     },
