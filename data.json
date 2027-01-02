@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T17:22:58Z",
+ "updated": "2027-01-02T17:30:45Z",
  "sports": [
   {
    "key": "laliga",
@@ -6181,12 +6181,22 @@
    "away": "Coventry City",
    "comp": "Premier League",
    "state": "done",
-   "vid": "",
+   "vid": "CAqQSNLYxCg",
    "season": "2026-27",
    "week": 19,
    "num": 5,
    "story": "Coventry City visit Anfield.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "CAqQSNLYxCg",
+     "src": "Sky Sports Premier League",
+     "len": 182,
+     "pub": "2027-01-02T17:27:34Z",
+     "no": [
+      "US"
+     ]
+    }
+   ],
    "tv": [
     "Sky Sports - Austria"
    ],
@@ -6202,12 +6212,22 @@
    "away": "Fulham",
    "comp": "Premier League",
    "state": "done",
-   "vid": "",
+   "vid": "jOXDiA37KYQ",
    "season": "2026-27",
    "week": 19,
    "num": 6,
    "story": "Fulham visit The City Ground.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "jOXDiA37KYQ",
+     "src": "Sky Sports Premier League",
+     "len": 203,
+     "pub": "2027-01-02T17:27:29Z",
+     "no": [
+      "US"
+     ]
+    }
+   ],
    "tv": [
     "Sky Sports - Austria"
    ],
@@ -6223,12 +6243,22 @@
    "away": "Hull City",
    "comp": "Premier League",
    "state": "done",
-   "vid": "",
+   "vid": "ngqT0xsXhf0",
    "season": "2026-27",
    "week": 19,
    "num": 7,
    "story": "Hull City visit Stadium of Light.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "ngqT0xsXhf0",
+     "src": "Sky Sports Premier League",
+     "len": 177,
+     "pub": "2027-01-02T17:29:11Z",
+     "no": [
+      "US"
+     ]
+    }
+   ],
    "tv": [
     "Sky Sports - Austria"
    ],
