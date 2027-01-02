@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T05:30:28Z",
+ "updated": "2027-01-02T05:34:31Z",
  "sports": [
   {
    "key": "laliga",
@@ -18347,10 +18347,17 @@
    "away": "Boston Celtics",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "iIfZLYfTMXQ",
    "season": "2026-27",
    "story": "Boston Celtics visit Utah Jazz. Records before tip-off: Utah Jazz 9-25 and Boston Celtics 26-8. Head-to-head: Second meeting of the season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "iIfZLYfTMXQ",
+     "src": "Gametime Highlights",
+     "len": 592,
+     "pub": "2027-01-02T05:33:24Z"
+    }
+   ],
    "big": 1,
    "rating": 2,
    "score": 4.7
