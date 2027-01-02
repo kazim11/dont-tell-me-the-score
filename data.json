@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T01:00:25Z",
+ "updated": "2027-01-02T01:15:52Z",
  "sports": [
   {
    "key": "laliga",
@@ -18230,10 +18230,17 @@
    "away": "San Antonio Spurs",
    "comp": "NBA",
    "state": "done",
-   "vid": "",
+   "vid": "b06goO0cd4A",
    "season": "2026-27",
    "story": "San Antonio Spurs visit Washington Wizards. Records before tip-off: Washington Wizards 12-22 and San Antonio Spurs 30-7. Head-to-head: First meeting of the season.",
-   "vids": [],
+   "vids": [
+    {
+     "id": "b06goO0cd4A",
+     "src": "Gametime Highlights",
+     "len": 588,
+     "pub": "2027-01-02T01:05:13Z"
+    }
+   ],
    "big": 1,
    "rating": 1,
    "score": 3.8
